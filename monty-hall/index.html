@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body>
+<title>Monty Hall 40 Tur</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: one column. The stage with three doors leads, the WIN/LOSE scoreboard and controls follow, then the 40-round tally and the explanation. */
+:root {
+  --bg: #ECEFF4;
+  --surface: #FFFFFF;
+  --ink: #1A2233;
+  --muted: #5B6578;
+  --line: #D3D9E3;
+  --frame: #C2C9D5;
+  --behind: #F5F6F9;
+  --door: #22636B;
+  --door-hi: #2F7D86;
+  --door-deep: #174A51;
+  --door-num: #F2C14E;
+  --accent: #D08A00;
+  --accent-ink: #8A5A00;
+  --accent-soft: #FBEFD5;
+  --on-accent: #1E1500;
+  --win: #1C8A4C;
+  --win-soft: #DCF2E4;
+  --lose: #C23E2B;
+  --lose-soft: #F8E1DC;
+  --on-solid: #FFFFFF;
+  --font-display: "Bungee", "Arial Black", Impact, system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --dur: 320ms;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F141E;
+    --surface: #171E2B;
+    --ink: #E6EAF2;
+    --muted: #96A0B2;
+    --line: #2A3344;
+    --frame: #313B4D;
+    --behind: #0A0E15;
+    --door: #2A737B;
+    --door-hi: #388B94;
+    --door-deep: #1C5960;
+    --door-num: #F2C14E;
+    --accent: #F0B03A;
+    --accent-ink: #F3C160;
+    --accent-soft: #3A2D12;
+    --on-accent: #1E1500;
+    --win: #42C97C;
+    --win-soft: #13301F;
+    --lose: #F06A55;
+    --lose-soft: #3A1A15;
+    --on-solid: #0F141E;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F141E;
+  --surface: #171E2B;
+  --ink: #E6EAF2;
+  --muted: #96A0B2;
+  --line: #2A3344;
+  --frame: #313B4D;
+  --behind: #0A0E15;
+  --door: #2A737B;
+  --door-hi: #388B94;
+  --door-deep: #1C5960;
+  --door-num: #F2C14E;
+  --accent: #F0B03A;
+  --accent-ink: #F3C160;
+  --accent-soft: #3A2D12;
+  --on-accent: #1E1500;
+  --win: #42C97C;
+  --win-soft: #13301F;
+  --lose: #F06A55;
+  --lose-soft: #3A1A15;
+  --on-solid: #0F141E;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+[hidden] { display: none !important; }
+
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Header */
+.top { display: flex; flex-direction: column; gap: 8px; }
+.eyebrow {
+  margin: 0;
+  font: 600 12px/1.2 var(--font-mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+h1 {
+  margin: 0;
+  font: 400 clamp(40px, 8vw, 68px)/1 var(--font-display);
+  letter-spacing: .01em;
+  text-wrap: balance;
+}
+.lede { margin: 4px 0 0; max-width: 62ch; color: var(--muted); }
+
+/* Stage */
+.stage {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px clamp(12px, 3vw, 28px) 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.doors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 3vw, 32px);
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  align-items: end;
+  border-bottom: 6px solid var(--frame);
+}
+.slot { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
+.chip-row { height: 26px; display: flex; align-items: center; justify-content: center; max-width: 100%; }
+.chip {
+  font: 600 clamp(9.5px, 2.5vw, 11px)/1 var(--font-mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 6px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+  animation: chip-in var(--dur) ease-out;
+}
+.chip.pick { background: var(--accent); color: var(--on-accent); }
+.chip.first { border: 1.5px dashed var(--muted); color: var(--muted); padding: 4.5px 8px; }
+.chip.host { background: var(--line); color: var(--muted); }
+@keyframes chip-in { from { opacity: 0; transform: translateY(4px); } }
+
+.door {
+  position: relative;
+  width: 100%;
+  max-width: 180px;
+  aspect-ratio: 3 / 5;
+  background: var(--frame);
+  border-radius: 10px 10px 0 0;
+  perspective: 1200px;
+  outline: 4px solid transparent;
+  outline-offset: 3px;
+  transition: outline-color var(--dur);
+}
+.door.ring-win { outline-color: var(--win); }
+.door.ring-lose { outline-color: var(--lose); }
+.behind {
+  position: absolute;
+  inset: 7px 7px 0;
+  background: var(--behind);
+  border-radius: 6px 6px 0 0;
+  display: grid;
+  place-items: center;
+  transition: background-color var(--dur);
+}
+.behind.car { background: var(--accent-soft); }
+.prize { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-left: 18%; }
+.prize .emoji { font-size: clamp(30px, 8.5vw, 62px); line-height: 1; }
+.prize .tag {
+  font: 600 clamp(9.5px, 2.4vw, 11px)/1 var(--font-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.behind.car .prize .tag { color: var(--accent-ink); }
+.panel {
+  position: absolute;
+  inset: 7px 7px 0;
+  background: linear-gradient(180deg, var(--door-hi), var(--door));
+  border-radius: 6px 6px 0 0;
+  transform-origin: left center;
+  transition: transform var(--dur) cubic-bezier(.55, .1, .3, 1), filter var(--dur);
+}
+.panel::before,
+.panel::after {
+  content: "";
+  position: absolute;
+  left: 15%;
+  right: 15%;
+  border: 2px solid var(--door-deep);
+  border-radius: 4px;
+}
+.panel::before { top: 8%; height: 36%; }
+.panel::after { top: 51%; height: 41%; }
+.panel .num {
+  position: absolute;
+  top: 14%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font: 400 clamp(26px, 7vw, 52px)/1 var(--font-display);
+  color: var(--door-num);
+}
+.panel .knob {
+  position: absolute;
+  right: 7%;
+  top: 50%;
+  width: 8%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--door-num);
+}
+.door.open .panel { transform: rotateY(80deg); filter: brightness(.7); }
+
+.status {
+  margin: 0;
+  min-height: 3.4em;
+  text-align: center;
+  font-size: 17px;
+  text-wrap: balance;
+}
+.status .note { display: block; margin-top: 6px; font-weight: 600; }
+.badge {
+  display: inline-block;
+  font: 400 14px/1 var(--font-display);
+  letter-spacing: .04em;
+  padding: 5px 10px 4px;
+  border-radius: 6px;
+  vertical-align: 1px;
+}
+.badge.win { background: var(--win); color: var(--on-solid); }
+.badge.lose { background: var(--lose); color: var(--on-solid); }
+
+/* Scoreboard */
+.score {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.stat.win { background: var(--win-soft); border-color: transparent; }
+.stat.lose { background: var(--lose-soft); border-color: transparent; }
+.stat .label {
+  font: 600 12px/1.3 var(--font-mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.stat .value {
+  font: 400 clamp(34px, 6vw, 46px)/1.1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  display: inline-block;
+  transform-origin: left center;
+}
+.stat .value small { font-size: .45em; color: var(--muted); }
+.stat.win .value { color: var(--win); }
+.stat.lose .value { color: var(--lose); }
+.stat .sub { font-size: 13px; color: var(--muted); }
+.value.bump { animation: bump 380ms ease-out; }
+@keyframes bump { 35% { transform: scale(1.18); } }
+
+/* Controls */
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn {
+  font: 600 15px/1 var(--font-body);
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); min-width: 118px; }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn:focus-visible, .cell:focus-visible, input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.speed {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+.speed input { width: 140px; accent-color: var(--accent); }
+.speed output {
+  font: 600 13px/1 var(--font-mono);
+  color: var(--muted);
+  min-width: 9ch;
+}
+
+/* Tally */
+.log { display: flex; flex-direction: column; gap: 12px; }
+.log-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+h2 { margin: 0; font: 700 20px/1.3 var(--font-body); text-wrap: balance; }
+.legend { margin: 0; display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); }
+.key {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  font: 600 12px/1 var(--font-mono);
+  color: var(--on-solid);
+}
+.key.w { background: var(--win); }
+.key.l { background: var(--lose); margin-left: 8px; }
+.tally {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 6px;
+  max-width: 560px;
+}
+.cell {
+  aspect-ratio: 1;
+  max-width: 100%;
+  border-radius: 7px;
+  border: 1.5px dashed var(--line);
+  background: transparent;
+  color: var(--muted);
+  font: 600 12px/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+}
+.cell.now { border: 2px solid var(--accent); color: var(--ink); }
+.cell.w, .cell.l { border-color: transparent; color: var(--on-solid); font-size: 13px; animation: cell-in 260ms ease-out; }
+.cell.w { background: var(--win); }
+.cell.l { background: var(--lose); }
+.cell.sel { outline: 3px solid var(--ink); outline-offset: 2px; }
+@keyframes cell-in { from { transform: scale(.6); opacity: .3; } }
+.detail { margin: 0; min-height: 3em; font-size: 15px; color: var(--muted); max-width: 70ch; }
+.detail b { color: var(--ink); }
+
+/* Explanation */
+.why { display: flex; flex-direction: column; gap: 10px; max-width: 66ch; }
+.why p { margin: 0; }
+.why b { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 640px) {
+  .score { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .speed { margin-left: 0; width: 100%; }
+  .speed input { flex: 1; width: auto; min-width: 0; }
+  .status { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel { transition: opacity var(--dur); }
+  .door.open .panel { transform: none; filter: none; opacity: 0; }
+  .chip, .cell.w, .cell.l, .value.bump { animation: none; }
+}
+</style>
+
+<div class="wrap" lang="tr">
+  <header class="top">
+    <p class="eyebrow">Strateji: her turda kapıyı değiştir</p>
+    <h1>Monty Hall</h1>
+    <p class="lede">Üç kapı, bir araba, iki keçi. Bir kapı seçiliyor, sunucu kalan kapılardan keçili olanı açıyor ve seçim her seferinde diğer kapalı kapıya çevriliyor. Araba çıkarsa WIN, keçi çıkarsa LOSE sayacı bir artıyor. Toplam 40 tur.</p>
+  </header>
+
+  <section class="stage" aria-label="Kapılar">
+    <div class="doors">
+      <div class="slot">
+        <div class="chip-row" id="chip0"></div>
+        <div class="door" id="door0"><div class="behind"></div><div class="panel"><span class="num">1</span><span class="knob"></span></div></div>
+      </div>
+      <div class="slot">
+        <div class="chip-row" id="chip1"></div>
+        <div class="door" id="door1"><div class="behind"></div><div class="panel"><span class="num">2</span><span class="knob"></span></div></div>
+      </div>
+      <div class="slot">
+        <div class="chip-row" id="chip2"></div>
+        <div class="door" id="door2"><div class="behind"></div><div class="panel"><span class="num">3</span><span class="knob"></span></div></div>
+      </div>
+    </div>
+    <p class="status" aria-live="polite"><span id="statusMain"><b>Tur 1</b> başlıyor…</span><span class="note" id="statusNote" hidden></span></p>
+  </section>
+
+  <section class="score" aria-label="Skor">
+    <div class="stat win">
+      <span class="label" lang="en">Win</span>
+      <span class="value" id="winVal">0</span>
+      <span class="sub">araba kazanıldı</span>
+    </div>
+    <div class="stat lose">
+      <span class="label" lang="en">Lose</span>
+      <span class="value" id="loseVal">0</span>
+      <span class="sub">keçi çıktı</span>
+    </div>
+    <div class="stat">
+      <span class="label">Tur</span>
+      <span class="value" id="roundVal">0<small>/40</small></span>
+      <span class="sub" id="roundSub">hazır</span>
+    </div>
+    <div class="stat">
+      <span class="label">Kazanma oranı</span>
+      <span class="value" id="rateVal">–</span>
+      <span class="sub">beklenen %66,7</span>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Kontroller">
+    <button class="btn primary" id="playBtn" type="button">Duraklat</button>
+    <button class="btn" id="skipBtn" type="button">Sonuca atla</button>
+    <button class="btn" id="resetBtn" type="button">Baştan başlat</button>
+    <label class="speed" for="speed">
+      <span>Hız</span>
+      <input type="range" id="speed" min="0" max="4" step="1" value="2">
+      <output id="speedOut" for="speed">Hızlı</output>
+    </label>
+  </section>
+
+  <section class="log" aria-label="Tur kaydı">
+    <div class="log-head">
+      <h2>40 turun kaydı</h2>
+      <p class="legend"><span class="key w">W</span> araba <span class="key l">L</span> keçi</p>
+    </div>
+    <div class="tally" id="tally"></div>
+    <p class="detail" id="detail">Ayrıntıları görmek için oynanmış bir tura dokun.</p>
+  </section>
+
+  <section class="why">
+    <h2>Neden değiştirmek kazandırır?</h2>
+    <p>İlk seçimin arabayı bulma ihtimali 1/3. Sunucu arabanın yerini bilir ve her zaman keçili bir kapı açar. Böylece arabanın senin kapında olmadığı 2/3'lük ihtimalin tamamı diğer kapalı kapıda toplanır.</p>
+    <p>Kapı değiştiren oyuncu yalnızca ilk seçimi zaten arabaysa kaybeder. Bu çalıştırmada ilk seçim <b id="firstCar">0</b> turda arabayı buldu, LOSE sayacı da <b id="loseEcho">0</b>. Bu iki sayı her zaman eşittir.</p>
+    <p>40 turda ortalama beklenti 26,7 WIN ve 13,3 LOSE. Tur sayısı az olduğu için tek bir çalıştırma bundan birkaç tur sapabilir.</p>
+  </section>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var TOTAL = 40;
+  var SPEEDS = [
+    { name: "Yavaş", ms: 1200 },
+    { name: "Normal", ms: 750 },
+    { name: "Hızlı", ms: 420 },
+    { name: "Çok hızlı", ms: 180 },
+    { name: "Turbo", ms: 60 }
+  ];
+  // Turkish case suffixes for door numbers 1, 2, 3
+  var ACC = ["'i", "'yi", "'ü"];   // Kapı 1'i, 2'yi, 3'ü
+  var DAT = ["'e", "'ye", "'e"];   // Kapı 1'e, 2'ye, 3'e
+  var LOC = ["'de", "'de", "'te"]; // Kapı 1'de, 2'de, 3'te
+  function kapi(i, suf) { return "Kapı " + (i + 1) + (suf ? suf[i] : ""); }
+
+  function el(id) { return document.getElementById(id); }
+  var doors = [0, 1, 2].map(function (i) { return el("door" + i); });
+  var chipRows = [0, 1, 2].map(function (i) { return el("chip" + i); });
+  var behinds = doors.map(function (d) { return d.querySelector(".behind"); });
+  var playBtn = el("playBtn"), skipBtn = el("skipBtn"), resetBtn = el("resetBtn");
+  var speedInput = el("speed"), detailEl = el("detail");
+  var nf = new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 1 });
+  var DETAIL_DEFAULT = "Ayrıntıları görmek için oynanmış bir tura dokun.";
+
+  var history = [];
+  var cur = null;
+  var phase = 0;      // 0 hazırlık, 1 seçim, 2 sunucu açar, 3 değiştir, 4 sonuç
+  var running = false;
+  var timer = null;
+  var speedIdx = Number(speedInput.value);
+  var selected = -1;
+
+  // Tally cells
+  var tally = el("tally");
+  var cells = [];
+  for (var i = 0; i < TOTAL; i++) {
+    (function (idx) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "cell";
+      b.addEventListener("click", function () { showDetail(idx); });
+      tally.appendChild(b);
+      cells.push(b);
+    })(i);
+  }
+  function resetCells() {
+    cells.forEach(function (c, idx) {
+      c.className = "cell";
+      c.textContent = String(idx + 1);
+      c.title = "";
+      c.setAttribute("aria-label", "Tur " + (idx + 1) + ": henüz oynanmadı");
+    });
+  }
+
+  function rand(n) {
+    if (window.crypto && window.crypto.getRandomValues) {
+      var a = new Uint32Array(1);
+      window.crypto.getRandomValues(a);
+      return a[0] % n;
+    }
+    return Math.floor(Math.random() * n);
+  }
+
+  function makeRound() {
+    var car = rand(3);
+    var pick = rand(3);
+    var hostOptions = [0, 1, 2].filter(function (d) { return d !== pick && d !== car; });
+    var host = hostOptions[rand(hostOptions.length)];
+    var final = [0, 1, 2].filter(function (d) { return d !== pick && d !== host; })[0];
+    return { car: car, pick: pick, host: host, final: final, win: final === car };
+  }
+
+  function ms() { return SPEEDS[speedIdx].ms; }
+  function applySpeed() {
+    el("speedOut").textContent = SPEEDS[speedIdx].name;
+    document.documentElement.style.setProperty("--dur", Math.round(Math.min(480, ms() * 0.75)) + "ms");
+  }
+
+  var CHIP_LABELS = { pick: "Seçimin", first: "İlk seçim", host: "Sunucu açtı" };
+  function setChip(i, kind) {
+    chipRows[i].innerHTML = kind ? '<span class="chip ' + kind + '">' + CHIP_LABELS[kind] + "</span>" : "";
+  }
+  function clearChips() { for (var i = 0; i < 3; i++) setChip(i, null); }
+
+  function setPrizes(r) {
+    behinds.forEach(function (b, i) {
+      var car = i === r.car;
+      b.classList.toggle("car", car);
+      b.innerHTML = '<div class="prize"><span class="emoji" aria-hidden="true">' + (car ? "🚗" : "🐐") +
+        '</span><span class="tag">' + (car ? "Araba" : "Keçi") + "</span></div>";
+    });
+  }
+  function clearPrizes() {
+    behinds.forEach(function (b) { b.classList.remove("car"); b.innerHTML = ""; });
+  }
+  function closeDoors() {
+    doors.forEach(function (d) { d.classList.remove("open", "ring-win", "ring-lose"); });
+  }
+
+  function say(html) { el("statusMain").innerHTML = html; }
+  function note(html) {
+    var n = el("statusNote");
+    n.innerHTML = html || "";
+    n.hidden = !html;
+  }
+
+  function badge(r) {
+    return r.win ? '<span class="badge win">WIN</span>' : '<span class="badge lose">LOSE</span>';
+  }
+  function revealLine(r, n) {
+    var why = r.win ? "Değiştirmek arabayı getirdi." : "İlk seçim arabaydı, değiştirince keçi çıktı.";
+    return "<b>Tur " + n + "</b> · Araba " + kapi(r.car, LOC) + ". " + why + " " + badge(r);
+  }
+  function describe(r, n) {
+    return "Tur " + n + ": " + kapi(r.pick, ACC) + " seçtin, sunucu " + kapi(r.host, ACC) +
+      " açtı, " + kapi(r.final, DAT) + " geçtin. Araba " + kapi(r.car, LOC) + ".";
+  }
+
+  function markNow(idx) {
+    cells.forEach(function (c) { c.classList.remove("now"); });
+    if (idx >= 0 && idx < TOTAL && !history[idx]) cells[idx].classList.add("now");
+  }
+  function fillCell(idx, r) {
+    var c = cells[idx];
+    c.className = "cell " + (r.win ? "w" : "l") + (idx === selected ? " sel" : "");
+    c.textContent = r.win ? "W" : "L";
+    var text = describe(r, idx + 1) + " Sonuç: " + (r.win ? "WIN" : "LOSE");
+    c.title = text;
+    c.setAttribute("aria-label", text);
+  }
+
+  function counts() {
+    var w = 0, first = 0;
+    history.forEach(function (r) { if (r.win) w++; if (r.pick === r.car) first++; });
+    return { w: w, l: history.length - w, first: first };
+  }
+  function updateScore(bump) {
+    var c = counts();
+    el("winVal").textContent = c.w;
+    el("loseVal").textContent = c.l;
+    el("roundVal").innerHTML = history.length + "<small>/" + TOTAL + "</small>";
+    el("rateVal").textContent = history.length ? "%" + nf.format(c.w / history.length * 100) : "–";
+    el("firstCar").textContent = c.first;
+    el("loseEcho").textContent = c.l;
+    if (bump) {
+      var v = el(bump + "Val");
+      v.classList.remove("bump");
+      void v.offsetWidth;
+      v.classList.add("bump");
+    }
+  }
+  function updateControls() {
+    var done = history.length >= TOTAL;
+    playBtn.textContent = running ? "Duraklat" : (done ? "Yeniden oynat" : "Devam et");
+    skipBtn.disabled = done;
+    el("roundSub").textContent = done ? "tamamlandı" : (running ? "oynanıyor" : (history.length || phase ? "duraklatıldı" : "hazır"));
+  }
+
+  function commit(r, animate) {
+    history.push(r);
+    fillCell(history.length - 1, r);
+    updateScore(animate ? (r.win ? "win" : "lose") : null);
+  }
+
+  function showFull(r, n) {
+    setPrizes(r);
+    clearChips();
+    setChip(r.host, "host");
+    setChip(r.pick, "first");
+    setChip(r.final, "pick");
+    closeDoors();
+    doors.forEach(function (d) { d.classList.add("open"); });
+    doors[r.final].classList.add(r.win ? "ring-win" : "ring-lose");
+    say(revealLine(r, n));
+  }
+
+  function finish() {
+    running = false;
+    clearTimeout(timer);
+    timer = null;
+    markNow(-1);
+    var c = counts();
+    note("40 tur bitti: " + c.w + " WIN, " + c.l + " LOSE. Kazanma oranı %" + nf.format(c.w / TOTAL * 100) + ".");
+    updateControls();
+  }
+
+  function advance() {
+    var n = history.length + 1;
+    switch (phase) {
+      case 0:
+        if (history.length >= TOTAL) { finish(); return; }
+        closeDoors();
+        clearChips();
+        cur = makeRound();
+        markNow(n - 1);
+        say("<b>Tur " + n + "</b> · Araba üç kapıdan birinin arkasına saklandı.");
+        phase = 1;
+        break;
+      case 1:
+        setPrizes(cur);
+        setChip(cur.pick, "pick");
+        say("<b>Tur " + n + "</b> · " + kapi(cur.pick, ACC) + " seçtin.");
+        phase = 2;
+        break;
+      case 2:
+        doors[cur.host].classList.add("open");
+        setChip(cur.host, "host");
+        say("<b>Tur " + n + "</b> · Sunucu " + kapi(cur.host, ACC) + " açtı. Arkasında keçi var.");
+        phase = 3;
+        break;
+      case 3:
+        setChip(cur.pick, "first");
+        setChip(cur.final, "pick");
+        say("<b>Tur " + n + "</b> · Seçimini değiştirdin, " + kapi(cur.final, DAT) + " geçtin.");
+        phase = 4;
+        break;
+      case 4:
+        doors.forEach(function (d) { d.classList.add("open"); });
+        doors[cur.final].classList.add(cur.win ? "ring-win" : "ring-lose");
+        say(revealLine(cur, n));
+        commit(cur, true);
+        phase = 0;
+        if (history.length >= TOTAL) finish();
+        break;
+    }
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    timer = null;
+    if (!running) return;
+    // After a reveal (next phase is 0) linger a little longer so the result can be read.
+    var wait = ms() * (phase === 0 ? 2 : 1);
+    timer = setTimeout(function () {
+      advance();
+      schedule();
+      updateControls();
+    }, wait);
+  }
+
+  function restart() {
+    clearTimeout(timer);
+    timer = null;
+    history = [];
+    cur = null;
+    phase = 0;
+    selected = -1;
+    closeDoors();
+    clearChips();
+    clearPrizes();
+    resetCells();
+    detailEl.textContent = DETAIL_DEFAULT;
+    note("");
+    say("<b>Tur 1</b> başlıyor…");
+    updateScore(null);
+    running = true;
+    updateControls();
+    schedule();
+  }
+
+  function skipToEnd() {
+    clearTimeout(timer);
+    timer = null;
+    running = false;
+    if (history.length >= TOTAL) return;
+    if (phase !== 0 && cur) commit(cur, false);
+    while (history.length < TOTAL) commit(makeRound(), false);
+    phase = 0;
+    cur = null;
+    showFull(history[TOTAL - 1], TOTAL);
+    finish();
+  }
+
+  function showDetail(idx) {
+    var r = history[idx];
+    if (selected >= 0 && cells[selected]) cells[selected].classList.remove("sel");
+    if (!r) {
+      selected = -1;
+      detailEl.textContent = "Tur " + (idx + 1) + " henüz oynanmadı.";
+      return;
+    }
+    selected = idx;
+    cells[idx].classList.add("sel");
+    detailEl.innerHTML = "<b>" + describe(r, idx + 1) + "</b> " + badge(r);
+  }
+
+  playBtn.addEventListener("click", function () {
+    if (running) {
+      running = false;
+      schedule();
+    } else if (history.length >= TOTAL) {
+      restart();
+      return;
+    } else {
+      running = true;
+      advance();
+      schedule();
+    }
+    updateControls();
+  });
+  skipBtn.addEventListener("click", skipToEnd);
+  resetBtn.addEventListener("click", restart);
+  speedInput.addEventListener("input", function () {
+    speedIdx = Number(speedInput.value);
+    applySpeed();
+    schedule();
+  });
+
+  function validRound(r) {
+    return r && [r.car, r.pick, r.host, r.final].every(function (v) { return v === 0 || v === 1 || v === 2; });
+  }
+
+  function start(data) {
+    applySpeed();
+    resetCells();
+    var saved = data && Array.isArray(data.history) ? data.history.filter(validRound).slice(0, TOTAL) : [];
+    if (saved.length) {
+      saved.forEach(function (r) { commit({ car: r.car, pick: r.pick, host: r.host, final: r.final, win: r.final === r.car }, false); });
+      showFull(history[history.length - 1], history.length);
+      if (history.length >= TOTAL) { finish(); return; }
+    }
+    updateScore(null);
+    running = true;
+    updateControls();
+    schedule();
+  }
+
+  var hot = window.claude && window.claude.hot;
+  if (hot && typeof hot.snapshot === "function") {
+    hot.snapshot(function () { return { history: history.slice() }; });
+  }
+  if (hot && typeof hot.ready === "function") hot.ready(start);
+  else start((hot && hot.data) || {});
+})();
+</script>
+
+</body>
+</html>
