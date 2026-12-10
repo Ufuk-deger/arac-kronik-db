@@ -2012,6 +2012,10 @@ Site adı Caronic oldu (`data/site.json`). Gösterge biçimli logo işareti, fav
 - `YAYIN.md`: Cloudflare Pages kurulumu, alan adı, kontrol listesi ve yayından önce kullanıcının vermesi gereken kararlar.
 - Gruplama: "Focus (2008-2018)", "Leon 5F", "Polo (6C)" ve Volvo S60 II / V60 / V60 D2 kayıt adları diğer kayıtlarla aynı biçime getirildi, her nesil tek sayfada. Çapası olan grupta sayfa yılları artık model geneli kayıttan geliyor (önce motor kaydı nesil dışına taşınca yıl aralığı da taşıyordu). 455 yerine 450 model sayfası.
 
+## 25. aşama: site adı ve logo şimdilik kaldırıldı
+
+Kullanıcının isteğiyle Caronic adı ve gösterge logosu siteden çıkarıldı. `data/site.json` içinde `ad`, `ad_bulunma` ve `adres` boş, `logo` kapalı. Üst şeritte tanım olarak "Araç kronik sorunları" yazar; sayfa başlıklarına site adı eklenmez; favicon, uygulama simgeleri, web manifest ve paylaşım görseli üretilmez ve bağlanmaz. Alan adı belirlenene kadar kanonik adresler ve site haritası `https://example.com` ile üretilir. Video şablonu ad, logo ve adres yokken bu alanları gizler. Logo çizimleri `data/logo/` altında duruyor; ad ve logo geri gelince yalnızca `data/site.json` değişir. Araç markalarının logoları (Simple Icons) yerinde.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.

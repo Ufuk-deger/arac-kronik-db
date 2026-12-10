@@ -1,4 +1,4 @@
-# Caronic'i yayına alma
+# Siteyi yayına alma
 
 Site tamamen statik: `python3 scripts/site_uret.py` komutu `site/` klasörünü üretir, bu klasör olduğu gibi yayınlanır.
 Sunucu, veritabanı ya da üyelik yok. Aşağıdaki adımlar Cloudflare Pages içindir (ücretsiz). Netlify de aynı `_headers` dosyasını okur.
@@ -7,8 +7,9 @@ Sunucu, veritabanı ya da üyelik yok. Aşağıdaki adımlar Cloudflare Pages i�
 
 | Konu | Durum | Ne yapılmalı |
 |---|---|---|
-| Alan adı | `data/site.json` → `adres` şu an `https://caronic.com`. Bu adresin boş olup olmadığı kontrol edilmedi. | Alan adını al. Başka bir adres alınırsa yalnızca `adres` satırını değiştir. |
-| İletişim e-postası | `eposta` boş, sitede "İletişim adresi yakında eklenecek" yazıyor. | Örneğin `iletisim@caronic.com` aç ve `eposta` alanına yaz. |
+| Site adı ve logo | `data/site.json` → `ad` boş, `logo` kapalı. Üst şeritte "Araç kronik sorunları" yazar, favicon ve paylaşım görseli yok. | Ad kesinleşince `ad` ve `ad_bulunma` alanlarını doldur, logo kullanılacaksa `"logo": true` yap (çizimler `data/logo/` altında duruyor). |
+| Alan adı | `adres` boş. Bu sürece kanonik adresler ve site haritası `https://example.com` ile üretilir. | Alan adını al. Başka bir adres alınırsa yalnızca `adres` satırını değiştir. |
+| İletişim e-postası | `eposta` boş, sitede "İletişim adresi yakında eklenecek" yazıyor. | Alan adındaki bir adresi (örneğin `iletisim@…`) aç ve `eposta` alanına yaz. |
 | Eksik sorun bildirimi | `bildirim_formu` boş, model sayfalarında çağrı görünmüyor. | Bir Google Forms adresi verirsen her model sayfasının sonunda "Eksik sorunu bildirin" bağlantısı çıkar. |
 | Model fotoğrafları | Yok, kasa tipi çizimleri gösteriliyor. | Yalnızca lisanslı fotoğraf eklenebilir (`data/gorseller/BENIOKU.md`). |
 | Video seslendirmesi | Google Cloud TTS anahtarı yok. | Anahtar hazır olunca söyle, oturuma güvenli biçimde eklenir. |
@@ -23,9 +24,9 @@ Sunucu, veritabanı ya da üyelik yok. Aşağıdaki adımlar Cloudflare Pages i�
    - Build output directory: `site`
    - Ortam değişkeni: `PYTHON_VERSION` = `3.12` (betik yalnızca Python standart kütüphanesini kullanır, paket kurulmaz)
 4. İlk derleme bitince `*.pages.dev` adresinde site açılır. Kontrol listesi aşağıda.
-5. **Custom domains** bölümünden `caronic.com` ve `www.caronic.com` ekle. Alan adı Cloudflare'de değilse sağlayıcıda
-   gösterilen CNAME kaydını gir. `www` adresini **Rules → Redirect Rules** ile `https://caronic.com` adresine 301 yönlendir.
-6. Google Search Console'a `https://caronic.com` ekle ve `https://caronic.com/sitemap.xml` site haritasını gönder.
+5. **Custom domains** bölümünden alan adını ve `www.` ile başlayan hâlini ekle. Alan adı Cloudflare'de değilse sağlayıcıda
+   gösterilen CNAME kaydını gir. `www` adresini **Rules → Redirect Rules** ile çıplak alan adına 301 yönlendir.
+6. Google Search Console'a alan adını ekle ve `/sitemap.xml` site haritasını gönder.
 
 Her push'ta Cloudflare siteyi kendiliğinden yeniden üretir. Veri değişince ayrıca bir şey yapmak gerekmez.
 
@@ -41,8 +42,8 @@ Her push'ta Cloudflare siteyi kendiliğinden yeniden üretir. Veri değişince a
 - [ ] Bir model sayfasında motor seçimi ve kilometre süzgeci çalışıyor.
 - [ ] Olmayan bir adres (`/deneme`) 404 sayfasını gösteriyor.
 - [ ] Tarayıcı konsolunda CSP hatası yok (Geliştirici Araçları → Console).
-- [ ] Bağlantıyı WhatsApp'ta paylaşınca Caronic görseli ve başlığı çıkıyor.
-- [ ] `https://caronic.com/sitemap.xml` açılıyor.
+- [ ] Bağlantıyı WhatsApp'ta paylaşınca sayfa başlığı çıkıyor (paylaşım görseli yalnızca logo açıkken eklenir).
+- [ ] `/sitemap.xml` açılıyor ve adresler gerçek alan adını gösteriyor.
 
 ## Yerelde deneme
 

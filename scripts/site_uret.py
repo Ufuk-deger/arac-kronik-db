@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dogrula import KOK, MODEL_GENELI_MOTOR, VARSAYILAN_DOSYA  # noqa: E402
 
 AYAR_DOSYASI = KOK / "data" / "site.json"
+YER_TUTUCU_ADRES = "https://example.com"
 VARSAYILAN_HEDEF = KOK / "site"
 RISK_SIRA = {"Yüksek": 0, "Orta": 1, "Düşük": 2}
 RISK_ANAHTAR = {"Yüksek": "yuksek", "Orta": "orta", "Düşük": "dusuk"}
@@ -262,17 +263,9 @@ def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", 
 <title>{e(baslik)}</title>
 <meta name="description" content="{e(aciklama)}">
 <link rel="canonical" href="{e(kanonik)}">
-<link rel="icon" href="{kok}favicon.svg" type="image/svg+xml">
-<link rel="icon" href="{kok}favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="{kok}apple-touch-icon.png">
-<link rel="manifest" href="{kok}site.webmanifest">
-<meta name="theme-color" content="#0f172a">
-<meta property="og:image" content="{e(ayar['adres'].rstrip('/'))}/og.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+{simge_html(ayar, kok)}<meta name="theme-color" content="#0f172a">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="{e(ayar['ad'])}">
-<meta property="og:title" content="{e(baslik)}">
+{f'<meta property="og:site_name" content="{e(ayar["ad"])}">' + chr(10) if ayar.get("ad") else ""}<meta property="og:title" content="{e(baslik)}">
 <meta property="og:description" content="{e(aciklama)}">
 <meta property="og:url" content="{e(kanonik)}">
 <meta property="og:locale" content="tr_TR">
@@ -281,7 +274,7 @@ def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", 
 {ekbas}</head>
 <body class="{sinif}" data-kok="{kok}" data-onizleme="{'1' if ONIZLEME else ''}">
 <header class="ust"><div class="kap ust-ic">
-  <a class="logo" href="{adres_ek(kok) or './'}"><span class="logo-isaret" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M33.9 14.1A14 14 0 1 0 33.9 33.9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M24 24l7.5-6.5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="24" r="2.8" fill="#f59e0b"/><path d="M13 31.5l1.8-1M10.6 24h2M13 16.5l1.8 1M18.5 11.5l1 1.8" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/></svg></span>{e(ayar['ad'])}</a>
+  <a class="logo" href="{adres_ek(kok) or './'}">{ISARET_HTML if ayar.get('logo') else ''}{e(ayar.get('ad') or GENEL_AD)}</a>
   {ara_html}
   <nav class="ust-nav" aria-label="Ana menü"><a href="{adres_ek(kok + 'markalar/')}">Markalar</a><a href="{adres_ek(kok + 'hakkinda/')}">Nasıl okunur</a></nav>
 </div></header>
@@ -289,7 +282,7 @@ def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", 
 {govde}
 </main>
 <footer class="alt"><div class="kap alt-ic">
-  <div><p class="alt-ad">{e(ayar['ad'])}</p>
+  <div>{f'<p class="alt-ad">{e(ayar["ad"])}</p>' if ayar.get("ad") else ""}
   <p>Bilgiler sürücü deneyimleri ve usta yazılarından derlenip kendi sözlerimizle özetlendi. Servis görüşü değildir.</p></div>
   <p class="alt-baglanti"><a href="{adres_ek(kok + 'markalar/')}">Markalar</a><a href="{adres_ek(kok + 'hakkinda/')}">Hakkında ve yöntem</a><a href="{adres_ek(kok + 'gizlilik/')}">Gizlilik</a></p>
   <p class="alt-iletisim">{iletisim_html(ayar)}</p>
@@ -300,6 +293,31 @@ def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", 
 </body>
 </html>
 """
+
+
+GENEL_AD = "Araç kronik sorunları"   # site adı boşken üst şeritte görünen tanım (marka adı değil)
+ISARET_HTML = ('<span class="logo-isaret" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true">'
+               '<path d="M33.9 14.1A14 14 0 1 0 33.9 33.9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>'
+               '<path d="M24 24l7.5-6.5" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="24" r="2.8" fill="#f59e0b"/>'
+               '<path d="M13 31.5l1.8-1M10.6 24h2M13 16.5l1.8 1M18.5 11.5l1 1.8" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/></svg></span>')
+
+
+def basliga_ad(baslik, ayar):
+    """Sayfa başlığına site adını ekler; ad boşken başlık yalın kalır."""
+    return f"{baslik} | {ayar['ad']}" if ayar.get("ad") else baslik
+
+
+def simge_html(ayar, kok):
+    """Favicon, uygulama simgesi ve paylaşım görseli yalnızca logo açıkken (data/site.json → "logo": true) eklenir."""
+    if not ayar.get("logo"):
+        return ""
+    return (f'<link rel="icon" href="{kok}favicon.svg" type="image/svg+xml">\n'
+            f'<link rel="icon" href="{kok}favicon-32.png" sizes="32x32" type="image/png">\n'
+            f'<link rel="apple-touch-icon" href="{kok}apple-touch-icon.png">\n'
+            f'<link rel="manifest" href="{kok}site.webmanifest">\n'
+            f'<meta property="og:image" content="{e(ayar["adres"].rstrip("/"))}/og.png">\n'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
+            '<meta name="twitter:card" content="summary_large_image">\n')
 
 
 def iletisim_html(ayar):
@@ -459,6 +477,8 @@ def model_karti(g, kok, marka_goster=True):
 def uret(hedef=VARSAYILAN_HEDEF):
     hedef = Path(hedef)
     ayar = json.loads(AYAR_DOSYASI.read_text(encoding="utf-8"))
+    # alan adı belirlenmediyse (adres boş) kanonik adresler ve site haritası yer tutucu adresle üretilir
+    ayar["adres"] = ayar.get("adres") or YER_TUTUCU_ADRES
     adres = ayar["adres"].rstrip("/") + "/"
     veri = json.loads(VARSAYILAN_DOSYA.read_text(encoding="utf-8"))
     gruplar = grupla(kayitlari_kur(veri))
@@ -486,14 +506,15 @@ def uret(hedef=VARSAYILAN_HEDEF):
     (hedef / "stil.css").write_text((FONT_KLASORU / "fontlar.css").read_text(encoding="utf-8") + STIL, encoding="utf-8")
     shutil.copytree(FONT_KLASORU, hedef / "fontlar", ignore=shutil.ignore_patterns("*.css"))
     (hedef / "site.js").write_text(SITE_JS, encoding="utf-8")
-    for ad in ("favicon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "og.png"):
-        if (LOGO_KLASORU / ad).exists():
-            shutil.copy(LOGO_KLASORU / ad, hedef / ad)
-    (hedef / "site.webmanifest").write_text(json.dumps({
-        "name": ayar["ad"], "short_name": ayar["ad"], "start_url": "/", "display": "standalone", "background_color": "#f5f7fa",
-        "theme_color": "#0f172a", "lang": "tr", "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
-                                                          {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
-        ensure_ascii=False, indent=1), encoding="utf-8")
+    if ayar.get("logo"):
+        for ad in ("favicon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "og.png"):
+            if (LOGO_KLASORU / ad).exists():
+                shutil.copy(LOGO_KLASORU / ad, hedef / ad)
+        (hedef / "site.webmanifest").write_text(json.dumps({
+            "name": ayar.get("ad") or GENEL_AD, "short_name": ayar.get("ad") or GENEL_AD, "start_url": "/", "display": "standalone", "background_color": "#f5f7fa",
+            "theme_color": "#0f172a", "lang": "tr", "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                                                              {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
+            ensure_ascii=False, indent=1), encoding="utf-8")
     if any(GORSELLER.values()):
         (hedef / "img").mkdir()
         for f in GORSELLER.values():
@@ -515,7 +536,7 @@ def uret(hedef=VARSAYILAN_HEDEF):
     # model sayfaları
     for g in gruplar:
         ad_tam = f"{g['marka']} {g['taban']} ({g['yil']})"
-        baslik = f"{ad_tam} kronik sorunları | {ayar['ad']}"
+        baslik = basliga_ad(f"{ad_tam} kronik sorunları", ayar)
         ilk = ", ".join(c["s"]["sorun_adi"] for c in g["kartlar"][:2])[:150]
         aciklama = f"{ad_tam} için bilinen {g['sorun_say']} kronik sorun: belirtiler, risk ve tahmini kilometre. {ilk}"[:300]
         motorlar, kartlar = g["motorlar"], g["kartlar"]
@@ -572,7 +593,7 @@ def uret(hedef=VARSAYILAN_HEDEF):
                  f'<header class="marka-bas">{logo_html(marka, "logo-b")}<div><h1>{e(marka)}</h1>'
                  f'<p class="model-meta"><span>{len(b["gruplar"])} model ve nesil</span><span>{sum(g["sorun_say"] for g in b["gruplar"])} sorun kaydı</span></p></div></header>'
                  f'<div class="model-bloklar">{bloklar}</div>')
-        yaz(b["yol"], sayfa(ayar, 1, f"{marka} kronik sorunları: model ve yıla göre | {ayar['ad']}",
+        yaz(b["yol"], sayfa(ayar, 1, basliga_ad(f"{marka} kronik sorunları: model ve yıla göre", ayar),
                             f"{marka} modellerinin bilinen kronik sorunları, model ve üretim yılına göre.", govde, adres + b["yol"] + "/"))
 
     def marka_izgara(kok):
@@ -581,7 +602,7 @@ def uret(hedef=VARSAYILAN_HEDEF):
             f'<span class="mrk-say">{len(b["gruplar"])} model</span></a></li>'
             for m, b in sorted(markalar.items(), key=lambda x: x[0].lower())) + "</ul>"
 
-    yaz("markalar", sayfa(ayar, 1, f"Markalar | {ayar['ad']}", "Kronik sorunları listelenen tüm markalar.",
+    yaz("markalar", sayfa(ayar, 1, basliga_ad("Markalar", ayar), "Kronik sorunları listelenen tüm markalar.",
                           f'<header class="sayfa-bas"><h1>Markalar</h1><p class="model-meta"><span>{len(markalar)} marka</span><span>{len(gruplar)} model ve nesil</span></p></header>'
                           f'{marka_izgara("../")}', adres + "markalar/"))
 
@@ -616,13 +637,13 @@ def uret(hedef=VARSAYILAN_HEDEF):
     <div><span class="nasil-ikon" aria-hidden="true">3</span><h3>Kilometreni gir</h3><p>O kilometrede çıkması beklenen sorunlar işaretlenir. Ekspertizde bunlara özellikle baktır.</p></div>
   </div>
 </section>"""
-    yaz("", sayfa(ayar, 0, f"{ayar['ad']}: araçların kronik sorunları", f"{ayar['slogan']}. Model, yıl ve motora göre bilinen sorunlar.", govde, adres, "", "s-ana", ust_ara=False))
+    yaz("", sayfa(ayar, 0, (f"{ayar['ad']}: araçların kronik sorunları" if ayar.get("ad") else "Araçların kronik sorunları: model, yıl ve motora göre"), f"{ayar['slogan']}. Model, yıl ve motora göre bilinen sorunlar.", govde, adres, "", "s-ana", ust_ara=False))
 
     # sabit sayfalar
-    yaz("hakkinda", sayfa(ayar, 1, f"Hakkında ve yöntem | {ayar['ad']}", "Sorunların nasıl derlendiği ve nasıl okunacağı.", f"""
+    yaz("hakkinda", sayfa(ayar, 1, basliga_ad("Hakkında ve yöntem", ayar), "Sorunların nasıl derlendiği ve nasıl okunacağı.", f"""
 <header class="sayfa-bas"><h1>Hakkında ve yöntem</h1></header>
 <div class="metin">
-<p>{e(ayar.get('tanitim') or ayar['ad'] + ", ikinci el ya da sıfır araç bakan biri için Türkiye'de yaygın araçların bilinen kronik sorunlarını tek yerde toplar.")}</p>
+<p>{e(ayar.get('tanitim') or (ayar.get('ad') or "Bu site") + ", ikinci el ya da sıfır araç bakan biri için Türkiye'de yaygın araçların bilinen kronik sorunlarını tek yerde toplar.")}</p>
 <h2>Sorunlar nasıl belirlendi?</h2>
 <p>Sürücü deneyimleri, araç forumları, servis duyuruları, geri çağırma kayıtları ve usta yazıları tarandı. Bir sorun buraya çoğunlukla en az iki farklı yerde tekrar ettiği için girdi. Her sorun kendi sözlerimizle yazıldı. Kilometre bilgisi bulunamadıysa tahmin yazılmadı.</p>
 <h2>Nasıl okunur?</h2>
@@ -639,14 +660,14 @@ def uret(hedef=VARSAYILAN_HEDEF):
 <h2>Hata bildirimi</h2>
 <p>{iletisim_html(ayar)}.</p>
 </div>""", adres + "hakkinda/"))
-    yaz("gizlilik", sayfa(ayar, 1, f"Gizlilik | {ayar['ad']}", "Gizlilik bilgilendirmesi.", f"""
+    yaz("gizlilik", sayfa(ayar, 1, basliga_ad("Gizlilik", ayar), "Gizlilik bilgilendirmesi.", f"""
 <header class="sayfa-bas"><h1>Gizlilik</h1></header>
 <div class="metin">
 <p>Bu site çerez kullanmaz, üyelik istemez ve ziyaretçilerden kişisel veri toplamaz. Arama kutusuna ve kilometre alanına yazdıklarınız yalnızca tarayıcınızda işlenir, bize gönderilmez.</p>
 <p>Barındırma hizmeti, tüm web sitelerinde olduğu gibi teknik güvenlik amacıyla standart sunucu kayıtları tutabilir.</p>
 <p>{iletisim_html(ayar)}.</p>
 </div>""", adres + "gizlilik/"))
-    (hedef / "404.html").write_text(sayfa(ayar, 0, f"Sayfa bulunamadı | {ayar['ad']}", "Sayfa bulunamadı.",
+    (hedef / "404.html").write_text(sayfa(ayar, 0, basliga_ad("Sayfa bulunamadı", ayar), "Sayfa bulunamadı.",
                                           '<header class="sayfa-bas"><h1>Sayfa bulunamadı</h1></header><p>Aradığınız sayfa taşınmış ya da hiç olmamış olabilir. Yukarıdaki kutudan aracınızı arayın.</p>', adres), encoding="utf-8")
     bugun = date.today().isoformat()
     (hedef / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -773,7 +794,7 @@ SITE_JS = r"""
 })();
 """
 
-STIL = r"""/* Caronic: modern uygulama görünümü. Beyaz üst şerit + arama, gri zemin, beyaz kartlar, tek mavi vurgu. */
+STIL = r"""/* Modern uygulama görünümü. Beyaz üst şerit + arama, gri zemin, beyaz kartlar, tek mavi vurgu. */
 :root {
   --zemin: #f5f7fa; --yuzey: #ffffff; --yuzey-2: #f2f4f7; --yazi: #101828; --soluk: #667085; --cizgi: #e4e7ec; --cizgi-koyu: #d0d5dd;
   --ana: #2563eb; --ana-koyu: #1d4ed8; --ana-acik: #eef4ff; --ana-yazi: #ffffff;
@@ -981,7 +1002,9 @@ main > * { min-width: 0; }
 
 @media (max-width: 760px) {
   .ust-ara { order: 3; flex-basis: 100%; max-width: none; }
-  .ust-nav { gap: 16px; font-size: 0.88rem; }
+  .ust-nav { gap: 14px; font-size: 0.86rem; }
+  .logo { font-size: 1rem; }
+  .ust-ic { column-gap: 12px; }
   .kahraman { padding: 28px 16px 24px; border-radius: 16px; }
   .ara-girdi.buyuk { padding-right: 84px; }
   .ara-dugme { padding: 0 16px; }

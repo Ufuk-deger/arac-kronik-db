@@ -72,13 +72,13 @@ def ozellik(g, kart, ayar):
     z["cip"] = z["belirti"] + len(cumleler) * z["cumle_arasi"] + 0.2
     z["son"] = z["cip"] + 2.6 + 0.6 * len(cumleler)
     z["toplam"] = round(z["son"] + 2.8, 2)
-    adres = ayar["adres"].replace("https://", "").rstrip("/")
+    adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
     return {
         "model": f'{g["marka"]} {g["taban"]}', "yil": g["yil"], "logo": logo["yol"] if logo else "",
         "harf": "".join(p[0] for p in re.split(r"[\s-]+", g["marka"]) if p)[:2].upper(),
         "risk": s["risk_seviyesi"], "risk_anahtar": su.RISK_ANAHTAR[s["risk_seviyesi"]],
         "baslik": s["sorun_adi"], "cumleler": cumleler, "cipler": cipler, "arka": arka, "kredi": kredi,
-        "site": ayar["ad"], "cagri": f'{g["marka"]} {g["taban"]} için bilinen tüm kronik sorunlar', "adres": adres,
+        "site": ayar.get("ad", ""), "isaret": bool(ayar.get("logo")), "cagri": f'{g["marka"]} {g["taban"]} için bilinen tüm kronik sorunlar', "adres": adres,
         "zaman": z,
     }
 
@@ -96,7 +96,7 @@ def seslendir(g, kart, oz, klasor, ad, ayar):
     km_cumle = (f"Genelde {km[0]:,} – {km[1]:,} km arasında, {yer} görülüyor.".replace(",", ".") if km
                 else f"{yer[0].upper() + yer[1:]} görülüyor.")
     metinler = [f"{model} bakıyorsan şuna dikkat et.", s["sorun_adi"].rstrip(".") + "."] + oz["cumleler"] + [km_cumle,
-                f"{model} için bilinen tüm kronik sorunlar {ayar.get('ad_bulunma', ayar['ad'])}."]
+                f"{model} için bilinen tüm kronik sorunlar {ayar.get('ad_bulunma') or 'sitemizde'}."]
     wavlar = [ses.sentezle(ses.okunur(m)) for m in metinler]
     sureler = [ses.sure(w) for w in wavlar]
     bas, t0, ara = [], 0.5, 0.35
@@ -120,11 +120,11 @@ def paylasim_metni(g, kart, ayar):
     s = kart["s"]
     etiket = lambda x: "#" + re.sub(r"[^0-9a-zçğıöşü]", "", x.lower().replace("İ", "i"))
     etiketler = " ".join(dict.fromkeys([etiket(g["marka"]), etiket(g["marka"] + su.ilk_parca(g["taban"])), etiket(su.ilk_parca(g["taban"])),
-                                        "#kroniksorun", "#ikinciel", "#arabaalırken", "#" + ayar["ad"].lower()]))
+                                        "#kroniksorun", "#ikinciel", "#arabaalırken"] + (["#" + ayar["ad"].lower()] if ayar.get("ad") else [])))
     return (f'{g["marka"]} {g["taban"]} ({g["yil"]}) bakıyorsan bunu bil: {s["sorun_adi"]}.\n\n'
             f'{s["belirtiler"]}\n\n'
-            f'Modelin bilinen tüm kronik sorunları {ayar["adres"].replace("https://", "")} adresinde. '
-            f'Bilgiler sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez.\n\n{etiketler}\n')
+            + (f'Modelin bilinen tüm kronik sorunları {ayar["adres"].replace("https://", "")} adresinde. ' if ayar.get("adres") else '')
+            + f'Bilgiler sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez.\n\n{etiketler}\n')
 
 
 def main():

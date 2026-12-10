@@ -152,7 +152,16 @@ class BaglantiTest(unittest.TestCase):
                 self.assertNotRegex(etiket, r'(?:href|src)="https?://', f"{sayfa}: {etiket}")
 
     def test_dagitim_dosyalari(self):
-        for ad in ("_headers", "robots.txt", "sitemap.xml", "404.html", "site.webmanifest", "favicon.svg", "og.png"):
+        for ad in ("_headers", "robots.txt", "sitemap.xml", "404.html"):
             self.assertTrue((self.hedef / ad).exists(), ad)
+        # simgeler ve paylaşım görseli yalnızca logo açıkken yayınlanır; kapalıyken hiçbir sayfa onlara bağlanmaz
+        ayar = json.loads(site_uret.AYAR_DOSYASI.read_text(encoding="utf-8"))
+        simgeler = ("site.webmanifest", "favicon.svg", "og.png")
+        for ad in simgeler:
+            self.assertEqual((self.hedef / ad).exists(), bool(ayar.get("logo")), ad)
+        if not ayar.get("logo"):
+            ana = (self.hedef / "index.html").read_text(encoding="utf-8")
+            self.assertNotIn("favicon", ana)
+            self.assertNotIn("logo-isaret", ana)
         basliklar = (self.hedef / "_headers").read_text(encoding="utf-8")
         self.assertIn("Content-Security-Policy", basliklar)
