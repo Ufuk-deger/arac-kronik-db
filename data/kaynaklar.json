@@ -1563,6 +1563,38 @@
       "guven": "orta",
       "ana_sayfa": "https://cliosport.net/",
       "not": "Birleşik Krallık merkezli köklü Renault Clio sahip ve meraklı forumu."
+    },
+    "vwwatercooled.com": {
+      "ad": "VWWatercooled Australia",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.vwwatercooled.com",
+      "not": "Avustralya'nın köklü Volkswagen sahipleri kulübü ve forumu."
+    },
+    "boards.ie": {
+      "ad": "boards.ie",
+      "ulke": "IE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.boards.ie",
+      "not": "İrlanda'nın en büyük genel tartışma forumu, motor bölümünde sahip deneyimleri var."
+    },
+    "broncosportforum.com": {
+      "ad": "Bronco Sport Forum",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.broncosportforum.com",
+      "not": "Ford Bronco Sport sahiplerinin forumu."
+    },
+    "motorpasion.com": {
+      "ad": "Motorpasión",
+      "ulke": "ES",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.motorpasion.com",
+      "not": "İspanya'nın köklü otomotiv haber ve inceleme sitelerinden biri."
     }
   }
 }

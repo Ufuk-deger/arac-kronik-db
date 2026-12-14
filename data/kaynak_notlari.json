@@ -3390,6 +3390,121 @@
    "sorun": "Toyota | Corolla (E150, 2007-2013) | Tüm motorlar (model geneli) :: Tavan, bagaj kapağı ve kaputta boya kalkması (2010-2013)",
    "url": "https://m.carcomplaints.com/Toyota/Corolla/2011/body_paint/clear_coat_paint_issues.shtml",
    "not": "CarComplaints'te 2011 Corolla (ABD pazarı, aynı nesil E140/E150) için 8 vernik/boya şikâyeti var; beyaz araç sahipleri tavan, bagaj kapağı ve kaputta boyanın ortalama 54.000 mil civarında kalktığını, Toyota'nın bir araçta yalnızca bagajı jest olarak boyadığını yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 7 / 7.5 (2012-2020) | Tüm motorlar (model geneli) :: Cam tavan çerçevesi çatlar, içeri su girer",
+   "url": "https://carcomplaints.com/Volkswagen/Golf/2015/windows_windshield/sunroof_leak.shtml",
+   "not": "2015 Golf TDI sahibi yaklaşık 46.000 milde panoramik tavan tablası ve tavan çıtasında çatlak oluştuğunu ve ön tavan konsolundan şelale gibi su girdiğini yazıyor (darbe söz konusu değil); sayfadaki ikinci şikâyet tahliye hortumu kaynaklı sızıntı."
+  },
+  {
+   "sorun": "Volkswagen | Golf 7 / 7.5 (2012-2020) | Tüm motorlar (model geneli) :: Cam tavan çerçevesi çatlar, içeri su girer",
+   "url": "https://www.vwwatercooled.com/forum/vw-golf/mk7-golf/113273-mk7-sunroof-surround-cracked",
+   "not": "2016 Golf GTI sahibi panoramik tavanın plastik çerçevesinde darbe olmadan küçük bir çatlak oluştuğunu yazıyor; başka bir üye sorunun GTI gruplarında 'çok yaygın değil ama oluyor' dediğini, bir başkası VW'nin 19 Şubat 2021'de sızdırmazlık macunu uygulamasıyla ilgili bülten yayımladığını aktarıyor (doğrulanmamış); su girişi bildirilmiyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 7 / 7.5 (2012-2020) | Tüm motorlar (model geneli) :: Bagaja su girmesi",
+   "url": "https://www.boards.ie/discussion/2058236961/vw-golf-mk7-water-leaks",
+   "not": "2017 Golf 7 sahibi stepne yuvasında ve arka koltuk altında su biriktiğini yazıyor; bir yorumcu Golf 7'de iki yaygın sızıntı noktasının arka gövde havalandırma kanalları (köpük contası) ve arka kapı hoparlörleri olduğunu söylüyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 7 / 7.5 (2012-2020) | Tüm motorlar (model geneli) :: Far buğulanması, xenon far merceğinde leke",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10120169-9999.pdf",
+   "not": "VW teknik bülteni 94 14 03 (4 Haziran 2014), 2015 Golf/GTI (A7) dahil tüm VW modellerinde far, stop ve sis lambası camlarının içinde yoğuşma ve su damlacıkları şikâyetini ele alıyor; yalnızca buğulanmayı doğruluyor, mercek lekesini değil."
+  },
+  {
+   "sorun": "Volkswagen | Golf 7 / 7.5 (2012-2020) | Tüm motorlar (model geneli) :: Arka süspansiyondan tıkırtı ve 'lok lok' sesi",
+   "url": "https://australiancar.reviews/?p=47930",
+   "not": "Golf 7 (2013-2017) sayfası, bağımsız arka süspansiyonlu araçlarda 50 km/s'e kadar arka süspansiyondan yüksek tıkırtı/vuruntu geldiğini, nedeninin arka Sachs amortisörlerinde piston milindeki boşluk olduğunu ve revize amortisöre rağmen sürdüğünü yazıyor."
+  },
+  {
+   "sorun": "aile ford-1-5-ecoboost / silindir-kapagi :: Silindir kapağı çatlağı ve conta yanması",
+   "url": "https://www.fordownersclub.com/forums/topic/136192-kuga-engine-failure/",
+   "not": "2018 Kuga ST-Line 1.5 EcoBoost sahibi yaklaşık 60.000 milde soğutma suyu kaybı ve hararet sonrası motorun arızalandığını, silindir kapağının Ford standardı dışında eğildiğini ve bloğun çatladığını, Ford'un yalnızca %40 iyi niyet katkısı önerdiğini yazıyor."
+  },
+  {
+   "sorun": "aile ford-1-5-ecoboost / silindir-kapagi :: Silindir kapağı çatlağı ve conta yanması",
+   "url": "https://www.vehicleservicepros.com/service-repair/article/53090650/ford-fusion-and-escape-may-exhibit-coolant-loss-2020-11-17",
+   "not": "Mitchell 1 kaynaklı teknik not: 1.5 EcoBoost'lu 2014-2019 Ford Fusion (Mondeo'nun ABD sürümü) ve 2017-2019 Escape (Kuga'nın ABD sürümü) soğutma suyu tüketimi ve beyaz duman şikâyeti gösterebiliyor; teşhis için blok-kapak conta yüzeyi ve silindirler arası köprüler inceleniyor."
+  },
+  {
+   "sorun": "aile ford-8f-8-ileri-otomatik / tork-konvertor-dalgalanma :: Tork konvertörü kaynaklı vuruntu ve titreme",
+   "url": "https://www.broncosportforum.com/forum/goto/post?id=201252",
+   "not": "'Torque Converter Shudder Adventure' başlığında 8 ileri (8F35) otomatikli 2021 ve 2024 Bronco Sport sahipleri soğuk çalıştırmada 30 km/s altında tork konvertörü titremesi ve sabit hızda devrin saniyede bir dalgalandığını yazıyor; yazılım güncellemesi işe yaramamış, yağ değişimi ve katkı kısmen düzeltmiş (Focus/Kuga değil, aynı şanzıman kodu)."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / adblue-mazot-pompasi-2018 :: AdBlue ve mazot pompası arızası (2018-2021)",
+   "url": "https://www.carchecker.pro/reports/hyundai_kona_os_1.6_crdi.html",
+   "not": "Kona (OS) 1.6 CRDi raporu NOx sensörleri ve AdBlue enjektörünün Hyundai CRDi motorlarında bilinen arıza noktaları olduğunu (80.000-150.000 km), yakıt filtresi kalıntısının yüksek basınç pompasına zarar verebildiğini ve Mart 2018-Ekim 2021 üretimi Kona'ları kapsayan 21D091 AB geri çağırmasını yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | 1.0 T-GDI 100/120 (7DCT) :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://www.motorpasion.com/seguridad/confirmado-hyundai-llama-a-revision-a-18-000-coches-espana-porque-pueden-quedarse-parados-marcha/amp",
+   "not": "3 Ekim 2025 tarihli haber, 1 Nisan 2021-3 Aralık 2022 arası üretilen i20 ve Bayon ile i20 N'leri kapsayan 51DT07 geri çağırmasını aktarıyor: depo içindeki yakıt pompası aşınıp yeterli basınç üretemeyebiliyor, araç çalışmayabiliyor ya da seyirde güç kaybedip tamamen durabiliyor; çözüm pompa ve küçük bir hortumun değişimi (motor belirtilmiyor)."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | 1.0 T-GDI 100/120 (7DCT) :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://car-recalls.eu/recall/hyundai-i20-2021-2022-fuel-pump/?noamp=mobile",
+   "not": "Avrupa geri çağırma veritabanında 'Hyundai i20 (2021-2022) yakıt pompası' geri çağırma kaydı ve aynı dönem Bayon için ayrı kayıt listeleniyor; sayfa robots nedeniyle okunamadı, motor ve üretim aralığı doğrulanamadı."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | 1.4 MPI 100 :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://www.motorpasion.com/seguridad/confirmado-hyundai-llama-a-revision-a-18-000-coches-espana-porque-pueden-quedarse-parados-marcha/amp",
+   "not": "3 Ekim 2025 tarihli haber, 1 Nisan 2021-3 Aralık 2022 arası üretilen i20 ve Bayon ile i20 N'leri kapsayan 51DT07 geri çağırmasını aktarıyor: depo içindeki yakıt pompası aşınıp yeterli basınç üretemeyebiliyor, araç çalışmayabiliyor ya da seyirde güç kaybedip tamamen durabiliyor; çözüm pompa ve küçük bir hortumun değişimi (motor belirtilmiyor)."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | 1.4 MPI 100 :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://car-recalls.eu/recall/hyundai-i20-2021-2022-fuel-pump/?noamp=mobile",
+   "not": "Avrupa geri çağırma veritabanında 'Hyundai i20 (2021-2022) yakıt pompası' geri çağırma kaydı ve aynı dönem Bayon için ayrı kayıt listeleniyor; sayfa robots nedeniyle okunamadı, motor ve üretim aralığı doğrulanamadı."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "url": "https://www.whatcar.com/hyundai/i20/hatchback/review/n53",
+   "not": "What Car? yeni i20 (2020-) incelemesi sürüşün 208, Fabia ve Polo'dan daha sert ve affetmez olduğunu, otoyolda büyük tümseklerde sert vurduğunu ve i20'nin Clio ya da Polo'dan belirgin şekilde daha gürültülü olduğunu, hız arttıkça lastik, süspansiyon ve rüzgâr sesinin öne çıktığını yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "url": "https://www.autoexpress.co.uk/hyundai/i20/354253/hyundai-i20-review",
+   "not": "Auto Express i20 (2020-) incelemesi sürüşün sınıf ortalamasından biraz sert olduğunu ve büyük jantlarda düşük hızda sert hissettirdiğini yazıyor; yol gürültüsünden ayrıca söz etmiyor, yalnızca sert süspansiyonu doğruluyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: Elektrikli direksiyon (EPS) aniden sertleşiyor",
+   "url": "https://hella.com/techworld/uk/bi/hyundai-i-20-insufficient-steering-assistance",
+   "not": "Hella Techworld, 2009-2015 Hyundai i20'de elektrikli direksiyon desteğinin zayıfladığını/yetersiz kaldığını, direksiyon beyninde C1603 (termik aşırı yük koruması) kodu kaydedildiğini ve nedenin direksiyonun uzun süre sonuna kadar kırık tutulmasıyla motorun aşırı ısınması olduğunu yazıyor; uyarı lambasından söz etmiyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: 1.2 MPI'de sert debriyaj, arka camın kırılması",
+   "url": "https://www.sikayetvar.com/hyundai-motor/hyundai-i20-2018-12-motor-kalkista-titreme-sorunu",
+   "not": "Şikâyet başlığı 2018 model 1.2 motorlu i20'de kalkışta titreme sorununu bildiriyor; sayfa açıldığında başka içerik geldiği için yalnızca başlık doğrulanabildi."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB, 2009-2014) | 1.4 MPI / 1.4 CRDi (EPS tüm motorlarda ortak) :: Elektrikli direksiyon (EPS) sertleşmesi ve arızası",
+   "url": "https://www.hella.com/techworld/uk/bi/pdf/Hyundai-i-20-insufficient-steering-assistance/Hyundai-i-20-insufficient-steering-assistance.pdf",
+   "not": "Hella TechWorld teknik bülteni 2009-2015 Hyundai i20'de C1603 kodlu yetersiz/ağır direksiyon desteğini anlatıyor, nedeni EPS motorunun aşırı ısınma korumasına girmesi."
+  },
+  {
+   "sorun": "Dacia | Duster (2018-2024) | Tüm motorlar (model geneli) :: Kabine su girmesi",
+   "url": "https://www.largus.fr/guide-achat-occasion/dacia/duster/avis-fiabilite-dacia-duster-ii-hjd-30038702.html",
+   "not": "L'argus'un Duster II (HJD, 2018-) güvenilirlik rehberi bilinen sorunlar arasında tavan barlarından kabine su girmesini sayıyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2018-2024) | Tüm motorlar (model geneli) :: Tavan-bagaj birleşiminde boya çatlağı, fitil altında pas",
+   "url": "https://www.largus.fr/forum-auto/discussion-sur-l-automobile/carrosserie-dacia-duster-4x4-graves-problemes/351095.html",
+   "not": "L'argus forumunda Şubat 2018 teslim Duster II 4x4 sahibi arka kapılarda derine inen boya hasarı, 2021'de başka bir 4x4 sahibi 20.000 km'de tavanda iki korozyon noktası bildiriyor; moderatör Duster'da boya sorununun tekrarlayan bir sorun olduğunu yazıyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2018-2024) | Tüm motorlar (model geneli) :: Manuel şanzımanda uğultu (özellikle 4x4)",
+   "url": "https://www.largus.fr/guide-achat-occasion/dacia/duster/avis-fiabilite-dacia-duster-ii-hjd-30038702.html",
+   "not": "L'argus'un Duster II (HJD, 2018-) rehberi 4x4 versiyonlarda şanzıman sesini (transfer kutusu çıkış mili kaynaklı, 07/06/2018'e kadar üretilenler) bilinen sorun olarak sayıyor."
+  },
+  {
+   "sorun": "Opel | Astra K (2015-2021) | Tüm motorlar (model geneli) :: IntelliLux LED matris far arızası",
+   "url": "https://haynes.com/en-gb/tips-tutorials/vauxhall-astra-k-common-problems-2016-2021",
+   "not": "Haynes'in Astra K (2016-2021) sık sorunlar yazısı yalnızca LED farlı Astra'larda gösterge panelinde far uyarısı çıktığını, B3866/B2580 kodlarının arızalı far ünitesini gösterdiğini ve tek çözümün ünite değişimi olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://gebrauchtwagenberater.de/bmw-b38-probleme/",
+   "not": "Gebrauchtwagenberater'in B38 sorunlar yazısı (Kasım 2025) 'emme yolunda ve supaplarda kurum oluşumu' başlığı altında doğrudan enjeksiyon kaynaklı birikintiyi anlatıyor, metin ağırlıklı olarak enjektör koklaşmasına odaklanıyor."
   }
  ],
  "celiskiler": [
@@ -4128,6 +4243,50 @@
   {
    "sorun": "Toyota | Corolla (E150 FL / E170, 2009-2018) | 1.33 Dual VVT-i 99 :: Aşırı yağ tüketimi",
    "celiski": "Toyota Owners Club'a göre sorun ağırlıkla 2009-2011 üretimi ilk 1.33 motorlarda, yaklaşık 2013 sonrası piston/segman revizyonuyla azalmış (kesin tarih doğrulanmamış); kayıt 2009-2018 aralığını veriyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 7 / 7.5 (2012-2020) | Tüm motorlar (model geneli) :: Far buğulanması, xenon far merceğinde leke",
+   "celiski": "VW bülteni yoğuşmanın normal olduğunu ve far performansını etkilemediğini, yalnızca büyük damlacık/su birikmesinde conta ya da çatlak cam aranması gerektiğini söylüyor."
+  },
+  {
+   "sorun": "aile ford-1-5-ecoboost / silindir-kapagi :: Silindir kapağı çatlağı ve conta yanması",
+   "celiski": "vehicleservicepros.com'daki Mitchell 1 notu sorunu blok yüzeyi ve silindir köprüleri üzerinden tarif ediyor ve Ford'a iade edilen silindir kapaklarının muayeneden geçtiğini, yeniden kullanılabileceğini söylüyor; yani asıl kaynak kapak değil blok olabilir. Fordownersclub vakasında da kapak eğilmiş, blok çatlamış."
+  },
+  {
+   "sorun": "aile ford-8f-8-ileri-otomatik / tork-konvertor-dalgalanma :: Tork konvertörü kaynaklı vuruntu ve titreme",
+   "celiski": "Bronco Sport başlığında bayi titremeyi normal kabul etmiş, tork konvertörü değişimi anlatılmıyor; çözüm yağ değişimi ve sürtünme katkısı."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "celiski": "Yakıt tüketimi kısmı doğrulanmadı: What Car? 1.0 benzinlide sakin sürüşte yaklaşık 50 mpg (≈5,6 l/100 km), Auto Express gerçek kullanımda yaklaşık 50 mpg ölçtüğünü yazıyor; ikisi de tüketimi yüksek bulmuyor. Auto Express sürüşün 'asla sert sayılamayacağını' da ekliyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: Elektrikli direksiyon (EPS) aniden sertleşiyor",
+   "celiski": "Hella, bu vakada arızayı donanım hatası değil, direksiyon sona dayalı tutulduğunda devreye giren aşırı ısınma koruması olarak açıklıyor; çözüm hata kodunu silmek ve direksiyonu uzun süre sonda tutmamak."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB, 2009-2014) | 1.4 MPI / 1.4 CRDi (EPS tüm motorlarda ortak) :: Elektrikli direksiyon (EPS) sertleşmesi ve arızası",
+   "celiski": "Hella sorunu bir donanım arızasından çok, direksiyon uzun süre tam kilitte tutulduğunda devreye giren termal korumaya bağlıyor; çözüm olarak arıza kodunun silinmesini öneriyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2018-2024) | Tüm motorlar (model geneli) :: Kabine su girmesi",
+   "celiski": "L'argus su girişini tavan barlarına bağlıyor; gaz pedalı bölgesi veya arka kapılardan söz etmiyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2018-2024) | Tüm motorlar (model geneli) :: Tavan-bagaj birleşiminde boya çatlağı, fitil altında pas",
+   "celiski": "L'argus forumundaki vakalar tavan-bagaj birleşimindeki çatlağı ve fitil altı pası değil, taş darbesiyle arka kapı boyası hasarını ve tavanda (kuş pisliğine bağlanan) korozyon noktalarını anlatıyor; yalnızca genel boya zayıflığını destekliyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2018-2024) | Tüm motorlar (model geneli) :: Manuel şanzımanda uğultu (özellikle 4x4)",
+   "celiski": "L'argus sesi transfer kutusu çıkış miline bağlıyor ve 07/06/2018'e kadar üretilen 4x4'lerle sınırlıyor; hız aralığı belirtmiyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "celiski": "Gebrauchtwagenberater başlıkta supaplarda kurumdan söz etse de metinde asıl olarak enjektör koklaşmasını öne çıkarıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / egr-valfi :: EGR valfi tıkanması",
+   "celiski": "CarChecker'ın BMW 116d F40 raporu EGR valfi/soğutucusu kurum birikimini anlatıyor ama bunun 'yalnızca N47, N57 ve B47 motorlar için geçerli olduğunu, B37 için geçerli olmadığını' yazıyor."
   }
  ]
 }
