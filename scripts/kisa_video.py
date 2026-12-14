@@ -315,11 +315,11 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
             "parcalar": parcalar}
 
 
-def seslendir(sen, ses_adi):
+def seslendir(sen, ses_adi, **ayar):
     import yerel_ses as ys
     hz = None
     for p in sen["parcalar"]:
-        p["dalga"], hz = ys.sentezle(p["ses"], ses_adi)
+        p["dalga"], hz = ys.sentezle(p["ses"], ses_adi, **ayar)
         p["sure"] = len(p["dalga"]) / hz
     return hz
 
@@ -513,7 +513,10 @@ def main():
     ap.add_argument("--vurgu", default="", help="virgüllü anahtar sözcükler; geçen sorun öne alınır, ilki ekranda 'dahil' diye yazılır (ör. X-Tronic,CVT)")
     ap.add_argument("--min-kaynak", type=int, default=2, help="videoya girecek sorunun en az kaç bağımsız kaynağı olmalı")
     ap.add_argument("--sorunlar", default="", help="sorunları elle seç: sorun adından parçalar, '|' ile ayrılmış, gösterim sırasıyla")
-    ap.add_argument("--ses", default="tr_TR-fahrettin-medium", help="Piper ses modeli adı (.ses_modelleri altında)")
+    ap.add_argument("--ses", default="tr_TR-fettah-medium", help="Piper ses modeli adı (.ses_modelleri altında)")
+    ap.add_argument("--hiz", type=float, default=0.93, help="konuşma süresi çarpanı; küçük = hızlı")
+    ap.add_argument("--canli", type=float, default=0.8, help="tonlama değişkenliği (Piper noise_scale)")
+    ap.add_argument("--ritim", type=float, default=1.1, help="hece süresi değişkenliği (Piper noise_w)")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
     a = ap.parse_args()
@@ -540,7 +543,7 @@ def main():
             print("Sorun yok, atlandı:", motor["arac"]["motor"]); continue
         sen = senaryo(g, motor, sorunlar, metinler, ayar, vurgu)
         ad = su.kisalt(f"{g['marka']} {sen['model']} {sen['motor']} {sen['sanz']}") + "-sorunlari"
-        hz = None if a.sessiz else seslendir(sen, a.ses)
+        hz = None if a.sessiz else seslendir(sen, a.ses, hiz=a.hiz, canli=a.canli, ritim=a.ritim)
         zaman_cizelgesi(sen)
         with tempfile.TemporaryDirectory() as gec:
             sessiz_mp4 = Path(gec) / "v.mp4"
