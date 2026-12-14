@@ -30,7 +30,7 @@ modele (nesle) özgü sorunlar da (cam tavandan su alma, kapı kilidi, boya vb.)
 | `tests/test_dogrula.py` | Doğrulayıcının birim testleri (aile kuralları dahil) |
 | `tests/test_kapsam.py` | Plan satırlarının kayıtlarla eşleşme kuralları ve `KAPSAM.md` üretimi testleri |
 | `tests/test_viewer.py` | Görüntüleyici üretiminin testleri (yer tutucular, gömülü veri, tema ve telefon düzeni) |
-| `tests/tarayici/` | Görüntüleyicinin isteğe bağlı tarayıcı testleri (Node.js ve Playwright gerekir) |
+| `tests/tarayici/` | Görüntüleyicinin ve sitenin isteğe bağlı tarayıcı testleri (Node.js ve Playwright gerekir) |
 | `KAYNAKLAR.md` | Kullanılan forum ve sitelerin listesi, türleri ve güvenilirlik notları |
 | `KAPSAM.md` | Hangi marka, model ve motor gruplarının planlandığı, hangilerinin tamamlandığı |
 | `DOGRULAMA_RAPORU.md` | Hangi maddelerin doğrulandığı, kaldırıldığı, düzeltildiği ve eklendiği |
@@ -319,6 +319,16 @@ Bir araç ne kayıtlarda ne de bu bölümde yoksa planda hiç yer almıyordur.
 Arayüz testi (isteğe bağlı; Node.js ve Playwright gerekir): `node tests/tarayici/test_viewer.js $PWD/viewer/index.html`
 filtreleri gerçek tarayıcıda sürer (arama, yıl, risk, marka ve model, kilometre, düzen, koyu tema);
 `tests/tarayici/fuzz_viewer.js` rastgele filtre kombinasyonlarını bağımsız hesaplanan beklentiyle satır satır karşılaştırır.
+
+Sitenin tarayıcı denetimi (isteğe bağlı): telefon (360 px), tablet (768 px) ve masaüstü (1366 px) genişliğinde örnek sayfaları
+açar; konsol ve CSP hataları, yatay taşma, 24 px'ten küçük dokunma hedefleri, başlık ve alt metni, arama önerisi, model süzgeci
+ve 404 sayfasını denetler. `axe.min.js` (axe-core) yolu verilirse WCAG 2.1 AA denetimi de yapılır.
+
+```bash
+python3 scripts/site_uret.py
+python3 tests/tarayici/sunucu.py site 8123 &     # _headers içindeki CSP ile sunar, olmayan adreste 404.html döner
+node tests/tarayici/test_site.js http://127.0.0.1:8123 [node_modules/axe-core/axe.min.js]
+```
 
 ## Web sitesi (statik)
 
