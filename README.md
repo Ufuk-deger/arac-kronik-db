@@ -427,8 +427,11 @@ uygulama içi müzik kütüphanesinden eklenmelidir. Video şablonu `scripts/vid
 
 ### Kısa videolar: araç + motor başına (Reels / Shorts)
 
-`scripts/kisa_video.py` bir model ve motor için 25-40 saniyelik sesli dikey video üretir: ilk karede model, motor ve
-"Almadan önce bu 3 soruna bak" kancası, sonra en önemli 3 sorun (risk, kaynak sayısı ve kilometreyle), kapanışta Caronic kartı.
+`scripts/kisa_video.py` bir model ve motor için 30-40 saniyelik sesli dikey video üretir: ilk karede model ve motor, araç çizimi
+sürerek girer ve "3 KRONİK SORUN" damgası iner; sonra en önemli 3 sorun (hareketli ikon, risk göstergesi, km sayacı, bağımsız
+kaynak sayısı), kapanışta "kaydet" çağrılı Caronic kartı. Seslendirmeyle eşzamanlı karaoke altyazı, kaymalı sahne geçişleri,
+arka plan müziği ve geçiş efektleri vardır. Müzik ve efektler `scripts/video_muzik.py` içinde sentezle üretilir (lisans sorunu yok,
+`--muziksiz` ile kapatılır); fotoğraf kullanılmaz, araç sitedeki kasa tipi çiziminden gelir (`scripts/video_ogeler.py`).
 Tarayıcı gerektirmez (kareler Pillow ile çizilir, ffmpeg'e akıtılır), seslendirme çevrimdışı ve ücretsizdir (Piper TTS).
 
 ```bash
@@ -438,7 +441,7 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 ```
 
 - Ses modelleri `.ses_modelleri/<ad>/<ad>.onnx` ve `.onnx.json` olarak durur (git dışı, ~60 MB). Varsayılan `tr_TR-fettah-medium` (daha canlı tonlama:
-  `--canli 0.8 --ritim 1.1 --hiz 0.93`), diğeri `--ses tr_TR-fahrettin-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
+  `--canli 0.8 --ritim 1.1 --hiz 0.9`), diğeri `--ses tr_TR-fahrettin-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
   Modeller rhasspy/piper-voices'tan ya da k2-fsa/sherpa-onnx GitHub sürümlerindeki `vits-piper-tr_TR-<ad>-medium.tar.bz2`'den gelir.
 - Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
