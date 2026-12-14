@@ -2060,6 +2060,361 @@
    "sorun": "Nissan | Juke (F16, 2020-) | Tüm motorlar (model geneli) :: Gaza geç tepki, akü, turbo ve enjektör arızaları",
    "url": "https://www.honestjohn.co.uk/owner-reviews/nissan/juke-2019",
    "not": "Juke (2019 sonrası) 1.0 DIG-T 117 PS sahibi, 26 bin milde aldığı araçta 7,5 bin mil sonra turbo sorunu çıktığını ve bu yaş/kilometrede olmaması gerektiğini yazıyor (Kasım 2025)."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Hız sabitleyici 'ön radar kapalı' uyarısı veriyor",
+   "url": "https://www.sikayetvar.com/nissan/sifir-aracta-guvenlik-sistemi-arizasi-ve-yetersiz-destek",
+   "not": "Eylül 2025 tarihli şikâyette yeni alınan sıfır Nissan Qashqai'de ikinci gün çarpışma önleyici ikaz ışığı yanıyor ve şerit takip dahil güvenlik sistemleri devre dışı kalıyor (model yılı yazmıyor, tarih J12'ye denk geliyor; hız sabitleyici ve radar adı geçmiyor)."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Yanlış hız uyarıları ve ani otonom frenleme",
+   "url": "https://www.whatcar.com/news/nissan-qashqai-e-power-long-term-test/n28533",
+   "not": "What Car? Qashqai e-Power (J12) uzun dönem testi (Mart 2026 raporu), hız asistanının hız sınırı uyarılarının her zaman doğru olmadığını ve evinin olduğu yolda yanlışlıkla 20 mil/sa uyarısı verdiğini yazıyor; sebepsiz otonom frenlemeden söz etmiyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Trim gıcırtısı, tıkırtı ve rüzgâr sesi",
+   "url": "https://www.sikayetvar.com/nissan/nissan-qashqai-on-konsol-gacur-gucur-sesi-video",
+   "not": "Kasım 2025 tarihli şikâyette Eylül 2025'te alınan 2025 model Qashqai Sky Pack'te (J12) yaklaşık 3.000 km'de ön orta konsoldan sürekli gacır gucur/tıkırtı sesi geldiği, yorumlarda rölantide uğultu ve parke taşlı yolda ses olduğu yazıyor; rüzgâr sesinden söz edilmiyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Multimedya sistemi arızaları",
+   "url": "https://usedcars.whatcar.com/nissan/qashqai/hatchback/used-review/n25722/reliability",
+   "not": "What Car? 2021 sonrası (J12) Qashqai güvenilirlik sayfası, 2023 Güvenilirlik Anketi'nde sorunların çoğunun multimedya (infotainment) sistemi ve motor dışı elektrikten kaynaklandığını yazıyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Multimedya sistemi arızaları",
+   "url": "https://www.sikayetvar.com/en/nissan-us/nissan-qashqai-multimedia-screen-failure-vehicle-replacement-request",
+   "not": "27.04.2026'da sıfır alınan Nissan Qashqai'de (J12) multimedya ekranı kendiliğinden kapanıyor, radyo, navigasyon ve telefon bağlantısı kesiliyor, Bluetooth sürekli kopuyor; servis kalıcı çözüm bulamamış."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Hız sabitleyici 'ön radar kapalı' uyarısı veriyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014471-0001.pdf",
+   "not": "Nissan servis bülteni NTB19-033G (20 Şubat 2025), X-Trail T33'ün ABD ikizi 2021-2023 Rogue T33 dahil modellerde hız sabitleyicinin (ICC) devre dışı kalması, AEB/FEB uyarı lambası ve 'Unavailable Front Radar Obstruction' mesajı için radar onarım prosedürü veriyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Hız sabitleyici 'ön radar kapalı' uyarısı veriyor",
+   "url": "https://www.carcomplaints.com/Nissan/Rogue/2021/tsbs/",
+   "not": "X-Trail T33'ün ABD ikizi 2021 Rogue'un servis bülteni listesinde NTB23-011/011A/011B (2023) 'Forward Driving Aids Blocked' (C2582-97) mesajı ve NTB23-009 radar arıza kodları bültenleri yer alıyor; ön radarın kapalı/engelli uyarısı vermesini doğruluyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Yanlış hız uyarıları ve ani otonom frenleme",
+   "url": "https://carcomplaints.com/Nissan/Rogue/2021/tsbs/tsb-ntb21-114.shtml",
+   "not": "Nissan servis bülteni NTB21-114 (Aralık 2021), X-Trail T33'ün ABD ikizi 2021 Rogue'da arkada engel yokken arka otonom acil frenin (rear AEB) yersiz devreye girmesini sonar kontrol ünitesinin yeniden yapılandırılmasıyla düzeltiyor; yalnızca geri manevradaki sebepsiz frenlemeyi doğruluyor, hız tabelası okuma hatasını değil."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Klima kendiliğinden ayar değiştiriyor",
+   "url": "https://www.carcomplaints.com/Nissan/Rogue/2023/AC_heater/climate_control_changes_on_own_when_set_temp_is_manual.shtml",
+   "not": "X-Trail T33'ün ABD ikizi 2023 Rogue SL sahibi (Aralık 2023, yaklaşık 1.600 km), klimanın 30-60 dakikada bir ayarı kendiliğinden hep 75°F'a (yaklaşık 24°C) döndürdüğünü yazıyor; klima borusu bağlantısından söz etmiyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Trim gıcırtısı, tıkırtı ve rüzgâr sesi",
+   "url": "https://www.carcomplaints.com/Nissan/Rogue/2021/tsbs/",
+   "not": "X-Trail T33'ün ABD ikizi 2021 Rogue için Nissan bülteni NTB22-019A (Temmuz 2022) rölantide ve hızlanmada gösterge paneli bölgesinden gelen tıkırtıyı (rattle) ele alıyor; rüzgâr sesi bülteni listede görünmüyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Elektrikli bagaj kapağı tam kapanmıyor",
+   "url": "https://www.carcomplaints.com/Nissan/Rogue/2021/tsbs/",
+   "not": "X-Trail T33'ün ABD ikizi 2021 Rogue için NTB21-081 (Eylül 2021, C revizyonu Eylül 2022) 'Automatic Back Door Inoperative' (elektrikli bagaj kapağı çalışmıyor) ve NTB21-103 kapama düğmesi gevşemesi bültenleri var; 'tam kapanmama' ifadesi yerine çalışmama olarak tanımlanıyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Multimedya sistemi arızaları",
+   "url": "https://www.carcomplaints.com/Nissan/Rogue/2021/tsbs/",
+   "not": "X-Trail T33'ün ABD ikizi 2021 Rogue için NTB21-119B (multimedya 4-5 dakikada bir yeniden başlıyor), NTB22-103 (multimedya kontrol ünitesi değişimi) ve NTB21-085/NTB23-018 (multimedya yazılım güncellemesi) bültenleri yer alıyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Boya kalkması, su sızması ve işçilik kusurları",
+   "url": "https://www.sikayetvar.com/en/opel-us/opel-frontera-water-leak-problem-in-rear-doors",
+   "not": "Temmuz 2026'da İstanbul'da alınan 2026 model bir Frontera'da (elektrik mi hibrit mi belirtilmemiş) yağmurda iki arka kapının iç fitil ve döşemesinden kabine su girdiği, bayi ve Opel Türkiye'nin kalıcı çözüm bulamadığı anlatılıyor; yalnızca su sızması alt sorununu (kapı üzerinden) kısmen doğruluyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Yokuşta kalkamıyor, motor kendini korumaya alıyor",
+   "url": "https://heise.de/-10188772",
+   "not": "heise sürüş raporu Frontera Electric'in 83 kW/125 Nm motorunun cömert olmadığını ve yokuşu hızlı çıkarken güç eksikliğinin hissedildiğini söylüyor; korumaya geçip kalkamama durumunu doğrulamıyor, yalnızca zayıf yokuş performansına işaret ediyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "url": "https://ev-database.org/car/2238/Opel-Frontera-Electric-44-kWh",
+   "not": "Frontera Electric 44 kWh için ısı pompasının sunulmadığını ve -10°C ısıtma açıkken tahmini menzilin şehirde 245, otoyolda 170, karma 205 km olduğunu (WLTP 305-310 km) veriyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "url": "https://heise.de/-10188772",
+   "not": "heise sürüş raporu küçük bataryalı Frontera Electric'te ısı pompasının ekstra olarak bile sunulmadığını ve otoyolda en geç 200 km'de şarj gerekeceğini söylüyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "url": "https://www.autobild.de/artikel/opel-frontera-electric-extended-range-test-28585621.html",
+   "not": "AUTO BILD'in Nisan 2026 testinde 54 kWh'lik Frontera Electric Extended Range -5°C'de 26,1 kWh/100 km tüketip 400 km WLTP yerine 207 km menzil verdi; soğukta yarıya yakın düşüşü uzun menzilli sürüm için doğruluyor."
+  },
+  {
+   "sorun": "Opel | Zafira Tourer (2012-2019) | Tüm motorlar (model geneli) :: Arka frenlerin paslanması",
+   "url": "https://uk.haynes.com/blogs/tips-tutorials/vauxhall-zafira-tourer-mk3-2011-2019-common-problems",
+   "not": "Haynes, Zafira Tourer (Mk3, 2011-2019) yaygın sorunları arasında arka frenlerin diske yapışıp sıkışmasını sayıyor ve balata ile kaliper arasında korozyon birikmesinin yapışmaya yol açtığını, kaliper ve kılavuz pimlerinin temizlenip yağlanmasını öneriyor."
+  },
+  {
+   "sorun": "Peugeot | 208 / 2008 (II, 2019-) | Tüm motorlar (model geneli) :: Sıfır araçta boya farkı ve boya atması",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/peugeot-2008-bought-new-found-painted-and-lost-value",
+   "not": "Kasım 2022'de sıfır alınan bir Peugeot 2008'in sağ arka kapısında, Kasım 2025'teki ekspertizlerde normalin çok üstünde boya kalınlığı çıktığı, bayinin ise Peugeot'nun boyayı kabul edilebilir bulduğunu söylediği anlatılıyor."
+  },
+  {
+   "sorun": "Peugeot | 208 / 2008 (II, 2019-) | Tüm motorlar (model geneli) :: Sıfır araçta boya farkı ve boya atması",
+   "url": "https://www.sikayetvar.com/peugeot/fabrika-boya-hatalari-nedeniyle-yeni-peugeot-2008de-deger-kaybi",
+   "not": "Nisan 2026'da sıfır alınan 2026 model Peugeot 2008 hibritte aracın her yerinde fabrika kaynaklı nokta boya hataları ve boya tozu olduğu, servisin tutanak tutup fabrikaya ilettiği anlatılıyor; boya kalitesi alt sorununu destekliyor, boya kalınlığı farkını değil."
+  },
+  {
+   "sorun": "Peugeot | 208 / 2008 (II, 2019-) | Tüm motorlar (model geneli) :: Sol ayak dinlenme yeri geride, sol bacak bükülü kalıyor",
+   "url": "https://www.forum-peugeot.com/Forum/threads/repose-pied-gauche-en-alu.121457/",
+   "not": "Forum-Peugeot'ta Ağustos 2020 tarihli konuda yeni Peugeot 208 (II, P21) sahipleri araçta fabrikadan sol ayak dinlenme yeri olmadığını ve aksesuar olarak da sunulmadığını, 2008 II için de aynısının sorulduğunu yazıyor; ergonomi şikâyetini yalnızca kısmen destekliyor."
+  },
+  {
+   "sorun": "Peugeot | 308 GTI (T9, 2016-2019) | 1.6 THP 270 (EP6FDTX; Peugeot Sport) :: Kanister valfi arızası, araç boğulup çalışmıyor",
+   "url": "https://www.forum-peugeot.com/Forum/threads/308-gt-205-probl%C3%A8me-r%C3%A9servoir-canister-et-bsm.138784/",
+   "not": "Forum-Peugeot'ta Nisan 2016 tarihli 80.000 km'deki 308 (T9) GT 205 THP sahibi, depo doluyken motorun emniyet kesmesine girdiğini, deponun, kanisterin ve kanister valfinin değiştirildiğini, ardından zengin karışımın bujileri öldürdüğünü yazıyor; aynı kasa ve THP ailesi için kanister/depo arızasını kısmen doğruluyor."
+  },
+  {
+   "sorun": "Peugeot | 308 GTI (T9, 2016-2019) | 1.6 THP 270 (EP6FDTX; Peugeot Sport) :: Pahalı fren yenileme, pistte şanzıman bilyası kırılması",
+   "url": "https://garagedreams.net/buyers-guide/peugeot-308-gti-buyers-guide",
+   "not": "308 GTi (2015-2021) alım rehberi Alcon disklerin değişiminin çok pahalı olduğunu (Peugeot'nun ön disk ve fren parçaları için ~1.700 sterlin istediğini), bazı araçlarda 24.000 km'de disk gerektiğini, pist kullanımında disklerin eğrildiğini ve şanzımandaki tıkırtının bilya arızasına işaret edebileceğini söylüyor."
+  },
+  {
+   "sorun": "Peugeot | 308 GTI (T9, 2016-2019) | 1.6 THP 270 (EP6FDTX; Peugeot Sport) :: Pahalı fren yenileme, pistte şanzıman bilyası kırılması",
+   "url": "https://forums.overclockers.co.uk/posts/35344930/",
+   "not": "Ocak 2022 tarihli mesajda bir 308 GTi sahibi Alcon yapımı ön kaliper, disk ve balata değişiminin yaklaşık 2.500 sterlin tuttuğunu, ayrıca sıkışan kaliper, değişen yakıt deposu ve yakıt pompası arızası yaşadığını yazıyor; yalnızca pahalı fren alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Su pompası kaçağı, yağ kaçağı ve şanzıman arızası",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/austral/avis-fiabilite-renault-austral-i-hhn-30038663.html",
+   "not": "L'argus'un Austral I (2022-) güvenilirlik rehberi 1.2 E-Tech 200 (H5F) motorda su pompası ve hava/su eşanjörü değişimi ile soğutma suyu seviyesi düşmesini, E-Tech DB1 ve mild hibrit otomatik şanzımanda 'şanzıman kırılma riski' uyarısı ve aktüatör arızalarını sayıyor."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Su pompası kaçağı, yağ kaçağı ve şanzıman arızası",
+   "url": "https://www.fiches-auto.fr/fiabilite-renault/fiabilite-708-pannes-renault-austral.php",
+   "not": "Fiches-Auto'daki 116 sahip bildiriminde 1.2 E-Tech 200'de 11 şanzıman ve 4 yağ tüketimi/kaçağı kaydı, 23.000 km'de kırılan şanzıman, 2023 araçta şanzıman yağ kaçağıyla bir ay servis ve 1.3 TCe 160'ta otoyolda emniyet moduna geçen şanzıman anlatılıyor; su pompası kaydı yok."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Su pompası kaçağı, yağ kaçağı ve şanzıman arızası",
+   "url": "https://carverif.fr/pages/modele-occasion/renault-austral-i-2022-2024",
+   "not": "Carverif Austral I (2022-2024) sayfası 30 Haziran 2023'e kadar üretilen E-Tech H5F'de elektrikli su pompası arıza kodunu, düşük sıcaklık devresinde soğutma suyu kaybını, Ekim 2022-Haziran 2024 E-Tech'lerde şanzıman ile elektrik motoru arasında yağ kaçağını ve 'şanzıman kırılma riski' veren aktüatör geri çağırmasını sayıyor (L'argus, Caradisiac ve Fiches-Auto'ya dayanıyor)."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Park sensörleri ve çarpışma önleme sebepsiz devreye giriyor",
+   "url": "https://www.fiches-auto.fr/fiabilite-renault/fiabilite-708-pannes-renault-austral.php",
+   "not": "Fiches-Auto sahip bildirimlerinde 1.2 E-Tech 200 Austral'da hayalet engel için frenleme (2023, 3.500 km), ekranın açılmaması için 7 servis ziyareti, radyo sıfırlanması ve geri görüş kamerası hataları (7.600 ve 19.000 km) anlatılıyor."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Park sensörleri ve çarpışma önleme sebepsiz devreye giriyor",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/austral/avis-fiabilite-renault-austral-i-hhn-30038663.html",
+   "not": "L'argus Austral I rehberi tüm sürümlerde takılı kalan geri görüş kamerası, ekran hataları ve otomatik FOTA güncellemesi sonrası siyah ekranı sayıyor; park sensörü ve çarpışma önleme hatalı devreye girmesinden söz etmiyor."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Park sensörleri ve çarpışma önleme sebepsiz devreye giriyor",
+   "url": "https://carverif.fr/pages/modele-occasion/renault-austral-i-2022-2024",
+   "not": "Carverif ilk model yıllarında siyah ekran, sıfırlanma ve multimedya arızalarını, E-Tech 200'de OTA güncellemesi sonrası multimedya arızası için geri çağırmayı ve OpenR Link'te ses kaybını sayıyor; park sensörü sorununa değinmiyor."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Rüzgar ve trim sesi, düğmelerde soyulma",
+   "url": "https://www.fiches-auto.fr/fiabilite-renault/fiabilite-708-pannes-renault-austral.php",
+   "not": "Fiches-Auto sahip bildirimlerinde 1.3 TCe 160 Austral'da 110 km/s üstünde otoyolda ıslık sesi (iki ön kapı fitili değiştirilerek giderilmiş), E-Tech 200'de Renault'nun çözemediği tekrarlayan rüzgar sesi, fabrikadan kötü takılmış kapı fitilleri ve 3 'kırılgan boya' kaydı var."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Rüzgar ve trim sesi, düğmelerde soyulma",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/austral/avis-fiabilite-renault-austral-i-hhn-30038663.html",
+   "not": "L'argus Austral I rehberi 90 km/s üstünde aynalarda rüzgar sesi, ön kapıda açma-kapamada çıtırtı, ayna gıcırtısı ve ön-arka kapılarda çift sızdırmazlık fitillerinin hatalı tutturulmasını sayıyor."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Fren gıcırtısı ve frenlerken direksiyonda titreme",
+   "url": "https://communaute-etech.renault.fr/forum/RENAULT/AUSTRAL-E-TECH-FULL-HYBRID/BRUIT--SUR--FREINAGE-GRINCEMENT-IMPORTANT-SUR-L-IMMOBILISATION-DU-VEHICULE/5504179/597544",
+   "not": "Renault'nun resmî E-Tech topluluk forumunda Kasım 2025'te bir Austral E-Tech full hybrid sahibi 10.000-30.000 km boyunca durana kadar frenlemede şiddetli gıcırtı olduğunu, bayinin çözüm bulamadığını yazıyor; başka bir kullanıcı balata yaylarının değişimiyle sesin geçtiğini aktarıyor."
+  },
+  {
+   "sorun": "Seat | Leon (5F, 2013-2020) | Tüm motorlar (model geneli) :: Takata hava yastığı şişiricisi (geri çağırma)",
+   "url": "https://www.oeamtc.at/rueckrufaktionen/seat-leon-toledo-probleme-mit-dem-takata-fahrerairbag-59841742",
+   "not": "ÖAMTC geri çağırma kaydı, 2013-2014 model yılı Seat Leon (5F) ve 2014 Toledo'da Takata sürücü hava yastığının itici gazının nem ve sıcaklık değişimiyle bozulup açılırken gaz jeneratörü gövdesi parçalarının kabine girebileceğini, Avusturya'da 101 aracın geri çağrıldığını söylüyor (Mayıs 2023)."
+  },
+  {
+   "sorun": "Seat | Leon (5F, 2013-2020) | Tüm motorlar (model geneli) :: Takata hava yastığı şişiricisi (geri çağırma)",
+   "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2023/alertaseat301023",
+   "not": "İspanyol tüketici örgütü OCU, 30 Ekim 2023 uyarısında 2012-2017 arası üretilen Seat León, Ibiza, Ateca, Alhambra ve Toledo'da Takata şişiricisinin zamanla bozulup açılırken parça fırlatabileceğini ve şasi numarasıyla Seat sitesinden sorgulanmasını öneriyor."
+  },
+  {
+   "sorun": "Seat | Leon (5F, 2013-2020) | Tüm motorlar (model geneli) :: Takata hava yastığı şişiricisi (geri çağırma)",
+   "url": "https://www.seat.com/owners/aftersales/takata-airbag-recall-campaign",
+   "not": "Seat'in resmî Takata kampanya sayfası 2009-2018 araçlarında bozulan gaz jeneratörünün açılmada kabine metal parça fırlatabileceğini, 17 haneli şasi numarasıyla etkilenip etkilenmediğinin sorgulanabileceğini ve onarımın ücretsiz olduğunu söylüyor; model listesi vermiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.sikayetvar.com/skoda/skoda-scalada-surekli-start-stop-arizasi-ve-aku-sarji-sorunu",
+   "not": "2024 model Skoda Scala'da start-stop'un aylardır çalışmadığı, serviste yalnızca akü şarj edilip sorunun 1-2 haftada geri geldiği ve multimedyanın ara sıra kapanıp açıldığı anlatılıyor (Aralık 2025)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.sikayetvar.com/skoda/startstop-sistemi-calismiyor-kalici-cozum-ve-parca-degisimi-talebi",
+   "not": "2024 model Skoda Scala'da start-stop'un önce aralıklı sonra tamamen devre dışı kaldığı, yazılım güncellemesinin kalıcı çözmediği ve sorunun aküden olabileceği söyleniyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.briskoda.net/forums/topic/532461-skoda-kamiq-stopstart-fault-and-associated-screen-fault/",
+   "not": "2020 Skoda Kamiq'te start-stop'un sürekli arıza verip geri geldiği ve motor arıza lambasının yandığı, üyelerin yaklaşık 5 yıllık aküyü şüpheli gösterdiği anlatılıyor (Mayıs 2025)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.fiches-auto.fr/fiabilite-skoda/fiabilite-687-pannes-skoda-kamiq.php",
+   "not": "Fiches-auto'nun Kamiq (2019-) sayfası 12V aküye bağlı çalıştırma güçlükleri ve araç kapalıyken uyanık kalan modülleri, 1.0 TSI 116 hp sahibinin kavşağa yaklaşırken motorun kendiliğinden stop etmesini ve SOS acil çağrının ara sıra arızaya geçmesini anlatıyor; 48V geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Şanzıman titremesi ve ısınması, rölanti ve yağ sorunları",
+   "url": "https://www.briskoda.net/forums/topic/515678-kamiq-dsg-shudder/",
+   "not": "2023 Skoda Kamiq 1.0 DSG'de geri viteste ve 1-2 geçişinde aralıklı DSG titremesi (judder) anlatılıyor; üyeler debriyaj paketi ya da mekatronikten şüpheleniyor (Ağu-Eyl 2023)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Şanzıman titremesi ve ısınması, rölanti ve yağ sorunları",
+   "url": "https://www.sikayetvar.com/en/skoda-us/my-2025-skoda-kamiq-has-repeated-transmission-and-oil-consumption-problems",
+   "not": "2025 model Skoda Kamiq 1.0 TSI'da 1.300 km'de şanzıman acil mod uyarısı, mekatronik değişiminden sonra tekrarı ve 12.000 km'de düşük yağ uyarısıyla yaklaşık 2,6 litre yağ eksiltme anlatılıyor (Nisan 2026)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Şanzıman titremesi ve ısınması, rölanti ve yağ sorunları",
+   "url": "https://www.fiches-auto.fr/fiabilite-skoda/fiabilite-687-pannes-skoda-kamiq.php",
+   "not": "Fiches-auto'nun Skoda Kamiq (2019-) güvenilirlik sayfası DSG7 şanzımanda kalkışta vuruntu, tereddüt ve düzensiz vites geçişlerini, 1.5 TSI'da düşük devirde vuruntu/tereddüdü sayıyor; ısınma, yağ eksiltme ve rölanti titremesi geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://www.fiches-auto.fr/fiabilite-skoda/fiabilite-687-pannes-skoda-kamiq.php",
+   "not": "Fiches-auto'nun Skoda Kamiq (2019-) güvenilirlik sayfası 1.0 TSI 116 hp sahibinin Lane Assist ve SOS acil çağrının ara sıra arızaya geçtiğini, ayrıca park/asistan sensörlerinin aralıklı arızasını ve geri kameranın siyah ya da donuk görüntüsünü anlatıyor; panik fren geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://www.whatcar.com/skoda/kamiq/hatchback/used-review/n21831/reliability",
+   "not": "What Car? Kamiq 2019-sonrası ikinci el güvenilirlik sayfası sahiplerin uyarı vermeden çalışmayan park sensörleri bildirdiğini ve 10 Temmuz 2019-7 Şubat 2020 üretimi araçlarda acil çağrı sistemi yazılım geri çağırmasını yazıyor; panik fren geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://www.sikayetvar.com/en/skoda-us/skoda-kamiq-component-protection-error-within-one-month-of-purchase",
+   "not": "Sıfır alınan Skoda Kamiq'te (yıl belirtilmemiş) bir ay sonra bileşen koruma (component protection) hatası çıktığı ve haftalık servis ziyaretlerine rağmen kalıcı çözüm bulunamadığı anlatılıyor (Mart 2023)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.fiches-auto.fr/fiabilite-skoda/fiabilite-687-pannes-skoda-kamiq.php",
+   "not": "Fiches-auto'nun Skoda Kamiq (2019-) güvenilirlik sayfası multimedyada siyah ekran, yeniden başlama ve yavaşlama ile Bluetooth/CarPlay/Android Auto bağlantı kopmalarını, 1.5 TSI DSG (2020, 26.000 km) sahibinin rastgele sistem yeniden başlamalarını anlatıyor; hoparlör sorunu geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.sikayetvar.com/skoda/skoda-scalada-surekli-start-stop-arizasi-ve-aku-sarji-sorunu",
+   "not": "2024 model Skoda Scala sahibi multimedya sisteminin ara sıra kendiliğinden kapanıp yeniden açıldığını (start-stop/akü sorunuyla birlikte) anlatıyor (Aralık 2025)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://forum.donanimhaber.com/skoda-kamiq--141500457-29",
+   "not": "Kamiq kullanıcı başlığında sıfır Kamiq'te CarPlay/Android Auto bağlıyken mikrofonun ses iletmemesi ve multimedya ekranında ara sıra hatalar, ciddi durumlarda ekranın garantiden değiştirildiği anlatılıyor (Nisan-Mayıs 2022)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.whatcar.com/skoda/kamiq/hatchback/used-review/n21831/reliability",
+   "not": "What Car? Kamiq 2019-sonrası ikinci el güvenilirlik sayfası uzun dönem test aracında multimedyanın çöktüğünü, sahiplerin multimedya arızası bildirdiğini ve Scala'daki benzer sistemin güncelleme gerektirdiğini yazıyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.sikayetvar.com/en/skoda-us/skoda-refuses-permanent-fix-for-recurring-start-stop-system-fault",
+   "not": "2019 Skoda Kodiaq'ta her sabah ilk çalıştırmada tekrarlayan start-stop arıza uyarısı ve motor arıza lambası (tekleme kodu) anlatılıyor; buji, akü ve bobin değişimi çözmemiş."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.sikayetvar.com/en/skoda-us/2022-skoda-kodiaq-battery-failed-after-2-years-warranty-not-honored",
+   "not": "2022 Skoda Kodiaq'ta iki yılda akünün bitip sabahları çalıştırma güçlüğü yaşandığı ve servisin bunu normal sayıp garanti dışı bıraktığı anlatılıyor (Ekim 2024)."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Şanzıman titremesi ve ısınması, rölanti ve yağ sorunları",
+   "url": "https://www.auto-motor-und-sport.de/suv/gebrauchtwagen/koda-kodiaq-auf-diese-technikschwaechen-sollten-gebrauchtkaeufer-achten/",
+   "not": "Kodiaq I (yıl belirtilmeden, güçlü TDI/TSI motorlarla 7 ileri DQ500 DSG) için sarsıntılı vites geçişi, gecikmeli tepki ve zor dozlanan kalkışın yazılım ve termik yüklenmeden kaynaklandığı söyleniyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://www.auto-motor-und-sport.de/suv/gebrauchtwagen/koda-kodiaq-auf-diese-technikschwaechen-sollten-gebrauchtkaeufer-achten/",
+   "not": "Kodiaq I için Travel Assist ve geri görüş kamerasında ara sıra arızalar, kamera görüntüsünün donması ve bu yazılım kaynaklı hataların kalıcı giderilemediği anlatılıyor; panik fren ve korna/flaşör konusu geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://www.briskoda.net/forums/topic/509327-front-assist-collision-avoidance-braked-out-of-the-blue-what-could-have-caused-it/",
+   "not": "Başlık Karoq'ta 30 mph'de sebepsiz durana kadar frenleme üzerine; makyajlı Kodiaq sahibi (Aralık 2022) karşı yöne park etmiş araçlar için Front Assist'in fren yaptığını, başka bir Kodiaq sahibi hayvan ızgarasında radarın yanılmasını anlatıyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://autoevolution.com/news/skoda-kodiaq-owners-are-reporting-some-problems-126376.html",
+   "not": "14 Haziran 2018 tarihli haber, bir Kodiaq sahibinin YouTube kanalında Front Assist sensör sorunlarını anlattığını aktarıyor; panik fren ayrıntısı yok."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.auto-motor-und-sport.de/suv/gebrauchtwagen/koda-kodiaq-auf-diese-technikschwaechen-sollten-gebrauchtkaeufer-achten/",
+   "not": "Kodiaq I için infotainment sisteminde ara sıra arızalar, dokunmatik ekranın kesilmesi ve sesli asistanın yanıt vermemesi anlatılıyor; hoparlör ve CarPlay konusu geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.whatcar.com/skoda/kodiaq/estate/used-review/n954/reliability",
+   "not": "What Car? Kodiaq 2017-2024 ikinci el incelemesinde sorunların motor dışı elektrikte toplandığını, arızalı navigasyon/multimedya ve klima kontrolü sorunlarını ve sahiplerin kayda değer bir kısmının multimedya sorunu bildirdiğini yazıyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.sikayetvar.com/en/skoda-us/skoda-kodiaq-owners-report-chronic-apple-carplay-disconnection-issues",
+   "not": "2023 Skoda Kodiaq'ta kablolu ya da kablosuz Apple CarPlay'in yaklaşık yarım saatte bir koptuğu, servisteki yazılım güncellemelerinin kalıcı çözmediği anlatılıyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Cam, klima, bagaj kapağı, trim sesi ve boya kusurları",
+   "url": "https://www.whatcar.com/skoda/kodiaq/estate/used-review/n954/reliability",
+   "not": "What Car? Kodiaq 2017-2024 ikinci el incelemesinde klima kontrolü sorunlarını motor dışı elektrik arızaları arasında sayıyor ve elektrikli bagaj kapağının alırken kontrol edilmesini öneriyor; cam, conta, gıcırtı ve boya geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Kodiaq (2017-) | Tüm motorlar (model geneli) :: Cam, klima, bagaj kapağı, trim sesi ve boya kusurları",
+   "url": "https://autoevolution.com/news/skoda-kodiaq-owners-are-reporting-some-problems-126376.html",
+   "not": "14 Haziran 2018 tarihli haber, ilk Kodiaq sahiplerinin kapı kollarında gıcırtı, bagaj örtüsünün sarılmaması ve BriSkoda forumundaki takırtı sesleri ile döşeme ayrılması şikâyetlerini derliyor; cam, klima ve boya geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.sikayetvar.com/en/skoda-us/my-2023-skoda-octavia-developed-a-serious-48v-system-failure-at-only-47000-km",
+   "not": "2023 Skoda Octavia'da yaklaşık 47.000 km'de '48V sistem arızası' ve start-stop uyarısı çıktığı, ekranın sürüşü durdurmasını istemesiyle aracın çekiciyle servise götürüldüğü anlatılıyor."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Şanzıman titremesi ve ısınması, rölanti ve yağ sorunları",
+   "url": "https://www.sikayetvar.com/en/skoda-us/skoda-octavia-2021-gear-lever-failure-at-16000-km",
+   "not": "2021 Skoda Octavia 1.0 e-TEC'te 16.856 km'de 'vites kolu çalışıyor, servis gerekli' uyarısıyla vites kolu arızası, 15.000 TL onarım teklifi ve %70 iyi niyet indirimi anlatılıyor (Ekim 2024)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Şanzıman titremesi ve ısınması, rölanti ve yağ sorunları",
+   "url": "https://www.briskoda.net/forums/topic/507885-issues-with-skoda-octavia-2021-combi-15-tsi/",
+   "not": "Mart 2021 üretimi Octavia Combi 1.5 TSI (yaklaşık 24.000 km) sahibi soğuk çalıştırmada sarsılma ve zıplama, 2.000 devir altında 3-4. viteste direksiyon ve gövde titremesi ile anlık güç kesilmelerini anlatıyor; başka bir sahip aynı soğuk çalıştırma sarsıntısını doğruluyor (Ekim 2022)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://www.briskoda.net/forums/topic/515795-front-assist-and-acc-error-octavia-vrs-iv/",
+   "not": "Octavia IV sahipleri (vRS IV ve 2021 1.5 SEL) 'Front Assist kısıtlı', 'manevra freni kullanılamıyor', 'Travel Assist/Emergency Assist kullanılamıyor' uyarılarını, ACC'nin çalışmamasını ve 1896 yazılımıyla ilişkisini anlatıyor (Ağustos 2023); panik fren geçmiyor."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.briskoda.net/forums/topic/518019-infotainment-issues-booked-in-to-skoda-workshop-any-advice/",
+   "not": "2020-2021 Octavia Mk4 Estate sahipleri multimedyanın yolculuk başında yeniden başlamasını, tamamen donmasını, ayarların yüklenmemesini, SOS ünitesinin çevrimdışı kalmasını ve 1941 yazılımı ile SOS modülü değişimini anlatıyor (Kasım-Aralık 2023)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://www.sikayetvar.com/en/skoda-us/skoda-sold-me-a-new-octavia-with-infotainment-system-crashes-how-can-i-get-this-fixed-permanently-q-38417",
+   "not": "Sıfır alınan Skoda Octavia'da (yıl belirtilmemiş) multimedyanın çökmesi ve rastgele yeniden başlaması, ses kaybı ve başka bir Octavia sahibinin sesin kendiliğinden yükselmesi anlatılıyor (Nisan 2026)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, CarPlay ve hoparlör arızaları",
+   "url": "https://car-leasing.whatcar.com/skoda/octavia/hatchback/used-review/n23452/reliability",
+   "not": "What Car? Octavia 2020-sonrası ikinci el güvenilirlik sayfası arızaların %31'inin navigasyon/multimedyada toplandığını ve multimedya aksaklıklarını en sık sorun alanı olarak yazıyor; CarPlay ve hoparlör ayrıntısı yok."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Cam, klima, bagaj kapağı, trim sesi ve boya kusurları",
+   "url": "https://car-leasing.whatcar.com/skoda/octavia/hatchback/used-review/n23452/reliability",
+   "not": "What Car? Octavia 2020-sonrası ikinci el güvenilirlik sayfası kendi anketinde kaporta, iç trim, akü ve motor dışı elektriği sorun alanları arasında sayıyor, ancak gıcırtı, boya, cam ya da bagaj kapağı ayrıntısı vermiyor."
+  },
+  {
+   "sorun": "Skoda | Superb (IV, 2024-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.sikayetvar.com/en/skoda-us/my-2024-skoda-superb-elite-persistent-malfunctions-and-breakdowns",
+   "not": "Haziran 2024'te alınan 2024 Skoda Superb Elite'te ilk günden motor arıza lambası ve çok sayıda hata koduyla iki kez yolda kalma, '48V' ibareli emniyet kemeri hatası ve 22 gün serviste kalma anlatılıyor."
+  },
+  {
+   "sorun": "Skoda | Superb (IV, 2024-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.briskoda.net/forums/topic/525919-software-failure-not-so-superb/page/11/",
+   "not": "Mk4 Superb (2024) sahipleri Front/Side Assist kullanılamaz uyarıları, 12V sorunu, kavşaklarda start-stop ve yokuş kalkış desteğinin kendiliğinden kapanmasını ve Aralık 2024 yazılım kampanyasını (91SV) anlatıyor; 48V ve yolda kalma geçmiyor."
   }
  ],
  "celiskiler": [

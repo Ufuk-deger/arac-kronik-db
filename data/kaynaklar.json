@@ -1347,6 +1347,62 @@
       "guven": "yüksek",
       "ana_sayfa": "https://www.kbb.com/",
       "not": "ABD'nin köklü araç fiyat rehberi ve otomotiv haber sitesi."
+    },
+    "heise.de": {
+      "ad": "heise online / heise Autos",
+      "ulke": "DE",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.heise.de",
+      "not": "Köklü Alman teknoloji yayıncısı heise'nin otomobil test ve haber bölümü."
+    },
+    "haynes.com": {
+      "ad": "Haynes",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://uk.haynes.com",
+      "not": "Onarım kılavuzlarıyla bilinen İngiliz yayıncının model bazlı yaygın sorun yazıları."
+    },
+    "garagedreams.net": {
+      "ad": "Garage Dreams",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://garagedreams.net",
+      "not": "Performans ve klasik otomobiller için ayrıntılı ikinci el alım rehberleri yayımlayan İngiliz site."
+    },
+    "overclockers.co.uk": {
+      "ad": "Overclockers UK Forums",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "düşük",
+      "ana_sayfa": "https://forums.overclockers.co.uk",
+      "not": "İngiliz donanım satıcısının genel forumu; otomobil alt bölümünde sahip deneyimleri paylaşılıyor."
+    },
+    "renault.fr": {
+      "ad": "Renault E-Tech Topluluğu (communaute-etech.renault.fr)",
+      "ulke": "FR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://communaute-etech.renault.fr",
+      "not": "Renault'nun kendi işlettiği, E-Tech hibrit/elektrikli sahiplerinin sorun paylaştığı resmî topluluk forumu."
+    },
+    "seat.com": {
+      "ad": "SEAT (resmî site)",
+      "ulke": "ES",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.seat.com",
+      "not": "Üreticinin resmî sitesi; geri çağırma kampanyaları ve şasi numarası sorgusu içeriyor."
+    },
+    "autoevolution.com": {
+      "ad": "autoevolution",
+      "ulke": "RO",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autoevolution.com/",
+      "not": "Romanya merkezli, İngilizce yayın yapan otomotiv haber ve inceleme sitesi; bu yazı sahip videoları ve BriSkoda forumunu derliyor."
     }
   }
 }
