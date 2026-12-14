@@ -53,7 +53,7 @@ class SiteTest(unittest.TestCase):
             for ad in YASAK_ADLAR:
                 self.assertNotIn(ad, kucuk, f"{yol}: {ad}")
             ayar = site_uret.json.loads(site_uret.AYAR_DOSYASI.read_text(encoding="utf-8"))
-            izinli = ("https://fonts.googleapis.com", "https://fonts.gstatic.com", ayar["adres"]) + ((ayar["bildirim_formu"],) if ayar.get("bildirim_formu") else ())
+            izinli = ("https://fonts.googleapis.com", "https://fonts.gstatic.com", ayar["adres"]) + ((ayar["bildirim_formu"],) if ayar.get("bildirim_formu") else ()) + tuple(u for _, _, u in site_uret.sosyal_baglantilar(ayar))
             disari = [u for u in re.findall(r'href="(https?://[^"]+)"', metin) if not u.startswith(izinli)]
             self.assertEqual(disari, [], yol)
 

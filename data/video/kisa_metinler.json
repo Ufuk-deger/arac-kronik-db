@@ -19,5 +19,150 @@
     "baslik": "Titreşim ve rölanti dalgalanması",
     "satir": "Rölantide ve düşük hızda titreme, takozlar sık değişir",
     "ses": "titreşim ve rölanti dalgalanması. Motor rölantide ve düşük hızda titrer, motor takozları sık değişebiliyor."
+  },
+  "motor-bolmesinde-ark-asiri-isinma-ve-yangin-riski@peugeot/3008": {
+    "baslik": "Motor bölmesinde yangın riski",
+    "satir": "Islak havada kıvılcım, motor bölmesi ısınır",
+    "ses": "motor bölmesinde yangın riski. Partikül filtresi borusu marş jeneratörüne çok yakın, ıslak havada kıvılcım çıkabiliyor. 2023 ile 2026 arası üretilenler için geri çağırma yapıldı."
+  },
+  "birkac-bin-km-de-komple-sanziman-degisimi@peugeot/3008": {
+    "baslik": "Erken şanzıman değişimi",
+    "satir": "Birkaç bin km'de şanzıman komple değişebiliyor",
+    "ses": "erken şanzıman değişimi. Henüz birkaç bin kilometredeki araçlarda bile şanzıman komple değişebiliyor."
+  },
+  "seyir-halinde-elektrik-kesilip-motorun-durmasi@peugeot/3008": {
+    "baslik": "Yolda elektrik kesilip motor duruyor",
+    "satir": "Motor durur, arıza uyarısı yanar",
+    "ses": "seyir halinde elektrik kesilmesi. Yolda giderken elektrik kesilir, motor durur ve arıza uyarısı yanar."
+  },
+  "edc-sanziman-beyni-arizasi": {
+    "baslik": "EDC şanzıman beyni arızası",
+    "satir": "“Vites kutusunu kontrol ettirin” uyarısı",
+    "ses": "EDC şanzıman beyni arızası. Göstergede vites kutusunu kontrol ettirin uyarısı çıkar, araç yolda kalabilir."
+  },
+  "edc-sanzimanda-kalkista-silkeleme-ve-vites-sesi@renault/clio-5": {
+    "baslik": "Kalkışta silkeleme ve vites sesi",
+    "satir": "Düşük hızda titrer, vites geçişleri sarsar",
+    "ses": "kalkışta silkeleme. Düşük hızda titrer, vites geçişlerinde sarsıntı ve ses olur. Yazılım güncellemesi bir kısmını düzeltiyor."
+  },
+  "plastik-termostat-govdesi-catlar-su-kacirir": {
+    "baslik": "Termostat gövdesi çatlıyor",
+    "satir": "Su sızar, su eksildikçe hararet yapar",
+    "ses": "plastik termostat gövdesi. Gövde çatlar ya da birleşim yerinden su sızdırır, su eksildikçe motor hararet yapar."
+  },
+  "ucten-dorde-gecerken-surtunme-sesi": {
+    "baslik": "Üçten dörde geçerken ses",
+    "satir": "70.000 km'den sonra “vuup” diye ses",
+    "ses": "üçten dörde geçerken sürtünme sesi. 70.000 km civarından sonra vuup gibi bir ses gelir, sebebi kavrama ve volan aşınması."
+  },
+  "far-bugulanmasi-ve-c-seklindeki-led-in-sararmasi@renault/megane-4": {
+    "baslik": "Far buğulanıyor, LED sararıyor",
+    "satir": "Fara nem girer, C şeklindeki LED sararır",
+    "ses": "far buğulanması. Farın içine nem girer, far camı çatlayabilir. Gündüz farının C şeklindeki ledi de zamanla sararır."
+  },
+  "edc-sanzimanda-vites-sesi-ve-silkeleme@dacia/duster-2018": {
+    "baslik": "Vites sesi ve silkeleme",
+    "satir": "Kalkışta silkeler, vites geçişleri sarsar",
+    "ses": "vites sesi ve silkeleme. Düşük hızda titrer, kalkışta silkeler ya da stop eder. Yazılım güncellemesi kısmen düzeltiyor."
+  },
+  "su-pompasi-kacagi-sogutma-suyu-eksilmesi": {
+    "baslik": "Su pompası kaçağı",
+    "satir": "Soğutma suyu azalır, hararet ara ara yükselir",
+    "ses": "su pompası kaçağı. Soğutma suyu sürekli azalır, hararet göstergesi ara ara yükselir. Pompa değişse de yeniden arızalanabiliyor."
+  },
+  "kabine-su-girmesi@dacia/duster-2018": {
+    "baslik": "Kabine su giriyor",
+    "satir": "Gaz pedalı tarafından ve arka kapılardan",
+    "ses": "kabine su girmesi. Yağmurda gaz pedalı tarafından ve arka kapılardan su girer, taban halısı ıslanır."
+  },
+  "yakit-pompasi-arizasi-geri-cagirma@hyundai/i20-2020": {
+    "baslik": "Yakıt pompası arızası",
+    "satir": "Yolda stop eder, sıcakken çalışmaz",
+    "ses": "yakıt pompası arızası. Seyir halinde gaz kesip stop eder, motor ısınınca çalışmaz. Bu parça için geri çağırma var, şasi numarasıyla sorgulayın."
+  },
+  "dur-kalk-trafikte-sanzimanin-asiri-isinmasi@hyundai/i20-2020": {
+    "baslik": "Şanzıman aşırı ısınıyor",
+    "satir": "Dur-kalk trafikte ve arazide",
+    "ses": "şanzımanın aşırı ısınması. Sık dur kalk trafikte ya da arazide şanzıman ısınır. Güncel sürümlerde büyük ölçüde giderilmiş görünüyor."
+  },
+  "7dct-sanzimanda-kalkista-sarsinti@hyundai/i20-2020": {
+    "baslik": "Kalkışta sarsıntı",
+    "satir": "Birinci ve ikinci viteste sarsar",
+    "ses": "çift kavramalı şanzımanda kalkışta sarsıntı. Birinci ve ikinci viteste sarsar, geri vitese geçerken vuruntu olur."
+  },
+  "egr-ve-dpf-tikanmasi@fiat/egea": {
+    "baslik": "EGR ve DPF tıkanması",
+    "satir": "Çekiş düşer, DPF uyarısı yanar",
+    "ses": "EGR ve partikül filtresi tıkanması. Araç çekişten düşer, DPF uyarısı yanar, filtre sık sık kendini temizlemeye çalışır."
+  },
+  "cift-kutleli-volan-arizasi@fiat/egea": {
+    "baslik": "Çift kütleli volan arızası",
+    "satir": "Kalkışta titreme, rölantide tıkırtı",
+    "ses": "çift kütleli volan arızası. Kalkışta titrer, rölantide tıkırtı gelir, kontak kapatılırken araç sarsılır."
+  },
+  "sarsintili-vites-dususu-ve-sanziman-uyarisi@fiat/egea": {
+    "baslik": "Vites düşerken sarsıntı",
+    "satir": "Ardından şanzıman uyarısı yanar",
+    "ses": "sarsıntılı vites düşüşü. Vites küçültürken sarsar, devir dalgalanır, ardından vites kutusunu kontrol ettirin uyarısı çıkar."
+  },
+  "dsg-dq200-kavrama-asinmasi-ve-mekatronik-arizasi@volkswagen/golf-7": {
+    "baslik": "DSG kavrama ve mekatronik arızası",
+    "satir": "Düşük hızda sarsar, geç kavrar",
+    "ses": "DSG kavrama ve mekatronik arızası. Düşük hızda sarsar, geç kavrar, vites geçişlerinde vuruntu olur. İlerlerse şanzıman acil moda geçer."
+  },
+  "devirdaim-pompasi-ve-termostat-govdesi-kacagi@volkswagen/golf-7": {
+    "baslik": "Devirdaim pompası kaçağı",
+    "satir": "Antifriz eksilir, park yerinde damlatır",
+    "ses": "devirdaim pompası ve termostat kaçağı. Antifriz eksilir, hararet göstergesi oynar, araç park ettiği yerde antifriz damlatır."
+  },
+  "cam-tavan-cercevesi-catlar-iceri-su-girer@volkswagen/golf-7": {
+    "baslik": "Cam tavan çerçevesi çatlıyor",
+    "satir": "Çatlak büyüyünce içeri su girer",
+    "ses": "cam tavan çerçevesi çatlağı. Çerçeve darbe almadan çatlar, çatlak büyüdükçe yağmurda kabine su girer."
+  },
+  "kuru-kavrama-asinmasi@volkswagen/passat-2015": {
+    "baslik": "Kuru kavrama aşınması",
+    "satir": "Kalkışta silkeler, yokuşta geri kaçar gibi",
+    "ses": "kuru kavrama aşınması. Kalkışta silkeler, yokuşta geri kaçıyormuş gibi hissettirir, düşük hızda vites geçişleri sarsıntılı olur."
+  },
+  "egr-valfi-ve-dpf-tikanmasi@volkswagen/passat-2015": {
+    "baslik": "EGR ve DPF tıkanması",
+    "satir": "Arıza lambası yanar, güç aniden düşer",
+    "ses": "EGR valfi ve partikül filtresi tıkanması. Arıza lambası yanar, rölantide sarsar, araç aniden güç kaybeder."
+  },
+  "dsg-kavrama-ve-mekatronik-arizasi@volkswagen/passat-2015": {
+    "baslik": "DSG mekatronik arızası",
+    "satir": "DSG hata mesajı, şanzıman acil moda geçer",
+    "ses": "DSG kavrama ve mekatronik arızası. Göstergede DSG hata mesajı çıkar, şanzıman acil moda geçer. Onarımı pahalı."
+  },
+  "krank-ve-biyel-yatagi-sarmasi@toyota/corolla-2019": {
+    "baslik": "Krank ve biyel yatağı sarması",
+    "satir": "Motordan vuruntu, yağ basıncı uyarısı",
+    "ses": "krank ve biyel yatağı sarması. Motordan vuruntu gelir, yağ basıncı uyarısı yanar. Çözüm çoğu zaman motor bloğunun değişmesi."
+  },
+  "egr-sogutucusu-sizintisi-antifriz-silindire-karisir@toyota/corolla-2019": {
+    "baslik": "EGR soğutucusu sızıntısı",
+    "satir": "Antifriz silindirlere karışabilir",
+    "ses": "EGR soğutucusu sızıntısı. Soğutucu sızdırır ya da çatlar, antifriz doğrudan silindirlere karışabilir."
+  },
+  "egr-valfinin-kurumla-tikanmasi@toyota/corolla-2019": {
+    "baslik": "EGR valfi kurumla tıkanıyor",
+    "satir": "Valf tamamen sıkışabilir",
+    "ses": "EGR valfinin tıkanması. Valf kurumla tıkanır ve tamamen sıkışabilir, genelde 100 bin kilometre civarında görülür."
+  },
+  "egr-valfi-tikanmasi@renault/clio-4": {
+    "baslik": "EGR valfi tıkanması",
+    "satir": "Çekiş düşer, arıza lambası yanar",
+    "ses": "EGR valfi tıkanması. Araç çekişten düşer, arıza lambası yanar, rölanti düzensizleşir ya da motor stop eder."
+  },
+  "enjektor-arizasi@renault/clio-4": {
+    "baslik": "Enjektör arızası",
+    "satir": "Rölantide titreme, siyah duman",
+    "ses": "enjektör arızası. Rölantide titrer, siyah duman ve güç kaybı olur. Kalitesiz yakıt arızayı hızlandırır."
+  },
+  "kapi-kilidi-ve-kapi-sensoru-arizasi@renault/clio-4": {
+    "baslik": "Kapı kilidi ve sensör arızası",
+    "satir": "“Kapı açık” uyarısı sönmez",
+    "ses": "kapı kilidi ve kapı sensörü arızası. Kapılar kapalıyken kapı açık uyarısı sönmez, kapılar kilitlenmeyebilir."
   }
 }

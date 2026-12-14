@@ -309,6 +309,7 @@ def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", 
   <p>Bilgiler sürücü deneyimleri ve usta yazılarından derlenip kendi sözlerimizle özetlendi. Servis görüşü değildir.</p></div>
   <p class="alt-baglanti"><a href="{adres_ek(kok + 'markalar/')}">Markalar</a><a href="{adres_ek(kok + 'hakkinda/')}">Hakkında ve yöntem</a><a href="{adres_ek(kok + 'gizlilik/')}">Gizlilik</a></p>
   <p class="alt-iletisim">{iletisim_html(ayar)}</p>
+  {sosyal_html(ayar)}
   <p class="alt-not">Marka adları ve logoları sahiplerinin tescilli markalarıdır; yalnızca aracı tanıtmak için kullanılır.</p>
 </div></footer>
 <script src="{kok}dizin.js"></script>
@@ -341,6 +342,27 @@ def simge_html(ayar, kok):
             f'<meta property="og:image" content="{e(ayar["adres"].rstrip("/"))}/og.png">\n'
             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
             '<meta name="twitter:card" content="summary_large_image">\n')
+
+
+def sosyal_baglantilar(ayar):
+    """data/site.json'daki Instagram ve YouTube hesapları: [(ad, görünen, adres)]."""
+    from urllib.parse import quote
+    out = []
+    if ayar.get("instagram"):
+        k = ayar["instagram"].lstrip("@")
+        out.append(("Instagram", "@" + k, f"https://www.instagram.com/{quote(k)}/"))
+    if ayar.get("youtube"):
+        k = ayar["youtube"].lstrip("@")
+        out.append(("YouTube", "@" + k, f"https://www.youtube.com/@{quote(k)}"))
+    return out
+
+
+def sosyal_html(ayar):
+    b = sosyal_baglantilar(ayar)
+    if not b:
+        return ""
+    return '<p class="alt-sosyal">' + " · ".join(
+        f'{ad}: <a href="{e(adres)}" rel="me noopener">{e(gorunen)}</a>' for ad, gorunen, adres in b) + "</p>"
 
 
 def iletisim_html(ayar):
