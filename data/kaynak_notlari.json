@@ -1,0 +1,815 @@
+{
+ "aciklama": "28. aşamada eklenen ek kaynakların her biri için sayfanın neyi, hangi model / motor / yıl için söylediğinin kısa notu. Sitede gösterilmez; kaynakların dayanak kaydıdır.",
+ "notlar": [
+  {
+   "sorun": "aile fiat-ddct-6 / eco-mod-vites-kararsizligi :: Eco modunda kararsız vites geçişleri",
+   "url": "https://www.alvolante.it/prova/jeep-compass-13-turbo-ddct",
+   "not": "Jeep Compass 1.3 Turbo 150 CV DDCT yol testinde (Ocak 2021) şanzımanın vites seçiminde 'bazı kararsızlıklar' gösterdiği yazıyor; Eco moddan söz edilmiyor, yalnızca genel vites kararsızlığını doğruluyor."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / gec-gaz-tepkisi :: Şehir içinde gaza geç tepki, ardından ani hamle",
+   "url": "https://www.sikayetvar.com/fiat/fiat-egeada-gaz-yememe-ve-geri-kayma-sorunu-guvenligi-tehdit-ediyor",
+   "not": "2020 model Fiat Egea 1.6 DCT, 32 bin km: kırmızı ışıkta durup kalkarken gaza basılsa da araç 3-4 km/s ile ilerliyor, birkaç saniye sonra birden gaz yemeye başlıyor; her ışıkta tekrarlıyor."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / gec-gaz-tepkisi :: Şehir içinde gaza geç tepki, ardından ani hamle",
+   "url": "https://www.sikayetvar.com/fiat/garanti-kapsamindaki-arizaya-yuksek-fatura-ve-ilgisiz-servis",
+   "not": "Egea Cross 1.6 dizel otomatik (DCT), yaklaşık 50 bin km: 1'den 2'ye geçişte tekleme ve düz yolda / yokuşta geri kaçırma; servis volan ve baskı balata aşınmasına bağlamış."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / gec-gaz-tepkisi :: Şehir içinde gaza geç tepki, ardından ani hamle",
+   "url": "https://www.alvolante.it/prova/jeep-compass-13-turbo-ddct",
+   "not": "Jeep Compass 1.3 Turbo DDCT yol testi (2021): kalkışta tepki gecikmesi olduğunu, sert kalkışlarda aracın bir 'mola' verdiğini ve bunun zaman zaman gerçek bir sorun olduğunu yazıyor; ani hamleden söz etmiyor."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / asiri-isinma :: Sıkışık trafikte şanzımanın aşırı ısınması",
+   "url": "https://forum.donanimhaber.com/dct-sanziman-nasil--151063734",
+   "not": "Fiat grubunun DCT'sini soran 2021 başlığında kullanıcılar kuru kavramalı sürümlerin yoğun trafikte çabuk ısındığını ve titreme yaptığını yazıyor; model ve sürüm ayrımı yapılmıyor, Tonale'ye özgü değil."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / egea-vites-kutusu-uyarisi :: Sarsıntılı vites düşüşü ve şanzıman uyarısı",
+   "url": "https://www.sikayetvar.com/fiat/yetkili-serviste-yuksek-maliyetli-sanziman-tamirine-ragmen-tekrarlayan-ariza-ve-garanti-sorunu",
+   "not": "2019 model Fiat Egea 1.6 DCT Easy Plus: göstergede 'vites devre dışı' ve 'vitesi kontrol ettirin' uyarıları çıkıyor, araç 2. vites dışında vitese geçmiyor; onarımdan 5-7 bin km sonra tekrarlamış. Sarsıntılı vites düşüşünden söz etmiyor."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / egea-vites-kutusu-uyarisi :: Sarsıntılı vites düşüşü ve şanzıman uyarısı",
+   "url": "https://www.fiatforum.com/threads/fiat-500x-1-4-multiair-2018-dct-issue.517047/latest",
+   "not": "2018 Fiat 500X 1.4 MultiAir 6 ileri kuru DCT, 67 bin km: yavaşlarken D2'den D1'e inmiyor, düşük hızda sarsılıyor, D yanıp sönüp N ya da P seçin uyarısı çıkıyor; her iki kavrama değişince düzelmiş."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / egea-vites-kutusu-uyarisi :: Sarsıntılı vites düşüşü ve şanzıman uyarısı",
+   "url": "https://forum.quattroruote.it/threads/pessima-esperienza-jeep-renegade-1-3-ddct-limited.138892/post-2697835",
+   "not": "2019 Jeep Renegade 1.3 DDCT, yaklaşık 20 bin km: 'far controllare cambio' (şanzımanı kontrol ettirin) kırmızı uyarısı ve motor uyarısıyla şanzıman kilitleniyor; kablo onarımından sonra ertesi gün tekrarlamış."
+  },
+  {
+   "sorun": "aile fiat-7hdt300 / vites-sarsintisi :: Vites geçişlerinde sarsıntı",
+   "url": "https://www.sikayetvar.com/fiat/hibrit-gecis-ve-vites-dususlerinde-vuruntu-sorunu-cozulmedi",
+   "not": "2023 model Fiat Egea 1.5 T4 hibrit: her vites geçişinde araç sarsılıyor, vites düşüşlerinde vuruntu var; iki servis ziyaretinde 'bu araç için normal' denmiş."
+  },
+  {
+   "sorun": "aile fiat-7hdt300 / vites-sarsintisi :: Vites geçişlerinde sarsıntı",
+   "url": "https://www.alvolante.it/da_sapere/auto-usate/alfa-romeo-tonale-usata-quello-che-devi-sapere-prima-comprarla-413833",
+   "not": "İkinci el Alfa Romeo Tonale rehberi, 1.5 hafif hibritlerin (2022-) 7 ileri çift kavramalı şanzımanının özellikle trafikte vuruntulu geçişler yapabildiğini ve serviste yazılım güncellemesiyle giderildiğini yazıyor."
+  },
+  {
+   "sorun": "aile fiat-7hdt300 / vites-sarsintisi :: Vites geçişlerinde sarsıntı",
+   "url": "https://forum.quattroruote.it/threads/fiat-tipo-hybrid-2022-23-24.140860/post-2872363",
+   "not": "Fiat Tipo Hybrid (1.5 hafif hibrit, 7 ileri DCT) sahipleri Ocak 2023'te uzun inişlerde batarya dolunca şanzımanın ani ve gereğinden düşük vitese indiğini yazıyor."
+  },
+  {
+   "sorun": "aile fiat-7hdt300 / elektrik-benzin-gecis-vurmasi :: Elektrikten benzine geçerken vuruntu",
+   "url": "https://www.sikayetvar.com/fiat/hibrit-gecis-ve-vites-dususlerinde-vuruntu-sorunu-cozulmedi",
+   "not": "2023 model Fiat Egea 1.5 T4 hibrit: hibrit-benzin geçişlerinde ve vites düşüşlerinde belirgin vuruntu; devirdaim motoru değişse de sürmüş, servis normal saymış."
+  },
+  {
+   "sorun": "aile fiat-7hdt300 / elektrik-benzin-gecis-vurmasi :: Elektrikten benzine geçerken vuruntu",
+   "url": "https://www.auto-motor-und-sport.de/test/fiat-500x-hybrid/",
+   "not": "Fiat 500X Hybrid (1.5, entegre elektrik motorlu DCT) testinde dört silindirin devreye girerken sık sık hafif ama rahatsız edici bir sarsıntı yaptığı, hibrit sistemin ara sıra silkelediği yazıyor."
+  },
+  {
+   "sorun": "aile fiat-7hdt300 / elektrik-benzin-gecis-vurmasi :: Elektrikten benzine geçerken vuruntu",
+   "url": "https://forum.quattroruote.it/threads/fiat-tipo-hybrid-2022-23-24.140860/post-2872363",
+   "not": "Fiat Tipo Hybrid sahibi (Ocak 2023) elektrikli sürüş kesilip benzinliye geçerken devrin 5000'e kadar fırladığını ve bunu elektrik-termik arayüz sorunu saydığını yazıyor; 'vuruntu' kelimesi geçmiyor."
+  },
+  {
+   "sorun": "aile fiat-firefly-1-0-turbo / supap-kapagi-diyafram :: Supap kapağı diyaframı delinir, motor yağ yakar",
+   "url": "https://www.carchecker.pro/reports/fiat_tipo_mk2_1.0_firefly.html",
+   "not": "Fiat Tipo (Egea'nın Avrupa adı) 1.0 FireFly raporu, supap kapağındaki PCV diyaframının yırtılmasıyla yağ tüketiminin ağır durumlarda 1.000 km'de 0,5-1 litreye çıktığını ve genelde 50-80 bin km'de görüldüğünü yazıyor; derleme türü bir rapor, düşük-orta güven."
+  },
+  {
+   "sorun": "aile fiat-firefly-1-0-turbo / zincir-kopmasi :: Triger zincirinin kopması",
+   "url": "https://www.carchecker.pro/reports/fiat_tipo_mk2_1.0_firefly.html",
+   "not": "Fiat Tipo 1.0 FireFly raporu, yüksek kilometreli (genelde 120 bin km üstü) motorlarda erken zincir uzaması bildirildiğini, zincir atlar ya da koparsa ağır motor hasarı olacağını yazıyor; kopmayı değil uzamayı anlatıyor, derleme türü rapor."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Bagaja su girmesi ve direksiyonda takılma",
+   "url": "https://www.sikayetvar.com/en/fiat-us/water-accumulation-in-fiat-egea-spare-tire-compartment",
+   "not": "2018 model Fiat Egea Easy: bagaj altındaki stepne yuvasının suyla dolduğu ve küflendiği şikâyeti; neden belirtilmemiş. Yalnızca bagaja su girmesi alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Bagaja su girmesi ve direksiyonda takılma",
+   "url": "https://www.fiatforum.com/threads/problem-water-inside-in-tipo-356.473779",
+   "not": "Fiat Tipo 356 (Egea'nın Avrupa adı) 1.6 dört kapılı sahibi yıkama ve ıslak yol sonrası stepne yuvasında 2 litreden fazla su bulduğunu yazıyor; stop lambası oturması, havalandırma menfezleri ve bagaj kapağı fitili olası nedenler olarak sayılıyor. Yalnızca bagaja su girmesi alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Bagaja su girmesi ve direksiyonda takılma",
+   "url": "https://www.fiatforum.com/threads/water-in-spare-wheel-well.506510/latest",
+   "not": "Aynı forumda 2019 Fiat Tipo sahibi stepne yuvasına suyun stop lambalarının altındaki arka hava menfezlerinden girdiğini yazıyor; aynı alan adı, ikinci adres."
+  },
+  {
+   "sorun": "aile renault-edc / kuru-kavrama-isinma :: Yoğun trafikte kavramanın aşırı ısınması (6DCT250)",
+   "url": "https://forum.donanimhaber.com/vites-kutusu-harareti--41970335",
+   "not": "Başlık 2010 Clio III quickshift için açılmış; yanıtlarda bir Fluence EDC sahibi dik yokuşta titreme ve yanık kokusu, iki saat sonra yoğun trafikte hafif eğimde 'vites kutusu harareti' uyarısı aldığını ve kavramanın aşındığını düşündüğünü yazıyor."
+  },
+  {
+   "sorun": "aile renault-edc / kuru-kavrama-isinma :: Yoğun trafikte kavramanın aşırı ısınması (6DCT250)",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite/s-4053-les-faiblesses-des-boites-edc-et-powershift.php",
+   "not": "Renault EDC (DC4) ve Ford PowerShift'in Getrag 6DCT250 ailesinden olduğunu, yavaş trafikte kuru kavramaların sürekli kaydırarak çalışıp soğutma yağı olmadığı için ısındığını, bunun balata camlaşması, titreme ve erken değişime yol açtığını yazıyor; model yılı vermiyor."
+  },
+  {
+   "sorun": "aile renault-edc / kuru-kavrama-isinma :: Yoğun trafikte kavramanın aşırı ısınması (6DCT250)",
+   "url": "https://carcomplaints.com/Ford/Focus/2015/transmission/overheating.shtml",
+   "not": "Aynı Getrag 6DCT250 (PowerShift DPS6) şanzımanlı 2015 Ford Focus sahipleri yoğun dur-kalk trafikte 'şanzıman aşırı ısındı, motoru 10 dakika kapatın' uyarısı aldığını, birinde sonradan kavrama paketlerinin değiştiğini yazıyor; Renault değil, şanzıman kodunun kendisi için."
+  },
+  {
+   "sorun": "aile renault-mercedes-1-3-tce / termostat-govdesi :: Plastik termostat gövdesi çatlar, su kaçırır",
+   "url": "https://forums.moneysavingexpert.com/discussion/6564869/renault-kadjar-2019-engine-failure/p2",
+   "not": "2019 Renault Kadjar motor arızası başlığında kullanıcılar 1.3 TCe (H5Ht, TCe 130/140/160) motorda karmaşık plastik termostat gövdesinin çatladığını, su kaybıyla motorun hararet yapıp silindir kapak contasını yaktığını, Duster'larda da görüldüğünü ve Mercedes sürümünde 2018'den itibaren yaşandığını yazıyor."
+  },
+  {
+   "sorun": "aile renault-mercedes-1-3-tce / termostat-govdesi :: Plastik termostat gövdesi çatlar, su kaçırır",
+   "url": "https://autoscore.pro/engine/renault-1.3-tce-h5ht",
+   "not": "Renault 1.3 TCe H5Ht motor sayfası (Megane IV, Kadjar, Qashqai, Mercedes A180/A200, Duster; 2018-) plastik termostat gövdesinden küçük su kaçakları bildirildiğini, tipik olarak 60 bin km civarında görüldüğünü yazıyor; çatlamadan söz etmiyor, derleme türü site."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / kavrama-volan-sesi :: Üçten dörde geçerken sürtünme sesi",
+   "url": "https://www.sikayetvar.com/renault/renault-megane-4te-3-4-vites-gecisinde-vuup-sesine-garanti-istiyorum",
+   "not": "2023 Renault Megane 4 EDC'de yaklaşık 56.000 km'den sonra her 3'ten 4'e geçişte 'vuup' sesi geldiğini, servisin yağ değişiminden sonra sesin sürdüğünü ve kavramadan gelebileceğini söylediğini anlatan sahip şikâyeti."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / kavrama-volan-sesi :: Üçten dörde geçerken sürtünme sesi",
+   "url": "https://www.sikayetvar.com/renault/renault-megane-sanziman-sorunu-kronik-olmasina-ragmen-garanti-kapsaminda-cozulmedi",
+   "not": "2021 Renault Megane otomatikte 3'ten 4'e geçerken 'vuup' sesi geldiğini ve Adana yetkili servisinin kavrama/debriyaj setinin değişmesi gerektiğini ama henüz erken olduğunu söylediğini anlatan şikâyet (şanzıman adı EDC olarak yazılmamış)."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / kavrama-volan-sesi :: Üçten dörde geçerken sürtünme sesi",
+   "url": "https://www.planeterenault.com/forum/kadjar-probleme-sur-boite-de-vitesse-edc7-kadjar-t52934.html?amp=1",
+   "not": "2017 Kadjar 1.3 TCe 130 EDC7'de 40-45 bin km'de yük altında vites geçişlerinde sarsıntı ve hafif uğultu, çift kavramanın 12.000 km'de garantiden değiştiği ve kutu değişimi teklif edildiği anlatılıyor; 3-4 geçişi özel olarak anılmıyor, kavrama aşınması alt noktasını kısmen doğruluyor."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / yavas-vites-gecisi :: Vites geçişlerinde gecikme",
+   "url": "https://www.planeterenault.com/forum/kadjar-probleme-sur-boite-de-vitesse-edc7-kadjar-t52934.html?amp=1",
+   "not": "2017 Kadjar 1.3 TCe 130 EDC7 sahibi gaza basmakla aracın hareket etmesi arasında 'ölü zaman' olduğunu ve geçişlerde sarsıntı yaşadığını yazıyor; doğrudan vites değişimi gecikmesi değil, kalkışta tepki gecikmesi."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / kontrol-unitesi :: Şanzıman beyni arızası",
+   "url": "https://www.fiches-auto.fr/avis-renault/avis-unique-656-111992-renault-captur-ii-13-tce-155-ch-63000-edc7.php",
+   "not": "2019 Captur II 1.3 TCe 155 EDC7 sahibi 58.000 km'de EDC7 arızası yaşadığını, şanzıman elektroniğinin çok kaprisli olduğunu ve 15.000 euroluk onarımı Renault'nun karşıladığını yazıyor; beyin değişimi açıkça belirtilmiyor."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / yag-sizintisi :: Şanzımandan yağ sızıntısı",
+   "url": "https://www.planeterenault.com/forum/megane-iv-fuite-de-ldr-boite-edc-t57842.html",
+   "not": "Megane IV 1.3 TCe EDC'de ve Captur 2'de (EC7 300 kutusu) şanzıman yağ soğutucusuna giden metal boru bağlantısının contasından sıvı sızdığı ve conta kitinin (216766240R) değiştiği anlatılıyor; sızan sıvı şanzıman yağı değil antifriz."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Titreşim, rölanti dalgalanması ve buji erimesi",
+   "url": "https://www.sikayetvar.com/renault/renault-clio-2021-surekli-tekrarlayan-sag-motor-takozu-arizasi",
+   "not": "2021 Clio 1.0 TCe'de rölantide ve 20 km/s'e kadar titreme ve ses olduğunu, sağ motor takozunun Haziran 2023'te değiştirilip 12 ay sonra yeniden kırıldığını anlatan şikâyet (titreme ve takoz alt sorunları)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Titreşim, rölanti dalgalanması ve buji erimesi",
+   "url": "https://www.sikayetvar.com/renault/renault-clioda-kronik-titreme-ve-ses-problemi",
+   "not": "2021 Clio 1.0 TCe sahibi rölantide ve 20 km/s'e kadar sürekli titreme ve ses olduğunu ve sorunun kronik olduğunu yazıyor (titreme alt sorunu)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Titreşim, rölanti dalgalanması ve buji erimesi",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/clio/avis-fiabilite-renault-clio-v-bja-30038864.html",
+   "not": "L'argus Clio V güvenilirlik rehberi 1.0 TCe için 'injection à contrôler' uyarısı ve yazılım güncellemesi, ateşleme bobini yuvalarına antifriz girmesiyle oluşan arızalar, motor arıza lambası (2020-2022) ve çift kütleli volan kaynaklı sarsıntıyı sayıyor (enjeksiyon hatası ve titreşim alt sorunları; buji erimesi anılmıyor)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Titreşim, rölanti dalgalanması ve buji erimesi",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/renault-clio-v-1-0-tce-90-h4d",
+   "not": "Clio V 1.0 TCe 90 (H4D) için düşük devirde ve yavaşlarken kabinde titreşim, rölantide titreşimde motor takozu/volan kontrolü ve enjeksiyon uyarıları anlatılıyor (titreşim, takoz, enjeksiyon alt sorunları); derleme niteliğinde site."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Turbo tıkırtısı, termostat ve su pompası arızası",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-moteurs-essence/s-2501-fiabilite-du-10-tce-dacia-renault-nissan.php",
+   "not": "Fiches-Auto'nun 1.0 TCe dosyası 90 hp (Clio 5 2019, Captur II, Sandero 3) için wastegate kumandasındaki boşluğun zamanla ses yaptığını, 100 hp için Renault notunda motor bölmesinden metalik klik sesi ve 71538 bülteninin olduğunu, ayrıca 2+1 su pompası bildirimi bulunduğunu yazıyor (turbo ve su pompası alt sorunları)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Turbo tıkırtısı, termostat ve su pompası arızası",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/clio/avis-fiabilite-renault-clio-v-bja-30038864.html",
+   "not": "L'argus Clio V rehberi 1.0 TCe için 19.07.2019-05.07.2022 arası üretimde 'turbodan metalik ses' sorununu ve enjeksiyon beyni yazılım güncellemesiyle çözümünü, ayrıca turbo hortumu/regülasyon valfi kaynaklı güç kaybını sayıyor (turbo alt sorunu)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Turbo tıkırtısı, termostat ve su pompası arızası",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/renault-clio-v-1-0-tce-90-h4d",
+   "not": "Clio V 1.0 TCe 90 (H4D) için ana teknik sorunun yavaşlamada metalik tıkırtı yapan wastegate olduğu ve onarım maliyetinin 120-1.200 euro arasında olduğu yazıyor (turbo alt sorunu)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Şarj sistemi, far ve ön bilya arızaları",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/clio/avis-fiabilite-renault-clio-v-bja-30038864.html",
+   "not": "L'argus Clio V rehberi tüm motorlarda 01.01.2020-27.08.2021 arası üretimde UPC beyniyle bağlantılı 12V akü boşalması sorununu sayıyor (akü/şarj alt sorunu)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Şarj sistemi, far ve ön bilya arızaları",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-moteurs-essence/s-2501-fiabilite-du-10-tce-dacia-renault-nissan.php",
+   "not": "Fiches-Auto 1.0 TCe dosyasında 90 hp'de 7, 100 hp'de 17 akü bildirimi ve her iki sürümde birer alternatör bildirimi bulunduğu yazıyor (Clio 5 2019 dahil; akü alt sorunu)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Şarj sistemi, far ve ön bilya arızaları",
+   "url": "https://www.planeterenault.com/forum/clio-v-probleme-de-condensation-importante-dans-les-optiques-avant-t57604.html",
+   "not": "Garantideki yaklaşık 8.000 km'lik Clio V'de yağmurda iki ön farın içinde su damlalarının aktığı ölçüde buğulanma olduğu ve moderatörün bunu anormal bulduğu anlatılıyor (far buğulanması alt sorunu; motor belirtilmemiş)."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Şarj sistemi, far ve ön bilya arızaları",
+   "url": "https://www.sikayetvar.com/en/renault-us/renault-clio-2021-headlight-fogging-issue-warranty-denied",
+   "not": "2021 Clio'da yağmurda iki ön farın buğulandığı, servisin far içinde küçük çatlak bulduğu ve garantinin reddedildiği anlatılıyor (far buğulanması alt sorunu; motor belirtilmemiş)."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-sogutucu-sizintisi :: EGR soğutucusu sızıntısı, antifriz silindire karışır",
+   "url": "https://toyotaownersclub.com/forums/topic/209829-destruction-of-the-egr-cooler-heat-exchanger",
+   "not": "Toyota'nın EG-00691T-TME (02.02.2022) servis bülteninin M15A-FKS ve M15A-FXE dahil motorlarda (Yaris KSP211/MXPH11, Yaris Cross, Corolla MZEA12) EGR soğutucusunun klor kaynaklı oksidasyonla bozulduğunu, antifrizin EGR kanallarından silindirlere girdiğini ve beyaz duman, güç kaybı, P319000/P04019C kodları verdiğini aktaran forum başlığı."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-sogutucu-sizintisi :: EGR soğutucusu sızıntısı, antifriz silindire karışır",
+   "url": "https://toyotaownersclub.com/forums/topic/222271-toyota-yaris-2021-xp210-coolant-leak-and-engine-misfire",
+   "not": "2021 Yaris XP210 hibrit (M15A-FXE, aynı Dynamic Force ailesi) sahibinin yaklaşık 194.000 km'de antifriz kaybı, 1. silindir emme manifoldunda tortu ve soğukta tekleme yaşadığı, forum üyelerinin bunu iç EGR soğutucusu sızıntısı olarak değerlendirdiği başlık."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-sogutucu-sizintisi :: EGR soğutucusu sızıntısı, antifriz silindire karışır",
+   "url": "https://toyota-club.net/files/faq/20-08-01_faq_df_r3_en.htm",
+   "not": "Dynamic Force motorlar SSS sayfası, EGR soğutucusu ısı eşanjörünün tahrip olmasıyla antifrizin EGR kanallarına ve silindirlere girdiğini, Toyota'nın bunu garanti dışı saydığını ve EG-00691T-TME bültenini anlatıyor; M15A-FKS'e özel değil, ailenin benzinli motorlarının geneli için."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-valfi-tikanmasi :: EGR valfinin kurumla tıkanması",
+   "url": "https://toyotaownersclub.com/forums/topic/209829-destruction-of-the-egr-cooler-heat-exchanger",
+   "not": "EG-00691T-TME bültenini (M15A-FKS dahil) aktaran başlıkta EGR kanallarında toz/kristal biçiminde yoğun tortu oluştuğu ve EGR valfinin sık sık sıkıştığı yazıyor; bir sahip yaklaşık 90 bin milde EGR valfini ve soğutucuyu temizlediğini paylaşıyor."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-valfi-tikanmasi :: EGR valfinin kurumla tıkanması",
+   "url": "https://toyota-club.net/files/faq/20-08-01_faq_df_r3_en.htm",
+   "not": "Dynamic Force SSS sayfası EGR soğutucusu arızasıyla birlikte gaz kanallarında toz veya kristal halinde tortu biriktiğini ve EGR valfinin sıkıştığını yazıyor; M15A-FKS'e özgü değil."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, benzinlide yağ eksilmesi",
+   "url": "https://www.honestjohn.co.uk/toyota/corolla/2002",
+   "not": "Honest John Corolla (2002-2007) incelemesi 2000'den 2005 ortasına kadar üretilen tüm 1.4, 1.6 ve 1.8 VVT-i motorların (4ZZ, 3ZZ, 1ZZ) 600 milde 1 litreye varan aşırı yağ tüketebildiğini yazıyor (yağ eksilmesi alt sorunu)."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, benzinlide yağ eksilmesi",
+   "url": "https://toyotaownersclub.com/forums/topic/192401-corolla-9-e120-14-vt-i-4zz-fe-history-when-was-the-oil-problem-fixed",
+   "not": "Corolla E120 1.4 VVT-i (4ZZ-FE) yağ yakma sorununun 2005 ortasındaki yeni piston ve segman değişikliğiyle (Temmuz 2005 sonrası üretim) büyük ölçüde giderildiği tartışılıyor (yağ eksilmesi alt sorunu)."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, benzinlide yağ eksilmesi",
+   "url": "https://m.carcomplaints.com/Toyota/Corolla/2002/engine/engine_uses_excessive_oil.shtml",
+   "not": "2002 Toyota Corolla (ABD, aynı 1.8 1ZZ-FE motor) için 59 'aşırı yağ yakma' şikâyeti, ortalama 99.200 mil ve tipik 2.600 dolar onarım (çoğu motor değişimi) gösteriliyor (yağ eksilmesi alt sorunu; ABD kasası E130)."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, benzinlide yağ eksilmesi",
+   "url": "https://toyotaownersclub.com/forums/topic/195362-steering-shaft-part",
+   "not": "İngiltere'deki 2006 Corolla (E120) sahibinin ön taraftan gelen tıkırtının direksiyon kolonundan geldiğini, kolon tam uzatılınca kesildiğini ve sebebin direksiyon ara milindeki (45260-02031) kanal aşınması olduğunu anlattığı başlık; bu parça için geçmişte bir geri çağırma olduğu da anılıyor (direksiyon tıkırtısı alt sorunu)."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Robotize şanzıman (MMT) aktüatör arızası",
+   "url": "https://www.honestjohn.co.uk/toyota/corolla/2002",
+   "not": "Honest John Corolla (2002-2007) incelemesi Multimode robotize manuel şanzımanların aktüatör arızasına yatkın olduğunu ve Temmuz 2004 makyajında 89 hp 1.4 D-4D'nin MMT ile sunulduğunu yazıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Robotize şanzıman (MMT) aktüatör arızası",
+   "url": "https://toyota-club.net/files/faq/21-06-10_faq_multimode_en.htm",
+   "not": "Toyota MMT SSS'si 2004'te Corolla NDE120'nin (1.4 D-4D) 5 ileri C53A MMT aldığını, ana sorunların kavrama aktüatörü sonsuz dişli burç aşınması ve aktüatör motorunun yanması olduğunu, sarsıntılı geçişler ve sürünme modunun kaybolmasıyla aracın yokuşta geri kaçtığını yazıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150, 2007-2013) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://forum.donanimhaber.com/yeni-corolla-on-takimdan-gelen-ses--31597097",
+   "not": "2008 model 'yeni kasa' Corolla sahibinin çukur ve parke yolda ön taraftan 'lıkırtı' sesi geldiğini anlattığı 2009 başlığında üyeler bunun direksiyon kolon braketi ya da direksiyon mili mafsalı kaynaklı bilinen kronik sorun olduğunu, mil değişimiyle çözüldüğünü yazıyor; bazı üyeler direksiyon kutusu veya rotları gösteriyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150, 2007-2013) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://www.vehicleservicepros.com/tsbs/article/53091377/toyota-steering-knock-2013-04-30",
+   "not": "Toyota servis bülteni özeti 2009-2010 Corolla ve Matrix'te (ABD/Kanada/Japonya üretimi) direksiyonu sağa sola çevirirken 'klonk, pop veya vuruntu' sesi olduğunu ve No. 2 direksiyon ara milinin yenisiyle değiştirildiğini anlatıyor; Kuzey Amerika Corolla'sı E140 kasadır, E150 ile aynı nesil."
+  },
+  {
+   "sorun": "aile vag-1-5-tsi-evo / kanguru-etkisi :: Düşük devirde sarsıntı ('kanguru etkisi')",
+   "url": "https://honestjohn.co.uk/15-tsi-engine-issues",
+   "not": "2017'den itibaren 1.5 TSI Evo'lu Golf, Passat, T-Roc, Tiguan, Karoq, Octavia vb.'de özellikle manuel şanzımanla soğuk motorda düşük hızda kalkışta sarsıntı ve 'kangarooing' yaşandığını, VW'nin Şubat 2020'de yazılım güncellemesi yayımladığını söylüyor."
+  },
+  {
+   "sorun": "aile vag-1-5-tsi-evo / kanguru-etkisi :: Düşük devirde sarsıntı ('kanguru etkisi')",
+   "url": "https://www.autoexpress.co.uk/car-news/107558/juddering-vw-group-cars-no-end-in-sight-for-owners",
+   "not": "Temmuz 2019 haberi; 1.5 TSI Evo'lu Golf, T-Roc, Leon, Ateca, Karoq, A3, Q2'de soğuk motorda alt viteslerde sarsıntı/kangarooing ve stop etme şikâyetlerini, VW'nin manuel şanzımanlı araçlarda soğukta tereddüt olduğunu kabul ettiğini aktarıyor."
+  },
+  {
+   "sorun": "aile vag-1-5-tsi-evo / kanguru-etkisi :: Düşük devirde sarsıntı ('kanguru etkisi')",
+   "url": "https://autoblog.spidersweb.pl/silniki-1-5-tsi-problem-z-ruszaniem",
+   "not": "Temmuz 2019 Lehçe haber; manuel şanzımanlı 1.5 TSI'lı Golf, Q2, Leon, Superb, T-Roc'ta kalkışta devrin 800-1900 arası dalgalanıp aracın kanguru gibi sıçradığını, Ekim 2018 servis bülteni olduğunu ve sorunun ısınınca azaldığını yazıyor."
+  },
+  {
+   "sorun": "aile vag-ea111-tsi / twincharger-piston-yag :: Piston erimesi ve yağ tüketimi (1.4 TSI twincharger)",
+   "url": "https://www.auto-swiat.pl/porady/wszystko-o-silniku/silnik-14-tsi-kusi-osiagami-ale-grozi-powaznymi-awariami/lwzsgn5",
+   "not": "2006'da çıkan kompresörlü+turbolu 1.4 TSI'da (özellikle 160 PS) piston ve segmanların sık çatladığını, 10 bin km'de bile piston çatlağı görüldüğünü, 140/170 PS'de 2007-08 araçlarda zincir uzaması sorunu olduğunu yazıyor; yağ tüketiminden söz etmiyor."
+  },
+  {
+   "sorun": "aile vag-ea111-tsi / twincharger-piston-yag :: Piston erimesi ve yağ tüketimi (1.4 TSI twincharger)",
+   "url": "https://www.seatcupra.net/forums/resources/1-4tsi-twin-charged-fundamental-problems.67/updates",
+   "not": "Twincharger 1.4 TSI'da segmanlar arasındaki piston bölümünün çatlayıp koptuğunu ve bunun yağ tüketimini artırdığını, 2012'den itibaren CTHE/CTHF kodlarında revize piston kullanıldığını anlatan sahip forumu rehberi."
+  },
+  {
+   "sorun": "aile vag-ea111-tsi / twincharger-piston-yag :: Piston erimesi ve yağ tüketimi (1.4 TSI twincharger)",
+   "url": "https://autoscore.pro/engine/1.4-tsi-twincharged-ea111",
+   "not": "CAVD/CAVA kodlu twincharger 1.4 TSI'da yaklaşık 60 bin km civarında piston segman yuvası çatlaması (LSPI/vuruntu) ile ani kompresyon kaybı ve aşırı yağ tüketimi görüldüğünü, CTHD/CTHE'de güçlendirilmiş piston ve zincir geldiğini söylüyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / asiri-isinma :: Dur-kalk trafikte şanzımanın aşırı ısınması",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10109854-9999.pdf",
+   "not": "Kia'nın Mart 2017 tarihli PS481 servis bülteni, 1.6 T-GDI'lı modellerdeki 7 ileri DCT'de yokuşta dur-kalk sürüşte 'Clutch High Temperature' ve ardından 'Clutch Over Heat' uyarısı çıktığını, kavramaların ayrılıp yaklaşık 20 dakika soğuması gerektiğini anlatıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / asiri-isinma :: Dur-kalk trafikte şanzımanın aşırı ısınması",
+   "url": "https://www.carcomplaints.com/Hyundai/Tucson/2016/transmission/not_moving_forward_and_overheating.shtml",
+   "not": "2016 Hyundai Tucson (7DCT) sahiplerinin yavaş trafikte ve yokuşta şanzıman sıcaklık uyarısı yanıp aracın ilerlemediği, yanık kokusu geldiği iki şikâyetini (22 bin ve 98 bin mil) içeriyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / asiri-isinma :: Dur-kalk trafikte şanzımanın aşırı ısınması",
+   "url": "https://forum.donanimhaber.com/sanziman-isisi-yuksek--141076435",
+   "not": "2018 Hyundai Elantra dizel otomatik (DCT) sahibi düşük hızda manevra sırasında 'şanzıman ısısı yüksek, motoru durdurun' uyarısı ve yanık kokusu yaşadığını yazıyor; yanıtlarda bunun klasik kuru DCT ısınması olduğu ve yoğun trafikte görüldüğü söyleniyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / asiri-isinma :: Dur-kalk trafikte şanzımanın aşırı ısınması",
+   "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/id_glz_xft_4wb.html",
+   "not": "Hyundai Tucson (NX4) DCT kullanım kılavuzu, dik yokuşta tekrarlanan dur-kalk kalkışlarında kavrama ve şanzımanın aşırı ısınıp 'Transmission Hot' uyarısı verdiğini ve kavramanın koruma için devreden çıktığını resmî olarak belirtiyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / yokus-vites-kucultmeme :: Yokuşta vites küçültmeyip motoru boğması",
+   "url": "https://www.team-bhp.com/forum/technical-stuff/285917-dct-overheating-issue-my-kia-seltos-while-covering-spiti-circuit.html",
+   "not": "2023 Kia Seltos 1.5 T-GDI 7DCT sahibi, dik ve bozuk bir yokuşta (ısınma uyarılarından sonra) şanzımanın 1. vitese geçmeyip 2. viteste kaldığını ve aracın çok az güç üreterek zorlukla tırmandığını anlatıyor; Seltos aynı 7DCT ailesinden."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / yokus-asagi-geri-vites :: Yokuş aşağı geri viteste aracın öne kayması",
+   "url": "https://www.autocarindia.com/advice/why-did-my-seltos-dct-roll-back-on-a-slope-and-how-to-prevent-it-445831",
+   "not": "Yeni bir Kia Seltos DCT sahibinin eğimde frenden ayağını çekip gaza bastığında aracın seçilen yönün tersine kayıp duvara çarptığını, uzmanın DCT'de tork konvertörü olmadığı için kavrama devreye girene kadar aracın geri kaydığını açıkladığı okur sorusu."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / dpf-rejenerasyon-uyarisi-yok :: DPF temizlenirken motor durdurulursa filtre tıkanıyor",
+   "url": "https://honestjohn.co.uk/askhj/answer/92084/why-is-the-oil-level-in-my-kia-sportage-so-high-after-it-s-been-driven-",
+   "not": "Dizel Kia Sportage'da (yıl/motor belirtilmemiş) yağ seviyesinin maksimumun üstüne çıktığı vakada, kısa yolculuklarda aktif DPF rejenerasyonu sırasında motor kapatılırsa mazotun karteri doldurup yağ seviyesini yükselttiğini açıklıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / dpf-rejenerasyon-uyarisi-yok :: DPF temizlenirken motor durdurulursa filtre tıkanıyor",
+   "url": "https://honestjohn.co.uk/askhj/answer/160786/mechanic-says-the-oil-level-is-high-due-to-diesel-in-the-oil-sump-from-stopping-dpf-cycle-is-this",
+   "not": "DPF'li dizel Hyundai Tucson'da (yıl belirtilmemiş) yağ seviyesinin maksimumun 2 cm üstüne çıktığını, rejenerasyon motor kapatılarak yarıda kesilince mazotun kartere karıştığını doğruluyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / dpf-rejenerasyon-uyarisi-yok :: DPF temizlenirken motor durdurulursa filtre tıkanıyor",
+   "url": "https://www.sikayetvar.com/hyundai-motor/hyundai-tucson-dizel-partikul-filtresi-sorunu-ve-motor-kilitlenmesi-nedeniyle-buyuk-maddi-magduriyet",
+   "not": "2020 model dizel Tucson sahibi 42 bin km'de başlayan sürekli partikül filtresi uyarısını, garantide DPF değişimine rağmen arızanın sürdüğünü ve garanti bitince motorun kilitlenip yaklaşık 400 bin TL masraf çıktığını anlatıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-1-0-t-gdi / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://telex.hu/techtud/2025/10/26/kia-hyundai-valto-motor-olajkoksz-autonyomozok",
+   "not": "Beş yaşında, 83 bin km'deki 1.0 T-GDI'lı Kia Ceed'de tekleme (P0300/P0302) ve sarsıntının emme supaplarında yaklaşık 4 mm yağ koku ve is birikiminden kaynaklandığını, temizlikten 7 bin km sonra birikimin geri geldiğini anlatan atölye vakası."
+  },
+  {
+   "sorun": "aile hyundai-kia-1-0-t-gdi / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.bnnvara.nl/kassa/vraag-beantwoord/auto-vervoer/zijn-er-mensen-die-ook-problemen-hebben-met-auto-met-een-vervuilde-t-dgi-motor?id=607786",
+   "not": "2018 Kia Stonic 1.0 T-GDI (67.500 km) sahibi, sabit hızda sarsıntının Kia servisinde supapların is ve kirle kaplanıp sızdırmazlığını yitirmesine bağlandığını ve temizliğin garanti dışı tutulduğunu (yaklaşık 1.000 Euro) yazıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-1-0-t-gdi / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.otomoto.pl/news/1-0-t-gdi-g3lc-usterki-opinie-problemy",
+   "not": "2015'ten beri Ceed, Picanto, Rio, Stonic, i10, i20, i30 ve Kona'da kullanılan G3LC 1.0 T-GDi'de yüksek kilometrelerde emme sisteminin karbon birikintilerinden temizlenmesi gerekebileceğini, motorun genel olarak az tekrarlayan kusuru olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-1-0-t-gdi / turbo-catlagi :: Turbo çatlaması (seyrek)",
+   "url": "https://www.autopartspro.co.uk/tips-advice/kia-stonic-engine-problems-and-common-breakdowns-3848",
+   "not": "Kia Stonic'teki 1.0 T-GDI motorun özellikle yüksek kilometreli araçlarda turbo sorunlarına yatkın olduğunu söylüyor; çatlaktan açıkça söz etmiyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / baski-balata-volan :: Baskı balata ve volanın erken değişmesi",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10154675-9999.pdf",
+   "not": "Hyundai'nin Şubat 2019 tarihli 19-AT-002H servis bülteni, 2016-2017 Tucson TL, 2017-2018 Elantra Sport ve Veloster 1.6 T-GDI 7DCT'de düşük hızda kavrama titremesi varsa çift kavramanın (yeni balata malzemesiyle) değiştirilmesini öngörüyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / baski-balata-volan :: Baskı balata ve volanın erken değişmesi",
+   "url": "https://www.sikayetvar.com/en/hyundai-us/hyundai-refuses-to-replace-defective-double-clutch-on-my-2021-kona",
+   "not": "2021 Hyundai Kona 1.0 (DCT) sahibi çift kavramanın Nisan 2024'te değiştirildiğini ve kısa süre sonra yine %50 aşınmış bulunduğunu, Hyundai'nin yeniden değiştirmediğini yazıyor; km belirtilmemiş."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / baski-balata-volan :: Baskı balata ve volanın erken değişmesi",
+   "url": "https://telex.hu/techtud/2025/10/26/kia-hyundai-valto-motor-olajkoksz-autonyomozok",
+   "not": "Hyundai/Kia'nın 7 ileri DCT'sinde son model yıllarına kadar otomatik kavrama ayarı olmadığı için eski araçlarda genelde 100 bin km sonrasında kavramanın kaydırıp motorun boşa devirlendiğini, dur-kalk ve otopark manevralarının aşınmayı hızlandırdığını ve kavrama setinin 1,4-1,5 milyon HUF tuttuğunu yazıyor."
+  },
+  {
+   "sorun": "aile hyundai-i20-bayon-yakit-pompasi / yakit-pompasi :: Yakıt pompası arızası, araç yolda aniden duruyor",
+   "url": "https://www.honestjohn.co.uk/news/owning/2025-10/dvsa-uk-recall-round-up-october-2025-hyundai-ford-and-mazda-models-recalled",
+   "not": "DVSA R/2025/272 geri çağırmasıyla Nisan 2021-Ocak 2023 arasında üretilen 17.084 Hyundai i20'de yakıt pompasının iç arızayla zamanla bozulabileceğini, uyarı lambası yandıktan sonra aracın çekiş gücünü kaybedebileceğini ve pompanın değiştirileceğini bildiriyor."
+  },
+  {
+   "sorun": "aile hyundai-i20-bayon-yakit-pompasi / yakit-pompasi :: Yakıt pompası arızası, araç yolda aniden duruyor",
+   "url": "https://www.alvolante.it/problemi/hyundai-bayon-richiamo-pompa-della-benzina-difettosa",
+   "not": "Eylül 2025 tarihli haber; 1 Haziran 2021-25 Ekim 2024 arasında üretilen Bayon ile i20 ve i20 N'den toplam 14.156 aracın depodaki benzin pompası arızası nedeniyle sürüş sırasında motor gücü kaybı riskiyle geri çağrıldığını ve pompanın değiştirileceğini yazıyor."
+  },
+  {
+   "sorun": "aile hyundai-i20-bayon-yakit-pompasi / yakit-pompasi :: Yakıt pompası arızası, araç yolda aniden duruyor",
+   "url": "https://shiftdelete.net/en/hyundai-turkiye-is-recalling-bayon-models",
+   "not": "8 Ağustos 2025 tarihli haber; Hyundai Türkiye'nin bazı Bayon modellerini benzin pompası arızası nedeniyle geri çağırdığını ve yetkili serviste ücretsiz değişim yapıldığını bildiriyor; model yılı ve araç sayısı vermiyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | Tüm motorlar (model geneli) :: Akü, sürücü camı modülü, direksiyon kilidi ve korna arızası",
+   "url": "https://www.sikayetvar.com/en/hyundai-us/hyundai-gave-me-a-faulty-battery-in-my-bayon-and-did-nothing",
+   "not": "Temmuz 2025'te 7 aylık, 8 bin km'deki bir Hyundai Bayon'un (i20 BC3 ile aynı platform) akü arızasıyla çalışmayıp çekiciyle servise götürüldüğünü, takılan yeni akünün de bir haftada bittiğini anlatıyor; yalnızca akü alt sorununu ve i20 değil Bayon'u doğruluyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | Tüm motorlar (model geneli) :: Akü, sürücü camı modülü, direksiyon kilidi ve korna arızası",
+   "url": "https://www.araclo.com/vehicles/hyundai-i20/bc3/1-0-t-gdi/kronik-sorunlar",
+   "not": "i20 BC3 1.0 T-GDI için kornanın günlerce çalışmayıp bazen kendiliğinden düzeldiğini orta önemli sorun olarak listeliyor (Şikâyetvar, AUTO BILD, carwiki.de derlemesi olduğunu söylüyor); yalnızca korna alt sorununu doğruluyor, düşük güvenli."
+  },
+  {
+   "sorun": "Hyundai | i20 (BC3, 2020-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "url": "https://www.sifiraracal.com/hyundai-modelleri/2020/i20",
+   "not": "i20 BC3 sayfasındaki kullanıcı yorumlarında 2024 model 1.4 MPI sahibi sert süspansiyon nedeniyle en ufak çukurun hissedildiğini ve aşırı rüzgâr ile asfalt sesinden rahatsız olduğunu, 2022 model 1.4 sahibi şehir içinde biraz fazla yaktığını yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: 1.2 MPI'de sert debriyaj, arka camın kırılması",
+   "url": "https://forum.donanimhaber.com/hyundai-i20-kalkista-titreme--148815553",
+   "not": "50 bin km'deki 2017 i20 1.2 MPI sahibi kalkışta debriyaj titremesi yaşadığını yazıyor; aynı motora sahip başka bir kullanıcı 2015 i20 1.2'de bu yüzden debriyaj setini iki kez değiştirdiğini, bir diğeri volanın baskı balatayla birlikte değişmesi gerektiğini söylüyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://www.fiches-auto.fr/fiabilite-dacia/fiabilite-742-pannes-dacia-duster-3.php",
+   "not": "Duster 3 (2024-) sahip tanıklıklarında 1.0 Eco-G 100'de turbo değişimi ve benzin/LPG geçiş düğmesi arızası, 1.2 TCe 130'da 1.700 km'de 'injection à contrôler' arızası ve 1.6 E-Tech 140 hibritte şanzımanın kilitlenip aracı çalıştırmaması bildiriliyor; kalkış titremesi için özel kayıt yok."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://forum-auto.matmut.fr/forum/DACIA/DACIA-DUSTER/DUSTER-3-TCE-130-PROBLEME-ELECTRONIQUE/5566390/188999",
+   "not": "Şubat 2025'te sıfır alınan Duster 3 TCe 130'da yaklaşık 22.000 km'de (Ocak 2026) önce enjeksiyon arızası çıktığı, ardından aracın yolda durup gösterge ekranının söndüğü ve yeniden çalışmadığı anlatılıyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/dacia-duster-iii-1-0-tce-100-lpg-h4d",
+   "not": "Duster III 1.0 TCe 100 LPG (H4D) için benzin/LPG geçişinde vuruntu ya da kusurlu geçişi (15.000-90.000 km) ve motor takozlarıyla ilgili rölantide titreşim ve birinci viteste silkelemeyi kronik nokta olarak sayıyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Direksiyon, akü, ekran ve sürüş destek arızaları",
+   "url": "https://www.fiches-auto.fr/fiabilite-dacia/fiabilite-742-pannes-dacia-duster-3.php",
+   "not": "Duster 3 (2024-) için akünün boşalıp aracın çalışmaması, tablet/ekranın kendiliğinden kapanması ve donması, kameranın donması, park sensörü sesinin kaybolması bildiriliyor; ayrıca pedal yakınındaki R107 konnektörünün gevşeyip direksiyon desteği, park sensörleri ve bazı fren işlevlerini kesebildiği geri çağırma anlatılıyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Direksiyon, akü, ekran ve sürüş destek arızaları",
+   "url": "https://www.caradisiac.com/avis--modele--dacia-duster-3/b501c46686cda3b8aeea7a71f5c0ad0a/",
+   "not": "Ağustos 2024'te sıfır alınan Duster 3 1.6 Hybrid 140 sahibinin yorumunda ekran ve sesin kesildiği, uyarı seslerinin durmadan çaldığı, bazı ekran işlevlerinin devre dışı kaldığı ve klima paneli aydınlatmasının çalışmadığı, iki yeniden programlamanın sorunu çözmediği anlatılıyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Direksiyon, akü, ekran ve sürüş destek arızaları",
+   "url": "https://forum-auto.matmut.fr/forum/DACIA/DUSTER-III/LENTEURS-SYSTEME-MULTIMEDIA/5598145/609746",
+   "not": "Mayıs 2026 tarihli Duster III başlığında orta ekranın geç açıldığı ve donduğu, sistemin kendini sıfırladığı, radyonun sessizleştiği ve telefon (CarPlay/Bluetooth) bağlantısının kopukluk yaptığı bildiriliyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve oturmayan paneller",
+   "url": "https://www.fiches-auto.fr/fiabilite-dacia/fiabilite-742-pannes-dacia-duster-3.php",
+   "not": "Duster 3 (2024-) istatistiklerinde kırılgan boya (2), korozyon (1) ve parazit sesler (2) kayıtları ile 1.2 TCe 130 sahibinin ön tampon hizasızlığı bildirimi yer alıyor; su girmesi için kayıt yok (yalnızca ikincil alt sorunları zayıf biçimde doğruluyor)."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve oturmayan paneller",
+   "url": "https://www.largus.fr/actualite-automobile/essai-dacia-duster-3-notre-verdict-apres-2-500-km-30033880.html",
+   "not": "Mayıs 2024 tarihli 2.500 km'lik Duster 3 denemesi, 110 km/s üstünde öndeki aerodinamik (rüzgâr) sesinin belirgin olmasını başlıca kusur olarak yazıyor; yalıtım alt sorununu kısmen doğruluyor, işçilik kalitesini ise övüyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-1 :: Klima, kilit ve düğme gibi elektrik arızaları",
+   "url": "https://www.forum-peugeot.com/Forum/threads/les-bugs-de-nos-308-iii.128712/post-2736027",
+   "not": "Peugeot 308 III sahipleri Temmuz 2023'te elektrikli bagaj kapağının kapanmadığını ya da tam kapanmadığını (bir araçta dördüncü kez serviste), klimanın soğutma yerine sıcak hava verdiğini ve tavan lambalarının ekranlarla birlikte yanmadığını bildiriyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-1 :: Klima, kilit ve düğme gibi elektrik arızaları",
+   "url": "https://www.forum-peugeot.com/Forum/threads/d%C3%A9fauts-de-la-308.129619/post-2707835",
+   "not": "308 III (P51) başlığında Aralık 2022'de 130 EAT8 SW GT Pack sahibi yolcu tarafı ısıtmanın klima kapalıyken maksimumda takılı kaldığını, sürücü koltuğu hafızasının çalışmadığını ve ön ısıtmada ısıtmalı ayna/arka camın devreye girmediğini yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-1 :: Klima, kilit ve düğme gibi elektrik arızaları",
+   "url": "https://www.sikayetvar.com/en/opel-us/opel-astra-multiple-system-failures-replacement-demand",
+   "not": "Eylül 2025'te İzmit'te sıfır alınan Opel Astra'da ilk 2 gün ve 500 km içinde sol ambiyans aydınlatmasının, trafik işareti tanımanın, sol kameranın ve start-stop'un arızalandığı bildiriliyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-1 :: Klima, kilit ve düğme gibi elektrik arızaları",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/my-2023-peugeot-308-has-steering-interior-and-warranty-problems",
+   "not": "Nisan 2023'te sıfır alınan 2023 Peugeot 308'de tavan aydınlatma dokunmatik panelinin ve iç dikiz aynasının bozulup değiştirildiği, klima menfezlerinden ses geldiği anlatılıyor (Ağustos 2024)."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-1 :: Klima, kilit ve düğme gibi elektrik arızaları",
+   "url": "https://www.fiches-auto.fr/fiabilite-opel/fiabilite-704-pannes-opel-astra.php",
+   "not": "Opel Astra L için Ocak 2022 üretimi araçlarda dört kapıdaki kusurlu kızaklar yüzünden kapıların kilitlenmeyebildiği ya da seyir halinde açılabildiği geri çağırmayı yazıyor; klima, koltuk ısıtma ve bagaj kapağı için kayıt yok."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-2 :: Seyir halinde elektrik kesilip motorun durması",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/peugeot-3008-hybrid-had-electrical-failure-no-support",
+   "not": "Yaklaşık 25.000 km'deki Peugeot 3008 Hybrid'de (kasa belirtilmemiş) Mayıs 2025'te tüm elektriğin gidip aracın çalışmadığı, Haziran 2025'te seyir halinde farlar ve göstergeler sönerek aracın şeritte durduğu, çarpışma uyarı sistemi hatası verdiği anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-2 :: Seyir halinde elektrik kesilip motorun durması",
+   "url": "https://www.forum-peugeot.com/Forum/threads/ecrans-noir-coupure-moteur-hybrid4-300.140909/latest",
+   "not": "Peugeot 3008 II (P84) Hybrid4 300'de Haziran-Ağustos 2025'te kırmızı ışıkta tüm ekranların kararıp motorun kesildiği, yeniden çalıştırınca 'défaut alimentation moteur' uyarısı çıktığı ve çekiş bataryası (BMS) için geri çağırma geldiği anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-2 :: Seyir halinde elektrik kesilip motorun durması",
+   "url": "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-738-pannes-peugeot-3008-3.php",
+   "not": "Peugeot 3008 III (2024-) için bir e-3008 sahibinin batarya bitmesi, aracın çalışmaması ve birden çok kez yolda bırakan arıza bildirdiğini, ayrıca ek ısıtıcının 48V batarya bağlantısında yangın riski geri çağırması olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-3 :: Orta ekran açılmıyor, sensörler yersiz uyarı veriyor",
+   "url": "https://www.forum-peugeot.com/Forum/threads/les-bugs-de-nos-308-iii.128712/post-2736027",
+   "not": "Peugeot 308 III sahipleri Temmuz 2023'te araç açılınca gösterge, multimedya ve i-Toggles ekranlarının hiç yanmadığını, 3D göstergenin yolda kaybolduğunu ve bir yaşındaki araçta geri görüş kamerasının siyah ekran verdiğini bildiriyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-3 :: Orta ekran açılmıyor, sensörler yersiz uyarı veriyor",
+   "url": "https://www.forum-peugeot.com/Forum/threads/bugs-et-pannes-icockpit-panoramique.140436/",
+   "not": "Kasım 2024 üretimi Peugeot 3008 III'te Mart 2025'te siyah ekran, durdurulamayan ısıtma döngüsü ve 360 derece kameranın tanınmaması bildiriliyor; yazılım güncellemesi ve kamera kalibrasyonuyla çözülmüş."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-3 :: Orta ekran açılmıyor, sensörler yersiz uyarı veriyor",
+   "url": "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-738-pannes-peugeot-3008-3.php",
+   "not": "Peugeot 3008 III (2024-) için i-Cockpit ekranlarının donup karardığını ve özellikle arka emniyet kemerleri için gerçek arıza olmadan yersiz uyarılar verdiğini yazıyor (1.2 PureTech hibrit ağırlıklı küçük örneklem)."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-3 :: Orta ekran açılmıyor, sensörler yersiz uyarı veriyor",
+   "url": "https://www.fiches-auto.fr/fiabilite-opel/fiabilite-704-pannes-opel-astra.php",
+   "not": "Opel Astra L'nin Pure Panel ekranının kararıp yeniden başlayabildiğini ve geri kamera/navigasyonu kaybettirdiğini, sürüş asistanlarının ve sensörlerin aralıklı uyarı verip devre dışı kalabildiğini yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-3 :: Orta ekran açılmıyor, sensörler yersiz uyarı veriyor",
+   "url": "https://www.sikayetvar.com/en/opel-us/opel-sold-me-a-new-astra-l-with-serious-safety-issues-and-unresolved-faults",
+   "not": "2024 model Opel Astra L'de 308 km'den itibaren şerit takip asistanı devre dışı uyarısı ve seyir halinde hangi kapı olduğunu söylemeyen kapı açık uyarısı çıktığı bildiriliyor (Nisan 2025)."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-3 :: Orta ekran açılmıyor, sensörler yersiz uyarı veriyor",
+   "url": "https://www.sikayetvar.com/en/stellantis-us/stellantis-sold-me-a-faulty-peugeot-3008-hybrid-and-refuses-to-provide-a-solution",
+   "not": "Kasım 2024'te İstanbul'da sıfır alınan Peugeot 3008 Hybrid Allure'da ilk günden ekranın donduğu, geri görüş kamerasının değiştirilmesine rağmen çalışmadığı ve ekran kontrol ünitesinin değişmesi gerektiği anlatılıyor (Ocak 2025)."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-4 :: Bagaja su girmesi, motor takozu ve trim sesleri",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/my-2023-peugeot-308-has-steering-interior-and-warranty-problems",
+   "not": "Nisan 2023'te sıfır alınan 2023 Peugeot 308'de klima menfezlerinden gelen garip sesler ve ön camlar açılıp kapanırken fitil sürtme sesi bildiriliyor (yalnızca trim sesi alt sorunu)."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-4 :: Bagaja su girmesi, motor takozu ve trim sesleri",
+   "url": "https://www.sikayetvar.com/en/opel-us/opel-returned-my-2023-astra-with-a-broken-sunroof-curtain",
+   "not": "2023 Opel Astra 1.2 130 AT8'de cam tavan perdesinin kapanırken sıkıştığı ve arka contasının çıktığı, aynı sayfada başka bir 2023 Astra'da perde rayının kırıldığı anlatılıyor (perde arızası; ses değil)."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-4 :: Bagaja su girmesi, motor takozu ve trim sesleri",
+   "url": "https://www.forum-peugeot.com/Forum/threads/d%C3%A9fauts-de-la-308.129619/post-2707835",
+   "not": "308 III (P51) sahipleri Aralık 2022'de orta menfezler yakınındaki üst torpido trim parçasında boşluk olduğunu ve baktıkları her 308'de bunun bulunduğunu yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-4 :: Bagaja su girmesi, motor takozu ve trim sesleri",
+   "url": "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-738-pannes-peugeot-3008-3.php",
+   "not": "Peugeot 3008 III (2024-) için ilk kilometrelerde parazit ses ve titreşimleri ve titreşimi gövdeye taşıyan şanzıman takozunu sayıyor; bagaja su girmesine değinmiyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / yolda-kalma-tahrik :: Motor ya da tahrik arızasıyla yolda kalma",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/peugeot-3008-gt-hybrid-failed-after-11000-km-and-ive-been-waiting-for-a-replacement",
+   "not": "2024 Peugeot 3008 GT 1.2 Hybrid 136 e-DCS6'nın yaklaşık 11.000 km'de (18 Ekim 2024) düz yolda giderken motor arızasıyla durduğu ve aracın servisten çıkamadığı anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / yolda-kalma-tahrik :: Motor ya da tahrik arızasıyla yolda kalma",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/repeated-malfunctions-in-my-new-peugeot-3008-hybrid",
+   "not": "Şubat 2025'te Ankara'da sıfır alınan Peugeot 3008 Allure 1.2 Hybrid'in yaklaşık iki ay sonra seyir halinde kapandığı ve 45 dakika çalışmadığı anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / yolda-kalma-tahrik :: Motor ya da tahrik arızasıyla yolda kalma",
+   "url": "https://www.forum-peugeot.com/Forum/threads/panne-208-hybride-136.139664/post-2794867",
+   "not": "Kasım 2024'te bir Peugeot 208 Hybrid 136'nın kırmızı akü uyarısıyla güç kaybedip emniyet şeridi olmayan hızlı yolda durduğu, ikinci bir sahibin aracının ise çekiş arızası uyarısıyla çekiciyle götürüldüğü anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / yolda-kalma-tahrik :: Motor ya da tahrik arızasıyla yolda kalma",
+   "url": "https://www.forum-peugeot.com/Forum/threads/peugeot-3008-2024-en-panne-boite-de-vitesse-%C3%A0-double-embrayage-e-dcs6-hs-%C3%A0-140-km.139049/latest",
+   "not": "Eylül 2024 başlığı 2024 Peugeot 3008 (P64) Hybrid 136'nın e-DCS6 şanzımanının yaklaşık 140 km'de arızalandığını, başka bir üyenin de 136 hibritte yaklaşık 140 km'de 'motor arızası, ardından elektrikli çekiş sistemi arızası' yaşadığını anlatıyor (ilk mesaj sayfada yok)."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / yolda-kalma-tahrik :: Motor ya da tahrik arızasıyla yolda kalma",
+   "url": "https://www.fiches-auto.fr/avis-peugeot/avis-unique-695-110855-peugeot-308-12-puretech-hybrid-e-dcs6-136-ch.php",
+   "not": "Ağustos 2025 tarihli sahip yorumunda Peugeot 308 1.2 PureTech Hybrid e-DCS6 136'nın 6 ayda ve yaklaşık 21.000 km'de motorunun tamamen arızalandığı ('moteur HS') yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / hararet-yangin :: Hararet ve yangın riski",
+   "url": "https://www.parkers.co.uk/car-news/stellantis-puretech-recall/",
+   "not": "2023-2026 üretimi 1.2 PureTech 48V mild hibritli Citroën C3/C3 Aircross/C4/C4 X, DS 3, Peugeot 208/2008 ve Vauxhall Corsa/Frontera/Mokka'da partikül filtresi borusu ile 48V marş-jeneratör (BSG) kutup kapağı arasındaki yetersiz boşluk nedeniyle ıslak koşullarda ark oluşup aşırı ısınma ve motor bölmesi yangını çıkabildiğini, dünya genelinde yaklaşık 700.000 aracın geri çağrıldığını yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / hararet-yangin :: Hararet ve yangın riski",
+   "url": "https://www.connexionfrance.com/practical/peugeot-citron-jeep-stellantis-recalls-212000-vehicles-in-france/781751",
+   "not": "Nisan 2026 tarihli haber, 2023-2026 arası satılan Peugeot, Citroën, Jeep, Fiat ve Alfa Romeo hibritlerinde yakıt/filtre hortumunun elektrik motorunun koruyucu kapağına değip kıvılcım çıkarabildiğini, dünyada 36 olay ve yaklaşık bir düzine yangın kaydedildiğini, Fransa'da 212.000 aracın geri çağrıldığını yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / hararet-yangin :: Hararet ve yangın riski",
+   "url": "https://whatcar.com/news/stellantis-issues-global-recall-for-700000-cars-due-to-fire-risk/n28847",
+   "not": "Nisan 2026'da güncellenen haber, 2023-2026 üretimi Stellantis 1.2 mild hibrit (48V BSG) modellerinde GPF borusu ile BSG koruyucu kapağı temasının ıslakta ark, aşırı ısınma ve en kötü durumda motor bölmesi yangınına yol açabildiğini yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / hararet-yangin :: Hararet ve yangın riski",
+   "url": "https://www.carchecker.pro/reports/citroen_c3_aircross_mk2_1.2_hybrid.html",
+   "not": "Yeni kasa Citroën C3 Aircross 1.2 Hybrid (2024-) için GPF/BSG boşluğu kaynaklı ark, aşırı ısınma ya da yangın riskini ve yüksek basınç yakıt hattı somunlarının gevşekliğinden (GJ6) yangın riskini sayıyor (derleme sitesi)."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / gecis-kararsizligi-start-stop :: Benzinli ve elektrikli geçişte kararsızlık",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-hybride/s-3370-fiabilite-de-l-hybride-e-dcs6-de-stellantis-l-inquietude-grandit-.php",
+   "not": "Stellantis e-DCS6 hibrit (208, 2008, 308, 3008, 5008, C3 Aircross, C4, Fiat 600 vb.) için rejeneratif fren, elektrik motoru ve benzinli motor arasındaki geçişlerde tereddüt ve vites arama, şehir içinde sarsıntılı çalışma ve 25-30 km/s civarında tıklama sesleri bildirildiğini yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / gecis-kararsizligi-start-stop :: Benzinli ve elektrikli geçişte kararsızlık",
+   "url": "https://www.carchecker.pro/reports/citroen_c3_aircross_mk2_1.2_hybrid.html",
+   "not": "Yeni kasa Citroën C3 Aircross 1.2 Hybrid (2024-) sahiplerinin elektrik ve benzin arasında geçişte silkeleme, duruştan kalkışta tereddüt ve şanzımanın koruma moduna geçip kilitlenmesini en sık sorun olarak bildirdiğini yazıyor (derleme sitesi)."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / gecis-kararsizligi-start-stop :: Benzinli ve elektrikli geçişte kararsızlık",
+   "url": "https://www.sikayetvar.com/citroen/arac-teslimat-gecikmesi-ve-hibrit-sistem-arizasi",
+   "not": "Şubat 2026'da teslim alınan Citroën C5 Aircross mild hibritin özellikle klima açıkken elektrik motoruna hiç geçmediği ve servisin bunu normal bulmadığı anlatılıyor (yalnızca geçiş sorununu kısmen doğruluyor)."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / kendi-kendine-fren-hizlanma :: Araç kendi kendine fren yapıyor ya da hızlanıyor",
+   "url": "https://www.carchecker.pro/reports/citroen_c3_aircross_mk2_1.2_hybrid.html",
+   "not": "Yeni kasa Citroën C3 Aircross 1.2 Hybrid (2024-) için ilk şikâyetlerin yaklaşık %18'inin aşırı hassas sürüş asistanlarıyla ilgili olduğunu, otomatik acil frenin park halindeki araçların yanından geçerken devreye girebildiğini ve kalibrasyon güncellemesiyle düzeltildiğini yazıyor (derleme sitesi)."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / klima-calismama :: Klimanın çalışmaması",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/repeated-malfunctions-in-my-new-peugeot-3008-hybrid",
+   "not": "Şubat 2025'te alınan Peugeot 3008 Allure 1.2 Hybrid'de multimedya ekranının kapanıp çalışmamasıyla radyo, navigasyon ve klima kontrolünün de devre dışı kaldığı anlatılıyor (klima ekran arızasına bağlı)."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / klima-calismama :: Klimanın çalışmaması",
+   "url": "https://www.forum-peugeot.com/Forum/threads/bugs-et-pannes-icockpit-panoramique.140436/",
+   "not": "Kasım 2024 üretimi Peugeot 3008 III'te Mart 2025'te siyah ekranla birlikte durdurulamayan hızlı ısıtma döngüsü bildiriliyor (motor sürümü belirtilmemiş; klimanın istenildiği gibi çalışmaması)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / viteste-takilma :: Viteste takılma ve yavaş vites geçişleri",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-hybride/s-3370-fiabilite-de-l-hybride-e-dcs6-de-stellantis-l-inquietude-grandit-.php",
+   "not": "2024 yazına kadar üretilen bazı e-DCS6 şanzımanlarda vites seçici mekanizma arızası nedeniyle vites takılamadığını ya da aracın hareket edemediğini (P1749, P28EA, 'boîte bloquée'), sahiplerin vites geçişlerini yavaş ve tereddütlü bulduğunu yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / viteste-takilma :: Viteste takılma ve yavaş vites geçişleri",
+   "url": "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-738-pannes-peugeot-3008-3.php",
+   "not": "Peugeot 3008 III (2024-) hibrit sahipleri e-DCS6'da mekanik ses, sarsıntılı ve tereddütlü vites geçişleri ve düşük kilometrede şanzıman değişimi bildiriyor; bir 145 PS sahibi bir yılda iki şanzıman değişimi ve yavaş geçiş yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / viteste-takilma :: Viteste takılma ve yavaş vites geçişleri",
+   "url": "https://www.carchecker.pro/reports/citroen_c3_aircross_mk2_1.2_hybrid.html",
+   "not": "Yeni kasa Citroën C3 Aircross 1.2 Hybrid (2024-) için e-DCS6'nın koruma moduna geçip kilitlendiğini (P1749, P28EA) ve 10.000-20.000 km'de debriyaj aşınmasının %40-50'ye ulaşabildiğini yazıyor (derleme sitesi)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / viteste-takilma :: Viteste takılma ve yavaş vites geçişleri",
+   "url": "https://www.forum-peugeot.com/Forum/threads/peugeot-3008-2024-en-panne-boite-de-vitesse-%C3%A0-double-embrayage-e-dcs6-hs-%C3%A0-140-km.139049/latest",
+   "not": "Eylül 2024 başlığı 2024 Peugeot 3008 Hybrid 136'nın e-DCS6 çift kavramalı şanzımanının yaklaşık 140 km'de tamamen arızalandığını ('HS') anlatıyor; arızanın viteste takılma mı olduğu sayfada belirtilmiyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / ani-durma :: Aracın yolda aniden durması",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/repeated-malfunctions-in-my-new-peugeot-3008-hybrid",
+   "not": "Şubat 2025'te alınan Peugeot 3008 Allure 1.2 Hybrid'in yaklaşık iki ay sonra seyir halinde kapanıp 45 dakika yeniden çalışmadığı anlatılıyor (nedenin şanzıman olduğu belirtilmiyor)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / ani-durma :: Aracın yolda aniden durması",
+   "url": "https://www.forum-peugeot.com/Forum/threads/panne-208-hybride-136.139664/post-2794867",
+   "not": "Kasım 2024'te Peugeot 208 Hybrid 136'nın akü uyarısıyla güç kaybedip hızlı yolda durduğu, bayi tarafından motor ve şanzıman yazılımının güncellendiği anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / ani-durma :: Aracın yolda aniden durması",
+   "url": "https://www.carchecker.pro/reports/citroen_c3_aircross_mk2_1.2_hybrid.html",
+   "not": "Yeni kasa Citroën C3 Aircross 1.2 Hybrid (2024-) için e-DCS6 kilitlenmelerinin 'şanzıman arızası' uyarısı verip yolda sorun çıkarabildiğini yazıyor (derleme sitesi)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / gurultu-30-50 :: 30-50 km/s hızda şanzıman uğultusu",
+   "url": "https://www.forum-peugeot.com/Forum/threads/bruit-boite-e-dcs6-rapport-descendant-faible-vitesse.139524/",
+   "not": "Peugeot 3008 ve 5008 Hybrid 136 e-DCS6 (2024-2025, 3.500-4.000 km) sahipleri düşük hızda, özellikle 25-30 km/s civarında 2-3 / 3-2 geçişlerinde şanzımandan tıkırtı-takılma sesi geldiğini, bir araçta şanzımanın değiştirildiğini anlatıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / gurultu-30-50 :: 30-50 km/s hızda şanzıman uğultusu",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-hybride/s-3370-fiabilite-de-l-hybride-e-dcs6-de-stellantis-l-inquietude-grandit-.php",
+   "not": "e-DCS6'lı Stellantis hibritlerinde (3008, 5008, 308, C3 Aircross, Fiat 600 vb.) düşük hızda ve yavaşlarken şanzıman sesi, 25-30 km/s civarında kuru tıkırtı ve metalik sürtünme şikâyetlerini derliyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / gurultu-30-50 :: 30-50 km/s hızda şanzıman uğultusu",
+   "url": "https://www.carchecker.pro/reports/jeep_avenger_mk1_1.2_e_hybrid.html",
+   "not": "Jeep Avenger 1.2 e-Hybrid (e-DCS6) için 30-50 km/s'de sürtünme sesi ve dur-kalk trafikte vuruntu bildiriyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / gecis-sarsintisi :: Elektrik motoru devreye girerken sarsıntı",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-hybride/s-3370-fiabilite-de-l-hybride-e-dcs6-de-stellantis-l-inquietude-grandit-.php",
+   "not": "e-DCS6'lı Stellantis hibritlerinde özellikle şehir içinde rejenerasyon, elektrik motoru ve benzinli motor arasındaki geçişlerde sarsıntı (à-coups) ve tereddüt şikâyetlerini aktarıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / gecis-sarsintisi :: Elektrik motoru devreye girerken sarsıntı",
+   "url": "https://www.carchecker.pro/reports/jeep_avenger_mk1_1.2_e_hybrid.html",
+   "not": "Jeep Avenger 1.2 e-Hybrid'de sistem elektrikten benzine geçerken dur-kalk trafikte şiddetli sarsıntı ve vuruntu bildiriyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / komple-degisim :: Birkaç bin km'de komple şanzıman değişimi",
+   "url": "https://www.fiches-auto.fr/articles-auto/fiabilite-hybride/s-3370-fiabilite-de-l-hybride-e-dcs6-de-stellantis-l-inquietude-grandit-.php",
+   "not": "2024 yazına kadar üretilen e-DCS6 şanzımanlarda vites seçim mili boşluğu nedeniyle P1749 ve P28EA kodları, vites girmeme ve çok düşük km'de komple şanzıman değişimi anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / komple-degisim :: Birkaç bin km'de komple şanzıman değişimi",
+   "url": "https://carverif.fr/pages/modele-occasion/peugeot-3008-iii-p64-2023-2024",
+   "not": "Peugeot 3008 III (2023-2024) için Ağustos 2024 sonuna kadarki üretimde vites mekanizması mili boşluğu, P1749 00 ve P28EA 62 kodları ve eksenel boşlukta şanzımanın komple değiştiği belirtiliyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / komple-degisim :: Birkaç bin km'de komple şanzıman değişimi",
+   "url": "https://www.forum-peugeot.com/Forum/threads/bruit-boite-e-dcs6-rapport-descendant-faible-vitesse.139524/",
+   "not": "Eylül 2024 teslim Peugeot 3008 Hybrid 136 e-DCS6'da yaklaşık 4.000 km'de şanzıman komple değiştirildi; başka üyeler de yazılım güncellemesine rağmen komple değişim yapıldığını söylüyor."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / piston-lspi :: Piston ve segman kırılması (düşük devirde ön ateşleme)",
+   "url": "https://www.liqui-moly.com/fileadmin/user_upload/Downloads/Technische_Informationen/50940_Technische_Info_GM_Opel_1804_EN_view.pdf",
+   "not": "Yağ üreticisinin GM/Opel teknik bilgisi, doğrudan enjeksiyonlu turbo benzinlilerde LSPI'nin ciddi piston hasarına yol açtığını ve bu yüzden Adam B10XFT (2015-) ile B14XFL/B14XFT dahil motorlarda dexos1 Gen 2 yağın şart olduğunu söylüyor."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / piston-lspi :: Piston ve segman kırılması (düşük devirde ön ateşleme)",
+   "url": "https://www.arabam.com/blog/genel/lspi-nedir-nasil-engellenir/",
+   "not": "LSPI'nin piston ve segman hasarı yaptığını anlatıp Astra K 1.4 Turbo 150 PS'in çok LSPI sorunu yaşadığını ve Opel'in şikâyetler artınca bu araçları garanti kapsamında onardığını belirtiyor (blog, düşük güven)."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / piston-lspi :: Piston ve segman kırılması (düşük devirde ön ateşleme)",
+   "url": "https://forum.donanimhaber.com/opel-astra-k-1-4-turbo-alinir-mi--162163092",
+   "not": "2017 Astra K 1.4 Turbo otomatik konusunda bir üye motorun piston kırdığını, doğru yağ kullanılınca bu sorunu yaşayan görmediğini yazıyor (tek yorum, zayıf destek)."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "url": "https://www.largus.fr/actualite-automobile/rappel-stellantis-plusieurs-milliers-de-modeles-electriques-concernes-par-un-refus-de-demarrage-30040081.html",
+   "not": "Mayıs 2022-Nisan 2023 arasında üretilen e-208, e-2008, Corsa-e, Mokka-e, ë-C4, ë-C4 X, ë-Berlingo, E-Rifter, Combo-e ve DS 3 E-Tense'te batarya izleme ünitesi yazılım hatası yüzünden aracın çalışmaması, ani güç kaybı ve 'elektrikli çekiş sistemi arızası' uyarısı nedeniyle geri çağırma yapıldığını yazıyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "url": "https://www.auto-motor-und-sport.de/verkehr/e-fahrzeug-rueckruf-e-motor-koennte-ausfallen/",
+   "not": "2022 üretimi e-208, e-308, e-2008, Corsa/Mokka/Combo elektrikli, ë-C4, ë-Berlingo ve DS3 Crossback'te çekiş bataryası kontrol ünitesi yazılım kalibrasyon hatasının hücre gerilimini/sıcaklığını yanlış okuyup motoru kapattığını ve tahrik kaybına yol açtığını bildiren geri çağırmayı anlatıyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/peugeot-e-2008-electric-drive-system-fault-after-10500-km-under-warranty",
+   "not": "2024'te sıfır alınan Peugeot e-2008'de yaklaşık 10.500 km'de 'elektrikli tahrik sistemi arızası' uyarısı çıktığı, aracın tamamen kilitlenip kullanılamaz hale geldiği ve servisten dönüşte arızanın tekrarladığı anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / kilitlenme-sarj-menzil :: Araç kendini kilitliyor, vitese geçmiyor",
+   "url": "https://www.largus.fr/actualite-automobile/opel-corsa-e-electrique-les-problemes-de-jeunesse-et-leurs-correctifs-10612399.html",
+   "not": "2020-2021 Opel Corsa-e'de 12V akü ve yazılım yüzünden Ready moduna geçmeme, arızalı elektrikli direksiyon kilidi nedeniyle kontağın açılmaması, tam şarjda 240 km altında kalan menzil göstergesi ve çekiş motoru/yazılım kaynaklı güç kaybı gibi gençlik sorunlarını ve düzeltmelerini sıralıyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / kilitlenme-sarj-menzil :: Araç kendini kilitliyor, vitese geçmiyor",
+   "url": "https://www.sikayetvar.com/en/peugeot-us/peugeot-e-2008-electric-drive-system-fault-after-10500-km-under-warranty",
+   "not": "2024 Peugeot e-2008'in yaklaşık 10.500 km'de tahrik sistemi arızası verip tamamen kilitlendiği ve kullanılamaz hale geldiği anlatılıyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / kilitlenme-sarj-menzil :: Araç kendini kilitliyor, vitese geçmiyor",
+   "url": "https://evclinic.eu/2024/10/30/if-you-drive-a-stellantis-vehicle-may-god-help-you-part-1/",
+   "not": "Peugeot, Citroën, Opel ve DS elektriklilerinde araç üstü şarj cihazı (OBC) arızalarını, bazı ë-C4 vakalarında DC şarjın da çalışmayıp aracın hareket edemediğini ve e-2008 / Corsa sahiplerinin yalnızca DC'de şarj edebildiğini anlatıyor."
+  },
+  {
+   "sorun": "aile psa-bluehdi-adblue / adblue-yazilim-durma :: AdBlue yazılımı yüzünden motor duruyor (2014-2020)",
+   "url": "https://www.acm.nl/en/publications/stellantis-commits-compensating-european-consumers-diesel-problems-involving-adblue",
+   "not": "Hollanda tüketici otoritesi, Ağustos 2014-Ağustos 2020 arasında alınan Peugeot, Citroën ve Opel dizellerde yazılım hataları yüzünden motorun gereksiz yere durduğunu ve AdBlue deposunun erken değiştirilmesi gerektiğini, Stellantis'in Avrupa'daki tüketicileri tazmin etmeyi taahhüt ettiğini açıklıyor."
+  },
+  {
+   "sorun": "aile psa-bluehdi-adblue / adblue-yazilim-durma :: AdBlue yazılımı yüzünden motor duruyor (2014-2020)",
+   "url": "https://france.representation.ec.europa.eu/informations/la-commission-salue-lengagement-pris-par-stellantis-dindemniser-les-consommateurs-pour-les-problemes-2024-12-20_fr",
+   "not": "Avrupa Komisyonu, Ocak 2014-Ağustos 2020 arasında üretilen Peugeot, Citroën, DS ve Opel dizellerdeki AdBlue deposu yazılım sorunları için Stellantis'in tazminatı tüm AB/AEA'ya genişletme taahhüdünü (Aralık 2024) duyuruyor; motor durmasından ayrıca söz etmiyor."
+  },
+  {
+   "sorun": "aile psa-bluehdi-adblue / adblue-yazilim-durma :: AdBlue yazılımı yüzünden motor duruyor (2014-2020)",
+   "url": "https://www.quechoisir.org/actualite-additif-adblue-vers-une-indemnisation-n148198",
+   "not": "UFC-Que Choisir, Ocak 2014-Ağustos 2020 arasında üretilen Stellantis dizellerinde AdBlue deposu sorunları için 8 yıla kadar yaş ve km'ye göre parça bedelinin karşılandığı tazminat planını anlatıyor."
+  },
+  {
+   "sorun": "aile vag-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V125-6194.PDF",
+   "not": "NHTSA 25V-125 geri çağırma raporu, 2024 VW ID.4 ve 2024-2025 Audi Q4 e-tron'da OBC'ye entegre DC/DC dönüştürücüde nem yüzünden 12V akünün şarj edilemediğini, akü bitince aracın çalışmadığını ya da yürüme gücünü ve elektronik destekli işlevleri kaybedebileceğini söylüyor."
+  },
+  {
+   "sorun": "aile vag-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "url": "https://insideevs.com/news/651386/vw-id4-recall-battery-management-pulse-inverter/about:blank",
+   "not": "Mayıs 2020-Ocak 2022 arasında üretilen yaklaşık 21 bin VW ID.4'te yüksek voltaj batarya yönetim yazılımının resetlenip darbe invertörünü kapatması nedeniyle seyir halinde tahrik gücü kaybı ve stop etme için yapılan geri çağırmayı anlatıyor."
+  },
+  {
+   "sorun": "aile vag-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "url": "https://www.wardsauto.com/news/archive-auto-vw-recalls-id4-audi-etron/742344/",
+   "not": "2024 ID.4 ve 2024-2025 Audi Q4 e-tron'da DC/DC dönüştürücü devre kartında yoğuşma kaynaklı kısa devrenin 12V aküyü boşaltıp tahrik gücü ve elektronik destekli işlev kaybına yol açabildiğini bildiriyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.bmwblog.com/2025/12/18/bmw-b38-engine-reliability-efficiency-tuning/",
+   "not": "B38 1.5 üç silindir motor için doğrudan enjeksiyon nedeniyle emme supaplarında zamanla karbon birikebildiğini ve yüksek km'de emme temizliğinin önem kazandığını yazıyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / su-pompasi-termostat :: Su pompası ve termostat arızası, hararet",
+   "url": "https://www.bmwblog.com/2025/12/18/bmw-b38-engine-reliability-efficiency-tuning/",
+   "not": "B38'de elektrikli su pompası ve termostatın bilinen aşınma parçaları olduğunu, kesin arıza olmasa da sahiplerin zamanla değiştirmeyi beklemesi gerektiğini yazıyor; hararetten söz etmiyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / su-pompasi-termostat :: Su pompası ve termostat arızası, hararet",
+   "url": "https://autoscore.pro/engine/b38",
+   "not": "B38'de yaklaşık 70.000 km civarında termostat gövdesi ve soğutma hortumlarından yavaş su kaybıyla başlayan, fark edilmezse harerete yol açan kaçakları orta önemli sorun olarak listeliyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / turbo-soguma-sizintisi :: Turbo soğutma hatlarında O-ring sızıntısı",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/silnik-bmwmini-15t-b38-usterki-awarie-technika-eksploatacja/ypsyqv5",
+   "not": "Auto Świat'ın BMW/Mini 1.5T B38 yazısı motorun sorunları arasında turbo bölgesindeki kaçaklar yüzünden soğutma suyu eksilmesini sayıyor; O-ring parçasını adıyla anmıyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / vanos-solenoid :: VANOS selenoid arızası",
+   "url": "https://m.carcomplaints.com/Mini/Cooper/2014/tsbs/tsb-m110215.shtml",
+   "not": "2014 Mini Cooper için Nisan 2015 tarihli M110215 servis bülteni, B38 ve B48 motorlarda VANOS ve eksantrik sensörü arıza kodlarıyla motorun sarsıntılı çalıştığını ve arıza lambasının yandığını, nedenin DME yazılımı ve/veya VANOS aktüatörü, eksantrik ya da VANOS merkez cıvata valfi arızası olduğunu söylüyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / vanos-solenoid :: VANOS selenoid arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10151171-9999.pdf",
+   "not": "BMW servis bilgisi, 31.10.2015'e kadar üretilen B38 dahil Bosch DME'li motorlarda VANOS kontrol arıza kayıtlarıyla motor arıza lambasının yanıp güç düşürme moduna geçebildiğini ve DME yazılım güncellemesini anlatıyor (tabloda B38 için i8 modeli geçiyor)."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / vanos-solenoid :: VANOS selenoid arızası",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/silnik-bmwmini-15t-b38-usterki-awarie-technika-eksploatacja/ypsyqv5",
+   "not": "BMW/Mini 1.5T B38'de zaman zaman triger tahriki ve VANOS sorunları görüldüğünü belirtiyor."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / yag-kacagi :: Conta ve keçelerden yağ kaçağı",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/silnik-bmwmini-15t-b38-usterki-awarie-technika-eksploatacja/ypsyqv5",
+   "not": "BMW/Mini 1.5T B38'in sorunları arasında örneğin karterden yağ kaçaklarını sayıyor."
+  }
+ ]
+}

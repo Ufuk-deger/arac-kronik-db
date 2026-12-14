@@ -843,6 +843,190 @@
       "guven": "orta",
       "ana_sayfa": "https://www.ahaber.com.tr/",
       "not": "Ulusal haber kanalı sitesi; otomobil şikâyet haberleri."
+    },
+    "alvolante.it": {
+      "ad": "alVolante",
+      "ulke": "IT",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.alvolante.it",
+      "not": "İtalya'nın köklü otomobil dergisinin sitesi; yol testleri, kullanıcı görüşleri ve ikinci el rehberleri yayınlıyor."
+    },
+    "quattroruote.it": {
+      "ad": "Quattroruote Forum",
+      "ulke": "IT",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forum.quattroruote.it",
+      "not": "İtalya'nın köklü otomobil dergisi Quattroruote'nin kullanıcı forumu."
+    },
+    "moneysavingexpert.com": {
+      "ad": "MoneySavingExpert Forums",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forums.moneysavingexpert.com",
+      "not": "İngiltere'nin büyük tüketici sitesi MoneySavingExpert'in kullanıcı forumu; otomobil bölümünde sahip deneyimleri paylaşılıyor."
+    },
+    "toyota-club.net": {
+      "ad": "Toyota-Club.net",
+      "ulke": "RU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://toyota-club.net/",
+      "not": "Toyota motorları ve sistemleri hakkında servis bültenlerine dayalı ayrıntılı teknik SSS ve makaleler yayımlayan bağımsız Toyota meraklıları sitesi."
+    },
+    "vehicleservicepros.com": {
+      "ad": "Vehicle Service Pros",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.vehicleservicepros.com/",
+      "not": "Servis atölyelerine yönelik, üretici teknik servis bültenlerini yayımlayan ABD otomotiv servis sektörü yayını."
+    },
+    "autoexpress.co.uk": {
+      "ad": "Auto Express",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.autoexpress.co.uk",
+      "not": "İngiltere'nin köklü haftalık otomobil dergisinin sitesi."
+    },
+    "spidersweb.pl": {
+      "ad": "Spider's Web Autoblog",
+      "ulke": "PL",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://autoblog.spidersweb.pl",
+      "not": "Polonya'nın büyük teknoloji portalı Spider's Web'in otomobil bölümü."
+    },
+    "auto-swiat.pl": {
+      "ad": "Auto Świat",
+      "ulke": "PL",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.auto-swiat.pl",
+      "not": "Polonya'nın en büyük otomobil dergisinin (Auto Bild grubu) sitesi."
+    },
+    "seatcupra.net": {
+      "ad": "SeatCupra.net",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.seatcupra.net",
+      "not": "İngiltere merkezli büyük Seat/Cupra sahipleri forumu."
+    },
+    "hyundai.com": {
+      "ad": "Hyundai Owner's Manual (resmî)",
+      "ulke": "KR",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://ownersmanual.hyundai.com",
+      "not": "Hyundai'nin resmî çevrimiçi kullanım kılavuzları sitesi."
+    },
+    "team-bhp.com": {
+      "ad": "Team-BHP",
+      "ulke": "IN",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.team-bhp.com",
+      "not": "Hindistan'ın en büyük ve moderasyonu sıkı otomobil sahipleri forumu."
+    },
+    "autocarindia.com": {
+      "ad": "Autocar India",
+      "ulke": "IN",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.autocarindia.com",
+      "not": "Hindistan'ın köklü otomobil dergisi Autocar India'nın sitesi."
+    },
+    "telex.hu": {
+      "ad": "Telex",
+      "ulke": "HU",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://telex.hu",
+      "not": "Macaristan'ın büyük bağımsız haber sitesi; otomobil vakaları teknoloji bölümünde yayımlanıyor."
+    },
+    "bnnvara.nl": {
+      "ad": "BNNVARA Kassa",
+      "ulke": "NL",
+      "tur": "sikayet",
+      "guven": "orta",
+      "ana_sayfa": "https://www.bnnvara.nl/kassa",
+      "not": "Hollanda kamu yayıncısının tüketici programı Kassa'nın okur soru-şikâyet platformu."
+    },
+    "otomoto.pl": {
+      "ad": "Otomoto News",
+      "ulke": "PL",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.otomoto.pl/news",
+      "not": "Polonya'nın en büyük ikinci el araç ilan sitesinin editoryal haber bölümü."
+    },
+    "shiftdelete.net": {
+      "ad": "ShiftDelete.Net",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://shiftdelete.net",
+      "not": "Türkiye'nin büyük teknoloji ve otomobil haber sitesi."
+    },
+    "matmut.fr": {
+      "ad": "Forum Auto Matmut",
+      "ulke": "FR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forum-auto.matmut.fr",
+      "not": "Fransız sigorta şirketi Matmut'un, marka ve model başlıklarına ayrılmış otomobil sahipleri forumu."
+    },
+    "whatcar.com": {
+      "ad": "What Car?",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.whatcar.com",
+      "not": "İngiltere'nin köklü otomobil test, satın alma rehberi ve güvenilirlik anketi yayını."
+    },
+    "liqui-moly.com": {
+      "ad": "LIQUI MOLY",
+      "ulke": "DE",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://www.liqui-moly.com/",
+      "not": "Alman motor yağı ve katkı üreticisi; üretici yağ normlarına dair teknik bilgi belgeleri yayımlıyor."
+    },
+    "evclinic.eu": {
+      "ad": "EV Clinic",
+      "ulke": "HR",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://evclinic.eu/",
+      "not": "Hırvatistan merkezli, elektrikli araç batarya ve güç elektroniği onarımı yapan bağımsız atölyenin teknik blogu."
+    },
+    "acm.nl": {
+      "ad": "ACM (Autoriteit Consument & Markt)",
+      "ulke": "NL",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.acm.nl/en",
+      "not": "Hollanda'nın resmî tüketici ve rekabet otoritesi."
+    },
+    "europa.eu": {
+      "ad": "Avrupa Komisyonu Fransa Temsilciliği",
+      "ulke": "EU",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://france.representation.ec.europa.eu/",
+      "not": "Avrupa Komisyonu'nun Fransa temsilciliğinin resmî duyuru sitesi."
+    },
+    "bmwblog.com": {
+      "ad": "BMWBLOG",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.bmwblog.com/",
+      "not": "BMW ve Mini odaklı, uzun süredir yayında olan bağımsız otomotiv haber ve inceleme sitesi."
     }
   }
 }
