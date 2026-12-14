@@ -42,15 +42,15 @@ Bu yüzden kaynaklar web araması sonuçlarından toplandı. Her bağlantı, ara
 
 İlk istekte "Mehmet Çetin'in sitesi" diye anılan kaynak için `andcetin.com` ("And Mehmet Çetin") kullanıldı. Kastedilen site farklıysa `data/kaynaklar.json` güncellenmelidir.
 
-Toplam 186 farklı site, 701 sorun için kullanıldı.
+Toplam 188 farklı site, 701 sorun için kullanıldı.
 
 ## Türkçe kaynaklar
 
 | Site | Ülke | Güvenilirlik | Kullanıldığı sorun sayısı | Not |
 | --- | --- | --- | ---: | --- |
 | [And Mehmet Çetin](https://andcetin.com/) | TR | orta | 494 | Motor ve şanzıman sorunlarını model ailesi bazında anlatan yazılar. Tek yazarın görüşü; okur yorumları ek bilgi veriyor. Veritabanı sahibinin kararıyla (19. aşama) bu sitede yazılan sorunlar tek başına yeterli sayılır. |
-| [Şikâyetvar](https://www.sikayetvar.com/) | TR | orta | 461 | Kullanıcıların kendi bildirdiği şikâyetler. Oran göstermez; kilometre ve servis yanıtları işe yarıyor. |
-| [DonanımHaber Forum](https://forum.donanimhaber.com/) | TR | orta | 437 | Çok sayıda 'kronik sorun var mı' başlığı. Kullanıcı deneyimi; doğruluk başlığa göre değişiyor. |
+| [Şikâyetvar](https://www.sikayetvar.com/) | TR | orta | 470 | Kullanıcıların kendi bildirdiği şikâyetler. Oran göstermez; kilometre ve servis yanıtları işe yarıyor. |
+| [DonanımHaber Forum](https://forum.donanimhaber.com/) | TR | orta | 438 | Çok sayıda 'kronik sorun var mı' başlığı. Kullanıcı deneyimi; doğruluk başlığa göre değişiyor. |
 | [Araclo](https://www.araclo.com/) | TR | düşük | 150 | Model ve motor başına 'kronik sorunlar' sayfaları. Ticari bir site; sayfalar birbirine çok benziyor, tek başına yeterli sayılmaz. |
 | [OTOPARK.COM Forum](https://otopark.com/forum/) | TR | orta | 139 | Marka ve model bazında 'nasıldır / kronik problemleri var mı' başlıkları. Kullanıcı deneyimi; bazı başlıklar eski veya kapalı. |
 | [Ekşi Sözlük](https://eksisozluk.com/) | TR | düşük | 121 | Kısa kullanıcı girdileri. İpucu olarak kullanılır, tek başına kanıt sayılmaz. |
@@ -101,13 +101,13 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 | [BRISKODA](https://www.briskoda.net/forums/) | UK | orta | 26 | Škoda sahipleri forumu. |
 | [Fiat Forum](https://www.fiatforum.com/) | UK | orta | 25 | Fiat sahipleri forumu (Dualogic, Multijet, Tipo). |
 | [Bimmerpost](https://f30.bimmerpost.com/) | US | orta | 24 | BMW F30 ve diğer kasa forumları. |
+| [MBWorld](https://mbworld.org/) | US | orta | 23 | Mercedes-Benz forumu. |
 | [Ford Owners Club](https://www.fordownersclub.com/) | UK | orta | 22 | Ford sahipleri forumu (Focus, Fiesta, EcoBoost). |
 | [French Car Forum](https://www.frenchcarforum.co.uk/) | UK | orta | 22 | Peugeot, Citroën ve Renault forumu. |
-| [MBWorld](https://mbworld.org/) | US | orta | 20 | Mercedes-Benz forumu. |
 | [Planète Renault](https://www.planeterenault.com/forum/) | FR | orta | 18 | Fransızca Renault forumu. K9K yatak sorunu için moderatör yazısı bu sitede. |
+| [Toyota Owners Club](https://toyotaownersclub.com/) | UK | orta | 15 | Toyota sahipleri forumu (Auris/Corolla D-4D). |
 | [VWVortex](https://www.vwvortex.com/) | US | orta | 15 | Volkswagen forumu. |
 | [Forum Peugeot](https://www.forum-peugeot.com/) | FR | orta | 14 | Fransızca Peugeot forumu. |
-| [Toyota Owners Club](https://toyotaownersclub.com/) | UK | orta | 14 | Toyota sahipleri forumu (Auris/Corolla D-4D). |
 | [Vauxhall Owners Network](https://www.vauxhallownersnetwork.co.uk/) | UK | orta | 14 | Vauxhall/Opel sahipleri forumu. |
 | [AudiWorld](https://www.audiworld.com/) | US | orta | 13 | Audi forumu ve rehber yazıları. |
 | [MB Club UK](https://forums.mbclub.co.uk/) | UK | orta | 9 | Mercedes-Benz sahipleri forumu. |
@@ -130,6 +130,7 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 | [Audi Owners Club](https://www.audiownersclub.com) | UK | orta | 2 | İngiltere merkezli Audi sahipleri forumu. |
 | [Car Dealer Magazine Forum](https://forum.cardealermagazine.co.uk/) | UK | düşük | 2 | İngiltere'de bayi ve ikinci el satıcılarının forumu; model bazında alım-satım deneyimleri. Kullanıcı görüşü. |
 | [Forum Auto Matmut](https://forum-auto.matmut.fr) | FR | orta | 2 | Fransız sigorta şirketi Matmut'un, marka ve model başlıklarına ayrılmış otomobil sahipleri forumu. |
+| [Team-BHP](https://www.team-bhp.com) | IN | orta | 2 | Hindistan'ın en büyük ve moderasyonu sıkı otomobil sahipleri forumu. |
 | [VolvoForums.com](https://volvoforums.com/) | US | orta | 2 | ABD merkezli büyük Volvo sahipleri forumu (volvoforums.org.uk'den ayrı site). |
 | [8thCivic](https://www.8thcivic.com/) | US | orta | 1 | Honda Civic (8. nesil, FD) forumu. |
 | [A2-Freun.de](https://a2-freun.de) | DE | orta | 1 | Audi A2 sahiplerinin Almanca/İngilizce forumu. |
@@ -147,7 +148,6 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 | [Renault E-Tech Topluluğu (communaute-etech.renault.fr)](https://communaute-etech.renault.fr) | FR | orta | 1 | Renault'nun kendi işlettiği, E-Tech hibrit/elektrikli sahiplerinin sorun paylaştığı resmî topluluk forumu. |
 | [SeatCupra.net](https://www.seatcupra.net) | GB | orta | 1 | İngiltere merkezli büyük Seat/Cupra sahipleri forumu. |
 | [StartMyCar](https://www.startmycar.com/) | AR | orta | 1 | Çok dilli araç sahibi topluluğu; model bazında kullanıcı arıza bildirimlerini ve soru-cevapları toplar. |
-| [Team-BHP](https://www.team-bhp.com) | IN | orta | 1 | Hindistan'ın en büyük ve moderasyonu sıkı otomobil sahipleri forumu. |
 | [Tesla Motors Club](https://teslamotorsclub.com/) | US | orta | 1 | Tesla sahipleri ve meraklıları forumu (Model 3 / Model Y bölümleri). |
 | [UK-Polos.net](https://uk-polos.net) | UK | orta | 1 | İngiltere merkezli VW Polo sahipleri forumu. |
 | [VW Audi Forum (UK)](https://www.vwaudiforum.co.uk) | GB | orta | 1 | İngiltere merkezli VW/Audi sahipleri forumu. |
@@ -159,36 +159,36 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 
 | Site | Ülke | Güvenilirlik | Kullanıldığı sorun sayısı | Not |
 | --- | --- | --- | ---: | --- |
-| [CarComplaints.com](https://www.carcomplaints.com/) | US | yüksek | 70 | NHTSA şikâyetlerini ve dava haberlerini model yılı bazında derler. Yalnızca ABD pazarındaki araçları kapsar. |
+| [CarComplaints.com](https://www.carcomplaints.com/) | US | yüksek | 78 | NHTSA şikâyetlerini ve dava haberlerini model yılı bazında derler. Yalnızca ABD pazarındaki araçları kapsar. |
 | [Fiches-Auto.fr](https://www.fiches-auto.fr/) | FR | orta | 44 | Sürücü yorumlarından derlenen arıza ve güvenilirlik sayfaları. |
 | [CarChecker.pro](https://www.carchecker.pro/) | Global | düşük | 21 | Genel amaçlı model raporları; iddialar zayıf kaynaklıdır. |
 | [Consumer Reports](https://www.consumerreports.org/) | US | yüksek | 8 | Sahip anketlerine dayalı güvenilirlik verisi ve kampanya haberleri. |
 | [AustralianCar.Reviews](https://australiancar.reviews/) | AU | orta | 6 | Model bazında geri çağırma ve arıza listeleri. |
 | [Autoscore](https://autoscore.pro/) | Global | düşük | 6 | Motor kodu bazında arıza listesi ve kaba kilometre tahmini veren derleme site; kaynağı belirtilmiyor, yalnızca destekleyici olarak kullanıldı. |
 | [au7o](https://au7o.io/) | Global | düşük | 4 | Arıza kodu ve bilinen sorun derlemesi. |
+| [TrueDelta](https://www.truedelta.com/) | US | orta | 3 | Araç sahiplerinden toplanan arıza kayıtlarına dayanan ABD güvenilirlik anketi sitesi. |
 | [Car-Recalls.eu](https://car-recalls.eu/) | Global | düşük | 2 | Avrupa geri çağırma ve Safety Gate (Rapex) uyarılarını araç bazında derleyen site; resmî veritabanıyla karşılaştırılmadı. |
 | [EV Database](https://ev-database.org) | NL | orta | 2 | Elektrikli araçların teknik verilerini ve hava koşuluna göre gerçek menzil tahminlerini derleyen bağımsız veri tabanı. |
-| [TrueDelta](https://www.truedelta.com/) | US | orta | 2 | Araç sahiplerinden toplanan arıza kayıtlarına dayanan ABD güvenilirlik anketi sitesi. |
+| [Which?](https://www.which.co.uk) | UK | yüksek | 2 | İngiltere'nin bağımsız tüketici örgütü; araç güvenilirlik anketleri ve tüketici haberleri yayımlar. |
 | [BNNVARA Kassa](https://www.bnnvara.nl/kassa) | NL | orta | 1 | Hollanda kamu yayıncısının tüketici programı Kassa'nın okur soru-şikâyet platformu. |
 | [RepairPal](https://repairpal.com/) | US | orta | 1 | Arıza belirtisi ve onarım maliyeti derlemesi. |
 | [Tessie Stats](https://stats.tessie.com/) | US | orta | 1 | Tesla araç takip uygulaması Tessie'nin araçlardan toplanan uyarı kodlarını ve görülme sıklığını listeleyen veritabanı. |
-| [Which?](https://www.which.co.uk) | UK | yüksek | 1 | İngiltere'nin bağımsız tüketici örgütü; araç güvenilirlik anketleri ve tüketici haberleri yayımlar. |
 
 ### Editör yazıları ve haberler
 
 | Site | Ülke | Güvenilirlik | Kullanıldığı sorun sayısı | Not |
 | --- | --- | --- | ---: | --- |
-| [Parkers](https://www.parkers.co.uk/) | UK | orta | 32 | İkinci el alım rehberleri ve haberler. |
-| [L'argus](https://www.largus.fr/) | FR | yüksek | 19 | Fransız otomotiv yayını. Güvenilirlik yazıları, tekrarlayan arıza listeleri ve geri çağırma haberleri. |
-| [What Car?](https://www.whatcar.com) | UK | yüksek | 15 | İngiltere'nin köklü otomobil test, satın alma rehberi ve güvenilirlik anketi yayını. |
+| [Parkers](https://www.parkers.co.uk/) | UK | orta | 33 | İkinci el alım rehberleri ve haberler. |
+| [L'argus](https://www.largus.fr/) | FR | yüksek | 20 | Fransız otomotiv yayını. Güvenilirlik yazıları, tekrarlayan arıza listeleri ve geri çağırma haberleri. |
+| [What Car?](https://www.whatcar.com) | UK | yüksek | 16 | İngiltere'nin köklü otomobil test, satın alma rehberi ve güvenilirlik anketi yayını. |
 | [CarVerif](https://carverif.fr/) | FR | orta | 12 | Fransızca güvenilirlik incelemeleri (motor ve nesil bazında puan ve bilinen sorunlar). Editoryal derleme; tek tek vaka anlatımı değil. |
 | [InsideEVs](https://insideevs.com/) | US | orta | 10 | Elektrikli araç haberleri; geri çağırma ve yaygın arıza özetleri. |
 | [auto motor und sport](https://www.auto-motor-und-sport.de/) | DE | yüksek | 10 | Alman otomotiv dergisi; geri çağırma haberlerinde KBA (Federal Motorlu Taşıtlar Dairesi) bildirimlerine dayanır. |
-| [AUTO BILD](https://www.autobild.de/) | DE | yüksek | 8 | Alman otomotiv yayını. Şikâyet sayıları ve üretici açıklamaları. |
+| [AUTO BILD](https://www.autobild.de/) | DE | yüksek | 9 | Alman otomotiv yayını. Şikâyet sayıları ve üretici açıklamaları. |
 | [electrive.com](https://www.electrive.com/) | DE | orta | 7 | Elektrikli araç ve şarj haberleri; Avrupa geri çağırmaları ve KBA kayıtlarına atıflar. |
+| [Auto Express](https://www.autoexpress.co.uk) | GB | yüksek | 6 | İngiltere'nin köklü haftalık otomobil dergisinin sitesi. |
 | [Caradisiac](https://www.caradisiac.com/) | FR | orta | 6 | Fransız otomotiv yayını. Güvenilirlik dosyaları ve forum bölümü var. |
 | [alVolante](https://www.alvolante.it) | IT | orta | 6 | İtalya'nın köklü otomobil dergisinin sitesi; yol testleri, kullanıcı görüşleri ve ikinci el rehberleri yayınlıyor. |
-| [Auto Express](https://www.autoexpress.co.uk) | GB | yüksek | 5 | İngiltere'nin köklü haftalık otomobil dergisinin sitesi. |
 | [CarExpert](https://www.carexpert.com.au) | AU | orta | 5 | Avustralya'nın büyük otomotiv haber ve inceleme sitesi. |
 | [CompleteCar.ie](https://www.completecar.ie/) | IE | düşük | 5 | İrlanda merkezli araç sitesi; okur sorularına yanıt veriyor. |
 | [WardsAuto](https://www.wardsauto.com/) | US | orta | 5 | ABD otomotiv sektörü haber ve analiz yayını; üretici kampanyalarını aktarır. |
@@ -205,6 +205,8 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 | [CarGuide.PH](https://www.carguide.ph/) | PH | orta | 2 | Filipinler otomotiv haberleri. BMW geri çağırma duyurusu. |
 | [Classics World](https://classicsworld.co.uk/) | GB | orta | 2 | İngiliz klasik ve modern klasik otomobil dergisinin sitesi; model alım rehberleri yayımlar. |
 | [Malay Mail](https://www.malaymail.com/) | MY | orta | 2 | Malezya haber sitesi; Passat 2.0 TDI yağ pompası geri çağırma haberi. |
+| [Otomoto News](https://www.otomoto.pl/news) | PL | orta | 2 | Polonya'nın en büyük ikinci el araç ilan sitesinin editoryal haber bölümü. |
+| [Stuttgarter Zeitung](https://www.stuttgarter-zeitung.de) | DE | orta | 2 | Mercedes'in merkezi Stuttgart'ta yayımlanan köklü bölgesel günlük gazete. |
 | [Telex](https://telex.hu) | HU | orta | 2 | Macaristan'ın büyük bağımsız haber sitesi; otomobil vakaları teknoloji bölümünde yayımlanıyor. |
 | [The Autopian](https://www.theautopian.com/) | US | orta | 2 | Eski Jalopnik yazarlarının kurduğu ABD otomobil haber ve yorum sitesi. |
 | [Vehicle Service Pros](https://www.vehicleservicepros.com/) | US | orta | 2 | Servis atölyelerine yönelik, üretici teknik servis bültenlerini yayımlayan ABD otomotiv servis sektörü yayını. |
@@ -217,6 +219,7 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 | [Autocar](https://www.autocar.co.uk) | UK | yüksek | 1 | 1895'ten beri yayımlanan İngiliz otomobil dergisi; yol testleri ve uzun dönem testleri yapar. |
 | [Autocar India](https://www.autocarindia.com) | IN | yüksek | 1 | Hindistan'ın köklü otomobil dergisi Autocar India'nın sitesi. |
 | [BMW Group Basın](https://www.press.bmwgroup.com/) | Global | yüksek | 1 | Üretici basın duyuruları (geri çağırma ve teknik kampanyalar); kampanyanın varlığı için güvenilir, arıza yaygınlığı kanıtı değildir. |
+| [CAA-Québec](https://www.caaquebec.com) | CA | yüksek | 1 | Québec otomobil kulübü; bağımsız yol testleri ve araç tavsiyeleri yayımlıyor. |
 | [Car Throttle](https://www.carthrottle.com) | UK | orta | 1 | İngiltere merkezli otomobil haber ve inceleme sitesi. |
 | [Carbuyer](https://www.carbuyer.co.uk/) | GB | orta | 1 | İngiliz otomobil inceleme sitesi (Autovia grubu); sahip yorumları da yayımlar. |
 | [Carscoops](https://www.carscoops.com) | US | orta | 1 | Geniş okur kitlesine sahip, geri çağırma ve sektör haberleri yayınlayan ABD merkezli otomotiv haber sitesi. |
@@ -227,7 +230,6 @@ Toplam 186 farklı site, 701 sorun için kullanıldı.
 | [Jalopnik](https://www.jalopnik.com) | US | orta | 1 | ABD'nin köklü otomobil haber ve yorum sitesi. |
 | [Kelley Blue Book](https://www.kbb.com/) | US | yüksek | 1 | ABD'nin köklü araç fiyat rehberi ve otomotiv haber sitesi. |
 | [MBpassion](https://mbpassion.de) | DE | orta | 1 | Mercedes-Benz odaklı bağımsız Alman haber ve blog sitesi. |
-| [Otomoto News](https://www.otomoto.pl/news) | PL | orta | 1 | Polonya'nın en büyük ikinci el araç ilan sitesinin editoryal haber bölümü. |
 | [RAC Drive](https://www.rac.co.uk/drive/) | GB | yüksek | 1 | İngiliz yol yardım kuruluşu RAC'ın otomobil inceleme ve tavsiye bölümü. |
 | [Recharged](https://recharged.com/) | US | düşük | 1 | Elektrikli araç ikinci el alım rehberleri ve model yazıları. |
 | [Spider's Web Autoblog](https://autoblog.spidersweb.pl) | PL | orta | 1 | Polonya'nın büyük teknoloji portalı Spider's Web'in otomobil bölümü. |

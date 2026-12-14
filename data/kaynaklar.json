@@ -1515,6 +1515,22 @@
       "guven": "orta",
       "ana_sayfa": "https://paultan.org/",
       "not": "Malezya'nın köklü otomotiv haber ve inceleme sitesi."
+    },
+    "stuttgarter-zeitung.de": {
+      "ad": "Stuttgarter Zeitung",
+      "ulke": "DE",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.stuttgarter-zeitung.de",
+      "not": "Mercedes'in merkezi Stuttgart'ta yayımlanan köklü bölgesel günlük gazete."
+    },
+    "caaquebec.com": {
+      "ad": "CAA-Québec",
+      "ulke": "CA",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.caaquebec.com",
+      "not": "Québec otomobil kulübü; bağımsız yol testleri ve araç tavsiyeleri yayımlıyor."
     }
   }
 }

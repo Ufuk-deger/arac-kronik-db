@@ -2940,6 +2940,196 @@
    "sorun": "Hyundai | Bayon (2021-) | Tüm motorlar (model geneli) :: Akü, sürücü camı modülü, direksiyon kilidi ve korna arızası",
    "url": "https://www.sikayetvar.com/hyundai-motor/korna",
    "not": "Şikâyetvar Hyundai korna liste sayfasında 2023 ve 2024 (1.4 MPI Elite dahil) Bayon'larda korna arızası ve 2023 Bayon 1.4 Style'da cam kumanda modülü arızası şikâyetleri var; korna ve cam modülü alt sorunlarını doğruluyor (ikinci Şikâyetvar adresi, yeni site sayılmaz)."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "url": "https://www.whatcar.com/hyundai/bayon/hatchback/review/n23367",
+   "not": "What Car? Bayon (2021-) incelemesi, aracın otoyol hızlarında rakipleri kadar sessiz olmadığını söylüyor (yalnızca ses yalıtımı alt sorununu doğruluyor; sürüş konforunu sınıfına göre iyi buluyor)."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "url": "https://parkers.co.uk/hyundai/bayon/review/interior",
+   "not": "Parkers Bayon incelemesi, aracın bazı küçük SUV rakipleri kadar yumuşak yaylanmadığını yani daha sert süspansiyonlu olduğunu ama rahatsız edici olmadığını söylüyor (sertlik alt sorununu kısmen doğruluyor)."
+  },
+  {
+   "sorun": "Hyundai | Santa Fe (TM, 2019-2023) | 1.6 T-GDI Hybrid 230 (6 ileri tork konvertörlü) :: Hibrit sistemde titreme ve silkeleme",
+   "url": "https://www.carcomplaints.com/Hyundai/Santa_Fe/2022/engine/hybrid_propulsion_system.shtml",
+   "not": "CarComplaints'teki 2022 Santa Fe hibrit tahrik sistemi şikâyetlerinde (NHTSA, 4.000-8.000 mil) bir sahip yokuşta 70 mil/sa'te aracın silkelendiğini (jerking), diğeri gaza basınca duraksadığını anlatıyor; titreme alt sorununu kısmen doğruluyor, bobin/buji değişiminden söz etmiyor."
+  },
+  {
+   "sorun": "Hyundai | Santa Fe (TM, 2019-2023) | 1.6 T-GDI Hybrid 230 (6 ileri tork konvertörlü) :: Batarya arızasıyla yolda kalma",
+   "url": "https://www.carcomplaints.com/Hyundai/Santa_Fe/2022/engine/hybrid_propulsion_system.shtml",
+   "not": "CarComplaints'teki 2022 Santa Fe hibrit tahrik sistemi şikâyetlerinden birinde (2022, ~4.000 mil) otoyolda hibrit uyarısıyla araç tahrik ve elektrik gücünü kaybedip çekiciyle götürülüyor, diğerinde hibrit batarya şarjı sıfıra düşüyor; yolda kalmayı kısmen doğruluyor, parça bekleme süresinden söz etmiyor."
+  },
+  {
+   "sorun": "Kia | Sportage (SL, 2010-2015) | Tüm motorlar (model geneli) :: Torpidoda çatlak, cam tavandan su ve tıkırtı",
+   "url": "https://www.sikayetvar.com/kia/kia-sportage-2012-airbag-ustu-catlak-ve-guvenlik-sorunu",
+   "not": "Şikâyetvar'daki şikâyette 2012 model benzinli Sportage sahibi yolcu tarafı torpidoda airbag üstünde kendiliğinden oluşan, beş ayda büyüyen uzun bir çatlağı anlatıyor (torpido çatlağı alt sorunu)."
+  },
+  {
+   "sorun": "Kia | Sportage (SL, 2010-2015) | Tüm motorlar (model geneli) :: Torpidoda çatlak, cam tavandan su ve tıkırtı",
+   "url": "https://www.sikayetvar.com/kia/kia-sportage-gogus-catlagi-ve-ilgisiz-alakasiz-marka",
+   "not": "Şikâyetvar'daki Ağustos 2024 tarihli şikâyette (Kia'nın yanıtına göre 2012 Sportage) ön göğüs panelinde kendiliğinden çatlak ve bir ay sonra ikinci çatlak oluştuğu anlatılıyor (torpido çatlağı alt sorunu; model yılı sayfada dolaylı)."
+  },
+  {
+   "sorun": "Kia | Sportage (SL, 2010-2015) | Tüm motorlar (model geneli) :: Torpidoda çatlak, cam tavandan su ve tıkırtı",
+   "url": "https://www.truedelta.com/2012-Kia-Sportage/body-problems-147",
+   "not": "TrueDelta'daki 2012 Sportage gövde sorunlarında 9.000 milde sürücü üstünde cam tavan bölgesinden tıkırtı (rüzgâr deflektörünün tavan donanımına vurması) bildiriliyor; yalnızca cam tavan tıkırtısı alt sorununu doğruluyor, cam tavandan su girmesi ve torpido çatlağı yok."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Motor arızasıyla sık yolda kalma, yağın suya karışması",
+   "url": "https://www.sikayetvar.com/en/land-rover-us/range-rover-velar-with-chronic-problems",
+   "not": "Şikâyetvar'daki Ağustos 2024 şikâyetinde Temmuz 2021'de sıfır alınan iki Velar D204'ün ilk bakımdan önce yolda kalıp çekiciyle servise götürüldüğü, V kayışı kopması, EGR ve sürekli motor arıza lambası ile parça yurt dışından beklendiği anlatılıyor; tekrarlayan yolda kalmayı doğruluyor, yağın suya karışmasını ve fan sesini doğrulamıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Motor arızasıyla sık yolda kalma, yağın suya karışması",
+   "url": "https://carcomplaints.com/Land_Rover/Range_Rover_Velar/2020/engine/engine.shtml",
+   "not": "CarComplaints'teki 2020 Velar motor şikâyetlerinde 2.000 milde sürüş sırasında motorun iki kez stop etmesi, otoyolda 70 mil/sa'te yağ lambasıyla motorun kesilmesi ve ~90.000 milde motor kilitlenmesi bildiriliyor; motor arızasıyla yolda kalmayı doğruluyor, yağın suya karışması ve fan sesi yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://carcomplaints.com/Mercedes-Benz/CLA250/2020/tsbs",
+   "not": "CarComplaints'in 2020 CLA250 (C118) servis bülteni listesinde aracın açılamadığı/çalışmadığı 'Battery - Start Engine' mesajı (LI54.10-P-071832) ve akü testi bülteni var; akü alt sorununu doğruluyor, listedeki ESP/BAS devre dışı bülteni (LI54.18-P-057974) 2014 tarihli olduğundan C117 kökenli olabilir; direksiyon kilidi (ELV), buji/enjektör bülteni yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://carcomplaints.com/Mercedes-Benz/CLA250/2020/tsbs",
+   "not": "CarComplaints'in 2020 CLA250 (C118) servis bülteni listesinde süzülme modundan çıkarken şanzımanın kendiliğinden boşa geçmesi (LI27.00-P-071367), geri vitese geçememe (LI27.60-P-071321, LI2740P073393) ve şanzıman kontrol ünitesi yazılım kampanyaları (NCU-2022100008, NCU-2022050022) var; vites düzensizliği/şanzıman alt sorununu doğruluyor, turbo için yalnızca 'aşırı turbo basıncı' arıza kodu bülteni var."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://www.sikayetvar.com/mercedes-benz/sifir-mercedes-cla-200-fl-amg-sanziman-arizasi",
+   "not": "Şikâyetvar'daki Mart 2024 şikâyetinde Ocak 2024'te sıfır alınan 2023 model CLA 200 (makyajlı C118) 402 km'de şanzıman arızası veriyor, servis arızayı kabul edip Almanya'dan gelen bilgiyle üç parçanın değişeceğini söylüyor; şanzıman alt sorununu doğruluyor, belirti ayrıntısı yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-software-update-left-my-cla-200-hybrid-stranded",
+   "not": "Şikâyetvar'daki Haziran 2026 şikâyetinde 2023 model ~50.000 km CLA 200 Hybrid (makyajlı C118, 48V) seyir halinde 'Arıza' uyarısıyla durup çalışmıyor ve iki kez çekiciyle servise gidiyor, servis yazılım hatası/koruma modu diyor; tahrik uyarısı ve yolda kalmayı kısmen doğruluyor, nesil sayfada açıkça yazmıyor (model yılından çıkarım)."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://carcomplaints.com/Mercedes-Benz/CLA250/2020/tsbs",
+   "not": "CarComplaints'in 2020 CLA250 (C118) servis bülteni listesinde yanlış saat, 'SOS hizmeti etkin değil' mesajı ve çalışmayan Mercedes me connect hizmetleri (LI82.85-P-071453), ara sıra 'SOS çalışmıyor' mesajı (LI82.85-P-076800), navigasyonun etkinleşmemesi ve MBUX kontrol ünitesi arızası (LI82.85-P-071394) bültenleri var; bağlantı/SOS/navigasyon alt sorunlarını doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://mbworld.org/forums/cla-coupe-c118/770696-2019-2020-cla-200-won-t-connect-4g-mercedes-network.html",
+   "not": "MBWorld C118 forumunda Şubat 2020'de 2019/2020 CLA 200 sahibi aracın MBUX 4G/LTE ağına hiç bağlanmadığını, Mercedes me uzaktan çalıştırma/kilit/klima işlevlerinin çalışmadığını ve bayinin yazılımı yeniden yüklemesinin çözmediğini anlatıyor; LTE ve Mercedes me alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://mbworld.org/forums/cla-35-cla-45-amg-c117-c118/823808-cla-2019-new-model-not-connecting-mercedes-me.html?nojs=1",
+   "not": "MBWorld'de Eylül 2021'de 2019 model (C118) CLA sahibi donanımı olmasına rağmen Mercedes me uygulamasının MBUX ekranında görünmediğini ve bayinin çözüm bulamadığını yazıyor; Mercedes me etkinleşmeme alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C118, 2019-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://carcomplaints.com/Mercedes-Benz/CLA250/2020/tsbs",
+   "not": "CarComplaints'in 2020 CLA250 (C118) servis bülteni listesinde perde ya da panoramik cam tavanın beklendiği gibi çalışmaması (LI68.69-P-071522) ve bozuk yolda B direğinden çatırtı/gıcırtı (LI63.20-P-076328) bültenleri var; cam tavan arızası ve gıcırtı alt sorunlarını kısmen doğruluyor, bagaja su girmesi, fitil ve silecek bülteni yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Gösterge kararıyor, multimedya kilitleniyor, yana çekme",
+   "url": "https://www.autobild.de/artikel/mercedes-cla-rueckruf-welle-bei-mercedes-28500777.html",
+   "not": "AUTO BILD 15 Ocak 2026 haberi, yeni CLA için KBA kayıtlı geri çağırmalarda 594 araçta (5496601, 5496603) sürüş asistanlarının sürücü fark etmeden kendiliğinden kapanabildiğini yazıyor; asistanların devre dışı kalması alt sorununu doğruluyor, gösterge kararması/multimedya/yana çekme yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Gösterge kararıyor, multimedya kilitleniyor, yana çekme",
+   "url": "https://www.stuttgarter-zeitung.de/wirtschaft/rueckruf-bei-mercedes-fehlerhafte-assistenzsysteme-und-brandgefahr-etliche-cla-muessen-in-werkstatt-78876907.html",
+   "not": "Stuttgarter Zeitung 12 Ocak 2026 haberi, Şubat-Eylül 2025 üretimi dünyada 3.197 yeni CLA'da yazılım hatası nedeniyle sürüş asistanlarının uyarısız devre dışı kalabildiğini ve güncelleme gerektiğini yazıyor; asistan alt sorununu doğruluyor (AUTO BILD ile aynı geri çağırma)."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Gösterge kararıyor, multimedya kilitleniyor, yana çekme",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-cla-350-electric-safety-and-sensor-faults-ignored-by-service",
+   "not": "Şikâyetvar'daki Aralık 2025 şikâyetinde teslimden iki ay sonra CLA 350 4Matic Electric'te sürüş asistanlarının ara sıra çalıştığı, sensör arızaları, sesli komutun çalışmadığı ve arka camların kendiliğinden açıldığı anlatılıyor; asistan alt sorununu doğruluyor, gösterge kararması ve yana çekme yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Hibritte tahrik uyarısı ve yolda kalma, sert vites",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-cla-220-12v-and-drivetrain-errors-before-100-km",
+   "not": "Şikâyetvar'daki Ağustos 2026 şikâyetinde Temmuz 2026'da sıfır alınan CLA 220 (yeni nesil olduğu satın alma tarihinden çıkarım; sayfada model yılı/tahrik yok) ~130 km içinde 12V hatası ve 'tahrik sistemi hatası' ile çalışmıyor, iki kez yolda kalıp çekiciyle servise gidiyor; tahrik uyarısıyla yolda kalmayı doğruluyor, vites vuruntusu ve fren ötmesi yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Batarya ve şarj arızaları, 12V hatasıyla yolda kalma",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-cla-220-12v-and-drivetrain-errors-before-100-km",
+   "not": "Şikâyetvar'daki Ağustos 2026 şikâyetinde Temmuz 2026'da sıfır alınan CLA 220'de (yeni nesil olduğu satın alma tarihinden çıkarım) ilk 50 km'de 12V hatası çıkıyor, yol yardımı takviyeyle çalıştırıyor, sonra 12V ve tahrik hatasıyla araç çalışmıyor ve çekiliyor; 12V arızasıyla yolda kalmayı doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Batarya ve şarj arızaları, 12V hatasıyla yolda kalma",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-cla-350-electric-safety-and-sensor-faults-ignored-by-service",
+   "not": "Şikâyetvar'daki Aralık 2025 şikâyetinde CLA 350 4Matic Electric sahibi teslimden iki ay sonra klima sisteminden rahatsız edici ses geldiğini yazıyor; yalnızca klima sesi alt sorununu doğruluyor, şarj ve batarya arızası yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Batarya ve şarj arızaları, 12V hatasıyla yolda kalma",
+   "url": "https://www.stuttgarter-zeitung.de/wirtschaft/rueckruf-bei-mercedes-fehlerhafte-assistenzsysteme-und-brandgefahr-etliche-cla-muessen-in-werkstatt-78876907.html",
+   "not": "Stuttgarter Zeitung 12 Ocak 2026 haberi, Kasım-Aralık 2025 üretimi 1.682 içten yanmalı yeni CLA'da akü kablolarının spesifikasyona uygun bağlanmadığı için yangın ve elektrik çarpması riskiyle geri çağırma yapıldığını yazıyor; elektrik sistemi/akü tarafını kısmen doğruluyor, elektrikli sürümde şarj hatası ve batarya değişimi değil."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Silecek, cam ve far arızaları, trim sesleri",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-cla-350-electric-safety-and-sensor-faults-ignored-by-service",
+   "not": "Aralık 2025 tarihli şikâyette İstanbul'da sıfır alınan yaklaşık iki aylık yeni CLA 350 4Matic elektrikli (C174/C119 ailesi) arka camlarının kendiliğinden açılıp kapanmadığı, ayrıca klima sesi ve sensör arızaları anlatılıyor; silecek ve far anılmıyor (cam alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Silecek, cam ve far arızaları, trim sesleri",
+   "url": "https://mbworld.org/forums/cla-eq/922570-headlight-headache.html?nojs=1",
+   "not": "Kasım 2025'te alınan yeni CLA 350+ EQ'da (C174 bölümü) Aralık 2025'te sağ farın titreyip yanıp sönmesi, ardından tamamen sönmesi ve 'dinamik aydınlatma arızası' uyarısı; far ünitesi ve kontrol modülü garantide değiştirildi (far alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | E Serisi (W212, 2009-2016) | E200 / E250 CGI 1.8 turbo (M271 EVO) :: Termostat ve devirdaim pompası arızası",
+   "url": "https://mbworld.org/forums/mercedes-tech-talk/646414-m271-evo-thermostat-swap.html",
+   "not": "2011 C180 CGI (turbolu M271 EVO, W204 olması muhtemel, W212 değil) sahibinin suyunun 60°C civarında kalması üzerine termostatın tam kapanmadığı (açık kaldığı) söyleniyor ve termostat değiştiriliyor; yalnızca termostat alt sorununu, aynı motor için doğruluyor, devirdaim pompası anılmıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | E Serisi (W214, 2023-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-me-app-unavailable-in-our-country-urgent-resolution-needed",
+   "not": "9 Ağustos 2024 tarihli şikâyette Mercedes me uygulamasının 'ülkemizde' (Türkiye, adı geçmiyor) kullanılamadığı, bir önceki Ağustos'ta kapatıldığı ve araç özelliklerine erişilemediği yazıyor; model belirtilmiyor, W214'e özgü değil."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / silkeleme-vuruntu-buji :: Silkeleme, vuruntu ve buji erimesi",
+   "url": "https://www.largus.fr/guide-achat-occasion/renault/clio/avis-fiabilite-renault-clio-v-bja-30038864.html",
+   "not": "L'argus Clio V (BJA) güvenilirlik rehberi 1.0 TCe için 30.06.2019-24.12.2021 arası üretimde güç/tork kaybı, sarsıntı (à-coups) ve çalışmama (çift kütleli volan değişimiyle çözülen) ile 2020-2022 arası buji bobini yuvalarına soğutma suyu girmesine bağlı çalışma bozukluklarını sayıyor; silkeleme alt sorununu doğruluyor, buji erimesi ve CVT'den söz etmiyor."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / silkeleme-vuruntu-buji :: Silkeleme, vuruntu ve buji erimesi",
+   "url": "https://forum.donanimhaber.com/xtronic-yorumlarim--150376439",
+   "not": "Ağustos 2021 tarihli başlıkta 2021 Clio 1.0 TCe X-tronic sahipleri aracın 'saçma sapan silkeleme yaptığını', sportta arttığını ve servisin normal dediğini yazıyor; yalnızca CVT'li silkelemeyi doğruluyor, vuruntu ve buji anılmıyor."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / yuksek-yakit-tuketimi :: Yakıt tüketimi fabrika değerinden çok yüksek",
+   "url": "https://www.sikayetvar.com/renault/clionun-yakit-tuketimi-beklentileri-karsilamiyor",
+   "not": "9 Ekim 2024 tarihli şikâyette Nisan 2024'te sıfır alınan Clio 1.0 TCe 90 X-tronic'in 4.000 km'lik verisinde karışık kullanımda ortalama 8,3 litre yaktığı ve kitapçık değerleriyle 'uçurum' olduğu yazıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E170, 2013-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://www.carcomplaints.com/Toyota/Corolla/2018/steering/steering-column.shtml",
+   "not": "2018 Corolla (ABD, E170) için tek NHTSA şikâyeti (Ekim 2022, 35.000 mil): kasisten geçerken direksiyondan takırtı sesi geldiği, ustanın direksiyon kolonunun değişmesi gerektiğini söylediği yazıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E210, 2019-) | Tüm motorlar (model geneli) :: Zayıf ses yalıtımı ve hissiz direksiyon",
+   "url": "https://www.autoexpress.co.uk/toyota/corolla/105173/new-toyota-corolla-2019-review",
+   "not": "Auto Express 2019 Corolla (E210) incelemesinde rüzgâr sesinin iyi bastırıldığı ama istenenden fazla yol sesi ve gövdeye yansıyan uğultu olduğu, direksiyonun doğrudan ama 'pek bir şey iletmeyen' (hissiz) olduğu yazıyor; müzik sistemi anılmıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E210, 2019-) | Tüm motorlar (model geneli) :: Zayıf ses yalıtımı ve hissiz direksiyon",
+   "url": "https://www.caaquebec.com/en/advices/buying-or-selling-a-vehicle/road-tests/toyota-corolla-2020",
+   "not": "CAA-Québec 2020 Corolla (E210 sedan) yol testinde tüm test sürücülerinin aşırı yol sesini not ettiği ve otoyol hızında ses yalıtımının yetersiz olduğu yazıyor (18 inç lastiklerle ilişkilendiriliyor); yalnızca ses yalıtımı alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E210, 2019-) | Tüm motorlar (model geneli) :: 12V akünün erken bitmesi",
+   "url": "https://www.which.co.uk/news/article/revealed-the-surprising-fault-affecting-new-hybrids-and-evs-aWHWT7y2J77y",
+   "not": "Which? 29 Mayıs 2026 tarihli, 60.000'i aşkın sahip anketine (Nisan-Haziran 2025) dayanan haberde Toyota Corolla Hatchback (2019-) için %8,9 12V akü arıza oranı veriyor; Toyota daha yüksek kapasiteli Corolla aküsünün Ocak 2023'ten itibaren sunulduğunu söylüyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E210, 2019-) | Tüm motorlar (model geneli) :: 12V akünün erken bitmesi",
+   "url": "https://toyotaownersclub.com/forums/topic/204074-i-have-a-corolla-excel-hybrid-with-a-problem",
+   "not": "Corolla Excel Hybrid sahibinin 12V aküsünün bittiği başlıkta (muhtemelen 2021 başı) bir başka üye 2019 Corolla Hybrid'de yeni 12V akü almak zorunda kaldığını yazıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / adblue-mazot-pompasi-2018 :: AdBlue ve mazot pompası arızası (2018-2021)",
+   "url": "https://www.otomoto.pl/news/hyundai-tucson-iii-tl-jaki-silnik-usterki",
+   "not": "Otomoto'nun Tucson III (TL) motor rehberi, üretimin sonunda 1.7 CRDi'nin yerine gelen 1.6 CRDi (116/136 PS; D4FE dönemi) için AdBlue dozaj sisteminde arızalar ve ara sıra NOx sensörü sorunları olduğunu yazıyor; mazot (yüksek basınç) pompasından söz etmiyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: Direksiyon kaplininden tıkırtı, iç mekân sesleri",
+   "url": "https://www.team-bhp.com/forum/technical-stuff/289840-solution-steering-column-noise-issue-1st-gen-hyundai-i20-2008-2012-a.html",
+   "not": "Ocak 2025 tarihli başlıkta 2009, 2010 ve 2012 model birinci nesil i20 (PB) sahipleri bozuk yolda ve direksiyonu çevirirken direksiyon kolonundan metalik takırtı geldiğini, kolon ve kremayer değişiminin çözmediğini, kolonla kremayer arasındaki kardan kaplininin revize parçayla değişince sesin kesildiğini yazıyor; yalnızca kaplin alt sorununu doğruluyor."
   }
  ],
  "celiskiler": [
