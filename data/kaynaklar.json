@@ -1595,6 +1595,198 @@
       "guven": "orta",
       "ana_sayfa": "https://www.motorpasion.com",
       "not": "İspanya'nın köklü otomotiv haber ve inceleme sitelerinden biri."
+    },
+    "cars.com": {
+      "ad": "Cars.com",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.cars.com",
+      "not": "ABD'nin büyük otomobil ilan ve haber sitesi; geri çağırma duyurularını özetleyen editoryal yazılar yayımlıyor."
+    },
+    "jamescooke.me.uk": {
+      "ad": "The Jam Journal (jamescooke.me.uk)",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://www.jamescooke.me.uk",
+      "not": "Birleşik Krallık'ta çalışan bir oto teknisyeninin atölye vakalarını anlattığı kişisel blog."
+    },
+    "unsealed4x4.com.au": {
+      "ad": "Unsealed 4X4",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://unsealed4x4.com.au/",
+      "not": "Avustralya'nın arazi aracı dergisi ve sitesi."
+    },
+    "toymods.org.au": {
+      "ad": "Toymods",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.toymods.org.au/",
+      "not": "Avustralya merkezli köklü Toyota sahipleri ve modifiye forumu."
+    },
+    "zr.ru": {
+      "ad": "Za Rulem (Za Rulyom)",
+      "ulke": "RU",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.zr.ru/",
+      "not": "Rusya'nın köklü otomobil dergisi ve sitesi."
+    },
+    "bobistheoilguy.com": {
+      "ad": "Bob Is The Oil Guy (BITOG)",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://bobistheoilguy.com/",
+      "not": "Motor yağı ve bakım konulu köklü ABD forumu."
+    },
+    "audipassion.com": {
+      "ad": "AudiPassion (4Legend)",
+      "ulke": "FR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forums.audipassion.com",
+      "not": "Fransızca, model bölümlü büyük Audi sahipleri forumu."
+    },
+    "1erforum.de": {
+      "ad": "BMW 1er Forum & Community",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.1erforum.de",
+      "not": "Almanca BMW 1 Serisi sahipleri forumu."
+    },
+    "eurowerke.com.au": {
+      "ad": "EuroWerke",
+      "ulke": "AU",
+      "tur": "parca-atolye",
+      "guven": "düşük",
+      "ana_sayfa": "https://eurowerke.com.au",
+      "not": "Sidney Castle Hill'de bağımsız BMW servis ve performans atölyesi."
+    },
+    "g30-forum.de": {
+      "ad": "BMW 5er G30 G31 Forum",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.g30-forum.de",
+      "not": "Almanca BMW 5 Serisi G30/G31 sahipleri forumu."
+    },
+    "clubic.com": {
+      "ad": "Clubic",
+      "ulke": "FR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.clubic.com",
+      "not": "Fransız teknoloji ve tüketici haber sitesi."
+    },
+    "hellopeter.com": {
+      "ad": "Hellopeter",
+      "ulke": "ZA",
+      "tur": "sikayet",
+      "guven": "orta",
+      "ana_sayfa": "https://www.hellopeter.com",
+      "not": "Güney Afrika'nın tüketici şikâyet ve değerlendirme platformu."
+    },
+    "fordfiesta.org": {
+      "ad": "FordFiesta.org",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.fordfiesta.org/",
+      "not": "Ford Fiesta sahiplerinin İngilizce forumu."
+    },
+    "autotechnician.co.uk": {
+      "ad": "Autotechnician",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://autotechnician.co.uk/",
+      "not": "Bağımsız tamirhanelere yönelik İngiliz teknik otomotiv dergisi."
+    },
+    "passionford.com": {
+      "ad": "PassionFord",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://passionford.com/",
+      "not": "İngiltere merkezli köklü Ford sahipleri forumu."
+    },
+    "forscan.org": {
+      "ad": "FORScan Forum",
+      "ulke": "INT",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forum.forscan.org/",
+      "not": "Ford/Mazda arıza teşhis yazılımı FORScan'in kullanıcı forumu."
+    },
+    "dashtechservices.co.uk": {
+      "ad": "Dash Tech Services",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "düşük",
+      "ana_sayfa": "https://dashtechservices.co.uk/",
+      "not": "Gösterge paneli onarımı yapan İngiliz atölye; kendi hizmetini tanıtan sayfa."
+    },
+    "pumaforums.co.uk": {
+      "ad": "Ford Puma Forum (pumaforums.co.uk)",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.pumaforums.co.uk/",
+      "not": "Yeni nesil Ford Puma sahiplerinin İngiliz forumu."
+    },
+    "altroconsumo.it": {
+      "ad": "Altroconsumo – Bacheca dei reclami",
+      "ulke": "IT",
+      "tur": "sikayet",
+      "guven": "orta",
+      "ana_sayfa": "https://www.altroconsumo.it/",
+      "not": "İtalya'nın en büyük tüketici derneğinin kullanıcı şikâyet panosu."
+    },
+    "crvownersclub.com": {
+      "ad": "CR-V Owners Club",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.crvownersclub.com/",
+      "not": "Honda CR-V sahiplerinin İngilizce forumu."
+    },
+    "civinfo.com": {
+      "ad": "CivInfo",
+      "ulke": "CA",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.civinfo.com/",
+      "not": "Kanada merkezli köklü Honda Civic sahip forumu."
+    },
+    "9thgencivic.com": {
+      "ad": "9thGenCivic.com",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.9thgencivic.com/",
+      "not": "2012-2015 Honda Civic sahiplerinin İngilizce forumu."
+    },
+    "vogel.de": {
+      "ad": "kfz-betrieb (Vogel Communications)",
+      "ulke": "DE",
+      "tur": "haber",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.kfz-betrieb.vogel.de/",
+      "not": "Alman otomotiv servis ve bayi sektörüne yönelik köklü ticari yayın."
+    },
+    "hyundaiboard.de": {
+      "ad": "HyundaiBoard.de",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.hyundaiboard.de/",
+      "not": "Almanca Hyundai sahip forumu."
     }
   }
 }

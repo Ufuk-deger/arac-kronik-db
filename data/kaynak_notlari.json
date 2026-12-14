@@ -3505,6 +3505,421 @@
    "sorun": "aile bmw-b38-1-5 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
    "url": "https://gebrauchtwagenberater.de/bmw-b38-probleme/",
    "not": "Gebrauchtwagenberater'in B38 sorunlar yazısı (Kasım 2025) 'emme yolunda ve supaplarda kurum oluşumu' başlığı altında doğrudan enjeksiyon kaynaklı birikintiyi anlatıyor, metin ağırlıklı olarak enjektör koklaşmasına odaklanıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / turbo-emme-kirlenmesi :: Turbo ve emme manifoldunda kirlenme",
+   "url": "https://www.largus.fr/actualite-automobile/probleme-de-vanne-egr-pour-les-mini-one-d-et-cooper-d-6879385.html",
+   "not": "L'argus, 02/04/2015-24/08/2015 arasında üretilen 1.251 adet Mini One D (95 PS) ve Cooper D (116 PS) 1.5 dizelde (F55/F56; aynı motor 2 Serisi Active Tourer'da da var) EGR valfinin kurumla tıkanma (encrassement) riski nedeniyle değiştirildiği bir geri çağırmayı anlatıyor; belirti olarak düzensiz rölanti ve kapattıktan sonra çalışmama sayılıyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / egr-dpf-adblue :: EGR, DPF ve AdBlue arızaları",
+   "url": "https://audizine.com/forum/showthread.php/987207-How-reilable-the-3-0TDi-engine-3-liter-or-2-liter-for-daily",
+   "not": "Audizine'de C7 A6 allroad 3.0 TDI soran bir konuda bir sahip, 3.0 TDI'da EGR soğutucusunun sorun çıkarabildiğini, EGR'nin hafif kullanımda emmeyi isle doldurduğunu ve dieselgate sonrası yazılımla DPF'nin çok daha hızlı tıkanabildiğini yazıyor; AdBlue anılmıyor."
+  },
+  {
+   "sorun": "aile audi-2-0-tfsi-soguma-pompasi / pompa-geri-cagirma :: Elektrikli su pompası aşırı ısınıyor (geri çağırma)",
+   "url": "https://m.carcomplaints.com/Audi/A6/2014/recalls/coolant-pump-may-overheat-or-short-circuit-18v229000.shtml",
+   "not": "CarComplaints, 18V229 (Audi 19N3/19N4) geri çağırmasında 342.867 adet 2012-2017 A4, A5, A6 ve Q5 2.0 TFSI aracında elektrikli soğutma suyu pompasının kalıntıyla tıkanıp aşırı ısınabildiğini ya da nemle kısa devre yapabildiğini ve yangın riskini artırdığını, pompaların ücretsiz değiştirileceğini yazıyor."
+  },
+  {
+   "sorun": "aile audi-2-0-tfsi-soguma-pompasi / pompa-geri-cagirma :: Elektrikli su pompası aşırı ısınıyor (geri çağırma)",
+   "url": "https://www.cars.com/articles/recall-alert-2012-2017-audi-a4-a5-a6-allroad-and-q5-1420693280655",
+   "not": "Cars.com (Ocak 2017), 2013-2017 A5/Q5, 2013-2016 A4/allroad ve 2012-2015 A6 2.0 turbo modellerinde (yaklaşık 343 bin araç) kalıntıyla tıkanan elektrikli soğutma suyu pompasının aşırı ısınıp yangın riskini artırabildiğini ve ilk çözüm olarak pompanın enerjisini kesen yazılım güncellemesi (17V002) yapılacağını yazıyor."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-2 :: Akü, start-stop ve sürüş destek gibi elektrik arızaları",
+   "url": "https://forum-auto.matmut.fr/forum/CITROEN/BERLINGO-III/BATTERIE-SUR-BERLINGO-3/4715851/538164",
+   "not": "Matmut forumunda 130 PS dizel Berlingo III (yaklaşık 17 aylık, 2022) sahipleri, akü zayıf bulunduğu için Stop & Start'ın açıkken çalışmadığını ve akü değişimi önerildiğini, başka sahiplerin de aynı sorunu yaşadığını yazıyor; akünün bitip aracın kilitlenmesi, hava yastığı ve sürüş destek arızaları anılmıyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / buji-bobin :: Buji ve ateşleme bobini arızası",
+   "url": "https://www.briskoda.net/forums/topic/363449-octavia-fsi-16-mis-firing-badly/",
+   "not": "Briskoda'da 2005 plakalı, yaklaşık 40 bin mil Octavia 1.6 FSI'da tekleme konusunda yanıt verenler bu motorda ateşleme bobinlerinin yaygın arıza olduğunu, bir Golf 1.6 FSI'da 1 numaralı bobin ve bujinin değişmesiyle sorunun çözüldüğünü, bir başkasında 3-4 numaradan sonra 2 numaralı bobinin de bozulduğunu yazıyor; asıl aracın kesin nedeni doğrulanmamış."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / yakit-pompasi-enjektor :: Yakıt pompası ve enjektör sorunları",
+   "url": "https://www.gebrauchtwagenberater.de/vw-touran-probleme/",
+   "not": "Gebrauchtwagenberater'in Touran (1T) sayfası, 1.6 FSI'da kurumlanmış (verkokt) enjektörlerle karşılaşılabileceğini yazıyor; yüksek basınç yakıt pompası anılmıyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.gebrauchtwagenberater.de/vw-touran-probleme/",
+   "not": "Gebrauchtwagenberater'in Touran (1T) sayfası, 1.6 FSI'da doğrudan enjeksiyon nedeniyle emme hattında karbon birikimi (Kohleablagerungen im Ansaugtrakt) beklenmesi gerektiğini yazıyor; supaplar ayrıca anılmıyor."
+  },
+  {
+   "sorun": "aile mercedes-om654 / kulbutur-makara-asinmasi :: Külbütör ve makara aşınması",
+   "url": "https://www.jamescooke.me.uk/automotive/noise-from-engine-e-class-w213-om654",
+   "not": "Bir tamircinin kişisel blogu (Ekim 2021), emmeden 'pıt pıt' sesi gelen bir W213 E-Serisi OM654'te birden çok egzoz tarafı makaralı külbütörün iç yatağının dağıldığını ve eksantriğin de aşındığını, Mercedes TSB GI05.30-P-070181'in egzoz tarafı makaralı külbütör aşınmasını tarif ettiğini yazıyor (yıl/km verilmemiş)."
+  },
+  {
+   "sorun": "aile mercedes-om654 / kulbutur-makara-asinmasi :: Külbütör ve makara aşınması",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/225697/is-the-mercedes-om654-engine-reliable-",
+   "not": "Honest John, OM654 güvenilirliği sorusuna bazı sahiplerin eksantrik ve itici (tappet) dahil supap mekanizmasında aşınma bildirdiğini yazıyor; külbütör makarası ya da tekleme özellikle anılmıyor."
+  },
+  {
+   "sorun": "aile subaru-fb20 / yag-tuketimi :: Aşırı yağ tüketimi",
+   "url": "https://www.cars.com/articles/2012-2015-subaru-oil-issue-1420684822907/",
+   "not": "Cars.com, 2.0 litre motorlu 2012-2013 Impreza ve XV Crosstrek ile 2014-2015 manuel Impreza/Crosstrek'te (FB20) kusurlu segman setleri nedeniyle aşırı yağ tüketimi için TSB 02-157-14R kapsamında kısa blok değişimi yapıldığını yazıyor."
+  },
+  {
+   "sorun": "aile subaru-fb20 / yag-tuketimi :: Aşırı yağ tüketimi",
+   "url": "https://www.torquenews.com/1084/subaru-issues-updated-tsb-excessive-oil-consumption-issue",
+   "not": "Torque News, Subaru'nun güncellenmiş TSB'si (02-157-14R) ile 2.0 litre 2012-2013 Impreza ve 2013 XV Crosstrek'teki aşırı yağ tüketiminde önce segman, sonra tüm kısa bloğu değiştirdiğini yazıyor."
+  },
+  {
+   "sorun": "aile toyota-1kd-ftv-3-0-d4d / enjektor :: Enjektör arızası ve enjektör yuvasından sızıntı",
+   "url": "https://unsealed4x4.com.au/?p=62645",
+   "not": "Unsealed 4X4, 1KD-FTV 3.0 D4D Hilux'ta orijinal bakır enjektör yuvalarının sık arızalandığını, yuva kaçağında yanma gazının külbütör kapağına girip yağı kirlettiğini, soğukta beyaz duman ve tıkırtı, kötü rölanti ve yüksek tüketim yaptığını yazıyor (yıl/km vermiyor)."
+  },
+  {
+   "sorun": "aile toyota-1kd-ftv-3-0-d4d / enjektor :: Enjektör arızası ve enjektör yuvasından sızıntı",
+   "url": "https://www.toymods.org.au/forums/threads/72486-1KD-FTV-injector-copper-washers-failing",
+   "not": "Toymods forumunda 2005 Hilux (1KD-FTV) sahibi bakır enjektör pulunun arızalanıp yanma gazının O-halkayı bozduğunu ve yağ kirliliğini anlatıyor; başka bir üye yuva pullarının bilinen sorun olduğunu ve yağ emme süzgecini tıkayabildiğini yazıyor."
+  },
+  {
+   "sorun": "aile volvo-drive-e-b4204t / segman-yag-tuketimi :: Segman yüzünden aşırı yağ tüketimi (2015-2016)",
+   "url": "https://www.carcomplaints.com/news/2022/volvo-oil-consumption-class-action-blames-piston-rings.shtml",
+   "not": "CarComplaints haberi, 2.0 litre dört silindirli (ve 2.5 beş silindirli) motorlu 2013-2016 Volvo S60, XC90, XC60, V60, XC70 için yağ kontrol segmanı/piston kusurundan aşırı yağ tüketimi iddia eden toplu davayı aktarıyor."
+  },
+  {
+   "sorun": "aile volvo-drive-e-b4204t / segman-yag-tuketimi :: Segman yüzünden aşırı yağ tüketimi (2015-2016)",
+   "url": "https://m.carcomplaints.com/Volvo/S60/2015/engine/excessive_oil_consumption.shtml",
+   "not": "CarComplaints'te 2015 S60 için 11 aşırı yağ tüketimi şikâyeti var (ortalama ~89.500 mil); bir sahip 62.000 milde segman arızası teşhisi aldığını yazıyor, motorlar T5/T6 2.0 ve 2.5 karışık."
+  },
+  {
+   "sorun": "aile bmw-n13 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.zr.ru/content/articles/945948-pochemu-ehtot-motor-lomalsya-na-p/",
+   "not": "Za Rulem, BMW'de N13 adıyla kullanılan PSA-BMW Prince 1.6 (EP6) ailesinde, özellikle doğrudan enjeksiyonlu sürümlerde yağ birikintilerinin emme manifoldunu tıkayıp emme supaplarının çalışmasını bozduğunu yazıyor (BMW model adı ve yıl vermiyor)."
+  },
+  {
+   "sorun": "aile bmw-n13 / su-pompasi :: Su pompasının erken aşınması, hararet",
+   "url": "https://www.zr.ru/content/articles/945948-pochemu-ehtot-motor-lomalsya-na-p/",
+   "not": "Za Rulem, BMW N13 dahil Prince 1.6 ailesinde kayışla tahrik edilen su pompası kasnağının kirden aşınıp pompanın dönmez hâle gelebildiğini, elektronik termostatın 50.000 km'yi geçmeden sızdırdığını ve hafif hararetin bile supap yuvalarını oynatabildiğini yazıyor."
+  },
+  {
+   "sorun": "aile fca-pentastar-3-6 / yag-filtresi-yuvasi :: Yağ soğutucusu ve filtre yuvası sızıntısı",
+   "url": "https://theautopian.com/how-one-faulty-engine-part-put-millions-of-chryslers-dodges-jeeps-and-rams-at-risk-of-major-oil-leak",
+   "not": "The Autopian, neredeyse tüm 3.6/3.2 Pentastar V6'larda plastik yağ soğutucusu/filtre yuvasının ısı döngüleriyle gevrekleşip çatladığını, yağın motor vadisinden arkaya aktığını, bir sahipte egzoza damlayan yağın yangın çıkardığını ve yuvanın birkaç kez değiştirildiğini yazıyor; JK Wrangler'da JL'den çok şikâyet olduğunu belirtiyor."
+  },
+  {
+   "sorun": "aile fca-pentastar-3-6 / yag-filtresi-yuvasi :: Yağ soğutucusu ve filtre yuvası sızıntısı",
+   "url": "https://bobistheoilguy.com/forums/threads/infamous-3-6-pentastar-oil-cooler-strikes.325558/",
+   "not": "Bob Is The Oil Guy forumunda 2014 Jeep Grand Cherokee (3.6 Pentastar, ~117.000 mil) sahibi filtre yuvasıyla bütünleşik yağ soğutucusunun patlayıp yağ kaçırdığını, yavaş sızıntıda yağın motor vadisinde biriktiğini ve sorunun yaygın olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile fca-pentastar-3-6 / kulbutor-asinmasi :: Külbütör ve eksantrik mili aşınması (Pentastar tıkırtısı)",
+   "url": "https://www.theautopian.com/the-pentastar-tick-could-kill-your-chrysler-dodge-ram-or-jeep-engine-heres-how-i-fixed-it/",
+   "not": "The Autopian yazarı kendi 2013 Grand Cherokee'sindeki (3.6 Pentastar) tıkırtının rulolu külbütörlerin iğneli rulmanlarının dağılmasından kaynaklandığını, külbütörün eksantriği çizdiğini ve metal talaşın yağ sistemiyle ana yatakları bozabildiğini anlatıyor; JK Wrangler'dan da örnek veriyor."
+  },
+  {
+   "sorun": "aile fca-pentastar-3-6 / kulbutor-asinmasi :: Külbütör ve eksantrik mili aşınması (Pentastar tıkırtısı)",
+   "url": "https://diag.net/discussion/sxwfjfsml8hbmvlapwczwzzuke",
+   "not": "Diag.net'te profesyonel teknisyenler 3.6 Pentastar'da külbütör rulman sıkışmasını ve eksantrik kam aşınmasını yaygın bir sorun olarak anlatıyor; örnekler 2015 motor (100.000 mil altı), kiralık Wrangler'lar ve ~90-103 bin milde tıkırtı ve teklemeli 2017 Grand Cherokee."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / fren-balata-islik :: Frenlerden ıslık sesi",
+   "url": "https://www.sikayetvar.com/en/nissan-us/nissan-qashqai-brake-pads-making-noise-for-months-service-cant-fix-it",
+   "not": "Şikâyetvar'da (8 Aralık 2025) bir Qashqai sahibi altı aydır balatalardan sürekli ses geldiğini ve İzmir'deki yetkili servislerin sorunu gideremediğini yazıyor; model yılı, güç aktarımı (e-Power) ve sesin türü/nedeni belirtilmiyor."
+  },
+  {
+   "sorun": "aile toyota-ad-ftv-2-0-2-2-d4d / silindir-kapak-contasi :: Silindir kapak contası arızası (en çok 2.2 D-4D)",
+   "url": "https://www.parkers.co.uk/toyota/avensis/tourer-2003/22-d-4d-t180-5d-06/owner-reviews/20120409114709/",
+   "not": "Parkers sahip yorumunda 2006 Avensis Tourer 2.2 D-4D T180 (2AD) sahibi ilk günden silindir kapak contası arızası yaşadığını, bunun 2008/2009'a kadarki Avensis 2.2 D-4D'lerde bilinen bir sorun olduğunu ve Toyota'nın WB553 garanti bülteninden söz ettiğini, tam servis geçmişi olmadan Toyota'nın yardım etmediğini yazıyor."
+  },
+  {
+   "sorun": "aile toyota-ad-ftv-2-0-2-2-d4d / silindir-kapak-contasi :: Silindir kapak contası arızası (en çok 2.2 D-4D)",
+   "url": "https://www.elektroda.com/rtvforum/topic3490330.html",
+   "not": "Elektroda forumunda 2006 Avensis T25 2.2 D-4D 150 PS (2AD-FTV) sahibi genleşme kabından su atıldığını ve suda egzoz gazı testi pozitif çıktığını anlatıyor; üyeler bunu bilinen kusur sayıyor, biri aynı sorunun 2.0 D-4D 116 PS (1AD) için de geçerli olduğunu yazıyor."
+  },
+  {
+   "sorun": "Audi | A3 (8Y, 2020-) | 35 TFSI 1.5 (48V hafif hibrit, S tronic) :: 48V hafif hibrit ve alternatör arızası",
+   "url": "https://www.audiownersclub.com/forums/topic/30365-failure-of-the-belt-starter-generator-bsg-on-48-v-mild-hyb/",
+   "not": "İngiltere'deki Audi sahipleri forumunda 2022 model bir A3 Sportback 35 TFSI MHEV sahibi 47 bin milde kayış tahrikli marş-alternatörün (BSG) arızalandığını, başka bir 2022 A3 sahibi 48V arızasıyla yolda kaldığını ve parça için 1.740 sterlin istendiğini yazıyor."
+  },
+  {
+   "sorun": "Audi | A3 (8Y, 2020-) | 35 TFSI 1.5 (48V hafif hibrit, S tronic) :: 48V hafif hibrit ve alternatör arızası",
+   "url": "https://www.audiownersclub.com/forums/topic/24906-alternator-failure-related-to-mild-hybrid-system/page/23/",
+   "not": "Aynı forumdaki mild hibrit alternatör arızası başlığında 2021 model bir A3 mild hibrit sahibi yaklaşık 39 bin milde alternatör arızası için 2.400-2.700 sterlin ödediğini, garantinin karşılamadığını yazıyor; başlığın çoğu A6/Q7/A7 sahiplerinden."
+  },
+  {
+   "sorun": "Audi | A3 (8Y, 2020-) | Tüm motorlar (model geneli) :: MMI ekranı kararıyor, siyah ekranda kalıyor",
+   "url": "https://www.audiownersclub.com/forums/topic/25410-mmi-not-turning-on-black-screen/",
+   "not": "A3 (8Y) forumunda 2023 model bir A3'te MMI ekranının hiç açılmayıp 'initialising entertainment' mesajında kaldığı, 2022 model bir A3 dizelde ekranın kararıp iki saat sonra kendiliğinden düzeldiği, bir üyenin MMI'nin güncelleme gerektirdiğini ve Audi'de henüz çözüm olmadığını yazdığı anlatılıyor."
+  },
+  {
+   "sorun": "Audi | Q5 (8R, 2008-2017) | Tüm motorlar (model geneli) :: Tahliye kanalları tıkanıyor, ayak boşluğuna su giriyor",
+   "url": "https://forums.audipassion.com/topic/235078-eau-compartiment-batterie/",
+   "not": "Fransız Audi forumunun Q5/SQ5 (2009-2017) bölümünde bir 2.0 TDI 170 Q5 sahibi sağ taraftaki akü yuvasına ve elektrikli el freni modülüne su girdiğini, bir üye cam tavan tahliyesi tıkanınca suyun tavan döşemesinden direk boyunca akü yuvasına indiğini yazıyor; yıl verilmemiş, yolcu ayak boşluğu anılmıyor."
+  },
+  {
+   "sorun": "BMW | 1 Serisi (F20, 2011-2019) | Tüm motorlar (model geneli) :: Arka stop LED'i sönük yanıyor, stop arıza uyarısı",
+   "url": "https://www.1erforum.de/threads/ruecklicht-led-f20-rechts-schwaecher.282658/",
+   "not": "Alman BMW 1 Serisi forumunda 'Rücklicht LED F20 rechts schwächer' başlıklı konu F20'de sağ arka LED lambanın öbür taraftan daha sönük yandığını bildiriyor; sayfa açılmadığı için yıl ve çözüm doğrulanamadı."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (E90 / E91, 2005-2011) | Tüm motorlar (model geneli) :: İç kapı kollarının kaplaması eriyor, yapışıyor",
+   "url": "https://www.theautopian.com/old-car-interior-plastics-can-turn-sticky-and-gross-heres-how-i-fixed-it-in-my-bmw/comment-page-2/",
+   "not": "Yazar kendi E90 320d'sinde ön yolcu kapı kolunun yumuşak dokunuşlu kaplamasının yapışkan bir hale gelip çözüldüğünü, sürücü tarafındaki kolun bu kaplamayı taşımadığını ve nedenin UV, ısı ve yağlarla bozulan TPE malzeme olduğunu anlatıyor (model yılı verilmemiş)."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (F30, 2012-2015) | 320i / 328i 2.0 turbo benzin (N20B20) :: Yağ filtresi yuvası contası kaçağı",
+   "url": "https://foreignautomotive.ca/blogs/news/bmw-f30-common-problems",
+   "not": "Kanada'daki Avrupa araç servisi F30 yazısında N20 ve N26 motorlarda yağ filtresi yuvası contası kaçağının özellikle yaygın olduğunu, yanık yağ kokusu, egzoz manifoldundan duman, yerde yağ lekesi ve azalan yağ seviyesiyle kendini gösterdiğini yazıyor (km verilmemiş)."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (F30, 2012-2015) | 320i / 328i 2.0 turbo benzin (N20B20) :: Yağ filtresi yuvası contası kaçağı",
+   "url": "https://eurowerke.com.au/the-5-most-common-bmw-f30-problems-we-see-in-the-workshop/",
+   "not": "Avustralya'daki bağımsız BMW servisi F30 sorunları yazısında yağ filtresi yuvası contasını F serisi BMW'lerde en yaygın yağ kaçaklarından biri sayıyor, belirti olarak yanık yağ kokusu, motor çevresinde yağ ve yerde yağ lekesi veriyor; N20 motoru bu bölümde ayrıca anılmıyor."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (F30, 2012-2019) | Tüm motorlar (model geneli) :: İç kapı kollarının kaplaması eriyor, yapışıyor",
+   "url": "https://www.team-bhp.com/forum/technical-stuff/234478-sticky-interior-door-handles-older-bmws-2.html",
+   "not": "Hindistan'daki forumda bir F30 3 Serisi sahibi kapı kollarının yapışkanlaştığını ve BMW'nin garanti kapsamında değiştirdiğini yazıyor (yıl verilmemiş)."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (G20, 2019-) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, arka balatalar erken bitiyor",
+   "url": "https://g20.bimmerpost.com/forums/showthread/2149742/why-do-rear-brake-pads-need-replacement-before-fronts",
+   "not": "BimmerPost G20 forumunda 2019-2021 330i xDrive ve M340i sahipleri arka balataların önlerden önce bittiğini yazıyor; neden olarak EBD ve DSC'nin arka frenleri daha çok kullanması gösteriliyor, km verilmiyor (tek 14 bin mil örneği pist kullanımı)."
+  },
+  {
+   "sorun": "BMW | 5 Serisi (F10, 2010-2016) | Tüm motorlar (model geneli) :: İç kapı kollarının kaplaması eriyor, yapışıyor",
+   "url": "https://www.team-bhp.com/forum/technical-stuff/234478-sticky-interior-door-handles-older-bmws-2.html",
+   "not": "Hindistan'daki forumda birden fazla F10 520d ve 525 sahibi (biri dört kolun hepsinde) iç kapı kollarının yapışkanlaştığını, bir 2014 520d'de de aynı durumun görüldüğünü yazıyor; neden olarak malzeme kalitesi ve temizleyici tahmin ediliyor."
+  },
+  {
+   "sorun": "BMW | 5 Serisi (G30, 2017-2023) | Tüm motorlar (model geneli) :: 120-140 km/s arasında titreşim",
+   "url": "https://www.g30-forum.de/forum/thread/1568-vibration-zwischen-130-und-140-km-h/?pageNo=7",
+   "not": "Alman G30/G31 forumunda 2017-2020 G31 530d, 530i ve 540i sahipleri 130-140 km/s arasında titreşim yaşadığını, yeni lastik ve kardan mili değişiminin kalıcı çözüm olmadığını yazıyor; bu sayfada neden olarak ön salıncak/çekme çubuğu burçları ve jant-göbek merkezleme tartışılıyor."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Tekerlek tarafından 'çıt çıt' sesi ve yangın riski",
+   "url": "https://www.oeamtc.at/rueckrufaktionen/citroen-c3-c3-aircross-probleme-mit-dem-kabel-der-elektrischen-servolenkung-88960166",
+   "not": "ÖAMTC geri çağırma kaydı, yeni nesil C3 (CC21) ve C3 Aircross (CC24) için elektrikli direksiyon kablo demetinin iki vida arasında sürtünüp kısa devre yapabileceğini, en kötü durumda direksiyon desteğinin kaybı ve/veya kabinde yangın çıkabileceğini söylüyor (Avusturya'da 1.026 araç; ses belirtisi anılmıyor)."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Tekerlek tarafından 'çıt çıt' sesi ve yangın riski",
+   "url": "https://www.clubic.com/actualite-605659-vehicules-sujets-a-un-incendie-en-france-stellantis-les-rappelle-d-urgence.html",
+   "not": "Clubic (23 Mart 2026), 2023-2026 üretimi 1.2 PureTech 48V mikro hibrit C3 ve C3 Aircross dahil Stellantis araçlarında partikül filtresi borusu ile 48V koruma kapağı arasına su girip kıvılcım ve motor bölmesinde yangın çıkabileceği için geri çağırma yapıldığını yazıyor; yalnızca yangın riski alt sorununu doğruluyor, tekerlek sesini değil."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Motor arızası, vites sarsıntısı, erken start-stop",
+   "url": "https://www.sikayetvar.com/en/citroen-us/my-citroen-c4x-developed-a-major-engine-failure-just-after-warranty-expired",
+   "not": "Türkiye'den bir sahip, Mayıs 2023 tescilli C4 X'inde yaklaşık 56.000 km'de (Mayıs 2026) aracı kullanılamaz hale getiren büyük bir motor arızası çıktığını yazıyor; ECU değişimi, vites sarsıntısı ve start-stop anılmıyor."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Klima, kamera, hız sabitleyici ve asistan arızaları",
+   "url": "https://www.sikayetvar.com/citroen/c4-arizalari",
+   "not": "Şikâyetvar'daki C4 arızaları listesinde C4 X etiketli şikâyetlerde sıfır araçta 5. km'de ya da 9. günde güvenlik/sürüş destek sistemlerinin devre dışı kaldığı ve parça için yaklaşık 3 ay beklendiği anlatılıyor (2024-2026 alımlar); klima, kamera ve hız sabitleyici ayrıca anılmıyor."
+  },
+  {
+   "sorun": "Citroen | Nemo / Bipper (2008-2018) | Tüm motorlar (model geneli) :: Ön amortisör üst takozu aşınması",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/36359/citreon-nemo-problems---could-it-be-strut-top-mountings-",
+   "not": "Honest John okur sorusunda 2009 model, yaklaşık 27.000 mil yapmış bir Citroen Nemo'da yavaş giderken ya da dururken direksiyondan gıcırtı geldiği anlatılıyor; soran, Honest John'un bu modellerde üst süspansiyon yatağı arızalarından daha önce söz ettiğini aktarıyor, yanıt da nedenin amortisör üst takozları olabileceğini söylüyor (yaygınlığı doğrulamıyor)."
+  },
+  {
+   "sorun": "Cupra | Formentor (2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, yanıp sönüyor",
+   "url": "https://www.autobild.de/artikel/cupra-problem-mit-infotainment-und-assistenzsystemen-23589401.html",
+   "not": "AUTO BILD (15 Aralık 2023), Formentor VZ sahiplerinde navigasyon, sesli kumanda ve asistanların tekrar tekrar çöktüğünü, park sensörü ve geri görüş kamerasının hata verdiğini, Seat'in sorunları kabul ettiğini ama Temmuz 2023 güncellemesi dahil yazılım güncellemelerinin çözüm getirmediğini yazıyor; ekran donması ve kendiliğinden yeniden başlama açıkça anılmıyor."
+  },
+  {
+   "sorun": "Cupra | Formentor (2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, yanıp sönüyor",
+   "url": "https://www.seatcupra.net/forums/goto/post?id=5030658",
+   "not": "SEATCupra.net Formentor forumunda 'Formentor Plug in Hybrid main touchscreen unit keeps rebooting' başlığında (Mart-Haziran 2023) birden çok sahip dokunmatik ekranın donup döngü halinde yeniden başladığını ve siyah kaldığını yazıyor; bir sahipte 1898 yazılımıyla düzelen arıza OTA güncellemesinden sonra geri gelmiş, bir başkasında üç ay sonra CPU değiştirilmiş."
+  },
+  {
+   "sorun": "DS Automobiles | DS 4 (2021-) | Tüm motorlar (model geneli) :: Gizli kapı kolları arızalanıyor",
+   "url": "https://www.fiches-auto.fr/avis-ds/avis-unique-714-112843-ds-ds4-16-puretech-180-ch-boite-auto-67000-kms-2022-.php",
+   "not": "Fiches-Auto'daki bir sahip yorumu, 2022 model DS4 1.6 PureTech 180 otomatikte (67.000 km) yaklaşık üç yıl sonra (Temmuz 2025) sürücü kapı kolunun artık otomatik dışarı çıkmadığını, 2026'da iki kolun daha arızalandığını, dördüncünün de aynı yolda olduğunu ve DS'in onarımın yalnızca %75'ini karşıladığını yazıyor."
+  },
+  {
+   "sorun": "Dacia | Jogger (2022-) | 1.0 TCe 110 (manuel) :: Volan ve debriyaj arızası",
+   "url": "https://forum-auto.matmut.fr/forum/DACIA/DACIA-JOGGER/JOGGER-1-0-TCE-2023---VOLANT-MOTEUR--TURBO--PANNE-AUTOROUTE/5540819/594870",
+   "not": "Forum Auto Matmut'ta 2023'te sıfır alınmış Jogger 1.0 TCe sahibi (7 Ocak 2026, yaklaşık 60.700 km) garanti kapsamında volan ve debriyajın değiştirildiğini, ardından turbonun da değiştiğini ve son olarak otoyolda gergi makarası kopup triger kayışının düştüğünü yazıyor (tek kullanıcı; tekrar eden volan arızası anılmıyor)."
+  },
+  {
+   "sorun": "Dacia | Jogger (2022-) | 1.0 TCe 110 (manuel) :: Volan ve debriyaj arızası",
+   "url": "https://www.fiches-auto.fr/fiabilite-dacia/fiabilite-705-pannes-dacia-jogger.php",
+   "not": "Fiches-Auto'nun Jogger arıza sayfası 1.0 TCe 110 için 28 sahip yorumunda 9 debriyaj ve 5 volan şikâyeti sayıyor; örneklerde 2022-2023 araçlarda 5.000 km'de debriyaj rulmanı, 24.000 ve 40.000 km'de iki kez volan, 33.000 ve 36.000 km'de iki kez debriyaj+volan değişimi var ve sayfa bu motorda volan ile debriyajın erken aşınabildiğini söylüyor."
+  },
+  {
+   "sorun": "Fiat | 500 (2008-) | 1.2 Fire 69 / 0.9 TwinAir (airbag kapağı sorunu tüm motorlarda ortak) :: Yolcu hava yastığı kapağının şişip çatlaması",
+   "url": "https://www.fiatforum.com/threads/fiat-500-dashboard-blown-where-airbag-is.444827",
+   "not": "FiatForum'da 2012 model bir Fiat 500 sahibi (Kasım 2016) kaza olmadan torpidonun hava yastığı bölümünün şişip çatladığını ve aynı yaştaki birkaç araçta da bunu gördüğünü yazıyor; bir üye sorunun sıcak ülkelerde görüldüğünü ve Fiat'ın bazı sahiplerde torpidoyu değiştirdiğini belirtiyor (yolcu tarafı olduğu açıkça yazılmıyor, motor belirtilmiyor)."
+  },
+  {
+   "sorun": "Fiat | 500 (2008-) | 1.2 Fire 69 / 0.9 TwinAir (airbag kapağı sorunu tüm motorlarda ortak) :: Yolcu hava yastığı kapağının şişip çatlaması",
+   "url": "https://www.hellopeter.com/fiat-group-automobiles-south-africa/reviews/does-the-fiat-500-have-a-manufacturing-airbag-fault-2478530",
+   "not": "Hellopeter'deki bir şikâyette (5 Nisan 2018) 2012 model Fiat 500 1.2 Cabrio sahibi, kaza olmadan yolcu tarafı torpido hava yastığının yaklaşık iki yıldır kalktığını, bayinin torpido değişimi için yaklaşık 20.000 ZAR istediğini ve aynı sorunu yaşayan başka bir 2012 Fiat 500 gördüğünü yazıyor."
+  },
+  {
+   "sorun": "Fiat | 500L (2013-2022) | Tüm motorlar (model geneli) :: Yüksek hızda direksiyonun takılıp geri çekmesi",
+   "url": "https://carcomplaints.com/Fiat/500L/2014/steering/steering_sticking_at_center_position.shtml",
+   "not": "CarComplaints'te 2014 model 500L Trekk 1.4 otomatik sahibi (Aralık 2016, yaklaşık 14.800 mil) direksiyonun orta noktada takıldığını, küçük düzeltmeler için fazladan kuvvet gerektiğini ve yüksek hızda aşırı savrulma olduğunu, bayinin sorunu çözemediğini yazıyor (tek şikâyet; direksiyon kutusu değişimi ve ses anılmıyor)."
+  },
+  {
+   "sorun": "Fiat | Doblo (2010-2022) | 1.3 / 1.6 Multijet (90/105/120) :: EGR ve DPF tıkanması (kısa mesafede)",
+   "url": "https://www.fiatforum.com/threads/doblo-1-6-multijet-limp-mode-dpf.514150",
+   "not": "Doblo 1.6 Multijet sahibi DPF uyarısının sık yandığını, aracın acil moda girip güç kaybettiğini yazıyor; yanıtlarda kısa yolculukların pasif rejenerasyonu engellediği ve tıkanmanın bir belirti olduğu (basınç sensörü/turbo kontrol edilmeli) belirtiliyor; yıl verilmemiş."
+  },
+  {
+   "sorun": "Fiat | Fiorino / Qubo (2008-2020) | 1.3 Multijet 75/80/95 :: Enjektör arızası ve enjektör pulu kaçağı",
+   "url": "https://www.fiatforum.com/threads/fiat-qubo-1-3-diesel.496367/latest",
+   "not": "2011 Qubo 1.3 Multijet (yaklaşık 107 bin mil) sahibi kabine mazot/egzoz kokusu geldiğini yazıyor; yanıtlarda 1.3 dizelde enjektör pullarının kaçırıp koku ve tıslama yaptığı, bir Qubo sahibinin kaçak enjektör pulu yüzünden kabinde kötü koku yaşadığı ve bakır pulların ucuza değiştiği anlatılıyor; güç kaybı ve duman bu sayfada geçmiyor."
+  },
+  {
+   "sorun": "Fiat | Punto Evo / Grande Punto (2009-2018) | 1.3 Multijet 75/95 ve 1.4 Fire 77 (direksiyon ve airbag sorunları tüm motorlarda ortak) :: Yolcu hava yastığı kapağının şişip çatlaması",
+   "url": "https://fiatforum.com/threads/a-crack-in-the-dashboard.358328/page-2",
+   "not": "FiatForum başlığının 2. sayfasında iki Punto Evo sahibi (biri 2010 model) kaza olmadan yolcu hava yastığı bölgesinde torpidonun şişip çatladığını yazıyor; bir sahip İsrail ithalatçısının torpidoyu ücretsiz değiştirdiğini, diğer bildirimlerin çoğunun Fiat 500 olduğunu belirtiyor."
+  },
+  {
+   "sorun": "Fiat | Punto Evo / Grande Punto (2009-2018) | 1.3 Multijet 75/95 ve 1.4 Fire 77 (direksiyon ve airbag sorunları tüm motorlarda ortak) :: Yolcu hava yastığı kapağının şişip çatlaması",
+   "url": "https://forum.quattroruote.it/threads/crepa-sul-cruscotto-punto-evo-2010.128834/post-2441391",
+   "not": "Quattroruote forumunda 2010 Punto Evo (131 bin km) sahibi kaza olmadan torpidonun yolcu tarafında yaklaşık 30 cm'lik çatlak oluştuğunu, sorunun çoğunlukla Fiat 500'de ama Punto'da da görüldüğünü ve Fiat müşteri hizmetlerinin 10 yıllık bakım faturalarını istediğini yazıyor; çatlağın hava yastığı kapağının tam üstünde olduğu belirtilmiyor."
+  },
+  {
+   "sorun": "Fiat | Punto Evo / Grande Punto (2009-2018) | Tüm motorlar (model geneli) :: Yolcu hava yastığı kapağının üstünde çatlak",
+   "url": "https://forum.quattroruote.it/threads/crepa-sul-cruscotto-punto-evo-2010.128834/post-2441391",
+   "not": "Quattroruote forumunda 2010 Punto Evo (131 bin km) sahibi kaza olmadan torpidonun yolcu tarafında yaklaşık 30 cm'lik çatlak oluştuğunu, sorunun çoğunlukla Fiat 500'de ama Punto'da da görüldüğünü ve Fiat müşteri hizmetlerinin 10 yıllık bakım faturalarını istediğini yazıyor; çatlağın hava yastığı kapağının tam üstünde olduğu belirtilmiyor."
+  },
+  {
+   "sorun": "Ford | Fiesta (Mk7, 2008-2017) | Tüm motorlar (model geneli) :: Direksiyon çevrilirken gıcırtı ve ses",
+   "url": "https://www.fordfiesta.org/threads/steering-noise-groans.9314/",
+   "not": "2014 Fiesta 1.0 EcoBoost Titanium (Mk7 makyajlı) sahibi direksiyon çevrilirken inleme/gıcırtı sesi geldiğini, stetoskopla sesin çoğunlukla kolonun direksiyon kutusuna girdiği noktadan, daha az da sağ amortisör üstünden geldiğini yazıyor; bir yanıt amortisör üst takoz rulmanlarını öneriyor, kesin neden yok."
+  },
+  {
+   "sorun": "Ford | Fiesta (Mk7, 2008-2017) | Tüm motorlar (model geneli) :: Direksiyon çevrilirken gıcırtı ve ses",
+   "url": "https://www.fordownersclub.com/forums/topic/37488-fiesta-2010-mk7-steering-knocking/",
+   "not": "Ford Owners Club'ta 'Fiesta 2010 (Mk7) Steering Knocking' başlıklı konu 2010 Fiesta Mk7'de direksiyondan vuruntu sesi geldiğini anlatıyor; sayfa WebFetch bütçesi dolduğu için okunamadı, yalnızca arama sonucundaki başlıkla doğrulandı (aynı sitede 'Re-Grease Noisy Steering Column Shaft - MK7 2011' rehberi de var)."
+  },
+  {
+   "sorun": "Ford | Focus 3 / Focus 2 FL (2008-2018) | 1.6 TDCi (DV6) :: Turbo yağ besleme süzgecinin tıkanması",
+   "url": "https://autotechnician.co.uk/workshop-repair-1-6-tdci-turbo-failure-heres-the-real-cause/",
+   "not": "Atölye dergisi Autotechnician, Focus 1.6 TDCi (ve Peugeot 307 1.6 HDi gibi aynı DV6 motorlu araçlar) turbo arızalarının kökünü enjektör bakır pulu kaçağıyla yağa karışan karbonun turbo yağ besleme rakorundaki tel süzgeci tıkaması ve turbonun yağsız kalması olarak anlatıyor (ölçülen yağ basıncı rölantide 0,8 bar, süzgeç sökülünce 3,4 bar); yıl verilmiyor."
+  },
+  {
+   "sorun": "Ford | Focus 3 / Focus 2 FL (2008-2018) | 1.6 TDCi (DV6) :: Turbo yağ besleme süzgecinin tıkanması",
+   "url": "https://passionford.com/forum/ford-focus-diesel/440553-focus-tdci-1-6-turbo-issue.html",
+   "not": "PassionFord forumunda Focus 1.6 TDCi turbo arızası başlığında üyeler turbo yağ besleme borusundaki süzgecin yağ çamuruyla tıkanıp turboyu yağsız bıraktığını ve yeni turbo takılırken besleme/dönüş borularının değiştirilmesi gerektiğini yazıyor; yıl verilmemiş."
+  },
+  {
+   "sorun": "Ford | Focus 3 / Focus 2 FL (2008-2018) | 1.6 TDCi (DV6) :: Partikül filtresi (DPF) tıkanması",
+   "url": "https://forum.forscan.org/viewtopic.php?p=1117",
+   "not": "FORScan forumunda Focus II 1.6 TDCi (bir üye 2009 model) sahipleri DPF tıkanmasıyla P242F/P2458 kodları, güç kısıtlamalı acil mod ve ~1.800 km'de yedi rejenerasyon gibi sık rejenerasyon yaşadığını; nedenler arasında EGR valfi ve kısa/yavaş yolculukları anıyor."
+  },
+  {
+   "sorun": "Ford | Focus 2 (2004-2011) | Tüm motorlar (model geneli) :: Gösterge paneli arızası, ibreler sıfıra düşüyor",
+   "url": "https://dashtechservices.co.uk/ford-focus-mk2-instrument-cluster-repair.html",
+   "not": "İngiliz bir gösterge onarım atölyesi Focus Mk2/Mk2.5 (2004-2011) göstergesinde seyir hâlinde tüm ibrelerin sıfıra düştüğünü, kilometrede çizgi göründüğünü, immobilizer lambasının yanıp aracın çalışmadığını (U0155, P1260) ve nedeni kart üzerindeki kuru/çatlak lehimler olarak anlatıyor."
+  },
+  {
+   "sorun": "Ford | Focus 3 (2011-2018) | Tüm motorlar (model geneli) :: Bagaja ve stepne yuvasına su girmesi",
+   "url": "https://passionford.com/forum/focus-mk3-4-inc-rs-st-st-line-ecoboost/500248-wet-boot-and-puddle-passenger-footwell-mk3-2012-ecoboost.html",
+   "not": "2012 Focus Mk3 EcoBoost sahibi bagajın ıslandığını ve arka yolcu ayak boşluğunda su biriktiğini, kaynağın arka tampon arkasındaki havalandırma kanallarından ikisinin gevşek ve contasız olması olduğunu, tampon sökülüp dört kanal yeniden contalanınca düzeldiğini yazıyor."
+  },
+  {
+   "sorun": "Ford | Focus 3 (2011-2018) | Tüm motorlar (model geneli) :: Direksiyon kutusu arızası ve sesi",
+   "url": "https://www.fordownersclub.com/forums/topic/151063-focus-mk3-power-steering-rubbing-noise/",
+   "not": "2012 Focus Mk3 sahibi ve 2012 Titanium X sahibi bir başkası direksiyon çevrilirken sürtünme/kazıma sesi geldiğini yazıyor; bir yanıtta benzer sesli başka bir Focus'ta direksiyon kutusunun değiştiği, yenilenmiş kutunun da sonradan keçe kaçırdığı anlatılıyor (bu başlıkta kesin teşhis yok)."
+  },
+  {
+   "sorun": "Ford | Focus 3 (2011-2018) | Tüm motorlar (model geneli) :: Direksiyon kutusu arızası ve sesi",
+   "url": "https://m.carcomplaints.com/Ford/Focus/2013/steering/steering.shtml",
+   "not": "2013 Focus (Mk3, ABD) için 265 direksiyon şikâyeti listeleniyor; sahipler direksiyon çevrilirken öğütme sesi, sertleşme ve elektrikli direksiyon kutusunun (rack) değiştirilmesi gerektiğini yazıyor (ör. 92 bin ve 105 bin mil)."
+  },
+  {
+   "sorun": "Ford | Kuga 2 / Mondeo (2015-2019) | 1.5 EcoBoost 150/182 :: Silindir kapağı çatlağı ve conta yanması",
+   "url": "https://www.fordownersclub.com/forums/topic/160403-kuga-15-ecoboost-engine-replacement/",
+   "not": "2018 Kuga 1.5 EcoBoost 150 PS sahibi tekleme ve soğutma suyu kaybı yaşadığını, servisin conta değişiminin yetmeyeceğini ve motorun değişmesi gerektiğini söylediğini yazıyor; bir moderatör blok/kapağın eğildiğini ve sorunun 180 PS otomatikte daha sık olduğunu belirtiyor."
+  },
+  {
+   "sorun": "Ford | Kuga 2 / Mondeo (2015-2019) | 1.5 EcoBoost 150/182 :: Silindir kapağı çatlağı ve conta yanması",
+   "url": "https://m.carcomplaints.com/Ford/Escape/2017/tsbs/tsb-ssm-48106.shtml",
+   "not": "Ford SSM 48106 (NHTSA TSB 10163592, Temmuz 2019) 2014-2019 Fusion (Mondeo'nun ABD ikizi) ve 2017-2019 Escape (Kuga'nın ABD ikizi) 1.5 EcoBoost'ta soğutma suyu tüketimi ve egzozdan beyaz duman için basınç testi ve silindirlere su sızması doğrulanırsa kısa blok değişimi öngörüyor."
+  },
+  {
+   "sorun": "Ford | Puma (2019-) | Tüm motorlar (model geneli) :: Direksiyondan tıkırtı ve vurma sesi",
+   "url": "https://www.pumaforums.co.uk/viewtopic.php?t=3647",
+   "not": "Ford Puma (2019+) sahip forumunda 'Steering column shaft replaced' başlığı direksiyon mili değişimini konu alıyor; sayfa açılmadı, yalnızca başlık görüldü."
+  },
+  {
+   "sorun": "Ford | Puma (2019-) | Tüm motorlar (model geneli) :: Direksiyondan tıkırtı ve vurma sesi",
+   "url": "https://www.pumaforums.co.uk/viewtopic.php?t=2619",
+   "not": "Aynı forumda 'Knocking / Clunking Noise When Turning Hard Right' başlığı Puma'da tam kilide çevirirken vurma/tıkırtı sesini anlatıyor; sayfa açılmadı, yalnızca başlık görüldü."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Arka frenden ses ve ani fren tutması",
+   "url": "https://www.altroconsumo.it/reclamare/bacheca-dei-reclami/problema-impianto-frenante-for/22a2528b2b4539da15",
+   "not": "İtalyan tüketici derneğinin şikâyet panosunda 28 Ağustos 2024'te alınan Ford Tourneo Courier 2024 sahibi arka frenlerin sık sık kilitlendiğini ya da aniden sert frenlediğini yazıyor (21/07/2025); ses ve pedal boşluğundan söz edilmiyor, km yok."
+  },
+  {
+   "sorun": "Honda | CR-V (RW, 2017-2022) | Tüm motorlar (model geneli) :: Yüksek şehir içi tüketim, bagaj kapağı arızası",
+   "url": "https://www.crvownersclub.com/threads/2017-cr-v-power-liftgate-not-working.209280/",
+   "not": "CR-V sahip forumunda '2017 CR-V Power liftgate not working' başlığı 2017 CR-V'de elektrikli bagaj kapağının çalışmamasını konu alıyor; sayfa açılmadı, yalnızca başlık görüldü."
+  },
+  {
+   "sorun": "Honda | CR-V (RW, 2017-2022) | Tüm motorlar (model geneli) :: Yüksek şehir içi tüketim, bagaj kapağı arızası",
+   "url": "https://www.crvownersclub.com/threads/2018-crv-ex-l%E2%80%A6-power-tailgate-won%E2%80%99t-close-electrically.237626/",
+   "not": "Aynı forumda '2018 CR-V EX-L power tailgate won't close electrically' başlığı 2018 CR-V'de elektrikli bagaj kapağının kapanmamasını anlatıyor; sayfa açılmadı, yalnızca başlık görüldü."
+  },
+  {
+   "sorun": "Honda | Civic (FB7, 2012-2016) | Tüm motorlar (model geneli) :: Boya atması (özellikle beyaz araçlarda)",
+   "url": "https://www.civinfo.com/threads/caution-buying-2013-2015-silver-white-civics-flaking-peeling-paint.433729/",
+   "not": "Civic forumunda 'Caution buying 2013-2015 Silver & White Civics - flaking/peeling paint' başlığı 9. nesil (FB7 ile aynı nesil, Kuzey Amerika sürümü) gümüş ve beyaz Civic'lerde boyanın pul pul dökülmesine karşı uyarıyor; sayfa açılmadı, yalnızca başlık görüldü."
+  },
+  {
+   "sorun": "Honda | Civic (FB7, 2012-2016) | Tüm motorlar (model geneli) :: Boya atması (özellikle beyaz araçlarda)",
+   "url": "https://www.9thgencivic.com/threads/who-has-had-a-repaint-done-under-the-7-year-extended-warranty.218273/",
+   "not": "9. nesil Civic sahip forumunda 'Who has had a repaint done under the 7 year extended warranty?' başlığı, boya sorunu için 7 yıllık uzatılmış garanti kapsamında yeniden boyatılan araçları konu alıyor; sayfa açılmadı, kapsamın hangi yıl/renk olduğu doğrulanamadı."
+  },
+  {
+   "sorun": "Honda | Civic (FC5, 2016-2021) | Tüm motorlar (model geneli) :: Klima kondenseri çatlıyor, gaz kaçırıyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10163799-0001.pdf",
+   "not": "Honda'nın 9 Ağustos 2019 tarihli 19-091 servis bülteni (NHTSA kaydı), 2016-2018 Civic'lerde tedarikçi süreç hatası yüzünden klima kondenseri boru cidarlarında küçük delikler oluşup gaz kaçırabildiğini yazıyor ve kondenser garantisini 3 yıldan 10 yıla uzatıyor (ABD)."
+  },
+  {
+   "sorun": "Honda | Civic (FC5, 2016-2021) | Tüm motorlar (model geneli) :: Klima kondenseri çatlıyor, gaz kaçırıyor",
+   "url": "https://www.carcomplaints.com/news/2019/honda-civic-air-conditioner-lawsuit-condenser.shtml",
+   "not": "24 Aralık 2019 tarihli haber, 2016-2018 Civic'ler için klima kondenseri sızıntısı nedeniyle açılan davayı ve TSB 19-091'deki 'kondenser şartnameye uygun üretilmedi' ifadesini aktarıyor; yabancı cisim hasarı uzatılmış garanti dışında."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.0 T-GDI 100/120 (7DCT) :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://car-recalls.eu/recall/hyundai-bayon-2021-2022-fuel-pump/",
+   "not": "AB Safety Gate (Rapex) 40/2025 uyarısına dayanan kayıt, 1 Nisan 2021-3 Aralık 2022 arasında üretilen Bayon'larda yakıt pompası pervanesinin ısı ve yakıtla şişip gövdeye sürtebildiğini, motorun güç kaybedip aracın durabileceğini yazıyor (Hyundai kodu 51DT07); motor tipi belirtilmiyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.0 T-GDI 100/120 (7DCT) :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://www.kfz-betrieb.vogel.de/auch-hyundai-hat-probleme-mit-der-kraftstoffpumpe-a-bb976675658cb385ce24de5d8ad54b22/",
+   "not": "9 Ekim 2025 tarihli Alman sektör haberi, Türkiye'de Nisan 2021-Ocak 2023 arasında üretilen i20, i20N ve Bayon'larda yakıt pompası pervanesinin şişmesi nedeniyle güç kaybı ve motor durması riskiyle dünya çapında ~182.000, Almanya'da ~18.200 aracın geri çağrıldığını yazıyor; motor tipi belirtilmiyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.0 T-GDI 100/120 (7DCT) :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://www.hyundaiboard.de/thread/38460-r%C3%BCckruf-kraftstoffpumpe-bc3/",
+   "not": "Alman Hyundai forumunda i20 BC3 ve Bayon sahipleri 2025-2026'da yakıt pompası geri çağırma mektuplarını ve değişimleri anlatıyor; Eylül 2021 Bayon sahibi pompanın geri çağırmada değiştirildiğini, ertesi gün yolda kaldığını yazıyor, 1.0 T-GDi (DCT) araçlar adıyla anılıyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.4 MPI 100 :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://car-recalls.eu/recall/hyundai-bayon-2021-2022-fuel-pump/",
+   "not": "AB Safety Gate (Rapex) 40/2025 uyarısına dayanan kayıt, 1 Nisan 2021-3 Aralık 2022 arasında üretilen Bayon'larda yakıt pompası pervanesinin ısı ve yakıtla şişip gövdeye sürtebildiğini, motorun güç kaybedip aracın durabileceğini yazıyor (Hyundai kodu 51DT07); motor tipi belirtilmiyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.4 MPI 100 :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://www.kfz-betrieb.vogel.de/auch-hyundai-hat-probleme-mit-der-kraftstoffpumpe-a-bb976675658cb385ce24de5d8ad54b22/",
+   "not": "9 Ekim 2025 tarihli Alman sektör haberi, Türkiye'de Nisan 2021-Ocak 2023 arasında üretilen i20, i20N ve Bayon'larda yakıt pompası pervanesinin şişmesi nedeniyle güç kaybı ve motor durması riskiyle dünya çapında ~182.000, Almanya'da ~18.200 aracın geri çağrıldığını yazıyor; motor tipi belirtilmiyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.4 MPI 100 :: Yakıt pompası arızası (geri çağırma)",
+   "url": "https://www.hyundaiboard.de/thread/38460-r%C3%BCckruf-kraftstoffpumpe-bc3/",
+   "not": "Alman Hyundai forumunda i20 BC3 ve Bayon sahipleri 2025-2026'da yakıt pompası geri çağırma mektuplarını ve değişimleri anlatıyor; Eylül 2021 Bayon sahibi pompanın geri çağırmada değiştirildiğini, ertesi gün yolda kaldığını yazıyor, 1.0 T-GDi (DCT) araçlar adıyla anılıyor."
+  },
+  {
+   "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, sertleşme ve EPS arızası",
+   "url": "https://www.team-bhp.com/forum/technical-stuff/64655-getz-power-steering-problem.html",
+   "not": "Hindistan'ın büyük otomobil forumunda 'Getz power steering problem' başlığı Hyundai Getz'te direksiyon yardımının sorunlarını konu alıyor; sayfa açılmadı, sistemin EPS mi hidrolik mi olduğu ve yıl doğrulanamadı."
+  },
+  {
+   "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, sertleşme ve EPS arızası",
+   "url": "https://www.team-bhp.com/forum/technical-stuff/65474-getz-hard-power-steering.html",
+   "not": "Aynı forumda 'Getz hard power steering' başlığı Getz'te direksiyonun sertleşmesini anlatıyor; sayfa açılmadı, yalnızca başlık görüldü, tıkırtı sesi doğrulanamadı."
   }
  ],
  "celiskiler": [
@@ -4287,6 +4702,102 @@
   {
    "sorun": "aile bmw-b37-1-5-dizel / egr-valfi :: EGR valfi tıkanması",
    "celiski": "CarChecker'ın BMW 116d F40 raporu EGR valfi/soğutucusu kurum birikimini anlatıyor ama bunun 'yalnızca N47, N57 ve B47 motorlar için geçerli olduğunu, B37 için geçerli olmadığını' yazıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / turbo-emme-kirlenmesi :: Turbo ve emme manifoldunda kirlenme",
+   "celiski": "L'argus kaynağı turbo ya da emme manifoldunu değil EGR valfinin kurumlanmasını anlatıyor; performans düşüşü yerine düzensiz rölanti ve çalışmama belirtisi veriyor; yalnızca 2015'te 5 aylık üretim aralığı için."
+  },
+  {
+   "sorun": "aile audi-2-0-tfsi-soguma-pompasi / pompa-geri-cagirma :: Elektrikli su pompası aşırı ısınıyor (geri çağırma)",
+   "celiski": "Cars.com yazısı 17V002 (yazılım güncellemesi) aşamasını anlatıyor; pompa değişimi 18V229 ile geldi."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-2 :: Akü, start-stop ve sürüş destek gibi elektrik arızaları",
+   "celiski": "Matmut'taki belirti start-stop'un hiç devreye girmemesi; 'araç tam durmadan motoru kapatma' değil."
+  },
+  {
+   "sorun": "aile subaru-fb20 / yag-tuketimi :: Aşırı yağ tüketimi",
+   "celiski": "Kaynaklar sorunu segman/kısa blok kusuruna bağlıyor ve TSB kapsamını 2012-2013 (manuelde 2014-2015) 2.0 modellerle sınırlıyor; mevcut kaynaktaki 0W-20/5W-30 yağ açıklamasını desteklemiyor."
+  },
+  {
+   "sorun": "aile volvo-drive-e-b4204t / segman-yag-tuketimi :: Segman yüzünden aşırı yağ tüketimi (2015-2016)",
+   "celiski": "Dava kapsamı 2013-2016 ve 2.5 beş silindirli motoru da içeriyor; Drive-E kodu (B4204T) adı geçmiyor. CarComplaints 2015 S60 şikâyetleri 2.0 ve 2.5 motorları karıştırıyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "celiski": "Za Rulem birikintiyi 'karbon' değil 'yağ birikintisi' olarak tanımlıyor ve tüm Prince ailesi (Peugeot/Citroën EP6, Mini N16/N18) için anlatıyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / su-pompasi :: Su pompasının erken aşınması, hararet",
+   "celiski": "Za Rulem sorunu BMW modeli belirtmeden tüm Prince ailesi için anlatıyor; aşınmayı pompanın kendisinden çok tahrik kasnağına bağlıyor."
+  },
+  {
+   "sorun": "aile fca-pentastar-3-6 / yag-filtresi-yuvasi :: Yağ soğutucusu ve filtre yuvası sızıntısı",
+   "celiski": "Kaynaklar sızıntının çoğu zaman motor vadisinden arkaya, şanzımana aktığını söylüyor (egzoza damlama tek yangın örneğinde geçiyor); The Autopian sorunu 2016 sonrası 'Upgrade' motorlarda daha seyrek buluyor."
+  },
+  {
+   "sorun": "aile fca-pentastar-3-6 / kulbutor-asinmasi :: Külbütör ve eksantrik mili aşınması (Pentastar tıkırtısı)",
+   "celiski": "The Autopian sorunu 2013 (dava kapsamı 2014+ öncesi) motorda anlatıyor ve teklemeden/güç kaybından söz etmiyor; diag.net'te bir teknisyen 2016 sonrası ve AH serisi külbütörlerin daha az arızalı olabileceğini söylüyor (doğrulanmamış)."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / fren-balata-islik :: Frenlerden ıslık sesi",
+   "celiski": "Şikâyet e-Power'ı, model yılını ve sesin ıslık olduğunu ya da sac parçaların diske sürtmesini doğrulamıyor; yalnızca J12 dönemi Qashqai'de çözülemeyen balata sesi bildiriyor (zayıf destek)."
+  },
+  {
+   "sorun": "aile toyota-ad-ftv-2-0-2-2-d4d / silindir-kapak-contasi :: Silindir kapak contası arızası (en çok 2.2 D-4D)",
+   "celiski": "Elektroda'da bazı üyeler su kaybının conta yerine EGR soğutucusundan kaynaklanabildiğini, bir üye EGR soğutucusu değişiminin sorunu çözdüğünü yazıyor; konu sahibinin aracında beyaz duman ve yağ köpüğü yok."
+  },
+  {
+   "sorun": "Audi | A3 (8Y, 2020-) | 35 TFSI 1.5 (48V hafif hibrit, S tronic) :: 48V hafif hibrit ve alternatör arızası",
+   "celiski": "audiownersclub.com'da sahipler A6/A7/Q7/A8 için 7 yıllık uzatılmış kapsam/geri çağırma (UK R/2020/265) olduğunu ama A3'ün kapsanmadığını ('different on the A3', 'technical bulletin does not cover A3's') yazıyor; Ekşi'deki ABD/Kanada 7 yıl ek garanti iddiası A3 için doğrulanmadı."
+  },
+  {
+   "sorun": "BMW | 5 Serisi (G30, 2017-2023) | Tüm motorlar (model geneli) :: 120-140 km/s arasında titreşim",
+   "celiski": "g30-forum.de sayfasında (7. sayfa) arka aks burçları ya da hidrolik burç çözümü geçmiyor; titreşim ön salıncak/çekme çubuğu burçlarına ve göbek merkezlemesine bağlanıyor."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Tekerlek tarafından 'çıt çıt' sesi ve yangın riski",
+   "celiski": "Kaynaklarda tekerlek tarafından 'çıt çıt' sesi anılmıyor. Que Choisir ve ÖAMTC'ye göre yangın riski iki ayrı geri çağırmadan geliyor: direksiyon kablo demetinin iki vida arasında sürtünmesi (üretim 24.02.2025-21.05.2025) ve 48V hibritte partikül filtresi ile marş/48V koruma kapağının yakınlığı (motor bölmesi yangını); ikincisi tekerlek sürtünmesiyle ilgili değil."
+  },
+  {
+   "sorun": "Fiat | Punto Evo / Grande Punto (2009-2018) | 1.3 Multijet 75/95 ve 1.4 Fire 77 (direksiyon ve airbag sorunları tüm motorlarda ortak) :: Yolcu hava yastığı kapağının şişip çatlaması",
+   "celiski": "Quattroruote başlığında 2010 Punto Evo Abarth'ı sekiz yıl kullanan bir üye hiç çatlak görmediğini ve hava yastığı kapağı çatlamasının Punto'nun değil Fiat 500'ün sorunu olduğunu savunuyor."
+  },
+  {
+   "sorun": "Fiat | Punto Evo / Grande Punto (2009-2018) | Tüm motorlar (model geneli) :: Yolcu hava yastığı kapağının üstünde çatlak",
+   "celiski": "Quattroruote başlığında 2010 Punto Evo Abarth'ı sekiz yıl kullanan bir üye hiç çatlak görmediğini ve hava yastığı kapağı çatlamasının Punto'nun değil Fiat 500'ün sorunu olduğunu savunuyor."
+  },
+  {
+   "sorun": "Ford | Focus 3 (2011-2018) | Tüm motorlar (model geneli) :: Direksiyon kutusu arızası ve sesi",
+   "celiski": "CarComplaints'teki şikâyetlerin çoğu ses değil, elektrikli direksiyon desteğinin tamamen kesilmesi (EPAS arızası) üzerine; ses daha az anılıyor."
+  },
+  {
+   "sorun": "Ford | Kuga 2 / Mondeo (2015-2019) | 1.5 EcoBoost 150/182 :: Silindir kapağı çatlağı ve conta yanması",
+   "celiski": "Ford SSM 48106'ya göre suyun silindire sızması durumunda kısa blok değiştiriliyor ve geri dönen tüm 1.5 silindir kapakları muayeneyi geçmiş; yani Ford kaynağı arızayı kapak çatlağına değil bloğa bağlıyor. Ford Owners Club'ta da çatlaktan değil blok/kapak eğilmesinden söz ediliyor."
+  },
+  {
+   "sorun": "Honda | Accord (X, 2017-2023) | Tüm motorlar (model geneli) :: CVT hızı sınırlıyor, şehir içi tüketim yüksek",
+   "celiski": "hondainfocenter.com (Honda ABD) 2018 Accord'da çoğu donanımda arka koltuğun 60/40 katlandığını yazıyor; 'tek parça yatar' iddiası en azından ABD donanımları için tutmuyor. team-bhp.com'daki bir sahip (2024 model, XI. nesil) şehir içi 6-7 l/100 km bildiriyor; farklı nesil olduğu için doğrudan çelişki sayılmaz."
+  },
+  {
+   "sorun": "Honda | Civic (FB7, 2012-2016) | Tüm motorlar (model geneli) :: Boya atması (özellikle beyaz araçlarda)",
+   "celiski": "Kaynaklar Kuzey Amerika 9. nesil Civic'leri (FB2/FG) anlatıyor; Türkiye üretimi FB7 sedan aynı nesil ama doğrudan FB7 değil. civinfo başlığı yalnız beyazı değil gümüşü de anıyor."
+  },
+  {
+   "sorun": "Honda | Civic (FC5, 2016-2021) | Tüm motorlar (model geneli) :: Klima kondenseri çatlıyor, gaz kaçırıyor",
+   "celiski": "Honda bülteni arızayı üretim kaynaklı boru cidarı delikleri olarak tanımlıyor ve yalnızca 2016-2018 model ABD Civic'lerini kapsıyor; 2019-2021 ve Türkiye üretimi FC5 kapsamı belirtilmiyor. Taş/yabancı cisim kaynaklı çatlaklar garanti uzatmasının dışında tutuluyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.0 T-GDI 100/120 (7DCT) :: Yakıt pompası arızası (geri çağırma)",
+   "celiski": "Üretim aralığı kaynağa göre değişiyor: car-recalls.eu Bayon için 1 Nisan 2021-3 Aralık 2022, kfz-betrieb Nisan 2021-Ocak 2023 veriyor; hyundaiboard'da 2023 model araçların kapsam dışı olabileceği konuşuluyor. Arıza nedeni kaynaklarda pompa pervanesinin şişmesi olarak veriliyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.4 MPI 100 :: Yakıt pompası arızası (geri çağırma)",
+   "celiski": "Üretim aralığı kaynağa göre değişiyor: car-recalls.eu Bayon için 1 Nisan 2021-3 Aralık 2022, kfz-betrieb Nisan 2021-Ocak 2023 veriyor; hyundaiboard'da 2023 model araçların kapsam dışı olabileceği konuşuluyor. Arıza nedeni kaynaklarda pompa pervanesinin şişmesi olarak veriliyor."
+  },
+  {
+   "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, sertleşme ve EPS arızası",
+   "celiski": "Hindistan Getz'leri ile Türkiye'de satılan Getz'lerin direksiyon sistemi (EPS/hidrolik) aynı olmayabilir; sayfalar okunamadığı için doğrulanamadı."
   }
  ]
 }
