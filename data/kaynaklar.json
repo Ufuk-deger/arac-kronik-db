@@ -1851,6 +1851,86 @@
       "guven": "orta",
       "ana_sayfa": "https://www.nbcmiami.com",
       "not": "NBC'nin Miami yerel haber kanalının sitesi."
+    },
+    "gazeteoksijen.com": {
+      "ad": "Gazete Oksijen",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://gazeteoksijen.com",
+      "not": "Türk ulusal haber sitesi ve haftalık gazete."
+    },
+    "nissanownersclub.com": {
+      "ad": "Nissan Owners Club",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.nissanownersclub.com",
+      "not": "Birleşik Krallık merkezli Nissan sahipleri forumu."
+    },
+    "system7.co.nz": {
+      "ad": "ALLTRANZ (Teknic bültenleri)",
+      "ulke": "AU",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://alltranzau.s08.system7.co.nz/",
+      "not": "Avustralya/Yeni Zelanda merkezli otomatik şanzıman parça tedarikçisinin teknik bülten sayfası (system7.co.nz barındırması)."
+    },
+    "expressandstar.com": {
+      "ad": "Express & Star",
+      "ulke": "UK",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.expressandstar.com",
+      "not": "Birleşik Krallık bölgesel gazetesi; otomotiv bölümünde PA Media (PA Motoring) içerikleri yayımlıyor."
+    },
+    "runboard.com": {
+      "ad": "Australian X-Trail Forum",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://baustralianxtrail.runboard.com",
+      "not": "Avustralyalı Nissan X-Trail sahiplerinin runboard üzerinde barındırılan modele özel forumu."
+    },
+    "nissanforums.com": {
+      "ad": "NissanForums",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.nissanforums.com",
+      "not": "Kuzey Amerika ağırlıklı genel Nissan sahipleri forumu."
+    },
+    "autosafety.org": {
+      "ad": "The Center for Auto Safety",
+      "ulke": "US",
+      "tur": "resmi",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autosafety.org",
+      "not": "ABD’de kâr amacı gütmeyen tüketici güvenliği kuruluşu; geri çağırma, soruşturma ve NHTSA şikâyetlerini model bazında derliyor."
+    },
+    "giga.de": {
+      "ad": "GIGA",
+      "ulke": "DE",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.giga.de/",
+      "not": "Almanya'nın teknoloji ve tüketici haber sitesi; otomobil geri çağırmalarını KBA kaynaklı haberleştiriyor."
+    },
+    "fdm.dk": {
+      "ad": "FDM (Forenede Danske Motorejere)",
+      "ulke": "DK",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://fdm.dk/",
+      "not": "Danimarka'nın en büyük otomobil sahipleri kulübünün haber ve tüketici sitesi."
+    },
+    "garagewire.co.uk": {
+      "ad": "Garage Wire",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://garagewire.co.uk",
+      "not": "İngiltere'de bağımsız servisler için yayımlanan otomotiv sektör/teknik dergisi."
     }
   }
 }

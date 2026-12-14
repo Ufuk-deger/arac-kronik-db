@@ -4120,6 +4120,326 @@
    "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
    "url": "https://m.carcomplaints.com/Mercedes-Benz/C300/2018/tsbs/tsb-li8285-p-071453.shtml",
    "not": "CarComplaints'teki Mercedes-Benz servis bülteni LI82.85-P-071453 (NHTSA TSB 10179966, 31 Temmuz 2020) 2018 model C300 (W205) için 'SOS hizmeti etkinleştirilmedi', 'Mercedes me connect hizmetleri çalışmıyor' ve yanlış saat/gösterge mesajı durumlarını bildiriyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://mbworld.org/forums/c-class-w206/841571-48v-issue-problem-3.html",
+   "not": "Ağustos-Ekim 2022 tarihli W206 C-Class forum konusunda sahipler 48V sistem uyarısıyla aracın çalışmadığını, hafif hibrit gücünün kaybolduğunu ve 48V batarya değişimi yapıldığını yazıyor (sıfır alınmış 2022 C200 Estate yaklaşık 3.200 km'de); yalnızca batarya / şarj alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://car-recalls.eu/common-problems/mercedes-benz/c-class",
+   "not": "2021 sonrası C-Class için 29.09.2021-15.06.2022 arası üretilen araçlarda bazı 12V ve 48V şase (topraklama) bağlantı cıvatalarıyla ilgili bir geri çağırma listeleniyor; sayfadaki metin kesik olduğu için yangın riski ifadesi görülemedi, yalnızca batarya bağlantısı geri çağırma alt sorununu kısmen doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | E Serisi (W214, 2023-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://gazeteoksijen.com/ekonomi/btkdan-otomobilde-akilli-hizmetlere-izin-cikti-152746",
+   "not": "19 Nisan 2022 tarihli haber, BTK'nın 2018'den beri bağlantılı otomobillerde katma değerli veri hizmetlerini (uzaktan erişim, canlı trafik vb.) yasakladığını, bu yüzden Mercedes-Benz dahil markaların bu özellikleri sunamadığını ve yeni kuralla 2023 başından itibaren BTK onayı ve yerli internet sağlayıcısı anlaşmasıyla açılabileceğini yazıyor; Mercedes me ya da W214 adı geçmiyor, sorunun Türkiye'deki arka planını doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | E Serisi (W214, 2023-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://mbworld.org/forums/e-class-w214/925414-unable-activate-mercedes-me-egypt.html?nojs=1",
+   "not": "Mart 2026 tarihli forum konusunda 2024 E200 (W214) sahibi, yetkili bayiden aldığı araçta Mercedes me'nin etkinleştirilemediğini, QR ile girişin başarısız olduğunu ve uygulamada özelliklerin kullanılamadığını yazıyor; neden olarak yerel düzenleme ve lisans gösteriliyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQE (2022-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://gazeteoksijen.com/ekonomi/btkdan-otomobilde-akilli-hizmetlere-izin-cikti-152746",
+   "not": "19 Nisan 2022 tarihli haber, BTK'nın 2018'den beri bağlantılı otomobillerde katma değerli veri hizmetlerini yasakladığını ve Mercedes-Benz dahil markaların bu özellikleri sunamadığını yazıyor; EQE adı geçmiyor, sorunun Türkiye'deki arka planını doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQS (2021-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://gazeteoksijen.com/ekonomi/btkdan-otomobilde-akilli-hizmetlere-izin-cikti-152746",
+   "not": "19 Nisan 2022 tarihli haber, BTK'nın 2018'den beri bağlantılı otomobillerde katma değerli veri hizmetlerini yasakladığını ve Mercedes-Benz dahil markaların bu özellikleri sunamadığını yazıyor; EQS adı geçmiyor, sorunun Türkiye'deki arka planını doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | GLB (X247, 2019-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V679-9737.pdf",
+   "not": "Ekim 2022 tarihli NHTSA geri çağırma belgesi, yalnızca 2021 model GLB'de (X247, yaklaşık 4 araç) daha önceki mekanik hasar nedeniyle ESP ünitesine nem girip ESP ve ABS işlevlerinin devre dışı kalabileceğini, gösterge panelinde uyarı lambaları ve ESP arıza mesajları çıkacağını yazıyor; yalnızca ABS/ESP alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | S Serisi (W223, 2020-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://gazeteoksijen.com/ekonomi/btkdan-otomobilde-akilli-hizmetlere-izin-cikti-152746",
+   "not": "19 Nisan 2022 tarihli haber, BTK'nın 2018'den beri bağlantılı otomobillerde katma değerli veri hizmetlerini yasakladığını ve Mercedes-Benz dahil markaların bu özellikleri sunamadığını yazıyor; S Serisi adı geçmiyor, sorunun Türkiye'deki arka planını doğruluyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | S Serisi (W223, 2020-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://mbworld.org/forums/s-class-w223/883505-mercedes-w223-s-class-no-internet-connection.html",
+   "not": "Forum konusunda Bulgaristan'da tescilli S400d (W223) sahibi, aracın aylardır internete bağlanmadığını, 4G'nin sürekli 'bağlanıyor' kaldığını ve Mercedes me'nin etkinleştirilemediğini yazıyor; bayinin yazılım güncellemesi ve iletişim modülü değişimi çözmemiş, Ocak 2025'te başka bir sahip aynı sorunu bildirmiş."
+  },
+  {
+   "sorun": "Mini | Countryman E (U25, 2024-) | Elektrik (Countryman E 41GA / SE ALL4 81GA; 66,5 / 64,7 kWh) :: Cam krikosu, cam tavan, fren gıcırtısı ve diğer kusurlar",
+   "url": "https://cars.com/research/mini-countryman-2025/recalls",
+   "not": "2025 MINI Countryman için Eylül 2024 tarihli 24V697000 geri çağırmasını listeliyor: entegre fren kontrol modülündeki servo motor kaynakları kırılıp fren servo desteği ve ABS/DSC kaybolabiliyor; yalnızca fren servosu geri çağırması alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Nissan | Micra (K13, 2010-2017) | 1.2 (CVT otomatik) :: CVT şanzıman arızası (P173A / P173C)",
+   "url": "https://www.honestjohn.co.uk:443/askhj/answer/64818/nissan-micra-cvt-gearbox-issues---a-common-problem-",
+   "not": "Aralık 2015 tarihli okur sorusunda Mart 2011'de sıfır alınan CVT'li K13 Micra'nın yaklaşık 70.000 km'de (44.000 mil) şanzıman değişimi gerektirdiği söyleniyor ve Honest John bunun yaygın olduğunu, Nissan CVT'lerinin iyi olmadığını yanıtlıyor; belirti ve arıza kodu verilmiyor."
+  },
+  {
+   "sorun": "Nissan | Micra (K13, 2010-2017) | 1.2 (CVT otomatik) :: CVT şanzıman arızası (P173A / P173C)",
+   "url": "https://micra.org.uk/threads/dying-k13-auto.68459",
+   "not": "Nisan 2017 tarihli forum konusunda 2013 tescilli K13 Micra 1.2 otomatik (CVT) sahibi, yaklaşık 43.000 km'de (27.000 mil) özellikle uzun yolculuktan sonra aracın gaza tepki vermediğini, yetkili servisin şanzımanın değişmesi gerektiğini ve bunun üretim kusuru olduğunu söylediğini yazıyor; arıza kodu ya da uyarı lambası çıkmamış."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11 FL / J12, 2019-) | 1.3 DIG-T 140/158 (2021 sonrası 12V hafif hibrit, Xtronic CVT) :: Termostat arızası, uyarısız soğutma suyu kaybı",
+   "url": "https://www.nissanownersclub.com/forums/topic/34921-thermostat-housing-failed-leading-to-engine-failure",
+   "not": "İngiltere sahip forumunda birden çok 2019-2021 Qashqai (J11, 1.3 DIG-T) sahibi termostat gövdesinin çatlayıp soğutma suyunun uyarısız kaybolduğunu, motorun yolda stop edip conta/motor arızasına yol açtığını yazıyor; Almanya’dan bir J11 1.3 sahibi bilirkişinin termostat ve gövdesini kusurlu bulduğunu aktarıyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11 FL / J12, 2019-) | 1.3 DIG-T 140/158 (2021 sonrası 12V hafif hibrit, Xtronic CVT) :: Termostat arızası, uyarısız soğutma suyu kaybı",
+   "url": "https://www.fiches-auto.fr/avis-nissan/avis-unique-457-112541-nissan-qashqai-2-13-tce-140-ch-85-000km-boite-manuelle-2019.php",
+   "not": "2019 model Qashqai 1.3 DIG-T 140 sahibi motorun 85.000 km’de termostat/su gövdesinin zamanla patlaması yüzünden öldüğünü yazıyor; uyarı verip vermediği ayrıca belirtilmiyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11 FL / J12, 2019-) | 1.3 DIG-T 140/158 (2021 sonrası 12V hafif hibrit, Xtronic CVT) :: Hafif hibrit akü ve start-stop arızası",
+   "url": "https://forum-auto.matmut.fr/forum/NISSAN/QASHQAI-III/IMPOSSIBLE-DE-DEMARRER-NISSAN-QASHQAI/4949657/594734",
+   "not": "Qashqai III (J12) sahibi 2023’te aracın çalışmadığını, tüm uyarıların ve Start&Stop lambasının yandığını yazıyor; bir mild hybrid Tekna sahibi tekrarlayan çalışmama için iki kez yol yardımı çağırdığını ve çözümün hafif hibrit marş-alternatörünün değişimi olduğunu belirtiyor (akünün park sonrası boşaldığı açıkça söylenmiyor)."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11 FL / J12, 2019-) | 1.3 DIG-T 140/158 (2021 sonrası 12V hafif hibrit, Xtronic CVT) :: Hafif hibrit akü ve start-stop arızası",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/224417/are-flat-batteries-on-hybrids-left-parked-a-common-problem-",
+   "not": "2024 model Qashqai (J12) e-POWER sahibi 12V akünün havalimanında iki hafta park ettikten sonra tamamen boşaldığını yazıyor; Honest John bunun birçok hibrit üreticisinde görüldüğünü ve küçük 12V akülerden kaynaklandığını söylüyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11 FL / J12, 2019-) | 1.3 DIG-T 140/158 (2021 sonrası 12V hafif hibrit, Xtronic CVT) :: Hafif hibrit akü ve start-stop arızası",
+   "url": "https://autoexpress.co.uk/nissan/qashqai/368934/long-term-test-nissan-qashqai-e-power-tekna-pete-gibson",
+   "not": "Auto Express’in Qashqai (J12) e-POWER Tekna uzun süreli testinde araç otoparkta beklerken birkaç uyarı mesajından sonra tamamen ölmüş, RAC 12V akünün 9 volta düştüğünü bulmuş; Nissan aküyü sağlam bulmuş."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11, 2014-2020) | 1.6 dCi 130 (R9M, Xtronic CVT) :: Xtronic CVT beyni arızası (P17F1) ve silkeleme",
+   "url": "https://alltranzau.s08.system7.co.nz/news/teknic-003/",
+   "not": "Avustralyalı şanzıman parça/yenileme firması Alltranz’ın 2021 teknik bülteni, Qashqai J11 ve X-Trail T32’de (JF016E/JF017E Xtronic CVT ailesi) TCM’nin silkeleme algıladığında P17F1 kodunu kaydettiğini, valf gövdesi değişiminin tek başına yetmediğini ve zincir/kasnak hasarında revizyon gerektiğini yazıyor; motor ve yıl belirtilmiyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Yanlış hız uyarıları ve ani otonom frenleme",
+   "url": "https://www.expressandstar.com/news/motors/2026/02/27/long-term-report-what-makes-the-nissan-qashqai-so-popular/",
+   "not": "PA Motoring ekibinin makyajlı Qashqai (J12) 1.3 DIG-T MHEV 158 uzun süreli testi (Şubat 2026), trafik işareti tanımanın ana yol yanındaki otopark tabelasını (5 mph) okuyup sürücüye çok düşük hız limiti gösterdiğini yazıyor; ani otonom fren söz konusu edilmiyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J12, 2021-) | Tüm motorlar (model geneli) :: Trim gıcırtısı, tıkırtı ve rüzgâr sesi",
+   "url": "https://www.qashqaiforums.co.uk/viewtopic.php?t=16349",
+   "not": "Qashqai Forums’ta ‘Squeaking on facelifted J12 e-Power’ başlığı makyajlı J12 e-POWER’da kabin gıcırtısını konu alıyor; site araç sunucusuna kapalı olduğu için içerik ve yıl doğrulanamadı."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T31, 2007-2014) | 2.0 dCi (M9R) :: DPF tıkanması ve arıza lambası",
+   "url": "https://baustralianxtrail.runboard.com/t126694",
+   "not": "Avustralya X-Trail sahip forumunun T31 dizel bölümündeki başlık, T31 dizel X-Trail’de partikül filtresi (DPF) hatası nedeniyle motor arıza lambasının yandığını bildiriyor; sayfa açılamadığı için yıl ve ayrıntılar doğrulanamadı."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T31, 2007-2014) | 2.0 dCi (M9R) :: DPF tıkanması ve arıza lambası",
+   "url": "https://www.fiches-auto.fr/avis-nissan/avis-unique-260-45314-nissan-x-trail-20-dci-150-ch-96000-2008-se.php",
+   "not": "2008 model X-Trail 2.0 dCi 150 (T31) sahibi 96.000 km’de tekrarlayan DPF (FAP) sorunu, güç kaybı ve motor arıza lambası bildiriyor, filtre serviste temizlenmiş; aynı modelin başka bir sahibi temizlik sonrası sorunun sürdüğünü yazıyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T32, 2014-2021) | 1.6 dCi (R9M, Xtronic CVT) :: Xtronic CVT silkelemesi ve P17F1 kodu",
+   "url": "https://alltranzau.s08.system7.co.nz/news/teknic-003/",
+   "not": "Avustralyalı şanzıman parça/yenileme firması Alltranz’ın 2021 teknik bülteni, Qashqai J11 ve X-Trail T32’de (JF016E/JF017E Xtronic CVT ailesi) TCM’nin silkeleme algıladığında P17F1 kodunu kaydettiğini, valf gövdesi değişiminin tek başına yetmediğini ve zincir/kasnak hasarında revizyon gerektiğini yazıyor; motor ve yıl belirtilmiyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T32, 2014-2021) | 1.6 dCi (R9M, Xtronic CVT) :: Xtronic CVT silkelemesi ve P17F1 kodu",
+   "url": "https://www.carsguide.com.au/nissan/x-trail/problems/transmission",
+   "not": "Avustralya CarsGuide okur sorularında 2014 model X-Trail (CVT) sahibi kalkışta silkeleme ve titreşim bildiriyor; yanıt CVT aşınmasıyla çelik kayışın kaydığını ve Kuzey Amerika’daki servis bültenlerinin Avustralya araçlarını kapsamadığını söylüyor; motor ve P17F1 kodu belirtilmiyor."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Klima kendiliğinden ayar değiştiriyor",
+   "url": "https://www.nissanforums.com/threads/possible-problem-with-climate-control-brand-new-23-rogue.280904/",
+   "not": "2023 model Nissan Rogue (X-Trail T33’ün ABD ikizi) sahibi klimayı manuelde 72°F’ye ayarladığı halde sistemin kendiliğinden Auto moda geçip 75°F’ye döndüğünü ve hava yönünü değiştirdiğini yazıyor; diğer 2022-2023 sahipleri benzer tutarsızlıklar bildiriyor, bayi sorunu tekrarlayamamış."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Multimedya sistemi arızaları",
+   "url": "https://www.autosafety.org/vehicle-safety-check/2021-nissan-rogue/",
+   "not": "Center for Auto Safety’nin 2021 Nissan Rogue (X-Trail T33’ün Kuzey Amerika ikizi) sayfası, multimedya ünitesinin yeniden başlayıp geri görüş kamerasını devre dışı bıraktığı için yazılım güncellemesiyle giderilen geri çağırmaları (Nissan R22B8/R22C1 ve R22A5, 2022) listeliyor; sahip şikâyetlerinde ekranın sürüşte yeniden başladığı da geçiyor."
+  },
+  {
+   "sorun": "Opel | Astra Electric (2023-2025) | Elektrik (54 kWh, 115 kW / 156 PS) :: Yokuşta araç ters yöne gidiyor (geri çağırma)",
+   "url": "https://www.giga.de/news/fehler-bei-e-auto-opel-holt-astra-electric-zurueck-in-die-werkstaetten/",
+   "not": "GIGA, Astra L Electric (2023 üretimi) için motor ve gövde kontrol üniteleri arasındaki iletişim hatası nedeniyle yokuşta park halinden kalkarken aracın frene basılana kadar yanlış yöne gidebildiğini, dünyada 1.466 (Almanya'da 843) aracın geri çağrıldığını ve atölyede yazılım güncellemesi yapıldığını yazıyor."
+  },
+  {
+   "sorun": "Opel | Astra Electric (2023-2025) | Elektrik (54 kWh, 115 kW / 156 PS) :: Yokuşta araç ters yöne gidiyor (geri çağırma)",
+   "url": "https://car-recalls.eu/opel-astra-electric-roll-opposite-direction-kba/amp",
+   "not": "Car-recalls.eu, KBA 013243 numaralı geri çağırmada 2023 üretimi 1.466 Astra Electric'te motor ve gövde kontrol ünitesi iletişim hatasıyla immobilizer verisinin yanlış okunduğunu ve aracın kalkışta ters yöne gidebildiğini, çözümün motor kontrol ünitesi yazılım güncellemesi olduğunu belirtiyor."
+  },
+  {
+   "sorun": "Opel | Astra H (2004-2010) | Tüm motorlar (model geneli) :: Soğutma suyu seviye sensörü hatalı uyarı veriyor",
+   "url": "https://www.elektroda.com/rtvforum/topic3416252.html",
+   "not": "Elektroda forumunda 2004-2005 Astra H 1.6 benzinli (Z16XEP) sahibi, seviye doğru olduğu halde 'Coolant Low' uyarısının çıktığını, yedek su deposundaki şamandıralı (reed) sensörün dibe çökmesinin uyarıyı tetiklediğini yazıyor; depo değişimine rağmen uyarı sürmüş."
+  },
+  {
+   "sorun": "Opel | Astra H / J (2005-2015) | 1.3 CDTI 90/95 (manuel ve Easytronic) :: Easytronic şanzımanda sarsıntı ve arıza",
+   "url": "https://www.carcomplaints.com/Opel/Astra/2005/transmission/easytronic_not_working_properly.shtml",
+   "not": "CarComplaints'te İstanbul'dan bir 2005 Opel Astra (H) Easytronic sahibi daha ilk 1.000 km'de göstergedeki vites harfinin kaybolduğunu ve şanzımanın 2. viteste takılıp 1'e dönmediğini yazıyor; bildirilen çözüm şanzıman beyninin değişimi (tek şikâyet, motor belirtilmemiş)."
+  },
+  {
+   "sorun": "Opel | Corsa D / E (2006-2019) | 1.3 CDTI 75/95 (Multijet) :: Triger zinciri uzaması",
+   "url": "https://www.boards.ie/discussion/2057107443/opel-corsa-1-3cdti-timing-chain-replacement",
+   "not": "Boards.ie'de 2006 Opel Corsa 1.3 CDTI (yaklaşık 80.000 mil) sahibi triger zincirinin çalıştırmada yağ basıncı oluşana kadar çok ses yaptığını ve sonra da hafif tıkırdadığını yazıyor; bir yanıt sorunu GM'nin Fiat'a göre uzun yağ bakım aralığına bağlıyor ve zincirin erken değiştirilmesini öneriyor."
+  },
+  {
+   "sorun": "Peugeot | 208 / 2008 (2012-2019) | Tüm motorlar (model geneli) :: Arka kapı cam fitilleri erken yırtılıyor",
+   "url": "https://carcomplaints.com/Peugeot/2008/2015/windows_windshield/rear_door_window_seals_have_torn_window_seals_have_raised.shtml",
+   "not": "CarComplaints'te Ankara'dan bir 2015 Peugeot 2008 sahibi yaklaşık 87.000 milde arka kapı cam fitillerinin yırtılıp kalktığını, bir ustanın camların büyük olduğunu ve fitili aşındırdığını söylediğini, yetkili servisin ise durumu normal aşınma saydığını yazıyor (tek şikâyet)."
+  },
+  {
+   "sorun": "Peugeot | 208 / 2008 (II, 2019-) | Tüm motorlar (model geneli) :: Multimedya ekranı donuyor, kendiliğinden kapanıyor",
+   "url": "https://www.forum-peugeot.com/Forum/threads/probl%C3%A8me-%C3%89cran-tactile-fige-aleatoirement.126061/",
+   "not": "Forum-Peugeot'da Peugeot 208 II (P21, 2019 sonrası) sahipleri ve bir Aralık 2020 2008 sahibi dokunmatik ekranın rastgele donduğunu, yan menü tuşlarının yanıt vermediğini, bazılarında ekranın tamamen kararıp saatler sonra açıldığını yazıyor; yazılım güncellemesi, kablo demeti ve ekran değişimi kalıcı çözüm olmamış."
+  },
+  {
+   "sorun": "Peugeot | 301 (2012-) | 1.2 VTi / PureTech 82 (EB2F) :: Aşırı yağ tüketimi",
+   "url": "https://www.largus.fr/actualite-automobile/consommation-anormale-dhuile-la-liste-des-moteurs-a-risque-8672389.html",
+   "not": "L'argus, PSA'nın 82 hp 1.2 VTi (EB2F ailesi) motorunu aşırı yağ tüketen motorlar arasında sayıyor; 208 için Ağustos 2016'ya kadar üretilen araçlarda görüldüğünü ve 2016'da düzeltildiğini yazıyor, 301'i adıyla anmıyor."
+  },
+  {
+   "sorun": "Peugeot | 301 (2012-) | 1.2 VTi / PureTech 82 (EB2F) :: Aşırı yağ tüketimi",
+   "url": "https://fdm.dk/nyheder/bilist/2016-12-lille-motor-med-stort-olieforbrug",
+   "not": "Danimarka otomobil kulübü FDM (Aralık 2016), Peugeot ve Citroën'in ortak 82 hp 1.2 EB2 benzinli motorunda 1.000 km'de 1 litreye varan yağ tüketimi olduğunu, üretimin 3 Kasım'da değiştirildiğini ve ithalatçıların 5 yıl / 150.000 km'ye kadar 0,25 l/1.000 km üzerini karşıladığını yazıyor; model adı vermiyor."
+  },
+  {
+   "sorun": "Peugeot | 308 (T9, 2013-2021) | Tüm motorlar (model geneli) :: Arka traversten gıcırtı ve çatlak",
+   "url": "https://www.forum-peugeot.com/Forum/threads/bruit-essieu-arri%C3%A8re-308-t9-2018.135622/",
+   "not": "Forum-Peugeot'ta 2018 model, 43.000 km'deki 308 T9 sahibi düşük hızda arka akstan tıkırtı geldiğini yazıyor; yanıtlarda önceki 308'lerde köpükle doldurulması gereken travers sorunları olduğu ve 2018'de traversin değiştirildiği söyleniyor."
+  },
+  {
+   "sorun": "Peugeot | 308 (T9, 2013-2021) | Tüm motorlar (model geneli) :: Arka traversten gıcırtı ve çatlak",
+   "url": "https://forum-auto.matmut.fr/forum/PEUGEOT/308/BRUIT-SUR-LE-TRAIN-ARRIERE-DE-MA-308/2474153/244",
+   "not": "Matmut forumunda 2015 'yeni model' 308 (22.100 km) sahibi arkadan ses geldiğini, ustasının bunun bilinen bir Peugeot geri çağırması olduğunu söylediğini yazıyor; 2017 tarihli yanıt arka düzenin tasarım hatası olduğunu, genleşen köpük enjekte edilerek garanti sonrası da ücretsiz giderildiğini ve yeni araçların fabrikadan köpüklü geldiğini anlatıyor."
+  },
+  {
+   "sorun": "Peugeot | 508 (II, 2018-) | Tüm motorlar (model geneli) :: Cam tavan açılmıyor, yarım kalıyor, çıtalar çatlıyor",
+   "url": "https://www.forum-peugeot.com/Forum/threads/d%C3%A9faut-carroserie-toit-ouvrant.121958/",
+   "not": "Forum-Peugeot'un 508 (R8, 2018-) bölümündeki 2020-2023 başlığında sahipler cam tavan çerçevesi arızası nedeniyle parça değişimi, açılmadan önce 1-2 saniye takılan ve değiştirilen tavan, tümsekte tavandan gelen ses ve kilitlenen (bloquée) cam tavan bildiriyor."
+  },
+  {
+   "sorun": "Renault | Captur 2 (2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı (Easy Link) donuyor",
+   "url": "https://www.largus.fr/actualite-automobile/fiabilite-dacia-et-renault-ecran-noir-pour-le-systeme-multimedia-easy-link-30036520.html",
+   "not": "L'argus, Captur 2 dahil 12 Renault/Dacia modelinde Easy Link ekranının uzaktan güncellemeden sonra 'Software update: Initializing' mesajıyla sürekli siyah kaldığını, nedenin güncelleme hatası ya da radyo beyni iç arızası olduğunu ve Temmuz 2024'te teyp değişimi için teknik operasyon başladığını yazıyor; yıl vermiyor."
+  },
+  {
+   "sorun": "Renault | Captur 2 (2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı (Easy Link) donuyor",
+   "url": "https://communaute-etech.renault.fr/forum/RENAULT/EASYLINK/PANNE-EASY-LINK-CAPTUR-2022/4724487/594601",
+   "not": "Renault'nun resmî topluluk forumunda Ocak 2022'den beri Captur 2 kullanan sahip, Easy Link ekranının bir aydan uzun süredir 'initializing' mesajıyla siyah kaldığını, bayinin radyo arızası teşhis edip parça sipariş ettiğini yazıyor; Renault yetkilisi Easylink için onarım akışı kurulduğunu söylüyor."
+  },
+  {
+   "sorun": "Renault | Clio 3 (2005-2012) | Tüm motorlar (model geneli) :: Elektrikli direksiyon arızası, direksiyon sertleşiyor",
+   "url": "https://www.largus.fr/actualite-automobile/defaillance-de-la-direction-sur-les-clio-iii-et-modus-3008370.html",
+   "not": "L'argus, 1 Temmuz 2008 - 31 Ocak 2009 arasında üretilen Clio III ve Modus'ta TRW elektrikli direksiyonun iki elektronik parçasının korozyonla erken bozulduğunu, direksiyonun önce düşük hızda sertleşip sonra uyarı lambasıyla yardımın kesildiğini ve Renault'nun 2011'de kolon değişimi için özel teknik operasyon (OTS) başlattığını yazıyor."
+  },
+  {
+   "sorun": "Renault | Kadjar (2015-2022) | 1.3 TCe 140 (EDC) :: Külbütör kapağı çevresinden yağ terlemesi",
+   "url": "https://www.planeterenault.com/forum/megane-iv-suintement-huile-haut-moteur-bruit-etrange-au-demarrage-t54547.html?amp=1",
+   "not": "Planète Renault'ta 2019 model, 40.000 km'deki Mégane IV 1.3 TCe 140 sahibi motorun üst kısmında külbütör kapağı contasından geldiğini düşündüğü yağ terlemesini anlatıyor; moderatör terlemenin üç silindir boyunca yaygın olduğunu, bayi ise bunu normal saydığını yazıyor (Kadjar değil, aynı motor ailesi)."
+  },
+  {
+   "sorun": "Renault | Megane 2 (2002-2010) | Tüm motorlar (model geneli) :: Cam krikosu arızası, cam inmiyor ya da çıkmıyor",
+   "url": "https://www.fiches-auto.fr/fiabilite-renault/fiabilite-64-pannes-renault-megane-2.php",
+   "not": "Fiches-Auto Mégane 2 (2002-2008) güvenilirlik sayfası cam krikosu mekanizmalarını modelin en belirgin kusurlarından biri sayıyor; 1.6 115 hp ve 1.5 dCi 85/105 hp sahip yorumlarında da sürücü camı arızası geçiyor."
+  },
+  {
+   "sorun": "Renault | Megane 2 (2002-2010) | Tüm motorlar (model geneli) :: Cam krikosu arızası, cam inmiyor ya da çıkmıyor",
+   "url": "https://www.planeterenault.com/forum/megane-ii-vitres-qui-tombent-t1352.html?amp=1",
+   "not": "Planète Renault'ta Aralık 2002 üretimi Megane II sahipleri camın 'grrr' sesiyle kapı içine düştüğünü, servisin krikonun telinin koptuğunu söylediğini anlatıyor (plastik parça değil tel kopması olarak anlatılmış)."
+  },
+  {
+   "sorun": "Renault | Megane 3 / Fluence (2009-2016) | Tüm motorlar (model geneli) :: Ön cam altından kabine su girmesi",
+   "url": "https://www.planeterenault.com/forum/megane-iii-megane-l-eau-de-pluie-coule-sur-mes-pieds-a-grande-eau-regle-t47044.html?amp=1",
+   "not": "Planète Renault'ta 11/2008 tescilli Mégane III 1.5 dCi sahibi yağmurda sürücü ve yolcu tarafı halısının ıslandığını, ön cam ızgarası temizliğinin işe yaramadığını, sonunda tıkanan tahliye kapakçıkları (clapets d'évacuation) temizlenince sorunun bittiğini yazıyor."
+  },
+  {
+   "sorun": "Renault | Scenic 2 / Grand Scenic 2 (2003-2009) | Tüm motorlar (model geneli) :: Kolçak altındaki sürgülü konsol açılmıyor",
+   "url": "https://www.fiches-auto.fr/fiabilite-renault/fiabilite-74-pannes-renault-scenic-2.php",
+   "not": "Fiches-Auto Scénic 2 sayfasındaki sahip yorumlarında 1.5 dCi 80 hp için 'orta saklama bölmesi arızalı' (rangement central HS) ve 1.5 dCi 100 hp için 'orta kolçak arızalı' deniyor; kilitlenme ya da neden ayrıntısı yok, zayıf doğrulama."
+  },
+  {
+   "sorun": "Renault | Scenic 2 / Grand Scenic 2 (2003-2009) | Tüm motorlar (model geneli) :: Anahtar kartı okunmuyor, araç açılmıyor",
+   "url": "https://www.fiches-auto.fr/fiabilite-renault/fiabilite-74-pannes-renault-scenic-2.php",
+   "not": "Fiches-Auto Scénic 2 güvenilirlik sayfası elektronik arızalar arasında eller serbest kart ve kart okuyucuyu sayıyor; 1.5 dCi 105 hp (2004) sahibi kartlardan birinin bir ay sonra algılanmadığını, 1.6 115 hp ve 1.5 dCi 100 hp sahipleri çalıştırma kartının bozulduğunu yazıyor."
+  },
+  {
+   "sorun": "Seat | Leon (KL, 2020-) | 1.0 eTSI 110 / 1.5 eTSI 130/150 (48V hafif hibrit, DSG) :: 48V hafif hibrit sistem ve marş jeneratörü arızası",
+   "url": "https://www.seatcupra.net/forums/threads/48v-vehicle-electrical-system-error.478475/",
+   "not": "SeatCupra.net forumunda 2021 Leon FR Hybrid (eTSI) sahibi 'Hata: Tahrik sistemi' ve 'Hata: 48V araç elektrik sistemi, yola çıkmayın' uyarılarını ve sonrasında zor çalışan, sarsılan motoru anlatıyor; neden doğrulanmamış, ikinci 2021 Leon FR 1.0 sahibi yalnızca tahrik sistemi hatası ve güç kaybı bildiriyor."
+  },
+  {
+   "sorun": "Seat | Leon (KL, 2020-) | Tüm motorlar (model geneli) :: SOS sistemi arıza uyarısı, hoparlörden 'pıt pıt' sesi",
+   "url": "https://www.seatcupra.net/forums/threads/sos-error.466070/",
+   "not": "SeatCupra.net Leon MK4 (2020-) bölümündeki 16 sayfalık başlıkta en az altı sahip (biri Mart 2021 üretimi) göstergede 'Hata: Acil arama, servise gidin' uyarısını, orta hoparlörden tıkırtı/patlama sesini ve uyarının yeniden başlatınca ya da yaklaşık 15 dakikada kendiliğinden geçmesini anlatıyor; bir sahipte SOS ünitesi değişince sorun bitmiş."
+  },
+  {
+   "sorun": "Seat | Leon (5F, 2013-2020) | Tüm motorlar (model geneli) :: Kapı, gösterge paneli ve konsoldan tıkırtı",
+   "url": "https://www.seatcupra.net/forums/threads/rattles-squeaking-noise-in-the-door-area.392034/page-9",
+   "not": "SeatCupra.net Leon Mk3 (2012-2020) bölümündeki 14 sayfalık başlıkta 2013-2014 üretimi araç sahipleri ön ve arka kapı döşemelerinden, gösterge panelinden, hız göstergesinden ve radyo çevresinden tıkırtı geldiğini, bayinin kampanya/parça uygulamasına rağmen bazılarında sesin sürdüğünü yazıyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | 1.0 TSI 95/110 (DSG) :: DSG kavrama ısınması, sarsıntı ve mekatronik arızası",
+   "url": "https://www.briskoda.net/forums/topic/515678-kamiq-dsg-shudder/",
+   "not": "BRISKODA'da 2023'te sıfır alınan Kamiq 1.0 DSG sahibi yaklaşık 18.000 milde DSG'nin geri viteste ve 1-2 vites arasında aralıklı titreyip sarsıldığını, bayinin arızayı tekrarlayamadığını, diğer sahiplerin deneyimine göre kavrama paketi ve/veya mekatronik ünitesinden şüphelendiğini yazıyor (aşırı ısınma uyarısı anılmıyor, teşhis doğrulanmamış)."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | 1.0 TSI 95/110 (DSG) :: DSG kavrama ısınması, sarsıntı ve mekatronik arızası",
+   "url": "https://www.fiches-auto.fr/fiabilite-skoda/fiabilite-687-pannes-skoda-kamiq.php",
+   "not": "Fiches-Auto Kamiq güvenilirlik sayfası kuru kavramalı DSG7 (DQ200) şanzımanın kalkışta sarsıntı yapabileceğini genel olarak söylüyor; motor ya da yıl belirtmiyor, aşırı ısınma ve mekatronik arızası anılmıyor, zayıf doğrulama."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | 1.0 TSI e-TEC 110 / 1.5 TSI 150 (48V hafif hibrit, DSG) :: 48V hafif hibrit (e-TEC) ve alternatör arızası",
+   "url": "https://www.briskoda.net/forums/topic/536276-12v-error-48v-error-driveshaft-failure-loss-of-drive/",
+   "not": "2022 Octavia Estate 1.0 TSI e-TEC DSG sahibi aralıklı 12V/48V hata uyarılarından sonra seyir halinde tahriki tamamen kaybettiğini, Skoda servisinin 48V aküyü arızalı bulup garanti sonrası iyi niyetle değiştirdiğini yazıyor (2025)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Multimedya kendiliğinden açılıyor, ses yükseliyor",
+   "url": "https://www.briskoda.net/forums/topic/516103-volume-keeps-turning-up/?page=4",
+   "not": "Octavia Mk4 (2021) sahipleri sesin kendiliğinden yükseldiğini, multimedyanın yeniden başladığını, araç kilitliyken açılıp kapandığını ve parkta maksimum seste müzik çalıp aküyü bitirdiğini; bir sahibin garantiden MMI ve ekran değişimi aldığını yazıyor (CarPlay/Android Auto anılmıyor)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Bagaj kapağından ses geliyor",
+   "url": "https://www.briskoda.net/forums/topic/493481-constant-creaking-and-rattling-from-boot/page/2/",
+   "not": "Octavia Mk4 (2020-) sahipleri bagajdan sürekli gıcırtı/takırtı geldiğini, nedenin çoğunlukla bagaj kapağı yaylı tampon/kamaları olduğunu ve bayinin bunları ücretsiz değiştirdiğini; bazılarında arka koltuk kilidi ya da menteşenin kaynak olduğunu yazıyor."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.briskoda.net/forums/topic/536276-12v-error-48v-error-driveshaft-failure-loss-of-drive/",
+   "not": "2022 Octavia Estate 1.0 TSI e-TEC DSG sahibi 12V/48V hata ve asistan uyarılarının ardından yolda tahriki kaybettiğini, servisin 48V aküyü arızalı bulup değiştirdiğini anlatıyor."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: 48V sistem, tahrik ve start-stop arızası, yolda kalma",
+   "url": "https://www.briskoda.net/forums/topic/509510-error-drive-system-please-visit-workshop-and-unable-to-start-car/",
+   "not": "2021-2023 Octavia IV (2.0 TSI vRS, 2.0 TDI) sahipleri 'Error: drive system' uyarısı ve aracın çalışmaması bildiriyor; bayiler yazılım güncellemesi, yakıt pompası kontrol ünitesi ve sensör değişimiyle çözmeye çalışmış (48V değil, tahrik sistemi hatası alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Sürüş asistanı hataları ve sebepsiz panik fren",
+   "url": "https://carexpert.com.au/car-news/skoda-working-on-fix-for-travel-assist-issue",
+   "not": "CarExpert (Ağustos 2022) Octavia, Karoq, Kodiaq ve Superb sahiplerinin birkaç saniyede bir 'Travel Assist unavailable' uyarısı ve ikaz sesi aldığını, direksiyon değişimine rağmen sürdüğünü ve VW Avustralya'nın kalıcı çözümün fabrikayla arandığını söylediğini yazıyor (panik fren anılmıyor)."
+  },
+  {
+   "sorun": "Skoda | Superb (IV, 2024-) | Tüm motorlar (model geneli) :: Art arda gelen asistan ve tahrik sistemi uyarıları",
+   "url": "https://www.briskoda.net/forums/topic/531175-has-anyone-experienced-any-malfunctions-with-their-2025-skoda-superb/",
+   "not": "2024-2025 Superb Mk4 sahipleri (2025) 12V sistem arızası uyarısı ve akü boşalmasıyla çalışmama, 'Travel Assist/Front Assist kullanılamıyor' uyarıları, kendiliğinden geçen asistan hataları ve çok sayıda yazılım güncellemesi bildiriyor; bazıları PHEV."
+  },
+  {
+   "sorun": "Skoda | Superb (IV, 2024-) | Tüm motorlar (model geneli) :: Art arda gelen asistan ve tahrik sistemi uyarıları",
+   "url": "https://www.briskoda.net/forums/topic/525919-software-failure-not-so-superb/page/10/",
+   "not": "Ekim-Aralık 2024'te teslim alınan Superb Mk4 sahipleri (2.0 TSI, 1.5, TDI, PHEV) asistan sistemi arızaları ve sarı uyarı lambaları bildiriyor; 2 Aralık 2024 yazılım güncellemesinden sonra bazılarında uyarıların bir hafta içinde geri geldiği yazılıyor (aynı alan adı, ek site sayılmaz)."
+  },
+  {
+   "sorun": "Skoda | Yeti (2009-2017) | Tüm motorlar (model geneli) :: Kapı kablo demeti kopuyor: cam, ayna ve kilit arızası",
+   "url": "https://honestjohn.co.uk/askhj/answer/46146/skoda-yeti-wiring-fault---should-i-ask-the-dealer-to-pay-for-repairs-",
+   "not": "Honest John okur sorusunda (2013) 3 yıllık garantisi yeni bitmiş bir Yeti'de yolcu tarafı camların, merkezi kilidin ve elektrikli aynaların çalışmadığı, bayinin ön yolcu kapısı ile A direği arasındaki kablolarda çok sayıda kopukluk bulduğu anlatılıyor."
+  },
+  {
+   "sorun": "Skoda | Yeti (2009-2017) | Tüm motorlar (model geneli) :: Kapı kablo demeti kopuyor: cam, ayna ve kilit arızası",
+   "url": "https://garagewire.co.uk/?p=235134",
+   "not": "Garage Wire'ın 2023 tarihli atölye yazısında bir Yeti'de arka sağ kapının kilitlenmediği ve camın çalışmadığı, nedenin A direği ile kapı arasında kopmuş bir kablo (LIN hattı) olduğu ve tamir kitiyle onarıldığı anlatılıyor."
+  },
+  {
+   "sorun": "Subaru | XV (2012-2017) | 2.0 benzinli boxer :: Aşırı yağ tüketimi",
+   "url": "https://www.cars.com/articles/2012-2015-subaru-oil-issue-1420684822907/",
+   "not": "Cars.com (2016) Subaru'nun aşırı yağ tüketimi servis bülteni 02-157-14R'nin 2.0 litre 2012-2013 XV Crosstrek'i (ve 2014-2015 manuel Crosstrek'i) kapsadığını, çözüm olarak kısa bloğun 8 yıl/100.000 mil uzatılmış garantiyle değiştirildiğini yazıyor."
+  },
+  {
+   "sorun": "Subaru | XV (2012-2017) | 2.0 benzinli boxer :: Aşırı yağ tüketimi",
+   "url": "https://www.torquenews.com/1084/subaru-issues-updated-tsb-excessive-oil-consumption-issue",
+   "not": "Torque News (2015) güncellenen TSB 02-157-14R'nin 2.0 litre 2013 XV Crosstrek'i de kapsadığını, yağ tüketim testinden sonra segman yerine kısa bloğun değiştirildiğini aktarıyor."
   }
  ],
  "celiskiler": [
@@ -5050,6 +5370,78 @@
   {
    "sorun": "Mercedes-Benz | A Serisi / CLA / GLA (W176 / C117 / X156, 2012-2019) | Tüm motorlar (model geneli) :: Direksiyon açı sensörü arızası, ESP ve PRE-SAFE uyarısı",
    "celiski": "mbworld başlığında açı sensörü/direksiyon modülü kesin neden olarak doğrulanmamış, yalnızca şüphe ediliyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "celiski": "car-recalls.eu sayfası geri çağırmayı 12V/48V topraklama bağlantısı olarak veriyor; bataryanın kendisi için değil."
+  },
+  {
+   "sorun": "Mercedes-Benz | E Serisi (W214, 2023-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "celiski": "mbworld kaynağı Türkiye değil Mısır için; aynı W214 modelinde yerel düzenleme yüzünden Mercedes me'nin etkinleşmemesini anlatıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | S Serisi (W223, 2020-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "celiski": "mbworld kaynağı Türkiye değil Bulgaristan için; BTK kısıtı değil, nedeni belirsiz bir bağlantı arızası anlatıyor."
+  },
+  {
+   "sorun": "Mini | Countryman E (U25, 2024-) | Elektrik (Countryman E 41GA / SE ALL4 81GA; 66,5 / 64,7 kWh) :: Cam krikosu, cam tavan, fren gıcırtısı ve diğer kusurlar",
+   "celiski": "cars.com'daki 24V697000 geri çağırması Countryman S ALL4 ve JCW ALL4 için veriliyor, elektrikli E / SE ALL4 adı geçmiyor; 24V104000 ise mevcut NHTSA kaynağıyla aynı kampanya."
+  },
+  {
+   "sorun": "Nissan | Micra (K13, 2010-2017) | 1.2 (CVT otomatik) :: CVT şanzıman arızası (P173A / P173C)",
+   "celiski": "micra.org.uk konusunda arıza kodu ve uyarı lambası yok, belirti silkeleme değil ısınınca gaza tepkisizlik; HonestJohn kaynağı belirti vermiyor."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11 FL / J12, 2019-) | 1.3 DIG-T 140/158 (2021 sonrası 12V hafif hibrit, Xtronic CVT) :: Hafif hibrit akü ve start-stop arızası",
+   "celiski": "Honest John ve Auto Express kaynakları 1.3 DIG-T hafif hibrit değil, J12 e-POWER için; Matmut forumundaki çözüm akü değil hafif hibrit marş-alternatörü değişimi; Auto Express’te Nissan aküyü sağlam bulmuş."
+  },
+  {
+   "sorun": "Nissan | Qashqai (J11, 2014-2020) | 1.6 dCi 130 (R9M, Xtronic CVT) :: Xtronic CVT beyni arızası (P17F1) ve silkeleme",
+   "celiski": "Alltranz bülteninde motor ve yıl belirtilmiyor; J11 geneli için."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T32, 2014-2021) | 1.6 dCi (R9M, Xtronic CVT) :: Xtronic CVT silkelemesi ve P17F1 kodu",
+   "celiski": "Alltranz ve CarsGuide kaynaklarında motor belirtilmiyor; CarsGuide’daki araç 2014 model (Avustralya’da büyük olasılıkla benzinli CVT)."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Klima kendiliğinden ayar değiştiriyor",
+   "celiski": "Kaynak X-Trail T33 değil, aynı platformdaki ABD modeli Rogue (2022-2023) için; klima borusu/eksik vida konusu doğrulanmadı."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Multimedya sistemi arızaları",
+   "celiski": "Kaynak X-Trail T33 değil, aynı platformdaki ABD modeli Rogue (2021) için; geri çağırma ABD’ye özgü SiriusXM/geri görüş kamerası bağlantılı."
+  },
+  {
+   "sorun": "Opel | Astra H / J (2005-2015) | 1.3 CDTI 90/95 (manuel ve Easytronic) :: Easytronic şanzımanda sarsıntı ve arıza",
+   "celiski": "carcomplaints.com şikâyetinde motor belirtilmiyor; 1.3 CDTI olduğu doğrulanamadı."
+  },
+  {
+   "sorun": "Peugeot | 301 (2012-) | 1.2 VTi / PureTech 82 (EB2F) :: Aşırı yağ tüketimi",
+   "celiski": "L'argus sorunu Ağustos 2016'ya kadar üretilen motorlarla sınırlıyor (Ağustos ve Kasım 2016'da düzeltme); kayıt 2012-sürüyor diyor."
+  },
+  {
+   "sorun": "Peugeot | 308 (T9, 2013-2021) | Tüm motorlar (model geneli) :: Arka traversten gıcırtı ve çatlak",
+   "celiski": "Bir forum yanıtı 2018 model T9'da traversin değiştirildiğini ve sorunun kalmadığını söylüyor; sorun 2013-2017 üretimine daha uygun olabilir."
+  },
+  {
+   "sorun": "Renault | Clio 3 (2005-2012) | Tüm motorlar (model geneli) :: Elektrikli direksiyon arızası, direksiyon sertleşiyor",
+   "celiski": "L'argus OTS'yi yalnızca 07/2008-01/2009 üretimi araçlarla sınırlıyor; kayıt 2005-2012 model geneli diyor."
+  },
+  {
+   "sorun": "Renault | Kadjar (2015-2022) | 1.3 TCe 140 (EDC) :: Külbütör kapağı çevresinden yağ terlemesi",
+   "celiski": "Bayi ve bir üye terlemeyi normal / kozmetik sayıyor."
+  },
+  {
+   "sorun": "Skoda | Octavia (A8, 2020-) | Tüm motorlar (model geneli) :: Bagaj kapağından ses geliyor",
+   "celiski": "Briskoda'da yağlamanın sesi kalıcı çözdüğünü söyleyen bir sahip var; yağlamanın sadece birkaç gün etkili olduğu bu sayfada doğrulanmıyor."
+  },
+  {
+   "sorun": "Skoda | Yeti (2009-2017) | Tüm motorlar (model geneli) :: Kapı kablo demeti kopuyor: cam, ayna ve kilit arızası",
+   "celiski": "Honest John 2013'teki yanıtında bu arızayı daha önce duymadıklarını yazıyor (yaygın kusur olduğunu teyit etmiyor); hava yastığı uyarısı alt sorunu yeni kaynaklarda geçmiyor."
+  },
+  {
+   "sorun": "Subaru | XV (2012-2017) | 2.0 benzinli boxer :: Aşırı yağ tüketimi",
+   "celiski": "Bültenler ABD pazarı için 2012-2013 (manuelde 2014-2015) XV/Crosstrek'i kapsıyor; 2016-2017 XV için kaynakta kapsama yok."
   }
  ]
 }
