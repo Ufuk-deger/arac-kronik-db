@@ -1211,6 +1211,102 @@
       "guven": "yüksek",
       "ana_sayfa": "https://www.vehiclerecalls.gov.au",
       "not": "Avustralya Altyapı ve Ulaştırma Bakanlığı'nın resmî araç geri çağırma veritabanı."
+    },
+    "t-j.ru": {
+      "ad": "T—Ж (Тинькофф Журнал)",
+      "ulke": "RU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://t-j.ru",
+      "not": "Rus finans ve tüketici dergisi; araç rehberlerinde sahip ve okur deneyimlerini derliyor."
+    },
+    "milligazete.com.tr": {
+      "ad": "Milli Gazete",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.milligazete.com.tr",
+      "not": "Ulusal Türk günlük gazetesinin haber sitesi."
+    },
+    "iatn.net": {
+      "ad": "iATN (International Automotive Technicians Network)",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.iatn.net",
+      "not": "Profesyonel oto teknisyenlerinin vaka paylaştığı üyelikli teknik yardım ağı."
+    },
+    "ev-database.org": {
+      "ad": "EV Database",
+      "ulke": "NL",
+      "tur": "toplayici",
+      "guven": "orta",
+      "ana_sayfa": "https://ev-database.org",
+      "not": "Elektrikli araçların teknik verilerini ve hava koşuluna göre gerçek menzil tahminlerini derleyen bağımsız veri tabanı."
+    },
+    "carwow.es": {
+      "ad": "Carwow España",
+      "ulke": "ES",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carwow.es",
+      "not": "Otomobil karşılaştırma ve satış platformu Carwow'un İspanyolca haber bölümü."
+    },
+    "carbuyer.co.uk": {
+      "ad": "Carbuyer",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carbuyer.co.uk/",
+      "not": "İngiliz otomobil inceleme sitesi (Autovia grubu); sahip yorumları da yayımlar."
+    },
+    "carsguide.com.au": {
+      "ad": "CarsGuide",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carsguide.com.au/",
+      "not": "Avustralya'nın köklü otomobil haber ve ikinci el inceleme sitesi."
+    },
+    "irishtimes.com": {
+      "ad": "The Irish Times (Motors)",
+      "ulke": "IE",
+      "tur": "haber",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.irishtimes.com/",
+      "not": "İrlanda'nın köklü gazetesi; otomobil bölümünde ikinci el alım rehberleri yayımlar."
+    },
+    "rac.co.uk": {
+      "ad": "RAC Drive",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.rac.co.uk/drive/",
+      "not": "İngiliz yol yardım kuruluşu RAC'ın otomobil inceleme ve tavsiye bölümü."
+    },
+    "elektroda.com": {
+      "ad": "Elektroda",
+      "ulke": "PL",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.elektroda.com/",
+      "not": "Polonya merkezli büyük elektronik ve otomotiv elektroniği forumu."
+    },
+    "google.com": {
+      "ad": "uk.rec.cars.maintenance (Google Groups)",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "düşük",
+      "ana_sayfa": "https://groups.google.com/g/uk.rec.cars.maintenance",
+      "not": "İngiltere'nin eski Usenet otomobil bakım tartışma grubu, Google Groups arşivi."
+    },
+    "classicsworld.co.uk": {
+      "ad": "Classics World",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://classicsworld.co.uk/",
+      "not": "İngiliz klasik ve modern klasik otomobil dergisinin sitesi; model alım rehberleri yayımlar."
     }
   }
 }
