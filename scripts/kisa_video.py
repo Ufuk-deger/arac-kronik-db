@@ -634,7 +634,7 @@ class SorunSahne:
 
 
 class SonSahne:
-    """Kapanış: Caronic işareti ibresiyle gelir, 'kaydet' çağrısı, adres, uyarı."""
+    """Kapanış: Caronic işareti ibresiyle gelir, 'kaydet' çağrısı, adres, Instagram ve YouTube hesapları, uyarı."""
 
     def __init__(self, sen, p, ayar):
         self.p, self.renk = p, AMBER
@@ -644,6 +644,8 @@ class SonSahne:
         self.cagri = ortali_yazi(I(42, 400), f"{sen['model']} için bilinen tüm kronik sorunlar", SOLUK, en=820)
         adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
         self.adres = ortali_yazi(Y(70), adres, ANA_ACIK, en=900, satir_ara=1.0) if adres else None
+        hesaplar = " · ".join(gorunen for _, gorunen, _ in su.sosyal_baglantilar(ayar))
+        self.sosyal = ortali_yazi(I(36, 600), hesaplar, ACIK, en=900, satir_ara=1.0) if hesaplar else None
         self.uyari = ortali_yazi(I(26, 400), "Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez.",
                                  (120, 132, 158), en=820, satir_ara=1.35)
 
@@ -669,6 +671,10 @@ class SonSahne:
         if self.adres:
             a = kolay((lt - 0.7) / 0.4)
             koy_merkez(L, self.adres, W / 2, 1030 + self.cagri.height + 70, s=0.9 + 0.1 * vo.zipla((lt - 0.7) / 0.4), a=a)
+        if self.sosyal:
+            a = kolay((lt - 0.85) / 0.4)
+            y = 1030 + self.cagri.height + 70 + (self.adres.height // 2 + 40 if self.adres else 0)
+            koy(L, saydam(self.sosyal, a), (W - self.sosyal.width) / 2, y + 20 * (1 - a))
         a = kolay((lt - 1.0) / 0.5)
         koy(L, saydam(self.uyari, a), (W - self.uyari.width) / 2, 1330)
         return L
@@ -782,6 +788,9 @@ def paylasim_metni(g, sen, sorunlar, metinler, ayar):
     maddeler = "\n".join(f"{i + 1}. {kisa_metin(c, g, metinler)[0]}" for i, c in enumerate(sorunlar))
     adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
     uyari = "Bilgiler sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."
+    hesap = {ad: gorunen for ad, gorunen, _ in su.sosyal_baglantilar(ayar)}
+    yt_ek = f"Instagram: {hesap['Instagram']}" if "Instagram" in hesap else ""
+    ig_ek = f"YouTube: {hesap['YouTube']}" if "YouTube" in hesap else ""
     yt_baslik = f"{marka} {ad} Kronik Sorunları | Almadan Önce İzle #shorts"
     yt_etiket = ", ".join(dict.fromkeys([f"{model} {motor} sorunları", f"{marka} {model} kronik sorunlar", f"{model} {motor}",
                                          f"{model} kronik sorun"] + ([f"{model} {sanz}", f"{model} {motor} {sanz} sorunları"] if sanz else [])
@@ -795,6 +804,7 @@ Açıklama:
 {maddeler}
 
 {f"{model} için bilinen tüm kronik sorunlar: {adres}" if adres else ""}
+{yt_ek}
 {uyari}
 
 {" ".join(etiketler[:5])} #shorts
@@ -808,6 +818,7 @@ Açıklama:
 {maddeler}
 
 {f"Tüm sorunlar: {adres} (profildeki bağlantı)" if adres else ""}
+{ig_ek}
 {uyari}
 
 {" ".join(etiketler)} #reels
