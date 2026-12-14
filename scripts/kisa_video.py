@@ -2,7 +2,10 @@
 """Reels ve Shorts için araç + motor başına kısa, sesli, dikey video (1080x1920, 30 kare/sn, H.264 + AAC).
 
 Tarayıcı gerektirmez: kareler Pillow ile çizilir, ffmpeg'e akıtılır. Ses yerel Piper TTS ile üretilir (scripts/yerel_ses.py).
-Akış: kanca (ilk karede model + motor + "bu 3 soruna bak") -> en önemli 3 sorun -> Caronic kapanış kartı.
+Akış: kanca (ilk karede model + motor; araç çizimi sürerek girer, "3 KRONİK SORUN" damgası) -> en önemli 3 sorun
+(hareketli ikon, risk göstergesi, km sayacı, bağımsız kaynak sayısı) -> Caronic kapanış kartı ("kaydet" çağrısı).
+Seslendirmeyle eşzamanlı karaoke altyazı, yatay kaymalı sahne geçişleri, sentezle üretilmiş lisanssız müzik ve efektler
+(scripts/video_muzik.py). Fotoğraf kullanılmaz; araç, sitedeki kasa tipi çiziminden gelir (scripts/video_ogeler.py).
 
     python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --motor "1.0 TCe" --vurgu X-Tronic,CVT
     python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # modelin her motoru için bir video
@@ -18,6 +21,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -26,6 +30,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_uret as su  # noqa: E402
+import video_muzik as vm  # noqa: E402
+import video_ogeler as vo  # noqa: E402
 
 KOK = su.KOK
 W, H, FPS = 1080, 1920, 30
@@ -70,15 +76,16 @@ class Yazi:
     def genislik(self, metin):
         return sum(self.f[a].getlength(p) for a, p in self.parcalar(metin))
 
-    def ciz(self, d, x, y, metin, renk, aralik=0):
-        """y: taban çizgisi."""
+    def ciz(self, d, x, y, metin, renk, aralik=0, kenar=0, kenar_renk=None):
+        """y: taban çizgisi. kenar: yazı çevresine çizgi kalınlığı (altyazı için)."""
+        ek = {"stroke_width": kenar, "stroke_fill": kenar_renk} if kenar else {}
         for a, p in self.parcalar(metin):
             if aralik:
                 for ch in p:
-                    d.text((x, y), ch, font=self.f[a], fill=renk, anchor="ls")
+                    d.text((x, y), ch, font=self.f[a], fill=renk, anchor="ls", **ek)
                     x += self.f[a].getlength(ch) + aralik
             else:
-                d.text((x, y), p, font=self.f[a], fill=renk, anchor="ls")
+                d.text((x, y), p, font=self.f[a], fill=renk, anchor="ls", **ek)
                 x += self.f[a].getlength(p)
         return x
 
@@ -119,36 +126,6 @@ def hap(y, metin, on, arka, pad=(28, 14), r=None):
     return k
 
 
-def nokta_hap(y, metin, renk):
-    """Risk rozeti: renkli nokta + yazı, yarı saydam zemin."""
-    pad, nokta = 26, int(y.boyut * 0.5)
-    en = int(y.genislik(metin)) + 2 * pad + nokta + 16
-    boy = int(y.boyut * 1.2) + 26
-    k = katman(en, boy)
-    d = ImageDraw.Draw(k)
-    d.rounded_rectangle((0, 0, en - 1, boy - 1), radius=boy // 2, fill=renk + (42,))
-    cy = boy // 2
-    d.ellipse((pad, cy - nokta // 2, pad + nokta, cy + nokta // 2), fill=renk)
-    y.ciz(d, pad + nokta + 16, 13 + int(y.boyut * 0.98), metin, renk)
-    return k
-
-
-def isaret(boyut, ibre_aci=None):
-    """Caronic işareti (data/logo/caronic-isaret.svg) Pillow ile, 4x örnekleyip küçültülür. ibre_aci: derece, saat yönünde 0 = sağ."""
-    s = 4 * boyut / 48
-    k = katman(4 * boyut, 4 * boyut)
-    d = ImageDraw.Draw(k)
-    d.rounded_rectangle((0, 0, 4 * boyut - 1, 4 * boyut - 1), radius=int(12 * s), fill=(15, 23, 42))
-    d.arc((10 * s, 10 * s, 38 * s, 38 * s), 45, 315, fill=(255, 255, 255), width=int(3.2 * s))
-    for a, b in [((13, 31.5), (14.8, 30.5)), ((10.6, 24), (12.6, 24)), ((13, 16.5), (14.8, 17.5)), ((18.5, 11.5), (19.5, 13.3))]:
-        d.line((a[0] * s, a[1] * s, b[0] * s, b[1] * s), fill=(148, 163, 184), width=int(1.6 * s))
-    aci = math.radians(-41 if ibre_aci is None else ibre_aci)
-    u = 9.9
-    d.line((24 * s, 24 * s, (24 + u * math.cos(aci)) * s, (24 + u * math.sin(aci)) * s), fill=AMBER, width=int(3 * s))
-    d.ellipse(((24 - 2.8) * s, (24 - 2.8) * s, (24 + 2.8) * s, (24 + 2.8) * s), fill=AMBER)
-    return k.resize((boyut, boyut), Image.LANCZOS)
-
-
 # ---------------------------------------------------------------- zemin
 
 def zemin():
@@ -178,37 +155,6 @@ def saydam(k, a):
     k = k.copy()
     k.putalpha(k.getchannel("A").point(lambda v: int(v * a)))
     return k
-
-
-class Sahne:
-    def __init__(self, bas, son):
-        self.bas, self.son, self.ogeler = bas, son, []
-
-    def ekle(self, k, x, y, gecikme=0.0, dx=0, dy=40, sure=0.45, sabit=False):
-        self.ogeler.append((k, x, y, gecikme, dx, dy, sure, sabit))
-
-    def ortala(self, ilk, ust, alt, son_y):
-        """ilk sıradaki öğeden sonrakileri [ust, alt] aralığında dikeyde ortalar; son_y: bloğun alt kenarı (öğe koordinatında)."""
-        bas_y = min(o[2] for o in self.ogeler[ilk:])
-        kay = int(ust + (alt - ust - (son_y - bas_y)) / 2 - bas_y)
-        self.ogeler[ilk:] = [(k, x, y + kay, *rest) for k, x, y, *rest in self.ogeler[ilk:]]
-        return kay
-
-    def ciz(self, kare, t):
-        if not (self.bas - 0.01 <= t < self.son):
-            return
-        cikis = kolay((t - (self.son - 0.28)) / 0.28)
-        for k, x, y, gec, dx, dy, sure, sabit in self.ogeler:
-            if sabit:
-                g = 1.0
-            else:
-                g = kolay((t - self.bas - gec) / sure)
-            a = g * (1 - cikis)
-            if a <= 0.003:
-                continue
-            ox, oy = int(x + (1 - g) * dx), int(y + (1 - g) * dy - cikis * 30)
-            kare.alpha_composite(saydam(k, a), (ox, oy)) if 0 <= ox and 0 <= oy and ox + k.width <= W and oy + k.height <= H \
-                else kare.paste(saydam(k, a), (ox, oy), saydam(k, a))
 
 
 # ---------------------------------------------------------------- veri
@@ -309,9 +255,10 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
         baslik, satir, ses = kisa_metin(c, g, metinler)
         km = su.km_araligi(c.get("km") or c["s"].get("tahmini_km_araligi"))
         parcalar.append({"tur": "sorun", "no": i + 1, "baslik": baslik, "satir": satir, "risk": c["s"]["risk_seviyesi"],
-                         "km": km, "ses": f"{SIRA_SOZU[i]}, {ses}"})
-    parcalar.append({"tur": "son", "ses": f"{model} için bilinen tüm kronik sorunlar {ayar.get('ad_bulunma') or 'sitemizde'}."})
-    return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": g["yil"],
+                         "km": km, "ikon": vo.ikon_turu(c["s"]), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
+    parcalar.append({"tur": "son", "ses": f"Kaydet, araba bakarken lazım olur. {model} için bilinen tüm kronik sorunlar "
+                                          f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
+    return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": g["yil"], "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
 
 
@@ -324,87 +271,392 @@ def seslendir(sen, ses_adi, **ayar):
     return hz
 
 
+GECIS = 0.3          # sahne geçişi (sn): eski sahne sola, yenisi sağdan, yatay hareket bulanıklığıyla
+ALT_Y = 1395         # altyazı satırının dikey ortası (Reels/Shorts alt arayüzünün üstünde)
+ORTA_X = (SOL + W - SAG) // 2
+
+
+@lru_cache(maxsize=None)
+def Y(boyut, agirlik=800):
+    return Yazi("manrope", boyut, agirlik)
+
+
+@lru_cache(maxsize=None)
+def I(boyut, agirlik=400):
+    return Yazi("inter", boyut, agirlik)
+
+
+def kelime_zamanlari(p):
+    """Sözcük başına (sözcük, başlangıç, bitiş). Piper bu modellerde hizalama vermiyor; konuşma süresi, okunuşun harf
+    sayısına ve noktalama duraklarına göre paylaştırılır (altyazı için yeterince yakın)."""
+    import yerel_ses as ys
+    sozler = p["ses"].split()
+    pay = [len(re.sub(r"\W", "", ys.okunur(s))) + 1.0 for s in sozler]
+    dur = [0.0 if i == len(sozler) - 1 else 7.0 if s[-1] in ".!?" else 3.5 if s[-1] in ",;:" else 0.0 for i, s in enumerate(sozler)]
+    birim = p.get("sure", 2.5) / max(1e-6, sum(pay) + sum(dur))
+    t, out = p["ses_bas"], []
+    for s, a, b in zip(sozler, pay, dur):
+        out.append((s, t, t + a * birim))
+        t += (a + b) * birim
+    return out
+
+
 def zaman_cizelgesi(sen):
     t = 0.0
     for p in sen["parcalar"]:
-        on = 0.12 if p["tur"] == "kanca" else 0.35
-        ard = {"kanca": 0.35, "sorun": 0.45, "son": 1.6}[p["tur"]]
+        on = 0.1 if p["tur"] == "kanca" else 0.3
+        ard = {"kanca": 0.25, "sorun": 0.3, "son": 1.4}[p["tur"]]
         p["bas"], p["ses_bas"] = t, t + on
         t = p["ses_bas"] + p.get("sure", 2.5) + ard
         p["son"] = t
+        p["kelimeler"] = kelime_zamanlari(p)
     sen["toplam"] = round(t, 2)
 
 
-def sahneleri_kur(sen, ayar):
-    Y = lambda boyut, agirlik=800: Yazi("manrope", boyut, agirlik)  # noqa: E731
-    I = lambda boyut, agirlik=400: Yazi("inter", boyut, agirlik)  # noqa: E731
-    sahneler = []
-    en = W - SOL - SAG
-    for p in sen["parcalar"]:
-        s = Sahne(p["bas"], p["son"])
-        if p["tur"] == "kanca":
-            # ilk karede her şey görünür (kaydırarak geçenler için kanca 0. saniyede okunmalı); sadece hafif kayma var
-            s.ekle(yazi_katmani(I(34, 600), "KRONİK SORUNLAR", ANA_ACIK, aralik=5), SOL, 400, sabit=True)
-            ust = yazi_katmani(Y(170), sen["model"], YAZI, satir_ara=1.0)
-            s.ekle(ust, SOL, 450, sabit=True)
-            mot = yazi_katmani(Y(124), sen["motor"], ANA_ACIK, satir_ara=1.0)
-            y = 450 + ust.height - 10
-            s.ekle(mot, SOL, y, sabit=True)
-            y += mot.height + 10
-            alt = " · ".join(x for x in [f"{sen['sanz']} dahil" if sen["sanz"] else "", sen["yil"]] if x)
-            s.ekle(yazi_katmani(I(44, 500), alt, SOLUK), SOL, y, sabit=True)
-            y += 120
-            n = len([x for x in sen["parcalar"] if x["tur"] == "sorun"])
-            h = hap(Y(62), f"Almadan önce bu {n} soruna bak", ZEMIN, AMBER, pad=(36, 22), r=26)
-            s.ekle(h, SOL, y, sabit=True)
-            s.ortala(0, 300, 1450, y + h.height)
-        elif p["tur"] == "sorun":
-            s.ekle(yazi_katmani(I(40, 600), f"{sen['model']} {sen['motor']}", SOLUK), SOL, 300, sabit=True)
-            no = katman(150, 150)
-            dn = ImageDraw.Draw(no)
-            dn.rounded_rectangle((0, 0, 149, 149), radius=40, fill=AMBER)
-            yn = Y(104)
-            yn.ciz(dn, 75 - yn.genislik(str(p["no"])) / 2, 113, str(p["no"]), ZEMIN)
-            s.ekle(no, SOL, 420, dx=-40, dy=0, sure=0.35)
-            bas = yazi_katmani(Y(92), p["baslik"], YAZI, en=en, satir_ara=1.08)
-            s.ekle(bas, SOL, 610, gecikme=0.08, dx=60, dy=0)
-            y = 610 + bas.height + 30
-            sat = yazi_katmani(I(54, 400), p["satir"], ACIK, en=en - 40, satir_ara=1.28)
-            cubuk = katman(sat.width + 40, sat.height)
-            ImageDraw.Draw(cubuk).rounded_rectangle((0, 8, 7, sat.height - 14), radius=3, fill=ANA)
-            cubuk.alpha_composite(sat, (36, 0))
-            s.ekle(cubuk, SOL, y, gecikme=0.35)
-            y += cubuk.height + 50
-            x = SOL
-            r = nokta_hap(I(40, 600), f"{p['risk']} risk", RISK_RENK[p["risk"]])
-            s.ekle(r, x, y, gecikme=0.6, dy=20)
-            x += r.width + 18
-            if p["km"]:
-                km = hap(I(40, 600), f"{p['km'][0]:,} – {p['km'][1]:,} km".replace(",", "."), YAZI, ANA, r=18)
-                if x + km.width > W - SAG:
-                    x, y = SOL, y + r.height + 18
-                s.ekle(km, x, y, gecikme=0.75, dy=20)
-            s.ortala(1, 420, 1430, y + r.height)
+# ---------------------------------------------------------------- çizim yardımcıları
+
+def koy(hedef, k, x, y):
+    """Kenardan taşan katmanı kırparak bindirir."""
+    x, y = int(round(x)), int(round(y))
+    sol, ust = max(0, -x), max(0, -y)
+    sag, alt = min(k.width, hedef.width - x), min(k.height, hedef.height - y)
+    if sag <= sol or alt <= ust:
+        return
+    if (sol, ust, sag, alt) != (0, 0, k.width, k.height):
+        k = k.crop((sol, ust, sag, alt))
+    hedef.alpha_composite(k, (x + sol, y + ust))
+
+
+def olcekle(k, s):
+    if abs(s - 1) < 0.01:
+        return k
+    return k.resize((max(1, int(k.width * s)), max(1, int(k.height * s))), Image.BILINEAR)
+
+
+def koy_merkez(hedef, k, cx, cy, s=1.0, a=1.0):
+    if a <= 0.003 or s <= 0.01:
+        return
+    k = saydam(olcekle(k, s), a)
+    koy(hedef, k, cx - k.width / 2, cy - k.height / 2)
+
+
+def ortali_yazi(y, metin, renk, en=820, satir_ara=1.15):
+    """Satırları ortalanmış çok satırlı yazı katmanı."""
+    satirlar = y.sar(metin, en)
+    boy = int(y.boyut * satir_ara * len(satirlar) + y.boyut * 0.35)
+    k = katman(en + 40, boy)
+    d = ImageDraw.Draw(k)
+    for i, s in enumerate(satirlar):
+        y.ciz(d, (en + 40 - y.genislik(s)) / 2, int(y.boyut * (0.95 + i * satir_ara)), s, renk)
+    return k
+
+
+def puruzsuz(x):
+    x = min(1.0, max(0.0, x))
+    return x * x * (3 - 2 * x)
+
+
+# ---------------------------------------------------------------- zemin
+
+class Zemin:
+    """Koyu geçiş, sahnenin renginde yumuşak ışık, çapraz akan ince hız çizgileri, kenar karartması."""
+
+    def __init__(self):
+        self.taban = zemin()
+        self.isiklar = {}
+        rng = np.random.default_rng(7)
+        c = katman(W, H * 2)
+        d = ImageDraw.Draw(c)
+        for _ in range(46):
+            x, y, u = rng.uniform(-300, W), rng.uniform(0, H * 2), rng.uniform(160, 520)
+            d.line((x, y, x + u * 0.42, y - u), fill=(147, 197, 253, int(rng.uniform(10, 26))), width=int(rng.uniform(2, 4)))
+        self.cizgiler = c
+        yy, xx = np.mgrid[0:H, 0:W]
+        r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H * 0.46) / (H * 0.6)) ** 2)
+        a = np.clip((r - 0.55) / 0.6, 0, 1) ** 1.6 * 170
+        v = np.zeros((H, W, 4), np.uint8)
+        v[..., 3] = a.astype(np.uint8)
+        self.vinyet = Image.fromarray(v, "RGBA")
+
+    def isik(self, renk):
+        if renk not in self.isiklar:
+            self.isiklar[renk] = (isik(1400, renk, 70), isik(1000, renk, 40))
+        return self.isiklar[renk]
+
+    def ciz(self, t, renkler, hiz):
+        """renkler: [(renk, ağırlık)] geçişte iki sahnenin rengi karışır."""
+        k = self.taban.copy()
+        for renk, a in renkler:
+            i1, i2 = self.isik(renk)
+            koy(k, saydam(i1, a), 230 + 60 * math.sin(t * 0.35), -260 + 90 * math.sin(t * 0.5))
+            koy(k, saydam(i2, a), -420 + 50 * math.cos(t * 0.4), 1050 + 70 * math.sin(t * 0.3))
+        kay = int((t * 70 + hiz) % H)
+        k.alpha_composite(self.cizgiler.crop((0, H - kay, W, 2 * H - kay)))
+        k.alpha_composite(self.vinyet)
+        return k
+
+
+# ---------------------------------------------------------------- altyazı (karaoke)
+
+class Altyazi:
+    """Seslendirmeyle eşzamanlı, birkaç sözcüklük kalın altyazı; o an okunan sözcük amber zeminle vurgulanır."""
+    YAZI = 80
+
+    def __init__(self, sen):
+        self.parcalar = []
+        for p in sen["parcalar"]:
+            if p["tur"] == "son" or not p["kelimeler"]:
+                continue
+            gruplar, cur = [], []
+            f = Y(self.YAZI)
+            for k in p["kelimeler"]:
+                aday = cur + [k]
+                if cur and (len(aday) > 3 or f.genislik(" ".join(x[0] for x in aday)) > 800):
+                    gruplar.append(cur); cur = [k]
+                else:
+                    cur = aday
+                if k[0][-1] in ".,!?;:":
+                    gruplar.append(cur); cur = []
+            if cur:
+                gruplar.append(cur)
+            for i, gr in enumerate(gruplar):
+                bas = gr[0][1] - 0.06
+                son = gruplar[i + 1][0][1] - 0.06 if i + 1 < len(gruplar) else gr[-1][2] + 0.35
+                son = min(son, gr[-1][2] + 0.45, p["son"] - GECIS / 2)
+                self.parcalar.append(([re.sub(r"[.,;:]+$", "", x[0]) for x in gr], [x[1] for x in gr], bas, son))
+        self.onbellek = {}
+
+    def katman(self, pi, wi):
+        if (pi, wi) in self.onbellek:
+            return self.onbellek[(pi, wi)]
+        sozler = self.parcalar[pi][0]
+        f = Y(self.YAZI)
+        bosluk, pad = f.genislik(" "), 16
+        en = int(sum(f.genislik(s) for s in sozler) + bosluk * (len(sozler) - 1) + 2 * pad + 20)
+        boy = int(self.YAZI * 1.55)
+        k = katman(en, boy)
+        d = ImageDraw.Draw(k)
+        x, taban = pad + 10, int(self.YAZI * 1.08)
+        for i, s in enumerate(sozler):
+            g = f.genislik(s)
+            if i == wi:
+                d.rounded_rectangle((x - 14, taban - self.YAZI * 0.86, x + g + 14, taban + self.YAZI * 0.24), radius=18, fill=AMBER + (255,))
+                f.ciz(d, x, taban, s, ZEMIN + (255,))
+            else:
+                f.ciz(d, x, taban, s, YAZI + (255,), kenar=7, kenar_renk=(5, 8, 18, 235))
+            x += g + bosluk
+        self.onbellek[(pi, wi)] = k
+        return k
+
+    def ciz(self, kare, t):
+        for pi, (sozler, baslar, bas, son) in enumerate(self.parcalar):
+            if bas <= t < son:
+                wi = max([i for i, b in enumerate(baslar) if b <= t] or [-1])
+                g = (t - bas) / 0.16
+                koy_merkez(kare, self.katman(pi, wi), ORTA_X, ALT_Y, s=0.8 + 0.2 * vo.zipla(g), a=min(1, g * 1.6))
+                return
+
+
+# ---------------------------------------------------------------- sahneler
+
+class KancaSahne:
+    """0. saniyeden okunur başlık; araç çizimi soldan sürerek girer, 'N KRONİK SORUN' damgası sayının söylendiği an iner."""
+
+    def __init__(self, sen, p):
+        self.p, self.renk = p, ANA
+        n = len([x for x in sen["parcalar"] if x["tur"] == "sorun"])
+        self.etiket = [self._etiket(yanik) for yanik in (True, False)]
+        self.model = yazi_katmani(Y(176), sen["model"], YAZI, satir_ara=1.0)
+        self.motor = yazi_katmani(Y(132), sen["motor"], AMBER, satir_ara=1.0)
+        alt = " · ".join(x for x in [f"{sen['sanz']} dahil" if sen["sanz"] else "", sen["yil"]] if x)
+        self.alt = yazi_katmani(I(44, 500), alt, SOLUK)
+        self.kasa = vo.Kasa(su.KASA_SVG[sen["kasa"]], 760)
+        self.golge = katman(900, 120)
+        ImageDraw.Draw(self.golge).ellipse((70, 30, 830, 90), fill=(0, 0, 0, 150))
+        self.golge = self.golge.filter(ImageFilter.GaussianBlur(16))
+        # dikey yerleşim
+        self.y_etiket = 380
+        self.y_model = self.y_etiket + 90
+        self.y_motor = self.y_model + self.model.height - 14
+        self.y_alt = self.y_motor + self.motor.height + 4
+        self.y_kasa = max(self.y_alt + 140, 960)
+        self.damga = self._damga(f"{n} KRONİK SORUN")
+        sayi = ["", "bir", "iki", "üç", "dört", "beş"][n]
+        self.damga_t = next((b for s, b, _ in p["kelimeler"] if s.strip(".,").lower() == sayi), p["ses_bas"] + p.get("sure", 2.5) * 0.7)
+
+    def _etiket(self, yanik):
+        f = I(34, 600)
+        metin = "ALMADAN ÖNCE İZLE"
+        en, boy = int(f.genislik(metin) + 5 * len(metin) + 90), 66
+        k = katman(en, boy)
+        d = ImageDraw.Draw(k)
+        d.rounded_rectangle((0, 0, en - 1, boy - 1), radius=33, fill=(255, 255, 255, 22), outline=(255, 255, 255, 50), width=2)
+        d.ellipse((26, 22, 48, 44), fill=(239, 68, 68, 255 if yanik else 70))
+        f.ciz(d, 64, 46, metin, YAZI, aralik=5)
+        return k
+
+    def _damga(self, metin):
+        f = Y(84)
+        en, boy = int(f.genislik(metin) + 80), 140
+        k = katman(en, boy)
+        d = ImageDraw.Draw(k)
+        kirmizi = (248, 113, 113)
+        d.rounded_rectangle((6, 6, en - 7, boy - 7), radius=20, fill=(40, 10, 16, 215), outline=kirmizi + (255,), width=8)
+        f.ciz(d, 40, 100, metin, kirmizi + (255,))
+        return k.rotate(-7, resample=Image.BICUBIC, expand=True)
+
+    def ciz(self, t):
+        L = katman(W, H)
+        lt = t - self.p["bas"]
+        koy(L, self.etiket[0 if (lt % 0.9) < 0.6 else 1], SOL, self.y_etiket)
+        # başlık ilk karede görünür; yalnızca hafif kayma
+        koy(L, self.model, SOL - 30 * (1 - kolay(lt / 0.5)), self.y_model)
+        koy(L, self.motor, SOL - 50 * (1 - kolay(lt / 0.6)), self.y_motor)
+        koy(L, saydam(self.alt, 0.35 + 0.65 * kolay(lt / 0.5)), SOL, self.y_alt)
+        # araç soldan sürer, hafif sekerek durur
+        g = kolay(lt / 0.75)
+        hedef_x = ORTA_X - self.kasa.govde.width / 2
+        x = hedef_x - (1 - g) * 1150
+        hiz = (1 - g) ** 2
+        y = self.y_kasa + (math.sin(lt * 18) * 5 * hiz if g < 1 else math.sin(lt * 3) * 2)
+        koy(L, saydam(self.golge, 0.4 + 0.6 * g), x - 70, y + self.kasa.boy - 60)
+        if hiz > 0.02:
+            d = ImageDraw.Draw(L)
+            for i in range(5):
+                yy = y + 40 + i * 48
+                d.line((x - 40 - 300 * hiz - i * 30, yy, x - 30, yy), fill=(147, 197, 253, int(120 * hiz)), width=4)
+        koy(L, self.kasa.ciz((x - hedef_x + 1150) / (self.kasa.tekerler[0][2] or 1)), x, y)
+        # damga
+        dt = t - self.damga_t
+        if dt >= 0:
+            s = 1 + 1.3 * (1 - kolay(dt / 0.2))
+            koy_merkez(L, self.damga, ORTA_X + 40, self.y_kasa + 40, s=s, a=min(1, dt / 0.08))
+        return L
+
+    def sarsinti(self, t):
+        dt = t - self.damga_t - 0.18
+        if 0 <= dt < 0.3:
+            g = 1 - dt / 0.3
+            return (math.sin(dt * 90) * 16 * g, math.cos(dt * 70) * 10 * g)
+        return (0, 0)
+
+
+class SorunSahne:
+    """Hareketli ikon, büyük başlık, risk göstergesi, kilometre sayacı ve bağımsız kaynak sayısı."""
+
+    def __init__(self, sen, p, n):
+        self.p, self.renk = p, RISK_RENK[p["risk"]]
+        en = W - SOL - SAG
+        self.ust = yazi_katmani(I(38, 600), f"{sen['model']} {sen['motor']}", SOLUK)
+        self.hayalet = yazi_katmani(Y(760), str(p["no"]), YAZI, en=900, satir_ara=1.0)
+        self.hayalet = saydam(self.hayalet, 0.045)
+        self.sira = yazi_katmani(I(40, 700), f"SORUN {p['no']}/{n}", AMBER, aralik=4)
+        self.baslik = yazi_katmani(Y(86), p["baslik"], YAZI, en=en, satir_ara=1.06)
+        self.risk_yazi = yazi_katmani(I(40, 700), f"{p['risk']} risk", self.renk)
+        self.km_etiket = yazi_katmani(I(30, 500), "GÖRÜLDÜĞÜ ARALIK", SOLUK, aralik=2)
+        self.risk_etiket = yazi_katmani(I(30, 500), "RİSK SEVİYESİ", SOLUK, aralik=2)
+        self.risk_buyuk = yazi_katmani(Y(66), p["risk"], self.renk, satir_ara=1.0)
+        self.kaynak = self._kaynak(p["kaynak"])
+        self.IKON, self.GOSTERGE = 250, 250
+        bloklar = self.IKON + 40 + self.baslik.height + 40 + int(self.GOSTERGE * 0.62) + 60 + 40 + self.kaynak.height
+        self.y0 = int(390 + (1300 - 390 - bloklar) / 2)
+        self.y_baslik = self.y0 + self.IKON + 40
+        self.y_satir = self.y_baslik + self.baslik.height + 40
+        self.y_kaynak = self.y_satir + int(self.GOSTERGE * 0.62) + 60 + 40
+
+    def _kaynak(self, sayi):
+        f = I(34, 600)
+        metin = f"{sayi} bağımsız kaynakta geçiyor"
+        en, boy = int(f.genislik(metin) + 100), 64
+        k = katman(en, boy)
+        d = ImageDraw.Draw(k)
+        d.rounded_rectangle((0, 0, en - 1, boy - 1), radius=32, fill=(52, 211, 153, 34))
+        d.ellipse((22, 16, 54, 48), fill=(52, 211, 153, 255))
+        d.line((30, 32, 36, 39, 47, 25), fill=ZEMIN + (255,), width=5)
+        f.ciz(d, 70, 44, metin, (167, 243, 208))
+        return k
+
+    def ciz(self, t):
+        L = katman(W, H)
+        lt = max(0.0, t - self.p["bas"])
+        p = self.p
+        koy(L, self.hayalet, W - 470 - lt * 14, self.y0 - 140)
+        koy(L, self.ust, SOL, 320)
+        # ikon zıplayarak gelir, arkasında risk renginde parıltı
+        g = vo.zipla(lt / 0.4)
+        cx, cy = SOL + self.IKON / 2, self.y0 + self.IKON / 2
+        koy_merkez(L, vo.parilti(int(self.IKON * 1.9), self.renk, 80), cx, cy, s=max(0.01, g), a=min(1, lt / 0.3))
+        koy_merkez(L, vo.ikon(p["ikon"], lt, self.IKON, self.renk), cx, cy, s=max(0.01, g))
+        a = kolay((lt - 0.12) / 0.35)
+        koy(L, saydam(self.sira, a), SOL + self.IKON + 40 + 40 * (1 - a), cy - self.sira.height / 2)
+        a = kolay((lt - 0.15) / 0.4)
+        koy(L, saydam(self.baslik, a), SOL + 90 * (1 - a), self.y_baslik)
+        # risk göstergesi + kilometre sayacı
+        a = kolay((lt - 0.4) / 0.35)
+        oy = 30 * (1 - a)
+        gost = vo.risk_gostergesi(p["risk"], (lt - 0.45) / 0.9, self.GOSTERGE)
+        koy(L, saydam(gost, a), SOL, self.y_satir + oy)
+        rx = SOL + (self.GOSTERGE - I(40, 700).genislik(f"{p['risk']} risk")) / 2
+        if p["km"]:
+            koy(L, saydam(self.risk_yazi, a), rx, self.y_satir + gost.height + 6 + oy)
+        x2 = SOL + self.GOSTERGE + 70
+        if p["km"]:
+            koy(L, saydam(self.km_etiket, a), x2, self.y_satir + 22 + oy)
+            sayac = yazi_katmani(Y(66), vo.sayac_metni(p["km"], (lt - 0.5) / 1.0), YAZI, en=W - x2, satir_ara=1.0)
+            koy(L, saydam(sayac, a), x2, self.y_satir + 70 + oy)
         else:
-            s.isaret_xy = ((W - 220) // 2, 560)
-            ad = Y(118)
-            k = yazi_katmani(ad, ayar.get("ad") or "", YAZI, en=W, satir_ara=1.0)
-            s.ekle(k, int((W - ad.genislik(ayar.get("ad") or "")) / 2), 830, gecikme=0.15)
-            cagri = f"{sen['model']} için bilinen tüm kronik sorunlar"
-            ic = I(46, 400)
-            satirlar = ic.sar(cagri, 820)
-            for i, st in enumerate(satirlar):
-                s.ekle(yazi_katmani(ic, st, SOLUK, en=W), int((W - ic.genislik(st)) / 2), 1000 + i * 62, gecikme=0.3)
-            adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
-            if adres:
-                ya = Y(64)
-                s.ekle(yazi_katmani(ya, adres, ANA_ACIK, en=W), int((W - ya.genislik(adres)) / 2), 1020 + len(satirlar) * 62 + 30, gecikme=0.5)
-            kucuk = I(26, 400)
-            uyari = "Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."
-            for i, st in enumerate(kucuk.sar(uyari, 820)):
-                s.ekle(yazi_katmani(kucuk, st, (120, 132, 158), en=W), int((W - kucuk.genislik(st)) / 2), 1290 + i * 36, gecikme=0.7)
-        sahneler.append(s)
-    return sahneler
+            koy(L, saydam(self.risk_etiket, a), x2, self.y_satir + 22 + oy)
+            koy(L, saydam(self.risk_buyuk, a), x2, self.y_satir + 70 + oy)
+        a = kolay((lt - 0.8) / 0.35)
+        koy(L, saydam(self.kaynak, a), SOL, self.y_kaynak + 20 * (1 - a))
+        return L
+
+    def sarsinti(self, t):
+        return (0, 0)
+
+
+class SonSahne:
+    """Kapanış: Caronic işareti ibresiyle gelir, 'kaydet' çağrısı, adres, uyarı."""
+
+    def __init__(self, sen, p, ayar):
+        self.p, self.renk = p, AMBER
+        self.ad = ortali_yazi(Y(120), ayar.get("ad") or "", YAZI, en=900, satir_ara=1.0)
+        self.kaydet = yazi_katmani(I(46, 600), "Kaydet, araba bakarken lazım olur", YAZI, en=W)
+        self.yer_imi = vo.yer_imi(56, AMBER)
+        self.cagri = ortali_yazi(I(42, 400), f"{sen['model']} için bilinen tüm kronik sorunlar", SOLUK, en=820)
+        adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
+        self.adres = ortali_yazi(Y(70), adres, ANA_ACIK, en=900, satir_ara=1.0) if adres else None
+        self.uyari = ortali_yazi(I(26, 400), "Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez.",
+                                 (120, 132, 158), en=820, satir_ara=1.35)
+
+    def ciz(self, t):
+        L = katman(W, H)
+        lt = max(0.0, t - self.p["bas"])
+        g = vo.zipla(lt / 0.45)
+        koy_merkez(L, vo.parilti(520, AMBER, 70), W / 2, 560, s=max(0.01, g))
+        aci = 135 + (319 - 135) * kolay((lt - 0.2) / 0.9)
+        koy_merkez(L, vo.isaret(230, ibre_aci=aci), W / 2, 560, s=max(0.01, g))
+        a = kolay((lt - 0.15) / 0.4)
+        koy_merkez(L, self.ad, W / 2, 790 + 30 * (1 - a), a=a)
+        # kaydet çağrısı: yer imi nabız gibi atar
+        a = kolay((lt - 0.3) / 0.4)
+        f = I(46, 600)
+        metin_en = f.genislik("Kaydet, araba bakarken lazım olur")
+        x0 = (W - (metin_en + 76)) / 2
+        nab = 1 + 0.12 * max(0, math.sin((lt - 0.6) * 5))
+        koy_merkez(L, self.yer_imi, x0 + 28, 935, s=nab, a=a)
+        koy(L, saydam(self.kaydet, a), x0 + 76, 935 - 42 + 20 * (1 - a))
+        a = kolay((lt - 0.5) / 0.4)
+        koy(L, saydam(self.cagri, a), (W - self.cagri.width) / 2, 1030 + 20 * (1 - a))
+        if self.adres:
+            a = kolay((lt - 0.7) / 0.4)
+            koy_merkez(L, self.adres, W / 2, 1030 + self.cagri.height + 70, s=0.9 + 0.1 * vo.zipla((lt - 0.7) / 0.4), a=a)
+        a = kolay((lt - 1.0) / 0.5)
+        koy(L, saydam(self.uyari, a), (W - self.uyari.width) / 2, 1330)
+        return L
+
+    def sarsinti(self, t):
+        return (0, 0)
 
 
 def ilerleme(kare, sen, t):
@@ -413,7 +665,7 @@ def ilerleme(kare, sen, t):
     if not (sorunlar[0]["bas"] <= t < sorunlar[-1]["son"]):
         return
     d = ImageDraw.Draw(kare)
-    bosluk, y = 12, 250
+    bosluk, y = 12, 268
     en = (W - SOL - SAG - bosluk * (len(sorunlar) - 1)) / len(sorunlar)
     for i, p in enumerate(sorunlar):
         x = SOL + i * (en + bosluk)
@@ -423,42 +675,82 @@ def ilerleme(kare, sen, t):
             d.rounded_rectangle((x, y, x + max(8, en * dolu), y + 8), radius=4, fill=AMBER + (255,))
 
 
+def yatay_bulanik(kare, guc):
+    if guc < 2:
+        return kare
+    a = np.asarray(kare.convert("RGB"), dtype=np.float32)
+    adim = np.linspace(-guc, guc, 7).astype(int)
+    toplam = sum(np.roll(a, int(s), axis=1) for s in adim) / len(adim)
+    return Image.fromarray(toplam.astype(np.uint8), "RGB").convert("RGBA")
+
+
+def sahneleri_kur(sen, ayar):
+    n = len([x for x in sen["parcalar"] if x["tur"] == "sorun"])
+    out = []
+    for p in sen["parcalar"]:
+        out.append(KancaSahne(sen, p) if p["tur"] == "kanca" else SorunSahne(sen, p, n) if p["tur"] == "sorun" else SonSahne(sen, p, ayar))
+    return out
+
+
+def kare_ciz(t, sen, sahneler, zem, alt):
+    """t anındaki kare (RGBA). Geçişte iki sahne birlikte, yatay kayma ve hareket bulanıklığıyla çizilir."""
+    etkin = []
+    for i, s in enumerate(sahneler):
+        on = GECIS / 2 if i > 0 else 0
+        art = GECIS / 2 if i < len(sahneler) - 1 else 0
+        if s.p["bas"] - on <= t < s.p["son"] + art:
+            etkin.append(s)
+    if len(etkin) == 2:
+        sinir = etkin[1].p["bas"]
+        u = puruzsuz((t - (sinir - GECIS / 2)) / GECIS)
+        renkler = [(etkin[0].renk, 1 - u), (etkin[1].renk, u)]
+        hiz = math.sin(math.pi * u) * 600
+    else:
+        u, renkler, hiz = 0, [(etkin[0].renk, 1)], 0
+    kare = zem.ciz(t, renkler, hiz)
+    if len(etkin) == 2:
+        koy(kare, saydam(etkin[0].ciz(t), 1 - u), -u * W * 0.55, 0)
+        koy(kare, saydam(etkin[1].ciz(t), u), (1 - u) * W * 0.55, 0)
+        kare = yatay_bulanik(kare, math.sin(math.pi * u) * 70)
+    else:
+        dx, dy = etkin[0].sarsinti(t)
+        koy(kare, etkin[0].ciz(t), dx, dy)
+    ilerleme(kare, sen, t)
+    alt.ciz(kare, t)
+    return kare
+
+
 def ciz_ve_kaydet(sen, ayar, sessiz_mp4):
-    taban = zemin()
-    isik1, isik2 = isik(1400, ANA, 80), isik(1100, ANA, 45)
+    zem, alt = Zemin(), Altyazi(sen)
     sahneler = sahneleri_kur(sen, ayar)
-    son_sahne = sahneler[-1]
+    sen["damga_t"] = sahneler[0].damga_t
     kare_say = int(round(sen["toplam"] * FPS))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "19",
                            "-profile:v", "high", "-movflags", "+faststart", str(sessiz_mp4)], stdin=subprocess.PIPE)
     for i in range(kare_say):
-        t = i / FPS
-        k = t / sen["toplam"]
-        kare = taban.copy()
-        kare.alpha_composite(isik1, (int(280 - 160 * k), int(-200 + 120 * math.sin(k * 3))))
-        kare.alpha_composite(isik2, (int(-500 + 120 * k), int(1100 - 100 * k)))
-        for s in sahneler:
-            s.ciz(kare, t)
-        if son_sahne.bas <= t and hasattr(son_sahne, "isaret_xy"):
-            # kapanışta ibre soldan yerine oturur
-            g = kolay((t - son_sahne.bas - 0.2) / 0.9)
-            m = isaret(220, ibre_aci=135 + (319 - 135) * g)
-            kare.alpha_composite(saydam(m, kolay((t - son_sahne.bas) / 0.5)), son_sahne.isaret_xy)
-        ilerleme(kare, sen, t)
-        ff.stdin.write(kare.convert("RGB").tobytes())
+        ff.stdin.write(kare_ciz(i / FPS, sen, sahneler, zem, alt).convert("RGB").tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
         raise SystemExit("ffmpeg başarısız")
 
 
-def ses_dosyasi(sen, hz, yol):
+def ses_dosyasi(sen, hz, yol, muzik=True):
+    """Konuşma + sentezle üretilmiş arka plan müziği (konuşmada kısılır) + geçiş efektleri."""
     import yerel_ses as ys
-    tampon = np.zeros(int((sen["toplam"] + 0.5) * hz), dtype=np.float32)
+    sesler = [(p["ses_bas"], p["dalga"], hz) for p in sen["parcalar"]]
+    efekt = []
+    for p in sen["parcalar"][1:]:
+        efekt.append((max(0, p["bas"] - 0.22), vm.whoosh(0.4)))
     for p in sen["parcalar"]:
-        i = int(p["ses_bas"] * hz)
-        tampon[i:i + len(p["dalga"])] += p["dalga"][: len(tampon) - i]
-    ys.yaz(tampon, hz, yol)
+        if p["tur"] == "sorun":
+            efekt.append((p["bas"] + 0.05, vm.pop()))
+            if p["km"]:
+                efekt.append((p["bas"] + 1.5, vm.tik()))
+    efekt.append((sen.get("damga_t", 1.5) + 0.15, vm.pop()))
+    karisim = vm.karistir(sen["toplam"], sesler, efekt, muzik_duzeyi=0.16 if muzik else 0.0)
+    karisim = karisim / max(1.0, float(np.max(np.abs(karisim))) / 0.95)
+    ys.yaz(karisim, vm.HZ, yol)
 
 
 def paylasim_metni(g, sen, sorunlar, metinler, ayar):
@@ -514,7 +806,8 @@ def main():
     ap.add_argument("--min-kaynak", type=int, default=2, help="videoya girecek sorunun en az kaç bağımsız kaynağı olmalı")
     ap.add_argument("--sorunlar", default="", help="sorunları elle seç: sorun adından parçalar, '|' ile ayrılmış, gösterim sırasıyla")
     ap.add_argument("--ses", default="tr_TR-fettah-medium", help="Piper ses modeli adı (.ses_modelleri altında)")
-    ap.add_argument("--hiz", type=float, default=0.93, help="konuşma süresi çarpanı; küçük = hızlı")
+    ap.add_argument("--muziksiz", action="store_true", help="arka plan müziği ekleme")
+    ap.add_argument("--hiz", type=float, default=0.9, help="konuşma süresi çarpanı; küçük = hızlı")
     ap.add_argument("--canli", type=float, default=0.8, help="tonlama değişkenliği (Piper noise_scale)")
     ap.add_argument("--ritim", type=float, default=1.1, help="hece süresi değişkenliği (Piper noise_w)")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
@@ -550,7 +843,7 @@ def main():
             ciz_ve_kaydet(sen, ayar, sessiz_mp4 if hz else klasor / f"{ad}.mp4")
             if hz:
                 wav = Path(gec) / "s.wav"
-                ses_dosyasi(sen, hz, wav)
+                ses_dosyasi(sen, hz, wav, muzik=not a.muziksiz)
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sessiz_mp4), "-i", str(wav),
                                 "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7",
                                 "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart",

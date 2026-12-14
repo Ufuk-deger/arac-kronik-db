@@ -53,3 +53,30 @@ class KisaVideo(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ZenginSablonTest(unittest.TestCase):
+    def test_ikon_turu(self):
+        import video_ogeler as vo
+        self.assertEqual(vo.ikon_turu({"sorun_adi": "Turbodan cızırtı sesi (wastegate)"}), "turbo")
+        self.assertEqual(vo.ikon_turu({"sorun_adi": "X-Tronic şanzıman vuruntusu"}), "vites")
+        self.assertEqual(vo.ikon_turu({"sorun_adi": "Klima soğutmuyor"}), "klima")
+        self.assertEqual(vo.ikon_turu({"sorun_adi": "Kapı kolu kırılması"}), "anahtar")
+
+    def test_sayac(self):
+        import video_ogeler as vo
+        self.assertEqual(vo.sayac_metni((20000, 80000), 1), "20.000 – 80.000 km")
+
+    def test_kelime_zamanlari(self):
+        p = {"ses": "Birincisi, turbodan cızırtı sesi.", "ses_bas": 1.0, "sure": 2.0}
+        z = kv.kelime_zamanlari(p)
+        self.assertEqual([s for s, _, _ in z], p["ses"].split())
+        self.assertAlmostEqual(z[0][1], 1.0)
+        self.assertLessEqual(z[-1][2], 3.0 + 1e-6)
+        self.assertTrue(all(a < b for _, a, b in z))
+
+    def test_muzik_lisanssiz_ve_sure(self):
+        import video_muzik as vm
+        m = vm.muzik(3.0)
+        self.assertGreaterEqual(len(m), int(3.0 * vm.HZ))
+        self.assertLessEqual(float(abs(m).max()), 1.0 + 1e-6)
