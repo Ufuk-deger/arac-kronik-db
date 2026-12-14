@@ -1621,12 +1621,12 @@
         },
         {
           "id": "yag-pompasi",
-          "sorun_adi": "Yağ pompası tasarım hatası (geri çağırma)",
-          "etkilenen_parca": "Yağ pompası (ıslak kayışla tahrik edilen)",
-          "belirtiler": "Yağ motorda yeterince dolaşamaz, motor hızla yıpranır ve ağır hasar görebilir. Bu arıza için geri çağırma yapıldı.",
+          "sorun_adi": "Yağ pompası kayış gergisi kırılması (geri çağırma)",
+          "etkilenen_parca": "Yağ pompası kayışı ve gergisi (ıslak kayış)",
+          "belirtiler": "Yağ pompası kayışının gergisi kırılır ya da kayış ufalanıp yağ süzgecini tıkar. Yağ basıncı düşer, motor ağır hasar görüp kilitlenebilir. Bu arıza için geri çağırma yapıldı.",
           "risk_seviyesi": "Yüksek",
           "detay": {
-            "neden": "Yazıya göre yağ pompasındaki tasarım hataları bazı modellerde yağın yeterince dolaşamamasına ve motorun ciddi hasar görmesine yol açtı; 2018-2019 için geri çağırmalar yapıldı. 2018 sonrası yenilenen motorda zincir kullanılıyor ama yağ pompası hâlâ ıslak kayışla çalışıyor.",
+            "neden": "Yazıya göre yağ pompasındaki tasarım hataları bazı modellerde yağın yeterince dolaşamamasına ve motorun ciddi hasar görmesine yol açtı; 2018-2019 için geri çağırmalar yapıldı. 2018 sonrası yenilenen motorda zincir kullanılıyor ama yağ pompası hâlâ ıslak kayışla çalışıyor. 28. aşama: NHTSA 23V-905 (Ocak 2024) ve haberlere göre ABD'de 2016-2018 Focus ile 2018-2022 EcoSport geri çağrıldı; neden pompa tasarımı değil yağ pompası kayış gergi kolunun kırılması ve ufalanan kayışın süzgeci tıkaması.",
             "cozum": "Yağ pompasının ve yağ basıncının düzenli kontrolü, sorunlu parçalarda erken müdahale öneriliyor."
           },
           "kaynaklar": [
@@ -2344,10 +2344,10 @@
           "id": "dpf-rejenerasyon-uyarisi-yok",
           "sorun_adi": "DPF temizlenirken motor durdurulursa filtre tıkanıyor",
           "etkilenen_parca": "Dizel partikül filtresi (DPF), motor yağı ve motor",
-          "belirtiler": "2021 sonrası araçlarda DPF doluluk göstergesi ve temizlik uyarısı yoktur. Temizlik sırasında motor durdurulursa filtre temizlenemez hale gelir, motor arıza lambası yanar, yağa mazot karışıp yağ seviyesi yükselir ve motor zarar görebilir. Egzoz emisyon uyarıları, 48V hibrit ve AdBlue arızaları da görülür.",
+          "belirtiler": "2021 sonrası araçlarda DPF doluluk oranı ve temizliğin sürdüğü gösterilmez. Uyarı lambası ancak filtre tıkanınca yanar. Temizlik sırasında motor durdurulursa filtre temizlenemez hale gelir, motor arıza lambası yanar, yağa mazot karışıp yağ seviyesi yükselir ve motor zarar görebilir. Egzoz emisyon uyarıları, 48V hibrit ve AdBlue arızaları da görülür.",
           "risk_seviyesi": "Yüksek",
           "detay": {
-            "neden": "And Çetin'in yazısına göre 2021 sonrası (Tucson NX4, Sportage NQ5; 48V hafif hibrit) 1.6 CRDi'larda asıl sorun DPF: DPF doluluk oranını görebileceğiniz bir ekran ve rejenerasyon uyarısı yok; rejenerasyon başladığından haberiniz olmadığı için motoru stop edebiliyorsunuz. Bu birkaç kez tekrarlanırsa DPF temizlenemez hale geliyor; sürüşe devam edilirse motor yağına mazot karışıyor.",
+            "neden": "And Çetin'in yazısına göre 2021 sonrası (Tucson NX4, Sportage NQ5; 48V hafif hibrit) 1.6 CRDi'larda asıl sorun DPF: DPF doluluk oranını görebileceğiniz bir ekran ve rejenerasyon uyarısı yok; rejenerasyon başladığından haberiniz olmadığı için motoru stop edebiliyorsunuz. Bu birkaç kez tekrarlanırsa DPF temizlenemez hale geliyor; sürüşe devam edilirse motor yağına mazot karışıyor. 28. aşama: Hyundai'nin Tucson NX4 kullanım kılavuzu DPF uyarı lambası ve 'Check exhaust system' mesajı olduğunu yazıyor; eksik olan rejenerasyonun sürdüğünü gösteren gösterge. Belirti buna göre düzeltildi.",
             "onlem": "Çoğu 1.6 CRDi Tucson / Sportage kullanıcısı DPF doluluk durumunu OBD cihazlarıyla takip ediyor. Yazıya göre ambeleye kalkıp henüz 3. yılını / 50 bin km'yi doldurmadan ikinci motor değişimine giden örnekler var."
           },
           "kaynaklar": [
@@ -4140,12 +4140,12 @@
         },
         {
           "id": "hararet-yangin",
-          "sorun_adi": "Hararet ve yangın riski",
-          "etkilenen_parca": "Soğutma sistemi ve hibrit bileşenler",
-          "belirtiler": "Motor hararet yapabilir, bazı araçlarda yangın çıktı.",
+          "sorun_adi": "Motor bölmesinde ark, aşırı ısınma ve yangın riski",
+          "etkilenen_parca": "Partikül filtresi borusu ve 48V marş-jeneratör (BSG) kapağı",
+          "belirtiler": "Partikül filtresi borusu marş-jeneratörün kapağına çok yakındır, ıslak havada kıvılcım çıkabilir. Motor bölmesi aşırı ısınır, en kötü durumda yangın çıkar. 2023-2026 üretimi araçlar için geri çağırma yapıldı.",
           "risk_seviyesi": "Yüksek",
           "detay": {
-            "neden": "And Çetin'in 'En sorunlu sıfır arabalar' yazısında bu aracın / sistemin sorunları arasında sayılıyor. '1.2 hibrit Stellantis'ler' bölümünde yaygın şikâyetler arasında sayılıyor."
+            "neden": "And Çetin'in 'En sorunlu sıfır arabalar' yazısında bu aracın / sistemin sorunları arasında sayılıyor. '1.2 hibrit Stellantis'ler' bölümünde yaygın şikâyetler arasında sayılıyor. 28. aşama: Parkers, What Car? ve The Connexion (Nisan 2026) riski 2023-2026 üretimi 1.2 mild hibritlerde partikül filtresi borusu ile BSG kapağı arasındaki ark olarak anlatıyor ve geri çağırmayı aktarıyor; motorun kendisinin hararet yaptığını yazan bağımsız kaynak yok."
           },
           "kaynaklar": [
             "https://andcetin.com/citroen-e-c3-aircross-ve-opel-frontera-sorunlar-88/",
@@ -4786,12 +4786,12 @@
         },
         {
           "id": "titresim-denge-sahfti",
-          "sorun_adi": "Yüksek titreşim (denge şaftı yok)",
-          "etkilenen_parca": "Motor (denge şaftı yok)",
-          "belirtiler": "Motorda denge şaftı olmadığı için titreşim yüksektir. Uzun kullanımda bu titreşim sorun çıkarır.",
+          "sorun_adi": "Üç silindirli motorda yüksek titreşim",
+          "etkilenen_parca": "Motor (üç silindirli yapı) ve motor takozları",
+          "belirtiler": "Motor yüksek titreşimle çalışır. Düşük devirde ve yüksek viteste tüm araç sarsılır. Uzun kullanımda bu titreşim sorun çıkarır.",
           "risk_seviyesi": "Düşük",
           "detay": {
-            "neden": "Yazıda BNM / BWB'nin titreşim seviyesinin yüksek olduğu ve denge şaftı eksikliğinin uzun süreli kullanımlarda sorun yaratabildiği belirtiliyor."
+            "neden": "Yazıda BNM / BWB'nin titreşim seviyesinin yüksek olduğu ve denge şaftı eksikliğinin uzun süreli kullanımlarda sorun yaratabildiği belirtiliyor. 28. aşama: motor-car.net ve carchecker.pro'ya göre EA188 3 silindirli 1.4 TDI PD'de zincirle dönen bir denge şaftı var; 'denge şaftı yok' ifadesi kaldırıldı. AutoCentrum ve UK-Polos titreşimi doğruluyor."
           },
           "kaynaklar": [
             "https://andcetin.com/en-sorunlu-vag-motorlar-ve-en-sorunsuz-versiyonlar-50/",
@@ -5371,12 +5371,12 @@
         },
         {
           "id": "twincharger-piston-yag",
-          "sorun_adi": "Piston erimesi ve yağ tüketimi (1.4 TSI twincharger)",
+          "sorun_adi": "Piston ve segman yuvası çatlaması (1.4 TSI twincharger)",
           "etkilenen_parca": "Pistonlar, segmanlar ve yağlama",
-          "belirtiler": "140-180 PS'lik çift aşırı beslemeli 1.4 TSI'da pistonlar eriyebilir, motor çok yağ yakar.",
+          "belirtiler": "140-180 PS'lik çift aşırı beslemeli 1.4 TSI'da piston ve segman yuvaları çatlar. Kompresyon düşer, motor çok yağ yakar.",
           "risk_seviyesi": "Yüksek",
           "detay": {
-            "neden": "And Çetin'in yazısına göre hem turbo hem kompresör kullanan 1.4 TSI (twincharger) ciddi dayanıklılık sorunlarıyla biliniyor. 2006-2012 arası CAV kodlu erken versiyon zincir gerilmesi, piston erimesi ve yağ tüketimiyle karşılaştı; zincir gergisi tasarımı zincir atlama riskine yol açıyordu. 2012-2014 CTH kodlu versiyonda piston ve segman tasarımı geliştirilerek sorunlar büyük ölçüde giderildi ama karbon birikimi ve yağ tüketimi sürdü.",
+            "neden": "And Çetin'in yazısına göre hem turbo hem kompresör kullanan 1.4 TSI (twincharger) ciddi dayanıklılık sorunlarıyla biliniyor. 2006-2012 arası CAV kodlu erken versiyon zincir gerilmesi, piston erimesi ve yağ tüketimiyle karşılaştı; zincir gergisi tasarımı zincir atlama riskine yol açıyordu. 2012-2014 CTH kodlu versiyonda piston ve segman tasarımı geliştirilerek sorunlar büyük ölçüde giderildi ama karbon birikimi ve yağ tüketimi sürdü. 28. aşama: Auto Świat, SeatCupra.net ve Autoscore hasarı erime değil piston segman yuvası çatlaması olarak anlatıyor; ad buna göre düzeltildi.",
             "onlem": "Yazıya göre EA211 (2014-) zincir yerine kayış kullanıyor ve twincharger'dan vazgeçip yalnızca turbo kullandığı için daha dayanıklı."
           },
           "kaynaklar": [
@@ -5390,7 +5390,7 @@
               "baslangic": 2006,
               "bitis": 2011,
               "durum": "Yaygın",
-              "not": "CAV (140-180 PS): zincir gerilmesi, piston erimesi ve yağ tüketimi."
+              "not": "CAV (140-180 PS): zincir gerilmesi, piston ve segman yuvası çatlaması, yağ tüketimi."
             },
             {
               "baslangic": 2012,
