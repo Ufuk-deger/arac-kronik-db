@@ -1,5 +1,5 @@
 {
- "aciklama": "28. aşamada eklenen ek kaynakların her biri için sayfanın neyi, hangi model / motor / yıl için söylediğinin kısa notu. Sitede gösterilmez; kaynakların dayanak kaydıdır. 'celiskiler' listesi: ek kaynakların mevcut sorun metniyle (yıl, motor, belirti, neden) uyuşmadığı noktalar; sorun metinleri bunlara göre değiştirilmedi.",
+ "aciklama": "28. aşamada eklenen ek kaynakların her biri için sayfanın neyi, hangi model / motor / yıl için söylediğinin kısa notu. Sitede gösterilmez; kaynakların dayanak kaydıdır.",
  "notlar": [
   {
    "sorun": "aile fiat-ddct-6 / eco-mod-vites-kararsizligi :: Eco modunda kararsız vites geçişleri",
@@ -810,6 +810,631 @@
    "sorun": "aile bmw-b38-1-5 / yag-kacagi :: Conta ve keçelerden yağ kaçağı",
    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/silnik-bmwmini-15t-b38-usterki-awarie-technika-eksploatacja/ypsyqv5",
    "not": "BMW/Mini 1.5T B38'in sorunları arasında örneğin karterden yağ kaçaklarını sayıyor."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / motor-takozu :: Titreşim yüzünden sık motor takozu değişimi",
+   "url": "https://www.alvolante.it/da_sapere/tecnica/motori/problemi-motore-volkswagen-10-tsi-auto-coinvolte-404155?page=4",
+   "not": "VW 1.0 TSI (EA211; Polo, T-Roc, T-Cross, Ibiza, Arona, Scala, Kamiq, A1, Q2 vb.) yazısı titreşimin üç silindirli motorun doğası olduğunu, aşırı titreşimin ise motor takozu sorununa işaret edebileceğini söylüyor; sık değişim demiyor."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / karbon-turbo :: Karbon birikmesi ve turbo arızası",
+   "url": "https://www.alvolante.it/da_sapere/tecnica/motori/problemi-motore-volkswagen-10-tsi-auto-coinvolte-404155?page=4",
+   "not": "VW 1.0 TSI (EA211) yazısı doğrudan enjeksiyon yüzünden zamanla emme supaplarında karbon biriktiğini, turbonun özellikle 115 PS sürümde uzun vadede aşınabildiğini ve güç kaybı, ıslık, egzoz dumanıyla belli olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / karbon-turbo :: Karbon birikmesi ve turbo arızası",
+   "url": "https://www.carchecker.pro/reports/audi_a1_gb_30_tfsi.html",
+   "not": "Audi A1 GB 30 TFSI (1.0 TFSI) raporu emme supaplarında karbon birikiminin 80.000-100.000 km civarında belirdiğini, turbo wastegate aktüatörünün 50.000-90.000 km arasında takılıp limp moda soktuğunu ve bayinin çoğu zaman tüm turboyu değiştirdiğini yazıyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / karbon-turbo :: Karbon birikmesi ve turbo arızası",
+   "url": "https://forum.donanimhaber.com/1-0-tsi-kronik-bir-sorun-varmi--148231538",
+   "not": "Mart 2021 tarihli '1.0 TSI kronik bir sorun var mı' başlığında bir kullanıcı arkadaşının 1.0 TSI'lı Golf'ünün turbosunun gittiğini ve garantinin son gününde değiştirildiğini, bir başkası turbonun bu motorun en hassas parçası olduğunu yazıyor; karbon birikiminden söz edilmiyor."
+  },
+  {
+   "sorun": "aile bmw-b48-2-0 / su-kaclari :: Radyatör, devirdaim pompası ve hortum kaçakları",
+   "url": "https://f30.bimmerpost.com/forums/showthread.php?p=30824019",
+   "not": "'B48 coolant consumption' başlığında 2016 F30 330i (B48) sahibi devirdaim pompasının 28.000 km'de su sızdırdığını, başka bir B48 sahibi silindir kapağı havalandırma hortumunun servis bülteniyle değiştirildiğini anlatıyor; 2018 320i ve 430i sahipleri de su eksiltiyor."
+  },
+  {
+   "sorun": "aile bmw-b48-2-0 / su-kaclari :: Radyatör, devirdaim pompası ve hortum kaçakları",
+   "url": "https://www.carchecker.pro/reports/bmw_320i_g20.html",
+   "not": "BMW 320i G20 (B48) raporu devirdaim pompasının 100.000-160.000 km arasında pompa gövdesinden su kaçırarak arızalandığını ve silindir kapağındaki plastik havalandırma hortumunun çatlamasının B48'de en sık su kaçağı nedeni olduğunu yazıyor; radyatörden söz etmiyor."
+  },
+  {
+   "sorun": "aile ford-dps6-powershift / kuru-kavrama-isinma :: Yoğun trafikte kavramanın aşırı ısınması (6DCT250)",
+   "url": "https://carcomplaints.com/Ford/Focus/2015/transmission/overheating.shtml",
+   "not": "2015 Ford Focus sahipleri yoğun dur-kalk trafikte 10-15 dakika sonra 'şanzıman aşırı ısındı, motoru kapatın' uyarısı aldığını, bir diğeri 42.100 milde aynı uyarı sonrası kavrama paketinin değiştiğini anlatıyor."
+  },
+  {
+   "sorun": "aile ford-dps6-powershift / kuru-kavrama-isinma :: Yoğun trafikte kavramanın aşırı ısınması (6DCT250)",
+   "url": "https://www.jalopnik.com/2015147/ford-powershift-transmission-biggest-problems/?zsource=aol",
+   "not": "Kasım 2025 tarihli yazı Focus ve Fiesta'daki PowerShift'in kuru kavramalarının soğutacak yağı olmadığı için hızlı aşındığını ve Ford'un aşırı ısınma ile patinajı azaltmak için kavrama malzemesini değiştirdiğini, dur-kalk trafikte sarsıntılı geçişler yaşandığını yazıyor."
+  },
+  {
+   "sorun": "aile vag-ea888-gen2 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://audizine.com/forum/showthread.php/509355-B8-A4-2-0-TFSI-DIY-Carbon-Intake-Valve-Cleaning",
+   "not": "B8 Audi A4 2.0 TFSI sahibi 39.000 milde emme manifoldunu söktüğünde emme supaplarında yoğun karbon birikimi bulduğunu ve temizlediğini anlatıyor; 2009-2010 B8 sahipleri de aynı birikimi doğruluyor."
+  },
+  {
+   "sorun": "aile vag-ea888-gen2 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.carchecker.pro/de/reports/audi_a4_b8_1.8_tfsi.html",
+   "not": "Audi A4 B8 1.8 TFSI raporu doğrudan enjeksiyonlu tüm EA888 Gen1/Gen2 motorlarda (CABA, CABB, CDHA, CDHB) emme supaplarının 80.000-120.000 km'den itibaren kurumlandığını, Gen3 CJEB'de ek port enjeksiyonla sorunun azaldığını yazıyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile vag-ea888-gen2 / turbo-dayaniksizligi :: Turbo dayanıksızlığı (2.0 TFSI CAWB)",
+   "url": "https://www.audizine.com/threads/inside-your-pcv-breather-unit.610589/",
+   "not": "2009 B8 Audi A4 2.0 TFSI ve 2009 Q5 sahipleri karter havalandırma (PCV) ünitesinin arızalanıp ıslık sesi, intercooler borularında yağ ve yağ tüketimi yaptığını, Audi'nin revize ünite ve servis bülteniyle krank keçesiyle birlikte değiştirdiğini anlatıyor; turbo hasarı geçmiyor."
+  },
+  {
+   "sorun": "aile vag-ea888-gen2 / turbo-dayaniksizligi :: Turbo dayanıksızlığı (2.0 TFSI CAWB)",
+   "url": "https://www.audiworld.com/forums/audi-a3-s3-rs-3-13/tfsi-2-0t-pcv-valve-oil-separator-2845390/",
+   "not": "2008.5 sonrası 2.0 TFSI'lı Audi A3 sahipleri (biri 2009, 156.000 mil) PCV valfi arızasıyla arıza lambası, krank keçesinin basınçtan atması ve yağ kaçağını anlatıyor; bir bayi ayrıştırıcı arızasının turboya onarılamaz hasar vermiş olabileceğini söylemiş."
+  },
+  {
+   "sorun": "aile audi-quattro-ultra / titresim-kasilma :: Quattro Ultra'da dönüşte titreşim ve kasılma",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172996-0001.pdf",
+   "not": "Audi'nin Mart 2020 tarihli 39 20 28 servis bülteni 2017-2020 A4, 2018-2020 A5/Q5 ve 2019-2020 A6/A7 quattro ultra'da direksiyon tam kırıkken hızlı kalkışta aktarma organı sesi, uğultu, titreşim ve sıkışma olduğunu, nedenin dört çeker kavraması olduğunu ve kavrama yağı servisiyle giderildiğini yazıyor."
+  },
+  {
+   "sorun": "aile audi-quattro-ultra / titresim-kasilma :: Quattro Ultra'da dönüşte titreşim ve kasılma",
+   "url": "https://www.audiownersclub.com/forums/topic/29702-quattro-ultra-juddervibration/",
+   "not": "İngiltere'deki Audi sahipleri (biri 2025 SQ5, biri 2019 Q5) direksiyon yarım/tam kırıkken kalkışta arkadan aşınmış debriyaj gibi titreme yaşadıklarını, bayinin kavrama paketi adaptasyonu yapıp dört çeker kavrama yağını değiştirdiğini anlatıyor."
+  },
+  {
+   "sorun": "aile audi-quattro-ultra / titresim-kasilma :: Quattro Ultra'da dönüşte titreşim ve kasılma",
+   "url": "https://carcomplaints.com/Audi/A5/2018/tsbs/tsb-a3924582059057-7.shtml",
+   "not": "CarComplaints'teki 2018 Audi A5 kaydı, Şubat 2024'te yayımlanan güncel Audi bülteninin (NHTSA 10250543) quattro ultra'da dar dönüşlerde titreşim ve sıkışmayı ele aldığını gösteriyor; aynı bültenin farklı revizyonu olduğundan tam bağımsız değil."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / yakit-musuru :: Mazot konnektöründen beyne yakıt sızması (geri çağırma)",
+   "url": "https://f48.bimmerpost.com/forums/showthread.php?p=29565721",
+   "not": "'Fuel pressure sensor malfunction' başlığında 2016 BMW X1 F48 18d (B37 değil, kardeş B47 dizel) sahipleri yakıt basınç/sıcaklık sensörünün içten sızdırıp mazotun kablo demetinden DDE motor beynine ve soketine dolduğunu yazıyor; geri çağırma olmadığını söylüyorlar."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / egr-valfi :: EGR valfi tıkanması",
+   "url": "https://autoscore.pro/engine/b37",
+   "not": "B37 motor sayfası EGR valfi tıkanmasını orta şiddetli bilinen sorun olarak sayıyor; tipik 80.000 km'de görüldüğünü, birçok motorda 100.000 km'ye kadar temizlik ya da değişim gerektiğini yazıyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / turbo-emme-kirlenmesi :: Turbo ve emme manifoldunda kirlenme",
+   "url": "https://www.carchecker.pro/reports/bmw_116d_f20.html",
+   "not": "BMW 116d F20 raporu B37'de girdap klapesi motor contasının bozulup motorun yağa bulandığını (2C3200 arıza kodu, 50.000 km'den önce) ve turbo wastegate aktüatörünün karbon birikimiyle takılıp aracı limp moda soktuğunu yazıyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / turbo-arizasi :: Turbo arızası",
+   "url": "https://www.fordownersclub.com/forums/topic/131131-no-oil-getting-to-turbocharger-10-ecoboost/",
+   "not": "2012 Ford Focus Mk3 1.0 EcoBoost 125 sahibi, tıkanan yağ pompası süzgeci sonrası turboya hiç yağ gitmediği için turbonun yağsızlıktan bozulduğunu ve gücün düştüğünü anlatıyor."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / turbo-arizasi :: Turbo arızası",
+   "url": "https://www.fordownersclub.com/forums/topic/165224-fiesta-10-ecoboost-%E2%80%93-turbo-replacedno-boost-lack-of-power/",
+   "not": "2015 Ford Fiesta 1.0 EcoBoost'ta turbo arızalanıp değiştirilmiş, yenisinde de basınç oluşmuyor; bir üye tıkalı yağ süzgecinden kaynaklı yağsızlıkla turbo arızasının 1.0 EcoBoost'ta 'oldukça yaygın' olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / turbo-arizasi :: Turbo arızası",
+   "url": "https://honestjohn.co.uk/askhj/answer/34187/avoiding-ecoboost-turbo-troubles",
+   "not": "Ağustos 2012 tarihli soru-cevapta yeni Ford 1.0 EcoBoost için turbo arızalarının, turbo çok sıcakken motoru kapatmaktan kaynaklandığı ve uzun yokuş ya da otoyol sonrası 20-120 saniye rölantide bekletilmesi gerektiği söyleniyor."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / yakit-basinci-dususu :: Sıcakta yakıt basıncı düşüyor, motor tekliyor",
+   "url": "https://www.fordownersclub.com/forums/topic/160997-ecoboost-10-hot-start-issue/",
+   "not": "1.0 EcoBoost sahibi motor sıcakken marş basıp çalışmadığını, soğuyunca sorunsuz çalıştığını ve arıza tespit cihazında düşük yakıt basıncı kodu çıktığını anlatıyor; model ve yıl net değil, kesin neden bulunmamış."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / yag-pompasi :: Yağ pompası tasarım hatası (geri çağırma)",
+   "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V905-3533.PDF",
+   "not": "NHTSA 23V-905 geri çağırma raporu 2016-2018 Ford Focus ve 2018-2022 EcoSport'taki 1.0L motorlarda yağ pompası kayış gergi kolunun kırılıp kayışın diş atabildiğini, yağ basıncının düşerek motorun hasar görüp kilitlenebileceğini yazıyor."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / yag-pompasi :: Yağ pompası tasarım hatası (geri çağırma)",
+   "url": "https://www.motor1.com/news/704045/ford-ecosport-focus-ecoboost-recall/",
+   "not": "Ocak 2024 tarihli haber 2016-2018 Focus ve 2018-2022 EcoSport'taki 1.0 EcoBoost'un yağ pompası kayış gergisi nedeniyle yağ basıncını kaybedip motorun kilitlenebileceği için yaklaşık 140 bin araçlık geri çağırmayı anlatıyor."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / yag-pompasi :: Yağ pompası tasarım hatası (geri çağırma)",
+   "url": "https://www.thedrive.com/news/fords-self-clogging-1-0-liter-ecoboost-engine-is-finally-getting-recalled",
+   "not": "Ocak 2024 tarihli haber 2016-2018 Focus ve 2017-2022 EcoSport 1.0 EcoBoost'ta ufalanan yağ pompası kayışının yağ emiş süzgecini tıkadığını, 50.000 milde bile yağ basıncı kaybı görüldüğünü ve geri çağırma yapıldığını yazıyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / egr-dpf-adblue :: EGR, DPF ve AdBlue arızaları",
+   "url": "https://www.carchecker.pro/reports/audi_a6_c6_3.0_tdi.html",
+   "not": "Audi A6 C6 3.0 TDI (CDYA/CDYC 240 PS, 2008-2011 dahil) raporu EGR valfi ve soğutucusunun karbonla tıkanmasını sayıyor; DPF'yi yalnızca kontrol maddesi olarak anıyor, AdBlue yok."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / cp4-yakit-pompasi :: Yüksek basınç yakıt pompası (CP4.2) talaş yapıyor",
+   "url": "https://audiworld.com/forums/q7-discussion-112/2013-q7-tdi-high-pressure-fuel-pump-failure-2995137",
+   "not": "2013 Audi Q7 3.0 TDI sahibinin Bosch CP4 yüksek basınç pompası dağıldığını, bayinin pompadan çok sayıda metal parçanın yakıt sistemine girdiğini söylediğini ve onarımın pompa, hatlar ve enjektörleri kapsayabildiğini anlatıyor; Avustralya'dan bir sahip aynı arızayı bildiriyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / cp4-yakit-pompasi :: Yüksek basınç yakıt pompası (CP4.2) talaş yapıyor",
+   "url": "https://www.audizine.com/threads/tdi-high-pressure-pump-failures.975419/",
+   "not": "Q7 ve A6 TDI sahipleri CP4/CP4.2 pompasının arıza oranını tartışıyor; 2012'ye kadarki pompa (059130755BC) için uzatılmış garanti verildiği yazılıyor, ancak talaşın enjektörlere zarar vermesinden söz edilmiyor (yalnızca pompa arızasını doğruluyor)."
+  },
+  {
+   "sorun": "aile bmw-n20 / buji-omru :: Bujiler sık değişiyor",
+   "url": "https://f30.bimmerpost.com/forums/showthread.php?p=11412850",
+   "not": "F30 forumundaki Avrupa servis aralıkları başlığında, N20 328i için bujilerin başlangıçta her yağ bakımında (Avrupa'da 30.000 km) değiştirildiği, Mart 2012 üretim değişikliğiyle NGK'nın yeni bujisi sayesinde her iki yağ bakımında bire indiği yazıyor; sahipler bu sıklığı fazla buluyor, tekleme ile ilişkilendirilmiyor."
+  },
+  {
+   "sorun": "aile mercedes-om607-om608 / yag-pompasi :: Zayıf yağ pompası, yağlama sorunu",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/mercedes-classe-a-w176-analyse",
+   "not": "Mercedes A W176 A180d (OM607, K9K tabanlı) analizi 20.000 km'yi aşan yağ değişim aralıklarının yağ süzgecini (crépine) tıkayıp 90.000-120.000 km'de turbo kırılmasına yol açtığını yazıyor; yağlama sorununu doğruluyor ama yağ pompası tasarımından söz etmiyor."
+  },
+  {
+   "sorun": "aile mercedes-om607-om608 / turbo-arizasi :: Turbo arızası",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/mercedes-classe-a-w176-analyse",
+   "not": "Mercedes A W176 A180d (OM607) için uzun yağ değişim aralıklarının süzgeci tıkayıp 90.000-120.000 km arasında turbo kırılmasına yol açtığını, değişim maliyetinin 2.500-2.800 € olduğunu yazıyor (Forum-Mercedes ve Fiches-Auto yorumlarının derlemesi)."
+  },
+  {
+   "sorun": "aile mercedes-om607-om608 / turbo-arizasi :: Turbo arızası",
+   "url": "https://mbworld.org/forums/gla-class-x156/918347-mercedes-benz-gla-180-cdi-2015-repeated-boost-turbo-failures.html",
+   "not": "2015 GLA 180 CDI (X156, OM607) sahibi 2019-2025 arasında tekrarlayan turbo basınç kaybı, limp mod ve DPF belirtileri yaşadığını, yetkili serviste parça değişimlerine rağmen sorunun sürdüğünü anlatıyor; kesin neden belirtilmemiş."
+  },
+  {
+   "sorun": "aile mercedes-om607-om608 / dpf-tikanikligi :: DPF tıkanması",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/mercedes-classe-a-w176-analyse",
+   "not": "Mercedes A W176 A180d (OM607) için şehir içi kullanımda yaklaşık her 400 km'de zorla rejenerasyon gerektiğini, P2452 kodunu ve garanti dışı 1.500-1.900 € DPF değişim maliyetini yazıyor."
+  },
+  {
+   "sorun": "aile opel-a14net-1-4-turbo / sicak-calisma-lpg :: Motor sıcak çalışıyor, LPG'de supaplar uzuyor",
+   "url": "https://forum.donanimhaber.com/opel-astra-j-1-4-turbo-140-hp-hakkinda--155488184",
+   "not": "Astra J 1.4 Turbo 140 HP (A14NET) başlığında kullanıcılar motorun sıcak çalıştığını, fabrika fan devreye girme sıcaklığının 105-110 derece olup Türkiye'de motora zarar verdiğini ve bazı sahiplerin fanı 90 derecede açan yazılım yüklediğini, ayrıca bu araçların uzun vadede LPG kaynaklı çok sorun çıkardığını yazıyor (supap uzamasından açıkça söz edilmiyor)."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-1 :: Eksantrik zinciri kırılması ve şanzıman vuruntusu",
+   "url": "https://www.parkers.co.uk/car-news/recalls/stellantis-diesel-engines",
+   "not": "Parkers, Ekim 2017-Ocak 2023 arasında üretilen 1.5 BlueHDi'li Citroën Berlingo, Peugeot Partner, Vauxhall Combo ve sonraki üretim Fiat Doblo vanlar dahil araçlarda eksantrik zincirinin beklenenden hızlı aşınıp kopunca ciddi motor hasarına yol açabildiğini, Stellantis'in geri çağırma ve 10 yıl / 150.000 mil zincir garantisi verdiğini yazıyor (yalnızca zincir alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-1 :: Eksantrik zinciri kırılması ve şanzıman vuruntusu",
+   "url": "https://forum.donanimhaber.com/psa-1-5-dizel-motorlarda-eksantrik-zinciri-problemi--160411525",
+   "not": "2021 model Opel Combo Cargo sahibinin açtığı başlıkta aynı 1.5 BlueHDi (DV5) motoru kullanan Rifter'larda da eksantrik zinciri kırılmalarının yaşandığı, 10.000 ile 100.000 km arasında kopma vakaları ve 60-80 bin km'de üst kapak yapılan araçlar olduğu, aracın zincir kontrolü için geri çağrıldığı yazıyor (yalnızca zincir alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-1 :: Eksantrik zinciri kırılması ve şanzıman vuruntusu",
+   "url": "https://car-recalls.eu/recall/citroen-berlingo-2017-bluehdi-failure/amp/",
+   "not": "Rapex 30/2025 kaynaklı Citroën NY5 geri çağırması Berlingo (2017-2023) dahil DV5R 1.5 BlueHDi'li araçlarda yağ karbonlaşması ve yüksek temas basıncı yüzünden 7 mm eksantrik zincirinin dayanımının düşüp kopabildiğini ve motor arızasına yol açabildiğini yazıyor (yalnızca zincir alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-2 :: Akü, start-stop ve sürüş destek gibi elektrik arızaları",
+   "url": "https://www.sikayetvar.com/citroen/citroen-berlingo-pismanlik",
+   "not": "2020 model sıfır alınmış manuel Citroën Berlingo sahibi 100.000 km'ye kadar start-stop arızası, tablet ekranın donması, LED/halojen farlarda kısa devre, park ve lastik basınç sensörü arızaları gibi elektronik sorunlar yaşadığını yazıyor (start-stop ve ekran alt sorunlarını doğruluyor; akü, hava yastığı, Bluetooth, klima, silecekten söz yok)."
+  },
+  {
+   "sorun": "aile bmw-ev-tahrik-arizasi / tahrik-arizasi :: 'Tahrik arızası, kenara çekin' uyarısı, yolda kalma",
+   "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V395-0855.pdf",
+   "not": "NHTSA 25V-395 geri çağırma raporu: 2023-2024 i7, 2022-2025 i4, 2022-2024 iX ve 2024 i5'te (71.286 araç) elektrik motoru yazılımı yanlışlıkla çift izolasyon arızası algılayıp yüksek voltaj sistemini kapatıyor; kırmızı uyarı mesajından 15-20 sn sonra tahrik kesiliyor."
+  },
+  {
+   "sorun": "aile bmw-ev-tahrik-arizasi / tahrik-arizasi :: 'Tahrik arızası, kenara çekin' uyarısı, yolda kalma",
+   "url": "https://insideevs.com/news/764375/bmw-power-loss-risk-recall/",
+   "not": "i4 2022-2025, i5 2024-2025, i7 2024 ve iX 2022-2024'te (70.852 araç) motor yazılımının tek izolasyon hatasını çift izolasyon sanıp yüksek voltaj sistemini kapattığını ve tahrik gücünün 20 saniyeye kadar kesildiğini yazıyor."
+  },
+  {
+   "sorun": "aile bmw-ev-tahrik-arizasi / tahrik-arizasi :: 'Tahrik arızası, kenara çekin' uyarısı, yolda kalma",
+   "url": "https://www.carscoops.com/2025/06/70000-bmw-evs-could-lose-power-will-driving/",
+   "not": "2022-2025 i4, 2022-2024 iX, 2023-2024 i7 ve 2024 i5 için uyarı mesajının ardından 15-20 sn içinde yüksek voltaj kapanması ve tahrik kaybını, BMW'nin 43 garanti başvurusunu anıyor."
+  },
+  {
+   "sorun": "aile bmw-ev-tahrik-arizasi / tahrik-arizasi :: 'Tahrik arızası, kenara çekin' uyarısı, yolda kalma",
+   "url": "https://www.bmwblog.com/2025/06/26/bmw-ev-recall-power-loss-2025/",
+   "not": "25V395 geri çağırmasını 2022-2024 i4, 2025 i4 eDrive35/eDrive40, 2022-2024 iX, 2023-2024 i7 ve 2024 i5 için yazılım hatasıyla yüksek voltaj sisteminin beklenmedik kapanması ve sürüş sırasında güç kaybı olarak anlatıyor."
+  },
+  {
+   "sorun": "aile bmw-mini-ev-on-aks / aks-kirilmasi :: Ön aksın kırılması, tekerleğin katlanması",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-005745",
+   "not": "Avustralya resmî geri çağırma kaydı: 2022-2023 BMW iX1 xDrive'da (59 araç) üretim hatası nedeniyle ön sol aks milinin gevşeyip eDrive ünitesinden ayrılabildiğini ve ani tahrik kaybına yol açabildiğini yazıyor."
+  },
+  {
+   "sorun": "aile bmw-mini-ev-on-aks / aks-kirilmasi :: Ön aksın kırılması, tekerleğin katlanması",
+   "url": "https://carexpert.com.au/car-news/bmw-ix1-recalled",
+   "not": "2022-2023 BMW iX1 xDrive için ön sol (55 araç) ve ön sağ (77 araç) aks milinin gevşeyip eDrive'dan ayrılabildiği iki ayrı geri çağırmayı ve bunun ani güç kaybına yol açtığını anlatıyor."
+  },
+  {
+   "sorun": "aile bmw-mini-ev-on-aks / aks-kirilmasi :: Ön aksın kırılması, tekerleğin katlanması",
+   "url": "https://www.mlit.go.jp/en/jidosha/content/001756466.pdf",
+   "not": "Japonya MLIT geri çağırma kaydı (13 Haziran 2024): 2023 BMW iX1 xDrive30'da (83 araç) aks milinin eDrive motorunun göbeğinden gevşeyebildiğini ve kalkışta tahrik kaybına yol açabildiğini yazıyor; ön aks olduğu belirtilmiyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / ates-bobini :: Ateşleme bobini arızası",
+   "url": "https://www.hella.com/techworld/ae/bi/pdf/BMW-116i-(F20)-ndash-Vehicle-jerking-at-full-load/BMW-116i-(F20)-ndash-Vehicle-jerking-at-full-load.pdf",
+   "not": "HELLA teknik bilgi notu, N13 motorlu BMW 116i F20'de (2011-2015) tam yükte silkelemenin nedenini hata kodu bırakmadan ara ara tekleme yapan ateşleme bobinleri olarak veriyor ve bobinlerin tek tek değiştirilmesini öneriyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / ates-bobini :: Ateşleme bobini arızası",
+   "url": "https://f20.bimmerpost.com/forums/showthread/1367345/issues-that-come-up-after-70000km?p=23157775",
+   "not": "F20 sahip forumunda N13'lü 116i/118i sahipleri iki kez bobin arızası, bir bobinin bozulup ikincisinin bozulmaya başlaması ve 93 bin km'de 2. silindir teklemesi sonrası tüm bobinlerin değişimini anlatıyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / ates-bobini :: Ateşleme bobini arızası",
+   "url": "https://forum.donanimhaber.com/tam-motor-gucunde-kullanimi-mumkun-degil--147375598",
+   "not": "2015 model BMW 116i sahibi gaza basınca 2-3 kez tekleme ve 2. silindirde ateşleme hatası yaşadığını, daha önce buji ve bobinleri takım değiştirince düzeldiğini yazıyor; bir yanıt 4 silindirlilerde kronik bobin sorunu olduğunu söylüyor (motor kodu belirtilmemiş)."
+  },
+  {
+   "sorun": "aile bmw-n13 / turbo-sarj-borusu :: Turbo şarj borusunun çatlaması",
+   "url": "https://f20.bimmerpost.com/forums/showthread/1367345/issues-that-come-up-after-70000km?p=23157775",
+   "not": "F20 sahip forumunda N13'lü 2013 118i sahibi turbo emiş borusunun çatladığını, başka bir üye borunun turboya bağlandığı kelepçe noktasından çatladığını, bir diğeri intercooler-manifold borusunun ~95 bin km'de bozulduğunu anlatıyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / turbo-sarj-borusu :: Turbo şarj borusunun çatlaması",
+   "url": "https://forum.donanimhaber.com/tam-motor-gucunde-kullanimi-mumkun-degil--147375598",
+   "not": "2015 model BMW 116i sahibi yakın zamanda yırtılan turbo hortumunu değiştirdiğini yazıyor; çatlayan parçanın tam olarak şarj borusu olduğu ve motor kodu belirtilmiyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://unixnerd.co.uk/n13.html",
+   "not": "N13 (F20 116i/118i, F30 316i; MINI'de N18) doğrudan enjeksiyonlu olduğundan emme supaplarının yakıtla temizlenmediğini, karbon biriktiğini ve belki her 40 bin milde manifold sökülerek temizlenmesi gerektiğini yazıyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / su-pompasi :: Su pompasının erken aşınması, hararet",
+   "url": "https://f20.bimmerpost.com/forums/showthread/1367345/issues-that-come-up-after-70000km?p=23157775",
+   "not": "F20 sahip forumundaki 70 bin km sonrası arızalar başlığında N13'lü bir sahip 45 bin km'de su pompası arızası, başka biri gürültülü yardımcı elektrikli su pompası bildiriyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / egr-oksijen-sensoru :: EGR ve oksijen sensörü arızası",
+   "url": "https://forum.donanimhaber.com/fsi-motorun-arti-ve-eksileri-nelerdir--68545494",
+   "not": "FSI sahipleri başlığında 120 bin km'lik Jetta 1.6 FSI sahibi lambda sensörü sorununun çok kronik olduğunu, 2004 Golf FSI sahibi arıza lambasının 15 bin km'den itibaren yanıp söndüğünü yazıyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / egr-oksijen-sensoru :: EGR ve oksijen sensörü arızası",
+   "url": "https://forum.donanimhaber.com/golf-plus-1-6-fsi-nasil-bilirsiniz-almak-uzereyim--49085218",
+   "not": "Golf Plus 1.6 FSI için servisin 40 bin km'de EGR valfi sorunu bildirip değişim önerdiğini, bir yanıtın EGR'nin kötü yakıtla çabuk kirlenip her bakımda temizlendiğini yazdığı başlık."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / egr-oksijen-sensoru :: EGR ve oksijen sensörü arızası",
+   "url": "https://gebrauchtwagenberater.de/vw-golf-mk5-probleme/",
+   "not": "Golf 5 (2003-2008) ikinci el rehberi 1.6 FSI'da arızalı lambda sondası sorunları görülebildiğini yazıyor; EGR'den yalnızca dizeller için söz ediyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / degisken-supap-zamanlamasi :: Değişken supap zamanlama arızası",
+   "url": "https://a2-freun.de/forum/forums/topic/40084-16-fsi-misfire-intake-cam-timing-adjustment-not-working/",
+   "not": "Audi A2 1.6 FSI (BAD) sahibi sıcak motorda yeniden çalıştırmada emme eksantrik ayarının hedefi izlemeyi bıraktığını, ağır tekleme ve güç kaybı yaşadığını, servisin ayarlayıcı ünitesinin değişimini önerdiğini yazıyor; neden kesinleşmemiş."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / buji-bobin :: Buji ve ateşleme bobini arızası",
+   "url": "https://gebrauchtwagenberater.de/vw-golf-mk5-probleme/",
+   "not": "Golf 5 (2003-2008) için ADAC'ın bujileri, kontak kilitlerini ve ateşleme bobinlerini arıza odakları olarak saydığını yazıyor; bu bilgi motor ayrımı yapmadan tüm Golf 5 için."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / yakit-pompasi-enjektor :: Yakıt pompası ve enjektör sorunları",
+   "url": "https://www.vwaudiforum.co.uk/forum/showthread.php/178464-1-6-FSI-High-Lamba-Reading-Misfire-Injector-Lambda-Sensor-Timing-Chain-or-Other",
+   "not": "2004/2005 Golf Mk5 1.6 FSI'da 4. silindir teklemesi ve yüksek lambda değeri için ustaların enjektörden şüphelendiğini, FSI enjektörlerinin zor değiştiği için dördünün birden değiştirilmesinin önerildiğini anlatıyor; arıza kesinleşmemiş."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "url": "https://www.araclo.com/vehicles/volkswagen-golf/mk5/1-6-fsi/kronik-sorunlar",
+   "not": "Golf V 1.6 FSI (2004-2008) için ~50 bin km'den itibaren emme supapları ve enjektörlerde kurum birikmesini, titreyen rölanti, artan tüketim ve güç kaybıyla anlatıyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / tuketim-performans :: Yüksek yakıt tüketimi ve düşük performans",
+   "url": "https://forum.donanimhaber.com/golf-plus-1-6-fsi-nasil-bilirsiniz-almak-uzereyim--49085218",
+   "not": "Golf Plus 1.6 FSI başlığında bir kullanıcı FSI'nın hem performanssız hem çok yaktığını, alıcı şehir içi ~10 L tahmin ettiğini yazıyor; başka bir kullanıcı sakin sürüşte 7,3 L bildiriyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / tuketim-performans :: Yüksek yakıt tüketimi ve düşük performans",
+   "url": "https://forum.donanimhaber.com/fsi-motorun-arti-ve-eksileri-nelerdir--68545494",
+   "not": "Passat 1.6 FSI sahibi şehir içinde 10 litre yaktığını yazıyor; aynı başlıkta Jetta FSI sahibi tersine az yaktığını ve performansın MPI ile aynı olduğunu söylüyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / tuketim-performans :: Yüksek yakıt tüketimi ve düşük performans",
+   "url": "https://gebrauchtwagenberater.de/vw-golf-mk5-probleme/",
+   "not": "Golf 5 1.6 FSI'nın ancak sakin sürüldüğünde FSI olmayan 1.6'dan tasarruflu olduğunu, sık yüksek devirde tüketim avantajının kaybolduğunu yazıyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / zincir-10bin :: Triger zinciri çok erken değişiyor",
+   "url": "https://parkers.co.uk/land-rover/discovery-sport/4x4-2015/20-td4-(180bhp)-hse-dynamic-lux-5d-auto/owner-reviews/c50cadb1-4755-4689-bb67-1abbf684a859",
+   "not": "Discovery Sport 2.0 TD4 180 sahibi, 80-120 bin milde değişmesi gereken triger zincirinin 50 bin milde koptuğunu yazıyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / zincir-10bin :: Triger zinciri çok erken değişiyor",
+   "url": "https://landroverforums.com/forum/discovery-sport-45/timing-chain-103537",
+   "not": "Discovery Sport 2.0 Ingenium dizel sahipleri 2015 araçta ~58 bin milde, 2017 araçta ~149 bin km'de zincirin gittiğini, JLR'nin yeni motor gerektiğini söylediğini ve £11.000'lık motor-turbo faturasını anlatıyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / zincir-10bin :: Triger zinciri çok erken değişiyor",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/180725/i-recently-purchased-a-land-rover-discovery-sport-it-has-a-rattling-timing-chain-and-the-dealer",
+   "not": "72 bin mildeki 2016 Discovery Sport'ta zincir sesi için bayinin değişim önerdiğini, uzmanın erken JLR dizellerinde bunun mutlaka yapılması gerektiğini, zincir koparsa motorun tamamen değişeceğini söylediği okur sorusu."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / zincir-10bin :: Triger zinciri çok erken değişiyor",
+   "url": "https://www.whocanfixmycar.com/advice/range-rover-evoque-common-problems",
+   "not": "2016-2018 Evoque 2.0 Ingenium dizelde kısa yollar ve DPF rejenerasyonlarıyla tetiklenen erken zincir aşınması/arızasını ve sonraki Evoque'ta da bilinen bir sorun olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / adblue-egr-dpf :: AdBlue, EGR ve DPF tıkanması ve arızaları",
+   "url": "https://www.whocanfixmycar.com/advice/range-rover-evoque-common-problems",
+   "not": "2019 sonrası dizel Evoque'ta AdBlue (SCR) sistemi ve NOx sensörü arızalarını, tüm dizel Evoque'larda kısa yolda DPF'nin kendini temizleyemeyip tıkanmasını anlatıyor; EGR'den söz etmiyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / adblue-egr-dpf :: AdBlue, EGR ve DPF tıkanması ve arızaları",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/181680/how-do-i-solve-adblue-problems-with-my-diesel-jaguar-",
+   "not": "53 bin mildeki Jaguar XE 180 2.0 Ingenium dizel sahibi altı ayda üç kez 'yanlış dizel egzoz sıvısı kalitesi' AdBlue uyarısı aldığını yazıyor (aynı motor, farklı model)."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / adblue-egr-dpf :: AdBlue, EGR ve DPF tıkanması ve arızaları",
+   "url": "https://www.lrdirect.com/technical-guides/2-0-ingenium-engine-failure",
+   "not": "2015 sonrası Evoque, Velar, Discovery Sport ve Jaguar'lardaki 2.0 Ingenium için tıkalı ya da çatlak DPF'nin tekrarlayan yağ seyrelmesine yol açtığını ve arızalı EGR valflerinin yakıtlamayı bozduğunu yazıyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / adblue-egr-dpf :: AdBlue, EGR ve DPF tıkanması ve arızaları",
+   "url": "https://parkers.co.uk/land-rover/discovery-sport/4x4-2015/20-td4-(180bhp)-se-tech-5d/owner-reviews/9d9e4dbb-b8f7-4de4-9402-a3939f457849",
+   "not": "~2018 Discovery Sport 2.0 TD4 sahibi 120 bin milde turbo, DPF, triger zinciri ve sonunda motor arızası için binlerce sterlin harcadığını yazıyor; yalnızca DPF'yi doğruluyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / enjektor-soketi-v-kayisi :: Enjektör soketi hatası, V kayışı kopması",
+   "url": "https://carcomplaints.com/Land_Rover/Discovery/2017/tsbs/tsb-ssm75675.shtml",
+   "not": "2017 Land Rover Discovery dizel için 'aksesuar kayışı hasarlı/kopmuş ya da sesli' başlıklı SSM75675 servis bültenini (NHTSA 10215582, Haziran 2022) listeliyor; motor kodu belirtilmiyor, yalnızca V kayışını doğruluyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / turbo-yatak :: Turbo arızası ve yatak sarması",
+   "url": "https://www.whocanfixmycar.com/advice/range-rover-evoque-common-problems",
+   "not": "2016-2018 ve 2019 sonrası Evoque'lardaki 2.0 Ingenium dizellerde turbo arızaları görülebildiğini yazıyor; yataktan söz etmiyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / turbo-yatak :: Turbo arızası ve yatak sarması",
+   "url": "https://www.autoguide.com/auto/jaguar-and-land-rover-still-haunted-by-four-cylinder-faults-44638435",
+   "not": "Erken Ingenium dört silindirli dizellerin temel zaafının egzoza yakın denge mili yatakları olduğunu, aşınan yatakların yağa metal bırakıp geri dönüşsüz motor hasarı yaptığını ve DPF kaynaklı yağ seyrelmesini yazıyor; turbodan söz etmiyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / turbo-yatak :: Turbo arızası ve yatak sarması",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/77381/the-engine-in-my-land-rover-discovery-sport-has-had-to-be-replaced---should-i-be-worried-",
+   "not": "Ocak 2016'da yeni alınan Discovery Sport 2.0 TD4'te ilk bakımda motor sesi üzerine turbonun değiştirildiğini, ardından Land Rover'ın motoru komple değiştirdiğini anlatıyor; arıza nedeni belirtilmiyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / turbo-yatak :: Turbo arızası ve yatak sarması",
+   "url": "https://autoscore.pro/engine/ingenium-2.0-diesel",
+   "not": "Discovery Sport, Evoque ve Jaguar XE/XF/F-Pace'teki 2.0 Ingenium dizelde DPF rejenerasyonu kaynaklı yağ seyrelmesinin zamanla motor yataklarını bozabildiğini yazıyor; turbodan söz etmiyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / vanos-solenoid :: VANOS selenoid arızası",
+   "url": "https://www.carchecker.pro/reports/bmw_118i_f20.html",
+   "not": "BMW 118i F20 (2011-2019) raporu, N13 ve B38 motorlarda VANOS selenoidlerinin yağ çamuruyla tıkanabildiğini ya da elektriksel arıza yapabildiğini, sorunun çoğunlukla 60.000-100.000 km arasında rölantide düzensizlik ve güç kaybıyla görüldüğünü söylüyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / vanos-solenoid :: VANOS selenoid arızası",
+   "url": "https://www.carchecker.pro/reports/bmw_116i_f20.html",
+   "not": "BMW 116i F20 raporu, VANOS selenoidlerinin yağ çamuruyla tıkanabildiğini veya elektriksel arıza yapabildiğini, N13 (2011-2015) ve B38'i etkilediğini ve yüksek kilometreli N13'lerde daha sık görüldüğünü belirtiyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / vanos-solenoid :: VANOS selenoid arızası",
+   "url": "https://www.go-parts.com/garage/obd-p0012-bmw-1-series-2005-2015",
+   "not": "BMW 1 Serisi 2005-2015 için P0012 (egzoz eksantrik zamanlaması) kodu sayfası, N13 motorlu F2x modellerin de benzer VANOS selenoid sorunları yüzünden bu kodu verebildiğini kısaca söylüyor; parça satıcısı, düşük güvenli."
+  },
+  {
+   "sorun": "aile ford-pro-t7-transit-custom / ortak-2 :: Yağ yakma, hararet ve turbo arızası",
+   "url": "https://www.sikayetvar.com/ford/garanti-kapsaminda-yag-eksiltme-sorunu-ve-ucret-talebi",
+   "not": "2026'da sıfır alınan bir Ford Transit Custom'ın yaklaşık 13.000 km'de, ilk bakımdan önce 'yağ seviyesi düşük' uyarısı verip yağ eksilttiğini anlatan tek kullanıcı şikâyeti; miktar, hararet veya turbo belirtilmiyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / jenerator-gurultusu :: Benzinli motorun jeneratör gürültüsü",
+   "url": "https://www.carexpert.com.au/car-reviews/2025-nissan-qashqai-e-power-review-long-term",
+   "not": "2025 Qashqai e-Power uzun dönem testinde motorun 'bağıran' bir sesle devirlendiğini, gaz pedalıyla motor sesinin uyuşmadığını ve araç dururken çalışmaya başladığında kaba hissettirdiğini, bunun sessiz aktarma organıyla daha da belirginleştiğini yazıyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / jenerator-gurultusu :: Benzinli motorun jeneratör gürültüsü",
+   "url": "https://autoexpress.co.uk/nissan/qashqai/357617/nissan-qashqai-e-power-review-clever-hybrid-competent-all-rounder",
+   "not": "Makyajlı Qashqai e-Power incelemesi, önceki (2022-2024) e-Power motorunun otoyolda daha sert sesli olduğunu ve sürekli uğultu yaydığını, yeni motorla kabin gürültüsünün 5,6 dB azaldığını söylüyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / jenerator-gurultusu :: Benzinli motorun jeneratör gürültüsü",
+   "url": "https://autotrader.co.nz/car-reviews/2023-nissan-qashqai-ti-l-e-power-long-distance-review",
+   "not": "2023 Qashqai Ti-L e-Power uzun yol testi, şehir içinde hızlanırken elektrik ihtiyacı arttıkça benzinli motorun daha duyulur hale geldiğini, otoyolda ise sessiz olduğunu belirtiyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / kis-tuketimi :: Kışın soğuk motorla yakıt tüketimi artıyor",
+   "url": "https://forum.whichmobilitycar.co.uk/forums/topic/qashqai/page/2/",
+   "not": "Ocak 2023'te bir Qashqai e-Power sahibi bazı işe gidiş yollarında 16-17 mpg (yaklaşık 14-17 L/100 km) tüketim gördüğünü, bir diğeri boş bataryayla yola çıkınca tüketimin çok kötüleştiğini yazıyor; soğuk hava açıkça neden gösterilmiyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / fren-balata-islik :: Frenlerden ıslık sesi",
+   "url": "https://classics.honestjohn.co.uk/owner-reviews/nissan/qashqai-2023/",
+   "not": "Kasım 2022'de sıfır alınmış bir Qashqai e-Power sahibi balataların aşınma sınırını geçmiş gibi ses çıkardığını ama aşınmadığını yazıyor; ıslık veya sac parça nedeni belirtilmiyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / e-guc-arizasi :: 'e-GÜÇ Sistemi Arızası' uyarısı, yolda kalma",
+   "url": "https://classics.honestjohn.co.uk/owner-reviews/nissan/qashqai-2023/",
+   "not": "Kasım 2022'de alınmış Qashqai e-Power sahibi göstergede 'Warning e Power fault. Unable to restart after power off' uyarısının bayide iki kez silinmesine rağmen tekrarladığını, ancak güç kaybı yaşamadığını yazıyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / e-guc-arizasi :: 'e-GÜÇ Sistemi Arızası' uyarısı, yolda kalma",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-006653",
+   "not": "Avustralya resmî geri çağırması R26A5: 2022-2026 X-Trail e-POWER'da batarya kontrolcüsü yazılımı aracı sürüşte emniyet moduna sokup çekiş kaybına yol açabiliyor (yolda kalma senaryosu)."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / bms-yazilim :: Batarya yönetim yazılımı hatası, güç kaybı (geri çağırma)",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-006324",
+   "not": "Avustralya resmî geri çağırma kaydı R24C8: 2023 Nissan J12 Qashqai e-POWER'da (380 araç) hatalı BMS yazılım kalibrasyonu nedeniyle şarj durumu hızla dalgalanıp araç acil moda geçebiliyor, sürüşte güç kaybı ve yeniden çalıştıramama riski var."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / bms-yazilim :: Batarya yönetim yazılımı hatası, güç kaybı (geri çağırma)",
+   "url": "https://www.carexpert.com.au/car-news/nissan-qashqai-e-power-recalled",
+   "not": "2023 üretimi 380 Qashqai e-Power'ın hatalı BMS kalibrasyonu yüzünden acil moda geçip güç kaybedebileceği ve yeniden çalışmayabileceği için geri çağrıldığını bildiren haber (7 Nisan 2025)."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / bms-yazilim :: Batarya yönetim yazılımı hatası, güç kaybı (geri çağırma)",
+   "url": "https://www.zigwheels.ph/car-news/nissan-recalls-x-trail-e-power-in-australia-over-battery-controller-issues-are-ph-models-affected",
+   "not": "Avustralya'da 2022-2026 T33 X-Trail e-POWER'ların (13.794 araç) lityum-iyon batarya kontrolcüsü yazılım hatası nedeniyle sürüşte arıza emniyet moduna geçip güç kaybedebileceği için geri çağrıldığını aktarıyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / bms-yazilim :: Batarya yönetim yazılımı hatası, güç kaybı (geri çağırma)",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-006653",
+   "not": "Avustralya resmî geri çağırma kaydı R26A5: 2022-2026 T33 X-Trail e-POWER'da batarya kontrolcüsü (LBC) yazılımı aracı sürüşte veya rejeneratif frenlemede emniyet moduna sokup çekiş kaybına ve şarj edememeye yol açabiliyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / vc-turbo-yatak :: 1.5 VC-Turbo motorda yatak sarması",
+   "url": "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23023-11824.pdf",
+   "not": "NHTSA PE23-023 kapanış belgesi: 2021-2023 Nissan Rogue'daki 1.5 VC-Turbo (ve 2.0 VC-Turbo) motorlarda ana yatak ve A/C/L bağlantı yataklarındaki üretim hatası nedeniyle motor arızası ve çekiş kaybı; 13 Aralık 2023'te açıldı, 25V-437 geri çağırmasıyla (443.899 araç) Temmuz 2025'te kapandı."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / vc-turbo-yatak :: 1.5 VC-Turbo motorda yatak sarması",
+   "url": "https://m.carcomplaints.com/Nissan/Rogue/2024/investigations/complete-loss-of-motive-power-due-to-eng-pe23023.shtml",
+   "not": "CarComplaints'in PE23-023 özeti: 2021-2023 Rogue'daki 1.5 VC-Turbo motorda belirli yataklardaki üretim hatası motor hasarı ve çekiş kaybına yol açıyor; 1.878 arızalı araç, 25V-437 geri çağırması ve 10 yıl / 120.000 mil garanti uzatması."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / vc-turbo-yatak :: 1.5 VC-Turbo motorda yatak sarması",
+   "url": "https://www.motor1.com/news/764656/nissan-variable-compression-engine-recall/",
+   "not": "Temmuz 2025 haberi: 2021-2024 Rogue'daki 1.5 litre üç silindirli VC-Turbo (ve 2.0 VC-Turbo) motorlarda değişken sıkıştırma çoklu bağlantı mekanizmasındaki üretim hatası kaynaklı yatak arızaları nedeniyle 443.899 aracın geri çağrıldığını bildiriyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / istem-disi-hizlanma :: İstem dışı hızlanma ve yazılım sorunları (geri çağırma)",
+   "url": "https://www.mlit.go.jp/en/jidosha/content/230714_R5352.pdf",
+   "not": "Japonya MLIT geri çağırma bildirimi 5352 (14 Temmuz 2023): Note / Note Aura / Serena / Kicks e-POWER ve Leaf'te motor çıkış kontrol yazılımı hatası, hız sabitleyici kapatıldıktan hemen sonra istem dışı hızlanma ihtimali; Japonya'da 478.255 araç."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / istem-disi-hizlanma :: İstem dışı hızlanma ve yazılım sorunları (geri çağırma)",
+   "url": "https://www.electrive.com/2023/07/19/nissan-to-recall-1-4-mn-vehicles-many-with-electric-drives",
+   "not": "Nissan'ın Temmuz 2023'te Leaf ile e-Power'lı Note, Kicks ve Serena dahil yaklaşık 1,4 milyon aracı, hız sabitleyici kapatılınca istem dışı hızlanma ve sürüşte motorları durdurabilen kısa devre nedeniyle geri çağırdığını yazıyor."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / yaglama-turbo :: Yağlama sorunları ve turbo arızası (2005-2009)",
+   "url": "https://www.carchecker.pro/reports/vw_polo_mk4_1.4_tdi.html",
+   "not": "Polo Mk4 (9N) 1.4 TDI raporu, yağ pompasını ve denge şaftını çeviren zincirin 80.000-130.000 km arasında kopup tamamen yağ basıncı kaybına yol açabildiğini ve turbo yataklarının yağsızlık/karbon birikimi yüzünden 100.000-150.000 km sonra boşluk yapabildiğini söylüyor; motor kodu ayrımı yok."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / yaglama-turbo :: Yağlama sorunları ve turbo arızası (2005-2009)",
+   "url": "https://www.autocentrum.pl/publikacje/porady/encyklopedia-silnikow-vw-1-4-tdi-diesel/",
+   "not": "Lehçe motor ansiklopedisi 3 silindirli 1.4 TDI PD'de (2010'a kadar) turbonun aşınabilen parçalar arasında olduğunu ve asıl kronik kusurun ağır kullanılan/bakımsız filo araçlarında krank milinde eksenel boşluk olduğunu yazıyor."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / yaglama-turbo :: Yağlama sorunları ve turbo arızası (2005-2009)",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/69628/oil-pump-chain-snapped-and-engine-ruined",
+   "not": "2008 plakalı, 64.000 milde (yaklaşık 103.000 km) VW 1.4 TDI'da yağ pompası zincirinin kopup ana krank yatağını çizdiğini anlatan okur sorusu; Honest John bunu bilinen bir VAG sorunu olarak nitelendiriyor (Ağustos 2016)."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / titresim-denge-sahfti :: Yüksek titreşim (denge şaftı yok)",
+   "url": "https://www.autocentrum.pl/publikacje/porady/encyklopedia-silnikow-vw-1-4-tdi-diesel/",
+   "not": "3 silindirli 1.4 TDI PD'nin gürültülü olduğunu ve yeni motor takozlarıyla bile tüm kaportayı titrettiğini yazıyor."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / titresim-denge-sahfti :: Yüksek titreşim (denge şaftı yok)",
+   "url": "https://uk-polos.net/viewtopic.php?p=528239",
+   "not": "2003 Polo 9N 1.4 TDI sahibi yüksek viteslerde yaklaşık 1.800-2.000 d/d altında tüm aracı sarsan titreşimden yakınıyor; forumda bunun üç silindirli motorun dengesine bağlandığı söyleniyor."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / turbo-motor-arizalari :: Motor ve turbo arızaları, erken motor değişimi",
+   "url": "https://www.sikayetvar.com/en/volvo-us/volvo-xc90-d5-engine-troubles",
+   "not": "2018 Volvo XC90 D5 sahibi 1.635 km'de yırtılan 'power pulse' hortumu, 103-117 bin km'de turbo hortumu ve emme manifoldu kaçakları, yağ seviyesi uyarıları ve ~120 bin km'de motor değişimi gerektiğini anlatıyor."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / turbo-motor-arizalari :: Motor ve turbo arızaları, erken motor değişimi",
+   "url": "https://www.sikayetvar.com/en/volvo-us/repeated-mechanical-failures-in-2020-volvo-xc60-b4-diesel-despite-regular-maintenance",
+   "not": "2020 Volvo XC60 B4 dizel sahibi 82 bin km'de turbo arızası ve 'kaplumbağa modu', 252 bin km'de motor ve turbo değişimi yaşadığını yazıyor (tek kullanıcı şikâyeti)."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / turbo-motor-arizalari :: Motor ve turbo arızaları, erken motor değişimi",
+   "url": "https://www.volvoforums.org.uk/showthread.php?p=2467858",
+   "not": "Aynı VEA 2.0 dizel ailesinde (2014 V60 D4 D4204T5, S80 D4) ~120 bin km'de yüksek yağ eksiltme ve silindir kaçağı, bir XC60'ta ise blok çatlağı anlatılıyor; ağırlıkla SPA öncesi modeller."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / turbo-motor-arizalari :: Motor ve turbo arızaları, erken motor değişimi",
+   "url": "https://www.carchecker.pro/reports/volvo_xc60_mk2_d4.html",
+   "not": "XC60 Mk2 D4 için turbo çark aşınması ve turbo-intercooler hortumlarının yarılmasının tipik olarak 80-130 bin km arasında görüldüğünü söyleyen derleme rapor (düşük güvenli)."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / ust-kapak-contasi :: Silindir kapak contası eriyor, su silindire sızıyor",
+   "url": "https://www.volvoforums.org.uk/showthread.php?p=2467858",
+   "not": "VEA 2.0 D4 dizel başlığında bir XC60 sahibi (2023 mesajı, model yılı belirtilmemiş) aşırı ısınma sonrası silindir kapak contasının değiştirildiğini, ardından 2. ve 3. silindir arasında blok çatlağı bulunduğunu yazıyor; contanın eridiği/suyun silindire girdiği açıkça söylenmiyor."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / dusuk-performans-uyarisi :: 'Performans düşüklüğü' uyarısı, çekiş kaybı",
+   "url": "https://honestjohn.co.uk/forum/post/199928/volvo-xc90-ii-d5",
+   "not": "2016 Volvo XC90 II D5 (115 bin km) sahibi yokuşta belirgin çekiş kaybı, gecikmeli devir artışı, egzozda kurum izi ve P2262 (turbo basıncı algılanmadı) arıza lambası anlatıyor; EGR, emme manifoldu ve turbolar değiştirilmesine rağmen sorun çözülmemiş."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / dusuk-performans-uyarisi :: 'Performans düşüklüğü' uyarısı, çekiş kaybı",
+   "url": "https://www.araclo.com/vehicles/volvo-xc90/xc90ii/2-0-d5/kronik-sorunlar",
+   "not": "XC90 II 2.0 D5 (VEA) için düşük devirde çekiş kaybı (PowerPulse hava tankı hortumu) ve EGR kurumunun plastik emme manifoldunda birikip güç kaybı yaptığı (2014-2019 geri çağırma) maddelerini sayan derleme sayfa; düşük güvenli."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | 2.0 Turbo 200 / 280 (ZF 8HP) :: Yağ soğutucusu çatlıyor, yağ suya karışıyor",
+   "url": "https://diag.net/discussion/scp24bs9hzsrlopt4rmz4vzp8m",
+   "not": "Aynı 2.0 turbo motorlu (EC2) 2021 Alfa Romeo Stelvio'da soğutma sisteminin motor yağıyla dolduğu ve yağ soğutucusunun arızalandığından şüphelenildiği, teknisyenlerin tüm kauçuk hortumların değişmesi gerektiğini söylediği anlatılıyor; arıza kesinleşmemiş, Giulia değil kardeş model."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | 2.0 Turbo 200 / 280 (ZF 8HP) :: Turbo O-ring kaçağı ve wastegate kolu arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10223656-9999.pdf",
+   "not": "FCA servis bülteni 09-005-17 (Temmuz 2017): 13 Ocak 2017 öncesi üretilen 2017 Giulia 2.0 280 HP (EC2) motorlarda turbo soğutma suyu hortumunun O-ring contasından küçük su kaçağı olduğunu ve yeni O-ring ile onarıldığını bildiriyor."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | 2.0 Turbo 200 / 280 (ZF 8HP) :: Turbo O-ring kaçağı ve wastegate kolu arızası",
+   "url": "https://www.autodata-group.com/?p=13573",
+   "not": "Autodata teknik vakası: 12/2016-01/2017 arası üretilen 2016 Giulia 2.0 benzinlide emme manifoldu yakınındaki su kaçağının turbo su borularındaki O-ring tasarım hatasından kaynaklandığını ve değiştirilmiş O-ring ile giderildiğini anlatıyor."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | 2.0 Turbo 200 / 280 (ZF 8HP) :: Turbo O-ring kaçağı ve wastegate kolu arızası",
+   "url": "https://www.go-parts.com/garage/obd-p0299-alfa-romeo-giulia-2017-2020",
+   "not": "2017-2020 Giulia 2.0 GME-T4 motorunun turbo wastegate aktüatör kolunda erken aşınmaya yatkın olduğunu ve P0299 (düşük turbo basıncı) kodunun en olası nedeni olduğunu söyleyen parça satıcısı içeriği (düşük güvenli)."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | Tüm motorlar (model geneli) :: Yavaş orta ekran, kapanmayan ESP, yüksek tüketim",
+   "url": "https://parkers.co.uk/alfa-romeo/giulia/review/interior",
+   "not": "Giulia incelemesi 8,8 inçlik ekranın rakiplerden küçük ve daha az net olduğunu, makyajla birlikte dokunmatik hale geldiğini söylüyor (yalnızca 'eski modellerde dokunmatik değil' alt sorununu doğruluyor, yavaşlıktan söz etmiyor)."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | Tüm motorlar (model geneli) :: Yavaş orta ekran, kapanmayan ESP, yüksek tüketim",
+   "url": "https://www.carthrottle.com/post/2020-alfa-giulia-review-all-the-bits-we-moaned-about-have-been-fixed",
+   "not": "2020 makyajlı Giulia incelemesi eski multimedya sisteminin Alman rakiplerin çok gerisinde kaldığını, yeni dokunmatik ekranın ise rakipler kadar hızlı tepki vermediğini ve navigasyonun yavaş tepki verdiğini yazıyor; ESP ve tüketimden söz etmiyor."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | Tüm motorlar (model geneli) :: Yavaş orta ekran, kapanmayan ESP, yüksek tüketim",
+   "url": "https://www.auto-motor-und-sport.de/fahrbericht/alfa-romeo-giulia-testfahrt-zweiliter-benziner-280-ps/",
+   "not": "Giulia 2.0 280 PS (MY2020) sürüş testi dokunmatik ekranın bazen kısa bir 'düşünme süresi' aldığını ve sert sürüşte ESP'nin devreye girip motor gücünü kestiğini yazıyor; tüketim rakamı vermiyor ve ESP'nin kapatılamadığını açıkça söylemiyor."
+  },
+  {
+   "sorun": "Alfa Romeo | MiTo (2008-2018) | Tüm motorlar (model geneli) :: Zorlu sürüşte şanzıman arızası (MiTo QV)",
+   "url": "https://honestjohn.co.uk/alfa-romeo/mito",
+   "not": "MiTo (2008-2018) incelemesi TCT çift kavramalı şanzımanın güvenilirlik sorunlarına yol açabildiğini ve kaçınılmasını öneriyor; QV'de 170 PS motorun TCT ile eşleştiğini belirtiyor ama sert sürüşte arıza vermeyi ayrıca anlatmıyor (yalnızca genel şanzıman güvenilirliği alt sorununu destekliyor)."
+  },
+  {
+   "sorun": "Audi | A4 (B9, 2016-2019) | 2.0 TDI 150/190 (EA288) :: Şanzıman yağı eksilmesi, DPF, EGR ve AdBlue sorunları",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172967-0001.pdf",
+   "not": "Audi servis bülteni: 2017-2020 A4 (ve A5/A6/A7/Q5) 0CK/0CL/0CJ kodlu 7 ileri S tronic (DL382 ailesi) şanzımanlarda şanzıman kontrol ünitesi soketindeki contadan yağ kaçağı/yağ kaybı; ABD bülteni olduğu için benzinli araçları kapsıyor, şanzıman aynı."
+  },
+  {
+   "sorun": "Audi | A4 (B9, 2016-2019) | 2.0 TDI 150/190 (EA288) :: Şanzıman yağı eksilmesi, DPF, EGR ve AdBlue sorunları",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10161605-0001.pdf",
+   "not": "Audi servis bülteni: 2017 A4/A4 allroad (belirli şasi aralığı) 0CK/0CL/0CJ S tronic şanzımanlarda ATF karteri bölgesinden yağ kaçağı."
+  },
+  {
+   "sorun": "Audi | A4 (B9, 2016-2019) | 2.0 TDI 150/190 (EA288) :: Şanzıman yağı eksilmesi, DPF, EGR ve AdBlue sorunları",
+   "url": "https://audiownersclub.com/forums/topic/28432-adblue-fault-p20e8-p208c",
+   "not": "2017 Audi A4 B9 2.0 TDI (~200 bin km) sahibi önce aralıklı sonra kalıcı hale gelen ve aracın çalışmayacağı uyarısına varan AdBlue arızasını (P20E8/P208C, pompa basmıyor) anlatıyor."
+  },
+  {
+   "sorun": "Audi | A4 (B9, 2016-2019) | 2.0 TDI 150/190 (EA288) :: Şanzıman yağı eksilmesi, DPF, EGR ve AdBlue sorunları",
+   "url": "https://www.audiworld.com/forums/a4-b9-platform-discussion-212/dpf-sensor-issues-3087333/",
+   "not": "A4 B9 2.0 TDI Ultra (DEUA, ~142 bin km) sahibi DPF fark basınç sensörü 'mantıksız sinyal' ve 'partikül filtresi verimi eşik altında' arızalarını, forumda ise tıkalı EGR soğutucusu şüphesini anlatıyor (araçta AdBlue iptali ve yazılım var)."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (G20, 2019-) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, arka balatalar erken bitiyor",
+   "url": "https://www.sikayetvar.com/bmw/cok-ariza",
+   "not": "Şikâyetvar BMW liste sayfasında 2022 BMW 320i (G20) 50. Yıl M Sport için 50 bin km'de arka diferansiyelden gelen ses ve G22 420i Coupe için diferansiyel ses/uğultu şikâyetleri yer alıyor (tek tek şikâyet sayfası değil, liste sayfası)."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (G20, 2019-) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, arka balatalar erken bitiyor",
+   "url": "https://www.sikayetvar.com/en/bmw-us/bmw-g20-rear-pads-issue",
+   "not": "Şikâyetvar'da 'BMW G20 rear pads issue' başlıklı G20 arka balata şikâyeti; sayfa okunamadı, balataların kaç km'de bittiği doğrulanmadı."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "url": "https://wardsauto.com/byd/byd-s-atto-3-sees-its-adaptive-cruise-control-systems-panned-by-euro-ncap",
+   "not": "Euro NCAP'in 2024 otoyol sürüş desteği değerlendirmesinde BYD Atto 3'ün adaptif hız sabitleyicisine ilk kez 'Not Recommended' notu verdiğini, aracın çarpışmadan yalnızca bazı senaryolarda kaçındığını ve 2022'deki 5 yıldızın bu sistemleri kapsamadığını yazıyor."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "url": "https://news.euroncap.com/safercars/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",
+   "not": "Euro NCAP'in kendi haber odası sayfası: 'BYD ATTO 3 - Euro NCAP 2024 Assisted Driving Results - Not Recommended grading' (sayfa açılamadı, başlıktan doğrulandı)."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "url": "https://electrek.co/2024/11/04/byd-atto-3-driver-assist-absolutely-bombs-safety-tests/",
+   "not": "Electrek'in Kasım 2024 haberi: 'BYD Atto 3 driver assist absolutely bombs safety tests' (sayfa açılamadı, başlıktan doğrulandı)."
+  },
+  {
+   "sorun": "BMW | 5 Serisi (G30, 2017-2023) | Tüm motorlar (model geneli) :: 120-140 km/s arasında titreşim",
+   "url": "https://g30.bimmerpost.com/forums/showthread.php?p=28934869",
+   "not": "G30 5 Serisi sahipleri (2021 G30 LCI, 2017 530e ve iki G30 daha) ~140 km/s sabit hızda gelip giden titreşimi, balans, rot ayarı, yol kuvveti testi ve birden çok lastik setinin sorunu çözmediğini anlatıyor; kök neden kesinleşmemiş (aks mili, diferansiyel ya da arka süspansiyon tasarımı şüphesi)."
   }
  ],
  "celiskiler": [

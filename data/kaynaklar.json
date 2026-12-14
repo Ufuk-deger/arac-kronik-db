@@ -1027,6 +1027,190 @@
       "guven": "orta",
       "ana_sayfa": "https://www.bmwblog.com/",
       "not": "BMW ve Mini odaklı, uzun süredir yayında olan bağımsız otomotiv haber ve inceleme sitesi."
+    },
+    "jalopnik.com": {
+      "ad": "Jalopnik",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.jalopnik.com",
+      "not": "ABD'nin köklü otomobil haber ve yorum sitesi."
+    },
+    "audiownersclub.com": {
+      "ad": "Audi Owners Club",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.audiownersclub.com",
+      "not": "İngiltere merkezli Audi sahipleri forumu."
+    },
+    "thedrive.com": {
+      "ad": "The Drive",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.thedrive.com",
+      "not": "ABD merkezli otomobil haber ve inceleme sitesi."
+    },
+    "carscoops.com": {
+      "ad": "Carscoops",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carscoops.com",
+      "not": "Geniş okur kitlesine sahip, geri çağırma ve sektör haberleri yayınlayan ABD merkezli otomotiv haber sitesi."
+    },
+    "carexpert.com.au": {
+      "ad": "CarExpert",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carexpert.com.au",
+      "not": "Avustralya'nın büyük otomotiv haber ve inceleme sitesi."
+    },
+    "unixnerd.co.uk": {
+      "ad": "unixnerd.co.uk",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "düşük",
+      "ana_sayfa": "https://unixnerd.co.uk",
+      "not": "BMW motorlarını anlatan kişisel teknik bilgi sitesi."
+    },
+    "a2-freun.de": {
+      "ad": "A2-Freun.de",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://a2-freun.de",
+      "not": "Audi A2 sahiplerinin Almanca/İngilizce forumu."
+    },
+    "vwaudiforum.co.uk": {
+      "ad": "VW Audi Forum (UK)",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.vwaudiforum.co.uk",
+      "not": "İngiltere merkezli VW/Audi sahipleri forumu."
+    },
+    "landroverforums.com": {
+      "ad": "Land Rover Forums",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://landroverforums.com",
+      "not": "Land Rover sahiplerinin model bazlı alt forumları olan büyük İngilizce forum."
+    },
+    "whocanfixmycar.com": {
+      "ad": "WhoCanFixMyCar",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://www.whocanfixmycar.com",
+      "not": "İngiltere'de servis fiyat karşılaştırma platformu; atölye verisine dayalı model arıza rehberleri yayınlıyor."
+    },
+    "lrdirect.com": {
+      "ad": "LR Direct",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "düşük",
+      "ana_sayfa": "https://www.lrdirect.com",
+      "not": "Land Rover parçaları satan İngiliz firmanın teknik rehberleri."
+    },
+    "autoguide.com": {
+      "ad": "AutoGuide",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autoguide.com",
+      "not": "ABD merkezli otomotiv haber ve inceleme sitesi."
+    },
+    "autotrader.co.nz": {
+      "ad": "AutoTrader New Zealand",
+      "ulke": "NZ",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://autotrader.co.nz",
+      "not": "Yeni Zelanda'nın ilan ve otomobil inceleme sitesi; editoryal uzun yol testleri yayımlıyor."
+    },
+    "whichmobilitycar.co.uk": {
+      "ad": "Which Mobility Car Forum",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forum.whichmobilitycar.co.uk",
+      "not": "İngiltere'de Motability araç kullanıcılarının sahip deneyimlerini paylaştığı forum."
+    },
+    "zigwheels.ph": {
+      "ad": "ZigWheels Philippines",
+      "ulke": "PH",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.zigwheels.ph",
+      "not": "Filipinler merkezli otomobil haber sitesi; burada Avustralya geri çağırmasını aktarıyor."
+    },
+    "autocentrum.pl": {
+      "ad": "AutoCentrum.pl",
+      "ulke": "PL",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autocentrum.pl",
+      "not": "Polonya'nın kullanıcı yorumları ve motor ansiklopedisi yayımlayan otomobil portalı."
+    },
+    "uk-polos.net": {
+      "ad": "UK-Polos.net",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://uk-polos.net",
+      "not": "İngiltere merkezli VW Polo sahipleri forumu."
+    },
+    "diag.net": {
+      "ad": "Diag.net",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://diag.net",
+      "not": "Profesyonel otomotiv teşhis teknisyenlerinin vaka paylaştığı tartışma topluluğu."
+    },
+    "autodata-group.com": {
+      "ad": "Autodata",
+      "ulke": "UK",
+      "tur": "parca-atolye",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.autodata-group.com",
+      "not": "Bağımsız servislere teknik veri ve arıza vakası yayınlayan köklü otomotiv teknik bilgi sağlayıcısı."
+    },
+    "carthrottle.com": {
+      "ad": "Car Throttle",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carthrottle.com",
+      "not": "İngiltere merkezli otomobil haber ve inceleme sitesi."
+    },
+    "euroncap.com": {
+      "ad": "Euro NCAP",
+      "ulke": "EU",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.euroncap.com",
+      "not": "Avrupa'nın bağımsız yeni araç güvenlik değerlendirme programı; çarpışma ve sürüş desteği testlerini yayınlıyor."
+    },
+    "electrek.co": {
+      "ad": "Electrek",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://electrek.co",
+      "not": "Elektrikli araç ve temiz enerji odaklı ABD haber sitesi."
+    },
+    "vehiclerecalls.gov.au": {
+      "ad": "Vehicle Recalls (Avustralya hükümeti)",
+      "ulke": "AU",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.vehiclerecalls.gov.au",
+      "not": "Avustralya Altyapı ve Ulaştırma Bakanlığı'nın resmî araç geri çağırma veritabanı."
     }
   }
 }
