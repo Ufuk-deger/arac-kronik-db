@@ -47,7 +47,7 @@ class KisaVideo(unittest.TestCase):
                 self.assertIn(k.split("@")[0], adlar, k)
 
     def test_okunus(self):
-        self.assertEqual(ys.okunur("Clio 5 1.0 TCe X-Tronic"), "Klio 5 bir nokta sıfır ti si i eks tronik")
+        self.assertEqual(ys.okunur("Clio 5 1.0 TCe X-Tronic"), "Klio 5 bir nokta sıfır te ce e eks tronik")
         self.assertIn("Karonikte", ys.okunur("Caronic'te"))
 
 

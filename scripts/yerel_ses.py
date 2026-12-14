@@ -19,13 +19,14 @@ KOK = Path(__file__).resolve().parent.parent
 MODEL_KLASORU = KOK / ".ses_modelleri"
 VARSAYILAN_SES = "tr_TR-fahrettin-medium"
 
-# Yazıldığı gibi okununca yanlış çıkan marka ve kısaltmalar (espeak Türkçe kurallarıyla okunur).
+# Yazıldığı gibi okununca yanlış çıkan marka ve kısaltmalar. Motor ve şanzıman kısaltmaları Türkiye'deki gibi
+# Türkçe harf adlarıyla okunur (TCe = te ce e, dCi = de ce i, CVT = ce ve te).
 OKUNUS = [
-    (r"\bX-?Tronic\b", "eks tronik"), (r"\bTCe\b", "ti si i"), (r"\bdCi\b", "di si ay"), (r"\bBlueHDi\b", "blu eyç di ay"),
-    (r"\bHDi\b", "eyç di ay"), (r"\bPureTech\b", "pür tek"), (r"\bEcoBoost\b", "eko bust"), (r"\bTSI\b", "te se i"),
-    (r"\bTFSI\b", "te fe se i"), (r"\bTDI\b", "te de i"), (r"\bDSG\b", "de se ge"), (r"\bEDC\b", "i di si"),
-    (r"\bCVT\b", "si vi ti"), (r"\bEAT(\d)\b", r"e a te \1"), (r"\bMultijet\b", "multicet"), (r"\bCRDi\b", "si ar di ay"),
-    (r"\bDIG-T\b", "dig ti"), (r"\bPS\b", "beygir"), (r"\bhp\b", "beygir"), (r"\bABS\b", "a be se"), (r"\bESP\b", "e se pe"),
+    (r"\bX-?Tronic\b", "eks tronik"), (r"\bTCe\b", "te ce e"), (r"\bdCi\b", "de ce i"), (r"\bBlueHDi\b", "blu he de i"),
+    (r"\bHDi\b", "he de i"), (r"\bPureTech\b", "pür tek"), (r"\bEcoBoost\b", "eko bust"), (r"\bTSI\b", "te se i"),
+    (r"\bTFSI\b", "te fe se i"), (r"\bTDI\b", "te de i"), (r"\bDSG\b", "de se ge"), (r"\bEDC\b", "e de ce"),
+    (r"\bCVT\b", "ce ve te"), (r"\bEAT(\d)\b", r"e a te \1"), (r"\bMultijet\b", "multicet"), (r"\bCRDi\b", "ce er de i"),
+    (r"\bDIG-T\b", "de i ge te"), (r"\bPS\b", "beygir"), (r"\bhp\b", "beygir"), (r"\bABS\b", "a be se"), (r"\bESP\b", "e se pe"),
     (r"\bDPF\b", "partikül filtresi"), (r"\bEGR\b", "e ge er"), (r"\bAdBlue\b", "ad blu"), (r"\bLPG\b", "el pe ge"),
     (r"\bRenault\b", "Reno"), (r"\bPeugeot\b", "Pejo"), (r"\bCitroën\b|\bCitroen\b", "Sitroen"), (r"\bVolkswagen\b", "Folksvagen"),
     (r"\bHyundai\b", "Hündai"), (r"\bDacia\b", "Daçya"), (r"\bSkoda\b|\bŠkoda\b", "Şkoda"), (r"\bChevrolet\b", "Şevrole"),
