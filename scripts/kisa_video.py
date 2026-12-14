@@ -245,10 +245,17 @@ def kisa_metin(c, g, metinler):
 
 # ---------------------------------------------------------------- video
 
+def motor_yili(motor, g):
+    """Videoda motor kaydının üretim yılları gösterilir (grup yılları başka nesli de kapsayabilir)."""
+    u = motor["arac"].get("uretim_yillari") or {}
+    return su.yil_etiketi(u["baslangic"], u.get("bitis")) if u.get("baslangic") else g["yil"]
+
+
 def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
     model = su.ilk_parca(g["taban"])
     mk = motor_kisa(motor["arac"]["motor"])
-    sanz = vurgu[0] if vurgu else ""
+    # motor adında zaten geçen şanzıman (ör. '1.3 TCe EDC') ikinci kez yazılmaz
+    sanz = vurgu[0] if vurgu and vurgu[0].lower() not in mk.lower().split() else ""
     sayi_sozu = ["", "bir", "iki", "üç", "dört", "beş"][len(sorunlar)]
     parcalar = [{"tur": "kanca", "ses": f"{model} {mk} alacaksan, önce şu {sayi_sozu} soruna bak."}]
     for i, c in enumerate(sorunlar):
@@ -258,7 +265,7 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
                          "km": km, "ikon": vo.ikon_turu(c["s"]), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
     parcalar.append({"tur": "son", "ses": f"Kaydet, araba bakarken lazım olur. {model} için bilinen tüm kronik sorunlar "
                                           f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
-    return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": g["yil"], "kasa": su.kasa_tipi(g),
+    return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": motor_yili(motor, g), "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
 
 
@@ -449,7 +456,8 @@ class Altyazi:
             return self.onbellek[(pi, wi)]
         sozler = self.parcalar[pi][0]
         f = Y(self.YAZI)
-        bosluk, pad = f.genislik(" "), 16
+        # vurgulanan sözcüğün zemini iki yana 14 px taşar; boşluk ona göre açılır ki sözcükler yapışmasın
+        bosluk, pad = f.genislik(" ") + 30, 16
         en = int(sum(f.genislik(s) for s in sozler) + bosluk * (len(sozler) - 1) + 2 * pad + 20)
         boy = int(self.YAZI * 1.55)
         k = katman(en, boy)
