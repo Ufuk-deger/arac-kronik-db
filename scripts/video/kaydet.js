@@ -11,7 +11,12 @@ const fs = require('fs'); const path = require('path');
   const sayfa = await tarayici.newPage({ viewport: { width: 1080, height: 1920 } });
   await sayfa.addInitScript((v) => { window.VIDEO = v; }, V);
   await sayfa.goto('file://' + path.join(__dirname, 'sablon.html'));
-  await sayfa.evaluate(() => document.fonts.ready);
+  // Sitenin yazı tipleri (Inter, Manrope) data/fontlar'dan yüklenir; makinede kurulu olmaları gerekmez.
+  const fontKlasoru = path.resolve(__dirname, '..', '..', 'data', 'fontlar');
+  const fontCss = fs.readFileSync(path.join(fontKlasoru, 'fontlar.css'), 'utf8').replace(/url\(fontlar\//g, 'url(file://' + fontKlasoru + '/');
+  await sayfa.addStyleTag({ content: fontCss });
+  await sayfa.evaluate(() => Promise.all(['400 42px Inter', '600 32px Inter', '800 82px Manrope', '700 30px Manrope']
+    .map((f) => document.fonts.load(f, 'ŞşĞğİıÖöÜüÇç'))).then(() => document.fonts.ready));
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-',
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '20', '-movflags', '+faststart', cikti]);
   for (let i = 0; i < kare; i++) {
