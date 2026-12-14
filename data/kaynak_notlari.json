@@ -3920,6 +3920,206 @@
    "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, sertleşme ve EPS arızası",
    "url": "https://www.team-bhp.com/forum/technical-stuff/65474-getz-hard-power-steering.html",
    "not": "Aynı forumda 'Getz hard power steering' başlığı Getz'te direksiyonun sertleşmesini anlatıyor; sayfa açılmadı, yalnızca başlık görüldü, tıkırtı sesi doğrulanamadı."
+  },
+  {
+   "sorun": "Hyundai | Ioniq 5 / Ioniq 6 (2022-) | Tüm motorlar (model geneli) :: Otoyol hızında direksiyon titremesi",
+   "url": "https://carcomplaints.com/Hyundai/IONIQ_5/2023/steering/steering.shtml",
+   "not": "CarComplaints'e aktarılan NHTSA şikâyetlerinde 2023 Ioniq 5 sahipleri 40 mil/s üstünde direksiyonda beklenmedik titreme ve bir başkası 55 mil/s üstünde artan direksiyon titremesi bildiriyor (ikincisinde neden lastik içindeki gevşek köpük bant çıkmış)."
+  },
+  {
+   "sorun": "Hyundai | Tucson (TL FL, 2018-2020) | 1.6 CRDi 136 (7DCT) :: 7DCT kavrama titremesi",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10213721-0001.pdf",
+   "not": "Hyundai TSB 22-AT-007H (21-AT-014H'nin yerine geçer), 2016-2018 Tucson (TL), 2015-2019 Sonata ve 2018-2021 Kona 1.6 Turbo 7 ileri DCT'de düşük hızda kavrama titremesi (judder) için TCU güncellemesi ve titreme sürerse çift kavrama değişimi öngörüyor."
+  },
+  {
+   "sorun": "Hyundai | Tucson (TL FL, 2018-2020) | 1.6 CRDi 136 (7DCT) :: 7DCT kavrama titremesi",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10154675-9999.pdf",
+   "not": "Hyundai TSB 19-AT-002H, 2016-2017 Tucson (TL) 1.6 Turbo 7DCT'de düşük hızda anormal titreşim için kavrama değişimi ve TCU yazılım güncellemesi öngörüyor."
+  },
+  {
+   "sorun": "Hyundai | Tucson (TL FL, 2018-2020) | 1.6 CRDi 136 (7DCT) :: 7DCT kavrama titremesi",
+   "url": "https://gebrauchtwagenberater.de/hyundai-tucson-ix35-probleme-krankheiten/",
+   "not": "Tucson III (TL, 2015-2020) için çift kavramalı otomatiği en büyük zayıf nokta sayıyor; devir yükselirken çekiş olmaması, 40-60 km/s'de ara ara silkeleme ve vites atlama bildiriyor, motor ayrımı yapmıyor."
+  },
+  {
+   "sorun": "Hyundai | Tucson (NX4, 2021-) | 1.6 CRDi 136 (7DCT) :: 7DCT kavrama titremesi",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10213721-0001.pdf",
+   "not": "Hyundai TSB 22-AT-007H, 2016-2018 Tucson (TL) ve 2018-2021 Kona 1.6 Turbo 7DCT'de düşük hızda kavrama titremesi için TCU güncellemesi ve gerekirse çift kavrama değişimi öngörüyor; aynı 7DCT ailesi."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | 1.4 / 1.6 MPI ve 1.6 GDI (EPS tüm motorlarda ortak) :: Elektrikli direksiyon (EPS) sertleşmesi ve arızası",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-000612",
+   "not": "Avustralya resmî geri çağırma kaydı 2009-2010 i30 (FD) ve Elantra (HD) için 15.614 araçta MDPS'ye giden gücün kesilebildiğini, EPS lambasının yandığını ve direksiyonun ağırlaştığını, çözümün direksiyon motoru değişimi ya da yazılım güncellemesi olduğunu yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | 1.4 / 1.6 MPI ve 1.6 GDI (EPS tüm motorlarda ortak) :: Elektrikli direksiyon (EPS) sertleşmesi ve arızası",
+   "url": "https://www.goauto.com.au/news/hyundai/hyundai-recalls-15-614-cars-for-steering-check/2015-08-27/18723.html",
+   "not": "GoAuto haberi 1 Kasım 2009-30 Nisan 2010 arasında Avustralya'da satılan FD i30 ve HD Elantra'larda motorlu direksiyon sisteminin arızalanıp direksiyonun aniden ağırlaştığını ve uyarı lambasının yandığını, 15.614 aracın geri çağrıldığını yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | 1.4 / 1.6 MPI ve 1.6 GDI (EPS tüm motorlarda ortak) :: Elektrikli direksiyon (EPS) sertleşmesi ve arızası",
+   "url": "https://www.carsguide.com.au/car-advice/q-and-a/hyundai-i30-2010-eps-light-78692",
+   "not": "CarsGuide okur sorusunda 2010 i30'da EPS lambasının yandığı anlatılıyor; yanıt Hyundai'nin 1 Kasım 2009-30 Nisan 2010 üretimi i30'lar için direksiyon geri çağırması yaptığını, kapsam dışı araçlarda arızanın taramayla aranması gerektiğini söylüyor."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | Tüm motorlar (model geneli) :: Elektrikli direksiyon (EPS) aniden sertleşiyor",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-000612",
+   "not": "Avustralya resmî geri çağırma kaydı 2009-2010 i30 (FD) ve Elantra (HD) için 15.614 araçta MDPS'ye giden gücün kesilebildiğini, EPS lambasının yandığını ve direksiyonun ağırlaştığını, çözümün direksiyon motoru değişimi ya da yazılım güncellemesi olduğunu yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | Tüm motorlar (model geneli) :: Elektrikli direksiyon (EPS) aniden sertleşiyor",
+   "url": "https://www.goauto.com.au/news/hyundai/hyundai-recalls-15-614-cars-for-steering-check/2015-08-27/18723.html",
+   "not": "GoAuto haberi 1 Kasım 2009-30 Nisan 2010 arasında Avustralya'da satılan FD i30 ve HD Elantra'larda motorlu direksiyon sisteminin arızalanıp direksiyonun aniden ağırlaştığını ve uyarı lambasının yandığını, 15.614 aracın geri çağrıldığını yazıyor."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | Tüm motorlar (model geneli) :: Elektrikli direksiyon (EPS) aniden sertleşiyor",
+   "url": "https://www.carsguide.com.au/car-advice/q-and-a/hyundai-i30-2010-eps-light-78692",
+   "not": "CarsGuide okur sorusunda 2010 i30'da EPS lambasının yandığı anlatılıyor; yanıt Hyundai'nin 1 Kasım 2009-30 Nisan 2010 üretimi i30'lar için direksiyon geri çağırması yaptığını, kapsam dışı araçlarda arızanın taramayla aranması gerektiğini söylüyor."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Yakıt pompası ve su pompası arızası",
+   "url": "https://prestigeandperformancecar.com/?p=531",
+   "not": "X351 XJ satın alma rehberi motor bloğunun yanındaki su pompası çıkışının sızdırabildiğini ve plastik genleşme kabındaki tahliye borusu çıkışının sık kırıldığını yazıyor (V6/V8/dizel üzerinden, 2.0 anılmıyor)."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Yakıt pompası ve su pompası arızası",
+   "url": "https://editorialsui.autotrader.ca/editorial/20180531/used-vehicle-review-jaguar-xj-2010-2018",
+   "not": "2010-2018 XJ ikinci el incelemesi bazı sahiplerin önlem olarak bayide güncellenmiş su pompası taktırmayı önerdiğini, soğutma pompası, hortum ve contaların zamanla sızdırdığını yazıyor."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Ön süspansiyon sesi, havalı süspansiyon kaçağı",
+   "url": "https://prestigeandperformancecar.com/?p=531",
+   "not": "X351 XJ satın alma rehberi en öndeki salıncak burcunun bozulup düzensiz lastik aşınması yaptığını, ön vuruntunun Z rot, viraj demiri burçları ya da amortisör alt burcundan geldiğini yazıyor; arka havalı amortisör maliyetini veriyor ama kaçaktan söz etmiyor (2.0 benzinli anılmıyor)."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Ön süspansiyon sesi, havalı süspansiyon kaçağı",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10096760-1020.pdf",
+   "not": "Jaguar'ın NHTSA'ya verdiği servis bülteni 2010 sonrası X351 XJ'de havalı süspansiyon uyarısının yanıp sistemin devre dışı kalmasını kompresör ve kompresör soketindeki hasara bağlıyor (pompa tarafı, kaçak değil)."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Ön süspansiyon sesi, havalı süspansiyon kaçağı",
+   "url": "https://www.truedelta.com/Jaguar-XJ/suspension-problems-139",
+   "not": "TrueDelta sahip raporlarında 2012 XJ'de 26.000 milde ön süspansiyondan gelen ses nedeniyle ön üst salıncaklar, yay ve amortisör takozlarının değiştiği yazıyor; havalı süspansiyon kaçağı raporu yok."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Cam tavan raylarında pas, klima ve alternatör arızası",
+   "url": "https://prestigeandperformancecar.com/?p=531",
+   "not": "X351 XJ satın alma rehberi cam tavan çerçevesinde korozyon olduğunu, Jaguar'ın bunun için kayıtlı bir onarım yöntemi bulunduğunu, ağır durumda tüm tavan kasetinin değiştiğini yazıyor; dizellerde alternatör kavraması ya da voltaj regülatörü arızasından da söz ediyor."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Cam tavan raylarında pas, klima ve alternatör arızası",
+   "url": "https://editorialsui.autotrader.ca/editorial/20180531/used-vehicle-review-jaguar-xj-2010-2018",
+   "not": "2010-2018 XJ ikinci el incelemesi alıcılara cam tavan panelinin oturduğu iç metal yüzeylerde pas aramalarını öneriyor."
+  },
+  {
+   "sorun": "Jeep | Renegade (2015-) | Tüm motorlar (model geneli) :: Cam tavan (MySky) mekanizma ve panel arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10223841-9999.pdf",
+   "not": "FCA servis bülteni 23-022-16 REV. A, 22 Aralık 2015'e kadar üretilen ve manuel ya da elektrikli My Sky tavanlı 2015-2016 Renegade'lerde My Sky panellerinden, kol ve mandaldan gelen gıcırtı/takırtı seslerini ve paneller arasındaki conta boşluklarını onarım prosedürüyle ele alıyor."
+  },
+  {
+   "sorun": "Jeep | Renegade (2015-) | Tüm motorlar (model geneli) :: Cam tavan (MySky) mekanizma ve panel arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10217567-9999.pdf",
+   "not": "FCA servis bülteni 23-013-17, 19 Ocak 2017'ye kadar üretilen My Sky tavanlı 2016-2017 Renegade'lerde ön My Sky panelinin mandalı açılınca yerinden çıkmayıp sıkışmasını conta yağlamasıyla gideriyor (mekanizma alt sorunu)."
+  },
+  {
+   "sorun": "Jeep | Renegade / Compass (2015-) | 1.4 MultiAir Turbo 140/170 :: Turbo arızası",
+   "url": "https://www.fiches-auto.fr/avis-jeep/avis-unique-506-86229-jeep-renegade-14-multiair-140-ch-100000kms-premiere-mise-en-circulation-decembre-2015-jantes-alu-.php",
+   "not": "Fiches-Auto'daki sahip yorumunda Aralık 2015 tescilli Renegade 1.4 MultiAir 140 sahibi motor arıza lambası ve güç kaybı sonrası Jeep bayisinin turbo değişimi teşhis ettiğini ve 6.000 avro istediğini yazıyor; altındaki yanıtlarda başka sahipler yaklaşık 65.000 km'de benzer turbo arızası bildiriyor."
+  },
+  {
+   "sorun": "Kia | Ceed (CD, 2018-) | T-GDI benzinli (7 ileri çift kavramalı DCT) :: 7DCT şanzımanda kalkışta silkeleme",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10200551-0001.pdf",
+   "not": "Kia servis bülteni TRA083 Rev 1, 7 ileri DCT'li 2016-2020 Kia modellerinde (Forte BDm 2018-2020, Optima ve Soul 1.6 T-GDI) duruştan kalkarken kavrama titremesi (judder) için kavrama testi, çift kavrama seti değişimi ve TCU güncellemesi öngörüyor."
+  },
+  {
+   "sorun": "Land Rover | Discovery 4 (2009-2016) | Tüm motorlar (model geneli) :: Havalı süspansiyon kompresörü ve körük arızası",
+   "url": "https://www.whatcar.com/land-rover/discovery/4x4/used-review/n745/reliability",
+   "not": "What Car? ikinci el güvenilirlik sayfası havalı süspansiyonun Discovery 3 ve 4'te bilinen zayıf nokta olduğunu, yaşla arızalanıp yüksekliğin dengesizleşmesine ya da aracın gece boyunca çökmesine yol açtığını yazıyor."
+  },
+  {
+   "sorun": "Land Rover | Discovery 4 (2009-2016) | Tüm motorlar (model geneli) :: Havalı süspansiyon kompresörü ve körük arızası",
+   "url": "https://www.autocar.co.uk/node/16022/reliability",
+   "not": "Autocar'ın Discovery 4 güvenilirlik sayfası havalı süspansiyon arızasının oldukça yaygın olduğunu, aracın bir köşeye yatıp yatmadığının ve ölmekte olan kompresörden gelen seslerin kontrol edilmesi gerektiğini söylüyor."
+  },
+  {
+   "sorun": "Land Rover | Discovery 4 (2009-2016) | Tüm motorlar (model geneli) :: Havalı süspansiyon kompresörü ve körük arızası",
+   "url": "https://www.aulro.com/afvb/archive/index.php/t-159490.html",
+   "not": "Avustralya Land Rover sahipleri forumunda 2011 model (MY11) 3.0 Discovery 4 sahibi yaklaşık bir yaşındaki araçta kompresörün arızalanıp garantiden değiştiğini, diğer sahipler 'yalnızca normal yükseklik' uyarısı, aşırı ısınan ve uzun çalışan kompresör ve tampon takozlarına çöken araç anlatıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Ekran donuyor, cam tavan ve klima çalışmıyor",
+   "url": "https://www.pressreader.com/australia/wheels-australia/20181129/285147179520439",
+   "not": "Wheels Australia dergisinin uzun süreli test Velar'ında (Kasım 2018) Touch Pro Duo ekranlarının bir ayda iki kez kararıp kilitlendiği, ekranlar çökünce klima ayarlarının da kontrol edilemediği yazıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Kapı kilidi, kapı kolları ve bagaj kapağı arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10145935-9999.pdf",
+   "not": "Land Rover servis bülteni LTB01215NAS1 (17 Ağustos 2018), 2018 model Velar'da (belirli VIN aralığı) dış kapı kollarının kilitlerken tam içeri girmeyebildiğini ve tok ses/hareket yapabildiğini bildiriyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Kapı kilidi, kapı kolları ve bagaj kapağı arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10185242-0001.pdf",
+   "not": "Land Rover servis bülteni JLRTB02041NAS2 (4 Aralık 2020), 2018-2020 Velar (ve Evoque, I-PACE) için dış kapı kollarına su girmesi sonucu donma koşullarında kolların içeri girmediğini ve kol üzerindeki kilit/açma düğmelerinin çalışmayabildiğini söylüyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Kapı kilidi, kapı kolları ve bagaj kapağı arızası",
+   "url": "https://www.motor1.com/news/781188/range-rover-key-fob-malfunction/",
+   "not": "Motor1 haberinde Range Rover kapı kolu/kilit sorunlarına örnek olarak bir 2021 Velar sahibinin arka kapı kolunun kilitledikten sonra içeri girmediğini anlattığı aktarılıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Ön panjur soluyor, fitillerden su giriyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10202153-0001.pdf",
+   "not": "Land Rover SSM 75537 (son güncelleme 20 Eylül 2021) Range Rover, Range Rover Sport ve Velar (L560) için 'ön radyatör ızgarası renk değişimi' durumunu bildiriyor, neden incelemede."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Ön panjur soluyor, fitillerden su giriyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10179551-0001.pdf",
+   "not": "Land Rover servis eylemi N480 (11 Ağustos 2020), belirli VIN aralığındaki 2020 model Velar'larda cam tavan (roof opening panel) açıklığından sağ A direği/tavan döşemesine su girebildiğini ve açıklığa sızdırmazlık macunu uygulandığını söylüyor."
+  },
+  {
+   "sorun": "MG | MG4 Electric (2023-) | Elektrik (Comfort 51 kWh / Luxury 64 kWh) :: DC hızlı şarj almıyor, şarj %40 ya da %80'de kalıyor",
+   "url": "https://www.mgevs.com/threads/dc-fast-charging-not-working-only-type-2-ac-charging.21687/",
+   "not": "MG EV sahipleri forumunda 2023 model MG4 Luxury 64 kWh sahibi (yaklaşık 19.750 km) DC hızlı şarjın hiçbir yerde çalışmadığını, yalnızca Type 2 AC şarjın çalıştığını yazıyor; 4-5 MG4 sahibi aynı arızayı, 'Charge Port Fault' uyarısını ve yazılım güncellemesi/parça değişimi denemelerini anlatıyor."
+  },
+  {
+   "sorun": "MG | MG4 Electric (2023-) | Elektrik (Comfort 51 kWh / Luxury 64 kWh) :: DC hızlı şarj almıyor, şarj %40 ya da %80'de kalıyor",
+   "url": "https://www.mgevs.com/threads/mg4-fault-with-rapid-charging.16568/latest",
+   "not": "Aynı forumda Nisan 2023 tescilli bir MG4 SE LR sahibi aracın AC'de şarj olup DC'de olmadığını, arızanın yaklaşık bir yıl sürdüğünü ve EVCC/BMS/CCU yazılım güncellemeleri ya da CCU değişimiyle giderildiğini anlatıyor."
+  },
+  {
+   "sorun": "MG | MG4 Electric (2023-) | Elektrik (Comfort 51 kWh / Luxury 64 kWh) :: DC hızlı şarj almıyor, şarj %40 ya da %80'de kalıyor",
+   "url": "https://www.goingelectric.de/forum/viewtopic.php?p=2338589",
+   "not": "Alman GoingElectric forumunda 2022 yapımı bir MG4 sahibi DC şarjın ancak yaklaşık 5'te 1 denemede çalıştığını, 'Verbindung nicht möglich' ve 'HV Batterie abgeschaltet' hataları aldığını, AC şarjın yaklaşık %20'de 'Batterie voll' diyerek kesildiğini ve şarj elektroniğinin değiştirildiğini yazıyor."
+  },
+  {
+   "sorun": "Mazda | Mazda 3 (BL, 2009-2013) | Tüm motorlar (model geneli) :: Torpido yüzeyi eriyor, parlaklaşıyor",
+   "url": "https://news.mazdausa.com/2016-08-05-Mazda3-and-Mazda6-Warranty-Extension-Statement",
+   "not": "Mazda ABD'nin resmî açıklaması, 7 Ekim 2008 - 28 Nisan 2010 arasında üretilen bazı 2010 Mazda3'lerde torpidonun uzun süre sıcak ve nemli ortamda yapışkan yüzey geliştirebildiğini ve bu durum için garantiyi kilometre sınırı olmadan 10 yıla uzattığını söylüyor."
+  },
+  {
+   "sorun": "Mazda | Mazda 3 (BL, 2009-2013) | Tüm motorlar (model geneli) :: Torpido yüzeyi eriyor, parlaklaşıyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10116234-9999.pdf",
+   "not": "NHTSA'daki Mazda özel servis programı SSP 99 sahip mektubu (Haziran 2017), 2008-2010 arası üretilen 2010 Mazda3'lerde torpido yüzeyinin sıcak ve nemde yapışkanlaşabildiğini bildiriyor."
+  },
+  {
+   "sorun": "Mazda | Mazda 3 (BL, 2009-2013) | Tüm motorlar (model geneli) :: Torpido yüzeyi eriyor, parlaklaşıyor",
+   "url": "https://www.nbcmiami.com/news/local/drivers-still-waiting-on-replacements-for-melting-dashboards/100521/?amp=1",
+   "not": "NBC Miami haberi (9 Şubat 2016), 2010 Mazda3 sahibinin torpidosunun parlak ve yapışkan hâle gelip 2013'te erimeye başladığını, parmaklarında siyah iz bıraktığını ve güneş yansımasından şikâyet edildiğini, Mazda'nın garantiyi uzattığını ama yedek parçanın kısıtlı olduğunu aktarıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178736-9999.pdf",
+   "not": "Mercedes-Benz servis bilgisi LI68.69-P-071522 (23 Temmuz 2020), A Serisi (BR177) ve CLA (BR118) için cam tavan camı ya da perdesinin açılmadığını, kapanmadığını ya da yalnızca düğme basılı tutulunca hareket ettiğini (normalizasyon kaybı) bildiriyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi / CLA / GLA (W176 / C117 / X156, 2012-2019) | Tüm motorlar (model geneli) :: Direksiyon açı sensörü arızası, ESP ve PRE-SAFE uyarısı",
+   "url": "https://mbworld.org/forums/mercedes-tech-talk/853743-random-error-messages-board.html",
+   "not": "MBWorld'de 2014 model bir A Serisi (W176) sahibi aralıklı 'PRE-SAFE functions limited', elektrikli direksiyon (EPS) ve park freni 'inoperative' uyarıları aldığını yazıyor; yanıtlayan üye ESP'yi besleyen açı sensörünü içeren direksiyon kontrol modülünden (SCM) şüphelenip akü voltajı ve şase topraklarının kontrolünü öneriyor, servis kayıtlı hata kodu bulamamış."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://m.carcomplaints.com/Mercedes-Benz/C300/2018/tsbs/tsb-li8285-p-071453.shtml",
+   "not": "CarComplaints'teki Mercedes-Benz servis bülteni LI82.85-P-071453 (NHTSA TSB 10179966, 31 Temmuz 2020) 2018 model C300 (W205) için 'SOS hizmeti etkinleştirilmedi', 'Mercedes me connect hizmetleri çalışmıyor' ve yanlış saat/gösterge mesajı durumlarını bildiriyor."
   }
  ],
  "celiskiler": [
@@ -4798,6 +4998,58 @@
   {
    "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, sertleşme ve EPS arızası",
    "celiski": "Hindistan Getz'leri ile Türkiye'de satılan Getz'lerin direksiyon sistemi (EPS/hidrolik) aynı olmayabilir; sayfalar okunamadığı için doğrulanamadı."
+  },
+  {
+   "sorun": "Hyundai | Ioniq 5 / Ioniq 6 (2022-) | Tüm motorlar (model geneli) :: Otoyol hızında direksiyon titremesi",
+   "celiski": "CarComplaints'teki bir şikâyette titremenin nedeni lastiğin içindeki köpük bandın gevşemesi bulunmuş; yani o örnekte lastik kaynaklı, balansla çözülemeyen ama lastik değişimiyle çözülen bir durum."
+  },
+  {
+   "sorun": "Hyundai | Tucson (TL FL, 2018-2020) | 1.6 CRDi 136 (7DCT) :: 7DCT kavrama titremesi",
+   "celiski": "NHTSA bültenleri ABD'deki 1.6 T-GDI benzinli 7DCT içindir, 1.6 CRDi dizel için değil; 19-AT-002H 2016-2017 (makyaj öncesi) araçları kapsıyor. Gebrauchtwagenberater kalkış titremesinden çok 40-60 km/s'de silkeleme anlatıyor."
+  },
+  {
+   "sorun": "Hyundai | Tucson (NX4, 2021-) | 1.6 CRDi 136 (7DCT) :: 7DCT kavrama titremesi",
+   "celiski": "Bülten NX4 Tucson'u kapsamıyor; önceki kuşak TL ve 2021'e kadar Kona 1.6 T-GDI benzinli için, aynı 7DCT ailesi üzerinden destekliyor."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | 1.4 / 1.6 MPI ve 1.6 GDI (EPS tüm motorlarda ortak) :: Elektrikli direksiyon (EPS) sertleşmesi ve arızası",
+   "celiski": "Avustralya geri çağırması yalnızca Kasım 2009-Nisan 2010 üretimi araçları kapsıyor; Türkiye'de Hyundai'nin sorunu kabul etmediği bilgisiyle karşılaştırılmalı (Türkiye'de kampanya bulunamadı)."
+  },
+  {
+   "sorun": "Hyundai | i30 (FD, 2008-2012) | Tüm motorlar (model geneli) :: Elektrikli direksiyon (EPS) aniden sertleşiyor",
+   "celiski": "Avustralya geri çağırması yalnızca Kasım 2009-Nisan 2010 üretimi araçları kapsıyor; Türkiye'de Hyundai'nin sorunu kabul etmediği bilgisiyle karşılaştırılmalı (Türkiye'de kampanya bulunamadı)."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Yakıt pompası ve su pompası arızası",
+   "celiski": "Kaynaklar 2.0i'ye özgü değil, X351 geneli; '2015 öncesi' ayrımı kaynaklarda yok."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Ön süspansiyon sesi, havalı süspansiyon kaçağı",
+   "celiski": "Kaynaklar 2.0i'ye özgü değil, X351 geneli; 100.000 km eşiği yok (TrueDelta örneği 26.000 mil)."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Cam tavan raylarında pas, klima ve alternatör arızası",
+   "celiski": "Alternatör arızası kaynakta dizel motorlar için anılıyor, 2.0i için değil; '2013 öncesi' ayrımı kaynaklarda yok."
+  },
+  {
+   "sorun": "Jeep | Renegade (2015-) | Tüm motorlar (model geneli) :: Cam tavan (MySky) mekanizma ve panel arızası",
+   "celiski": "Bültenler yalnızca belirli üretim tarihlerine kadar (22 Aralık 2015 / 19 Ocak 2017) üretilen 2015-2017 araçları kapsıyor ve su sızmasından ya da panel kırılmasından söz etmiyor."
+  },
+  {
+   "sorun": "Kia | Ceed (CD, 2018-) | T-GDI benzinli (7 ileri çift kavramalı DCT) :: 7DCT şanzımanda kalkışta silkeleme",
+   "celiski": "Bülten ABD modelleri (Forte/K3 BD, Optima, Soul) içindir; Ceed CD listede yok, aynı 7DCT ailesi üzerinden destekliyor."
+  },
+  {
+   "sorun": "MG | MG4 Electric (2023-) | Elektrik (Comfort 51 kWh / Luxury 64 kWh) :: DC hızlı şarj almıyor, şarj %40 ya da %80'de kalıyor",
+   "celiski": "goingelectric.de'deki araçta AC şarj da sorunlu (yalnız DC değil) ve araç 2022 yapımı; mgevs.com'da neden çoğunlukla CCU/şarj elektroniği ya da yazılım olarak anlatılıyor, %40/%80 yazılım şarj sınırı ayarından söz edilmiyor."
+  },
+  {
+   "sorun": "Mazda | Mazda 3 (BL, 2009-2013) | Tüm motorlar (model geneli) :: Torpido yüzeyi eriyor, parlaklaşıyor",
+   "celiski": "Mazda'nın resmî uzatması yalnızca 2010 model (Ekim 2008 - Nisan 2010 üretimi) Mazda3 için ve yalnızca 'yapışkan yüzey' içindir; renk değişimi, eğilme ve çatlama kapsam dışı. 2011-2013 araçlar kapsamda değil."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi / CLA / GLA (W176 / C117 / X156, 2012-2019) | Tüm motorlar (model geneli) :: Direksiyon açı sensörü arızası, ESP ve PRE-SAFE uyarısı",
+   "celiski": "mbworld başlığında açı sensörü/direksiyon modülü kesin neden olarak doğrulanmamış, yalnızca şüphe ediliyor."
   }
  ]
 }

@@ -1787,6 +1787,70 @@
       "guven": "orta",
       "ana_sayfa": "https://www.hyundaiboard.de/",
       "not": "Almanca Hyundai sahip forumu."
+    },
+    "goauto.com.au": {
+      "ad": "GoAuto",
+      "ulke": "AU",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.goauto.com.au/",
+      "not": "Avustralya otomotiv sektörü haber sitesi; geri çağırma ve model haberleri yayımlıyor."
+    },
+    "prestigeandperformancecar.com": {
+      "ad": "Prestige & Performance Car",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://prestigeandperformancecar.com/",
+      "not": "İngiliz prestij ve performans otomobili dergisinin sitesi; ikinci el satın alma rehberleri yayımlıyor."
+    },
+    "autotrader.ca": {
+      "ad": "AutoTrader.ca Editorial",
+      "ulke": "CA",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autotrader.ca/",
+      "not": "Kanada'nın büyük ilan sitesinin editoryal bölümü; ikinci el araç incelemeleri yayımlıyor."
+    },
+    "aulro.com": {
+      "ad": "AULRO (Australian Land Rover Owners)",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.aulro.com",
+      "not": "Avustralya'nın büyük Land Rover sahipleri forumu."
+    },
+    "pressreader.com": {
+      "ad": "Wheels Australia (PressReader üzerinden)",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.pressreader.com",
+      "not": "Avustralya'nın köklü otomobil dergisi Wheels'in PressReader'daki dijital sayısı."
+    },
+    "mgevs.com": {
+      "ad": "MG EVs Forum",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.mgevs.com",
+      "not": "MG elektrikli araç sahiplerinin İngilizce forumu."
+    },
+    "mazdausa.com": {
+      "ad": "Mazda USA News",
+      "ulke": "US",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://news.mazdausa.com",
+      "not": "Mazda North American Operations'ın resmî basın bülteni sitesi."
+    },
+    "nbcmiami.com": {
+      "ad": "NBC 6 South Florida (NBC Miami)",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.nbcmiami.com",
+      "not": "NBC'nin Miami yerel haber kanalının sitesi."
     }
   }
 }
