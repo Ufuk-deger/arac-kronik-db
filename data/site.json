@@ -1,10 +1,10 @@
 {
-  "ad": "",
-  "logo": false,
-  "adres": "",
+  "ad": "Caronic",
+  "logo": true,
+  "adres": "https://caronic.com",
   "eposta": "",
   "slogan": "Almadan önce aracın kronik sorunlarını öğren",
-  "tanitim": "Türkiye'de yaygın araçların bilinen kronik sorunlarını model, yıl ve motora göre gösterir. Araba bakarken ekspertizde neye baktıracağınızı ve satıcıya ne soracağınızı önceden bilin.",
+  "tanitim": "Caronic, Türkiye'de yaygın araçların bilinen kronik sorunlarını model, yıl ve motora göre gösterir. Araba bakarken ekspertizde neye baktıracağınızı ve satıcıya ne soracağınızı önceden bilin.",
   "bildirim_formu": "",
   "populer": [
     "Fiat|Egea",
@@ -20,5 +20,5 @@
     "Peugeot|3008",
     "Opel|Astra K"
   ],
-  "ad_bulunma": ""
+  "ad_bulunma": "Caronic'te"
 }

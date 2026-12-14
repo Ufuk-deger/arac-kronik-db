@@ -2016,6 +2016,10 @@ Site adı Caronic oldu (`data/site.json`). Gösterge biçimli logo işareti, fav
 
 Kullanıcının isteğiyle Caronic adı ve gösterge logosu siteden çıkarıldı. `data/site.json` içinde `ad`, `ad_bulunma` ve `adres` boş, `logo` kapalı. Üst şeritte tanım olarak "Araç kronik sorunları" yazar; sayfa başlıklarına site adı eklenmez; favicon, uygulama simgeleri, web manifest ve paylaşım görseli üretilmez ve bağlanmaz. Alan adı belirlenene kadar kanonik adresler ve site haritası `https://example.com` ile üretilir. Video şablonu ad, logo ve adres yokken bu alanları gizler. Logo çizimleri `data/logo/` altında duruyor; ad ve logo geri gelince yalnızca `data/site.json` değişir. Araç markalarının logoları (Simple Icons) yerinde.
 
+## 26. aşama: site adı ve logo geri geldi
+
+Kullanıcının isteğiyle Caronic adı ve gösterge logosu geri kondu. `data/site.json` içinde `ad` "Caronic", `ad_bulunma` "Caronic'te", `adres` `https://caronic.com`, `logo` açık; tanıtım metni yine "Caronic," ile başlar. Üst şeritte işaret ve ad, sayfa başlıklarında site adı, favicon, uygulama simgeleri, web manifest ve paylaşım görseli yeniden üretilir. `caronic.com` alan adının alınıp alınmadığı henüz doğrulanmadı.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.
