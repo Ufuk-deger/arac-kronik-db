@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reels ve Shorts için araç + motor başına kısa, sesli, dikey video (1080x1920, 30 kare/sn, H.264 + AAC).
 
-Tarayıcı gerektirmez: kareler Pillow ile çizilir, ffmpeg'e akıtılır. Ses yerel Piper TTS ile üretilir (scripts/yerel_ses.py).
+Tarayıcı gerektirmez: kareler Pillow ile çizilir, ffmpeg'e akıtılır. Ses yerel Piper TTS (scripts/yerel_ses.py) ya da Google Chirp 3 HD (--ses tr-TR-Chirp3-HD-...) ile üretilir.
 Akış: kanca (ilk karede model + motor; araç çizimi sürerek girer, "3 KRONİK SORUN" damgası) -> en önemli 3 sorun
 (hareketli ikon, risk göstergesi, km sayacı, bağımsız kaynak sayısı) -> Caronic kapanış kartı ("kaydet" çağrısı).
 Seslendirmeyle eşzamanlı karaoke altyazı, yatay kaymalı sahne geçişleri, sentezle üretilmiş lisanssız müzik ve efektler
@@ -262,11 +262,29 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
             "parcalar": parcalar}
 
 
-def seslendir(sen, ses_adi, **ayar):
+def google_sentezle(metin, ses_adi, konusma_hizi=1.0):
+    """Google Cloud TTS (ör. tr-TR-Chirp3-HD-Charon); anahtarı ağ vekili ekler. Yerel sesle aynı biçimde
+    (örnekler float32 -1..1, örnekleme hızı) döndürür, baştaki ve sondaki sessizlik kırpılır."""
+    import seslendirme as gses
+    import yerel_ses as ys
+    wav = gses.sentezle(ys.okunur(metin), {"dil": "tr-TR", "ad": ses_adi, "hiz": konusma_hizi})
+    veri, hz = gses.pcm(wav)
+    x = np.frombuffer(veri, dtype=np.int16).astype(np.float32) / 32768
+    dolu = np.nonzero(np.abs(x) > 0.01)[0]
+    if len(dolu):
+        x = x[max(0, dolu[0] - int(0.03 * hz)): dolu[-1] + int(0.08 * hz)]
+    return x, hz
+
+
+def seslendir(sen, ses_adi, konusma_hizi=1.0, **ayar):
+    """ses_adi 'tr-TR-' ile başlıyorsa Google Cloud TTS, değilse yerel Piper modeli kullanılır."""
     import yerel_ses as ys
     hz = None
     for p in sen["parcalar"]:
-        p["dalga"], hz = ys.sentezle(p["ses"], ses_adi, **ayar)
+        if ses_adi.startswith("tr-TR-"):
+            p["dalga"], hz = google_sentezle(p["ses"], ses_adi, konusma_hizi)
+        else:
+            p["dalga"], hz = ys.sentezle(p["ses"], ses_adi, **ayar)
         p["sure"] = len(p["dalga"]) / hz
     return hz
 
@@ -805,7 +823,9 @@ def main():
     ap.add_argument("--vurgu", default="", help="virgüllü anahtar sözcükler; geçen sorun öne alınır, ilki ekranda 'dahil' diye yazılır (ör. X-Tronic,CVT)")
     ap.add_argument("--min-kaynak", type=int, default=2, help="videoya girecek sorunun en az kaç bağımsız kaynağı olmalı")
     ap.add_argument("--sorunlar", default="", help="sorunları elle seç: sorun adından parçalar, '|' ile ayrılmış, gösterim sırasıyla")
-    ap.add_argument("--ses", default="tr_TR-fettah-medium", help="Piper ses modeli adı (.ses_modelleri altında)")
+    ap.add_argument("--ses", default="tr_TR-fettah-medium",
+                    help="Piper ses modeli adı (.ses_modelleri altında) ya da Google sesi, ör. tr-TR-Chirp3-HD-Charon")
+    ap.add_argument("--konusma-hizi", type=float, default=1.0, help="Google sesinde konuşma hızı (1.0 normal)")
     ap.add_argument("--muziksiz", action="store_true", help="arka plan müziği ekleme")
     ap.add_argument("--hiz", type=float, default=0.9, help="konuşma süresi çarpanı; küçük = hızlı")
     ap.add_argument("--canli", type=float, default=0.8, help="tonlama değişkenliği (Piper noise_scale)")
@@ -836,7 +856,7 @@ def main():
             print("Sorun yok, atlandı:", motor["arac"]["motor"]); continue
         sen = senaryo(g, motor, sorunlar, metinler, ayar, vurgu)
         ad = su.kisalt(f"{g['marka']} {sen['model']} {sen['motor']} {sen['sanz']}") + "-sorunlari"
-        hz = None if a.sessiz else seslendir(sen, a.ses, hiz=a.hiz, canli=a.canli, ritim=a.ritim)
+        hz = None if a.sessiz else seslendir(sen, a.ses, a.konusma_hizi, hiz=a.hiz, canli=a.canli, ritim=a.ritim)
         zaman_cizelgesi(sen)
         with tempfile.TemporaryDirectory() as gec:
             sessiz_mp4 = Path(gec) / "v.mp4"
