@@ -28,7 +28,6 @@ class KisaVideo(unittest.TestCase):
         adlar = [c["s"]["sorun_adi"] for c in sec]
         self.assertEqual(len(adlar), 3)
         self.assertTrue(all(kv.kaynak_say(c) >= 2 for c in sec))            # tek kaynaklı sorun videoya girmez
-        self.assertNotIn("Silkeleme, vuruntu ve buji erimesi", adlar)       # tek bağımsız kaynağı var
         self.assertEqual(len(kv.secim(g, mi, 3, [], min_kaynak=1)), 3)
 
     def test_her_motorda_secim_var(self):

@@ -1515,6 +1515,470 @@
       "guven": "orta",
       "ana_sayfa": "https://paultan.org/",
       "not": "Malezya'nın köklü otomotiv haber ve inceleme sitesi."
+    },
+    "stuttgarter-zeitung.de": {
+      "ad": "Stuttgarter Zeitung",
+      "ulke": "DE",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.stuttgarter-zeitung.de",
+      "not": "Mercedes'in merkezi Stuttgart'ta yayımlanan köklü bölgesel günlük gazete."
+    },
+    "caaquebec.com": {
+      "ad": "CAA-Québec",
+      "ulke": "CA",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.caaquebec.com",
+      "not": "Québec otomobil kulübü; bağımsız yol testleri ve araç tavsiyeleri yayımlıyor."
+    },
+    "torquecars.com": {
+      "ad": "TorqueCars",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.torquecars.com/",
+      "not": "İngiliz otomobil modifiye ve teknik rehber sitesi; motor bazlı yaygın arıza rehberleri yayımlıyor."
+    },
+    "goingelectric.de": {
+      "ad": "GoingElectric",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.goingelectric.de/",
+      "not": "Almanya'nın en büyük elektrikli otomobil sahipleri forumu ve haber sitesi."
+    },
+    "dodgejourneyforum.com": {
+      "ad": "Dodge Journey Forum",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://dodgejourneyforum.com",
+      "not": "Dodge Journey ve Fiat Freemont sahiplerinin İngilizce marka forumu."
+    },
+    "cliosport.net": {
+      "ad": "ClioSport",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://cliosport.net/",
+      "not": "Birleşik Krallık merkezli köklü Renault Clio sahip ve meraklı forumu."
+    },
+    "vwwatercooled.com": {
+      "ad": "VWWatercooled Australia",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.vwwatercooled.com",
+      "not": "Avustralya'nın köklü Volkswagen sahipleri kulübü ve forumu."
+    },
+    "boards.ie": {
+      "ad": "boards.ie",
+      "ulke": "IE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.boards.ie",
+      "not": "İrlanda'nın en büyük genel tartışma forumu, motor bölümünde sahip deneyimleri var."
+    },
+    "broncosportforum.com": {
+      "ad": "Bronco Sport Forum",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.broncosportforum.com",
+      "not": "Ford Bronco Sport sahiplerinin forumu."
+    },
+    "motorpasion.com": {
+      "ad": "Motorpasión",
+      "ulke": "ES",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.motorpasion.com",
+      "not": "İspanya'nın köklü otomotiv haber ve inceleme sitelerinden biri."
+    },
+    "cars.com": {
+      "ad": "Cars.com",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.cars.com",
+      "not": "ABD'nin büyük otomobil ilan ve haber sitesi; geri çağırma duyurularını özetleyen editoryal yazılar yayımlıyor."
+    },
+    "jamescooke.me.uk": {
+      "ad": "The Jam Journal (jamescooke.me.uk)",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://www.jamescooke.me.uk",
+      "not": "Birleşik Krallık'ta çalışan bir oto teknisyeninin atölye vakalarını anlattığı kişisel blog."
+    },
+    "unsealed4x4.com.au": {
+      "ad": "Unsealed 4X4",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://unsealed4x4.com.au/",
+      "not": "Avustralya'nın arazi aracı dergisi ve sitesi."
+    },
+    "toymods.org.au": {
+      "ad": "Toymods",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.toymods.org.au/",
+      "not": "Avustralya merkezli köklü Toyota sahipleri ve modifiye forumu."
+    },
+    "zr.ru": {
+      "ad": "Za Rulem (Za Rulyom)",
+      "ulke": "RU",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.zr.ru/",
+      "not": "Rusya'nın köklü otomobil dergisi ve sitesi."
+    },
+    "bobistheoilguy.com": {
+      "ad": "Bob Is The Oil Guy (BITOG)",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://bobistheoilguy.com/",
+      "not": "Motor yağı ve bakım konulu köklü ABD forumu."
+    },
+    "audipassion.com": {
+      "ad": "AudiPassion (4Legend)",
+      "ulke": "FR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forums.audipassion.com",
+      "not": "Fransızca, model bölümlü büyük Audi sahipleri forumu."
+    },
+    "1erforum.de": {
+      "ad": "BMW 1er Forum & Community",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.1erforum.de",
+      "not": "Almanca BMW 1 Serisi sahipleri forumu."
+    },
+    "eurowerke.com.au": {
+      "ad": "EuroWerke",
+      "ulke": "AU",
+      "tur": "parca-atolye",
+      "guven": "düşük",
+      "ana_sayfa": "https://eurowerke.com.au",
+      "not": "Sidney Castle Hill'de bağımsız BMW servis ve performans atölyesi."
+    },
+    "g30-forum.de": {
+      "ad": "BMW 5er G30 G31 Forum",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.g30-forum.de",
+      "not": "Almanca BMW 5 Serisi G30/G31 sahipleri forumu."
+    },
+    "clubic.com": {
+      "ad": "Clubic",
+      "ulke": "FR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.clubic.com",
+      "not": "Fransız teknoloji ve tüketici haber sitesi."
+    },
+    "hellopeter.com": {
+      "ad": "Hellopeter",
+      "ulke": "ZA",
+      "tur": "sikayet",
+      "guven": "orta",
+      "ana_sayfa": "https://www.hellopeter.com",
+      "not": "Güney Afrika'nın tüketici şikâyet ve değerlendirme platformu."
+    },
+    "fordfiesta.org": {
+      "ad": "FordFiesta.org",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.fordfiesta.org/",
+      "not": "Ford Fiesta sahiplerinin İngilizce forumu."
+    },
+    "autotechnician.co.uk": {
+      "ad": "Autotechnician",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://autotechnician.co.uk/",
+      "not": "Bağımsız tamirhanelere yönelik İngiliz teknik otomotiv dergisi."
+    },
+    "passionford.com": {
+      "ad": "PassionFord",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://passionford.com/",
+      "not": "İngiltere merkezli köklü Ford sahipleri forumu."
+    },
+    "forscan.org": {
+      "ad": "FORScan Forum",
+      "ulke": "INT",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forum.forscan.org/",
+      "not": "Ford/Mazda arıza teşhis yazılımı FORScan'in kullanıcı forumu."
+    },
+    "dashtechservices.co.uk": {
+      "ad": "Dash Tech Services",
+      "ulke": "GB",
+      "tur": "parca-atolye",
+      "guven": "düşük",
+      "ana_sayfa": "https://dashtechservices.co.uk/",
+      "not": "Gösterge paneli onarımı yapan İngiliz atölye; kendi hizmetini tanıtan sayfa."
+    },
+    "pumaforums.co.uk": {
+      "ad": "Ford Puma Forum (pumaforums.co.uk)",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.pumaforums.co.uk/",
+      "not": "Yeni nesil Ford Puma sahiplerinin İngiliz forumu."
+    },
+    "altroconsumo.it": {
+      "ad": "Altroconsumo – Bacheca dei reclami",
+      "ulke": "IT",
+      "tur": "sikayet",
+      "guven": "orta",
+      "ana_sayfa": "https://www.altroconsumo.it/",
+      "not": "İtalya'nın en büyük tüketici derneğinin kullanıcı şikâyet panosu."
+    },
+    "crvownersclub.com": {
+      "ad": "CR-V Owners Club",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.crvownersclub.com/",
+      "not": "Honda CR-V sahiplerinin İngilizce forumu."
+    },
+    "civinfo.com": {
+      "ad": "CivInfo",
+      "ulke": "CA",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.civinfo.com/",
+      "not": "Kanada merkezli köklü Honda Civic sahip forumu."
+    },
+    "9thgencivic.com": {
+      "ad": "9thGenCivic.com",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.9thgencivic.com/",
+      "not": "2012-2015 Honda Civic sahiplerinin İngilizce forumu."
+    },
+    "vogel.de": {
+      "ad": "kfz-betrieb (Vogel Communications)",
+      "ulke": "DE",
+      "tur": "haber",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.kfz-betrieb.vogel.de/",
+      "not": "Alman otomotiv servis ve bayi sektörüne yönelik köklü ticari yayın."
+    },
+    "hyundaiboard.de": {
+      "ad": "HyundaiBoard.de",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.hyundaiboard.de/",
+      "not": "Almanca Hyundai sahip forumu."
+    },
+    "goauto.com.au": {
+      "ad": "GoAuto",
+      "ulke": "AU",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.goauto.com.au/",
+      "not": "Avustralya otomotiv sektörü haber sitesi; geri çağırma ve model haberleri yayımlıyor."
+    },
+    "prestigeandperformancecar.com": {
+      "ad": "Prestige & Performance Car",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://prestigeandperformancecar.com/",
+      "not": "İngiliz prestij ve performans otomobili dergisinin sitesi; ikinci el satın alma rehberleri yayımlıyor."
+    },
+    "autotrader.ca": {
+      "ad": "AutoTrader.ca Editorial",
+      "ulke": "CA",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autotrader.ca/",
+      "not": "Kanada'nın büyük ilan sitesinin editoryal bölümü; ikinci el araç incelemeleri yayımlıyor."
+    },
+    "aulro.com": {
+      "ad": "AULRO (Australian Land Rover Owners)",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.aulro.com",
+      "not": "Avustralya'nın büyük Land Rover sahipleri forumu."
+    },
+    "pressreader.com": {
+      "ad": "Wheels Australia (PressReader üzerinden)",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.pressreader.com",
+      "not": "Avustralya'nın köklü otomobil dergisi Wheels'in PressReader'daki dijital sayısı."
+    },
+    "mgevs.com": {
+      "ad": "MG EVs Forum",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.mgevs.com",
+      "not": "MG elektrikli araç sahiplerinin İngilizce forumu."
+    },
+    "mazdausa.com": {
+      "ad": "Mazda USA News",
+      "ulke": "US",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://news.mazdausa.com",
+      "not": "Mazda North American Operations'ın resmî basın bülteni sitesi."
+    },
+    "nbcmiami.com": {
+      "ad": "NBC 6 South Florida (NBC Miami)",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.nbcmiami.com",
+      "not": "NBC'nin Miami yerel haber kanalının sitesi."
+    },
+    "gazeteoksijen.com": {
+      "ad": "Gazete Oksijen",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://gazeteoksijen.com",
+      "not": "Türk ulusal haber sitesi ve haftalık gazete."
+    },
+    "nissanownersclub.com": {
+      "ad": "Nissan Owners Club",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.nissanownersclub.com",
+      "not": "Birleşik Krallık merkezli Nissan sahipleri forumu."
+    },
+    "system7.co.nz": {
+      "ad": "ALLTRANZ (Teknic bültenleri)",
+      "ulke": "AU",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://alltranzau.s08.system7.co.nz/",
+      "not": "Avustralya/Yeni Zelanda merkezli otomatik şanzıman parça tedarikçisinin teknik bülten sayfası (system7.co.nz barındırması)."
+    },
+    "expressandstar.com": {
+      "ad": "Express & Star",
+      "ulke": "UK",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.expressandstar.com",
+      "not": "Birleşik Krallık bölgesel gazetesi; otomotiv bölümünde PA Media (PA Motoring) içerikleri yayımlıyor."
+    },
+    "runboard.com": {
+      "ad": "Australian X-Trail Forum",
+      "ulke": "AU",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://baustralianxtrail.runboard.com",
+      "not": "Avustralyalı Nissan X-Trail sahiplerinin runboard üzerinde barındırılan modele özel forumu."
+    },
+    "nissanforums.com": {
+      "ad": "NissanForums",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.nissanforums.com",
+      "not": "Kuzey Amerika ağırlıklı genel Nissan sahipleri forumu."
+    },
+    "autosafety.org": {
+      "ad": "The Center for Auto Safety",
+      "ulke": "US",
+      "tur": "resmi",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autosafety.org",
+      "not": "ABD’de kâr amacı gütmeyen tüketici güvenliği kuruluşu; geri çağırma, soruşturma ve NHTSA şikâyetlerini model bazında derliyor."
+    },
+    "giga.de": {
+      "ad": "GIGA",
+      "ulke": "DE",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.giga.de/",
+      "not": "Almanya'nın teknoloji ve tüketici haber sitesi; otomobil geri çağırmalarını KBA kaynaklı haberleştiriyor."
+    },
+    "fdm.dk": {
+      "ad": "FDM (Forenede Danske Motorejere)",
+      "ulke": "DK",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://fdm.dk/",
+      "not": "Danimarka'nın en büyük otomobil sahipleri kulübünün haber ve tüketici sitesi."
+    },
+    "garagewire.co.uk": {
+      "ad": "Garage Wire",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://garagewire.co.uk",
+      "not": "İngiltere'de bağımsız servisler için yayımlanan otomotiv sektör/teknik dergisi."
+    },
+    "singletrackworld.com": {
+      "ad": "Singletrack World",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "düşük",
+      "ana_sayfa": "https://singletrackworld.com/",
+      "not": "İngiliz dağ bisikleti dergisinin genel konular bölümü olan forumu."
+    },
+    "pmmonline.co.uk": {
+      "ad": "Professional Motor Mechanic (PMM Online)",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://pmmonline.co.uk/",
+      "not": "İngiltere'de bağımsız tamircilere yönelik teknik otomotiv dergisi."
+    },
+    "techtips.ie": {
+      "ad": "TechTips.ie (AUTOBIZ)",
+      "ulke": "IE",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://www.techtips.ie/",
+      "not": "İrlanda otomotiv ticaret dergisi AUTOBIZ'in parça üreticileriyle hazırladığı atölye teknik ipuçları arşivi."
+    },
+    "vwcaliforniaclub.com": {
+      "ad": "VW California Club",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.vwcaliforniaclub.com/",
+      "not": "T5/T6 tabanlı VW California karavan sahiplerinin İngiliz forumu."
+    },
+    "t6forum.com": {
+      "ad": "T6 Forum",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.t6forum.com/",
+      "not": "VW Transporter T6 sahiplerinin İngiliz forumu."
+    },
+    "volvocars.com": {
+      "ad": "Volvo Cars destek",
+      "ulke": "SE",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.volvocars.com/",
+      "not": "Üreticinin resmî destek ve kullanım kılavuzu sayfaları."
     }
   }
 }
