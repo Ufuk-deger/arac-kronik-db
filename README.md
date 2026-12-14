@@ -425,3 +425,23 @@ Ses cümle cümle üretilir ve her yazı, ses o cümleye geldiğinde ekrana geli
 Çıktı `videolar/` klasörüne yazılır (git'e eklenmez). Müzik videoya gömülmez; telif sorunu olmaması için Instagram ve TikTok'un
 uygulama içi müzik kütüphanesinden eklenmelidir. Video şablonu `scripts/video/sablon.html`, kaydedici `scripts/video/kaydet.js`.
 
+### Kısa videolar: araç + motor başına (Reels / Shorts)
+
+`scripts/kisa_video.py` bir model ve motor için 25-40 saniyelik sesli dikey video üretir: ilk karede model, motor ve
+"Almadan önce bu 3 soruna bak" kancası, sonra en önemli 3 sorun (risk, kaynak sayısı ve kilometreyle), kapanışta Caronic kartı.
+Tarayıcı gerektirmez (kareler Pillow ile çizilir, ffmpeg'e akıtılır), seslendirme çevrimdışı ve ücretsizdir (Piper TTS).
+
+```bash
+pip install piper-tts        # bir kez
+python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --motor "1.0 TCe" --vurgu X-Tronic,CVT
+python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # modelin her motoru
+```
+
+- Ses modelleri `.ses_modelleri/<ad>/<ad>.onnx` ve `.onnx.json` olarak durur (git dışı, ~60 MB). Varsayılan `tr_TR-fahrettin-medium`,
+  diğeri `--ses tr_TR-fettah-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
+  Modeller rhasspy/piper-voices'tan ya da k2-fsa/sherpa-onnx GitHub sürümlerindeki `vits-piper-tr_TR-<ad>-medium.tar.bz2`'den gelir.
+- Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
+  kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
+- `--vurgu` verilen sözcükleri içeren sorun öne alınır ve ilk sözcük ekranda "dahil" diye yazılır. Ses -14 LUFS'a ayarlanır.
+- Çıktı `videolar/kisa/<model yolu>/` altına `.mp4` ve paylaşım metni `.txt` (YouTube başlığı, açıklama, etiketler; Instagram açıklaması).
+

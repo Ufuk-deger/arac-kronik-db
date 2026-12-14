@@ -1,0 +1,23 @@
+{
+  "_aciklama": "Kısa videolarda sorunun ekranda ve seste nasıl söyleneceği. Anahtar: sorun adının kisalt() hali. 'baslik' ekrandaki büyük yazı, 'satir' altındaki tek satır, 'ses' seslendirilen cümleler ('Birincisi' gibi sıra sözü kod tarafından eklenir). Kayıt yoksa sorun adı ve belirtilerin ilk cümlesi kullanılır. Metinler veri setindeki belirtilerden çıkmalı, yeni iddia eklenmemeli. Anahtarın sonuna '@marka/model' eklenirse kayıt yalnız o modelin videolarında kullanılır (ör. @renault/clio-5).",
+  "turbodan-cizirti-sesi-wastegate": {
+    "baslik": "Turbodan cızırtı sesi",
+    "satir": "Gazı bırakınca cızırtı gelir, çekiş dalgalanır",
+    "ses": "turbodan cızırtı sesi. Gazdan ayağını çekince turbodan cızırtı gelir, çekişte dalgalanma olur."
+  },
+  "enjeksiyonu-kontrol-ettirin-uyarisi-ve-cekis-kaybi": {
+    "baslik": "“Enjeksiyonu kontrol ettirin” uyarısı",
+    "satir": "Arıza lambası yanar, araç çekişten düşer",
+    "ses": "enjeksiyonu kontrol ettirin uyarısı. Arıza lambası yanar, araç belirgin şekilde çekişten düşer. Onarımdan sonra tekrar edebiliyor."
+  },
+  "silkeleme-vuruntu-ve-buji-erimesi": {
+    "baslik": "Silkeleme, vuruntu, buji erimesi",
+    "satir": "Rölantide sert titreşim olur, buji uçları erir",
+    "ses": "silkeleme, vuruntu ve buji erimesi. Rölantide sert titreşim olur, bujilerin ucu erir."
+  },
+  "silkeleme-vuruntu-ve-buji-erimesi@renault/clio-5": {
+    "baslik": "Silkeleme, vuruntu, buji erimesi",
+    "satir": "En çok X-Tronic otomatikli 100 PS Clio 5'te",
+    "ses": "silkeleme, vuruntu ve buji erimesi. Rölantide sert titreşim olur, bujilerin ucu erir. En çok X-Tronic otomatik, 100 beygirlik Clio 5'te görülüyor."
+  }
+}
