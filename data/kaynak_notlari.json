@@ -2585,6 +2585,361 @@
    "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Sert frende araç yeterince yavaşlamıyor",
    "url": "https://www.torquenews.com/1083/brakes-my-new-tesla-model-y-juniper-failed-i-approached-roundabout-and-tesla-says-it-must-have",
    "not": "Haziran 2025 haberinde yeni Model Y Juniper sahibi frene bastığında pedalın titreyip dibe gittiğini ve aracın yavaşlamadığını, rejeneratif frenin de devre dışı kaldığını anlatıyor; Torque News yaygın bir sorun kanıtı bulamadığını belirtiyor."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: Direksiyonda titreme, trim sesleri ve montaj kusurları",
+   "url": "https://www.carcomplaints.com/Volkswagen/Tiguan/2018/steering/steering.shtml",
+   "not": "2018 Tiguan (AD1) direksiyon şikâyetlerinden biri (Haziran 2019, 7.000 mil) aracın otoyolda sert biçimde sola çektiğini anlatıyor; direksiyon titremesini doğrulayan şikâyet yok, zayıf kaynak."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Eksantrik zincirinin 150.000 km'de değişmesi gerekiyor",
+   "url": "https://www.autobild.de/artikel/vw-touareg-ii-gebrauchtwagen-test-11814285.html",
+   "not": "AUTO BILD'in Şubat 2018 Touareg II (7P) ikinci el testi, V6 TDI'da soğuk çalıştırmada metalik takırtının genelde aşınan eksantrik zinciri ya da gergisinden kaynaklandığını ve onarımın dört haneli tutara çıktığını yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Eksantrik zincirinin 150.000 km'de değişmesi gerekiyor",
+   "url": "https://www.kolesa.ru/article/volkswagen-touareg-ii-7p-s-probegom-eshche-zhivaya-pnevma-kholodnyy-avtomat-i-krepkie-v6",
+   "not": "Touareg II (7P) ikinci el incelemesi (Kasım 2020), 3.0 V6 TDI'nın volan tarafındaki karmaşık zincir düzeninde kızak/gergi aşınınca zincir takırtısı olduğunu ve orta zincir parçalarının fiyatlarını veriyor."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Yüksek basınç yakıt pompası (CP4) arızası",
+   "url": "https://www.carcomplaints.com/Volkswagen/Touareg/2011/investigations/high-pressure-fuel-pump-failure-ea11003.shtml",
+   "not": "NHTSA'nın 2009-2012 Touareg (2011-2012 7P dahil), Jetta, Golf, A3 ve Q7 TDI'larda yüksek basınç yakıt pompası arızası için açtığı EA11003 incelemesini aktarıyor; inceleme 2015'te geri çağırma olmadan kapatılmış."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Yüksek basınç yakıt pompası (CP4) arızası",
+   "url": "https://www.kolesa.ru/article/volkswagen-touareg-ii-7p-s-probegom-eshche-zhivaya-pnevma-kholodnyy-avtomat-i-krepkie-v6",
+   "not": "Touareg II (7P) incelemesi, makyaj sonrası artan sistem basıncıyla yakıt sistemi arıza riskinin arttığını, depo içi pompadan gelen talaşın yüksek basınç pompasını (ТНВД) bozabildiğini ve pompa fiyatını veriyor."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: EGR soğutucusu sızıntısı, DPF ve AdBlue arızaları",
+   "url": "https://www.carcomplaints.com/Volkswagen/Touareg/2014/exhaust_system/egr_cooler_leak.shtml",
+   "not": "2014 Touareg 3.0 TDI sahibi 100.000 milde EGR soğutucusu ve yağ soğutucusu contalarının çatlayıp motor üstüne soğutma suyu ve yağ sızdırdığını anlatıyor (tek şikâyet)."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: EGR soğutucusu sızıntısı, DPF ve AdBlue arızaları",
+   "url": "https://www.honestjohn.co.uk/volkswagen/touareg/2010",
+   "not": "2010-2018 Touareg incelemesinin okur şikâyetlerinde 2011 aracın EGR'sinin 2018'de, yenisinin 2019'da arızalanıp soğutma suyu eksilttiği ve bir aracın DPF'lerinin bozulup güç kaybettiği anlatılıyor."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: EGR soğutucusu sızıntısı, DPF ve AdBlue arızaları",
+   "url": "https://www.truedelta.com/Volkswagen-Touareg/problems-284/2016",
+   "not": "2016 Touareg sorun sayfasında bir sahip 31.000 milde SCR (AdBlue) sistemi ısıtıcısının arızalanıp değiştirildiğini bildiriyor; motor kaydı belirtilmemiş."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Havalı süspansiyonun pompası ve körükleri bozuluyor",
+   "url": "https://www.kolesa.ru/article/volkswagen-touareg-ii-7p-s-probegom-eshche-zhivaya-pnevma-kholodnyy-avtomat-i-krepkie-v6",
+   "not": "Touareg II (7P) havalı süspansiyonunda sorunların genelde 5-6 yıldan sonra başladığını, körük ve amortisör fiyatlarını ve teker başına 600 avrodan başlayan onarım bütçesini veriyor."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Havalı süspansiyonun pompası ve körükleri bozuluyor",
+   "url": "https://www.autobild.de/artikel/vw-touareg-ii-gebrauchtwagen-test-11814285.html",
+   "not": "AUTO BILD Touareg II ikinci el testi, havalı süspansiyonlu araçların önemli bir kısmında kompresör, elektronik, sensör ve nem kaynaklı arızalar ile gece park sonrası gövde yatması görüldüğünü yazıyor (Şubat 2018)."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Plug-in hibritte arıza lambası, 70 km/s sınırı",
+   "url": "https://volvoforums.com/forum/volvo-xc60-51/new-t8-hybrid-xc60-12v-battery-fault-102260/",
+   "not": "Ocak 2020'de sıfır alınan XC60 T8'de 'düşük performans' (kaplumbağa) uyarısıyla kalkışın çok yavaşladığını, şarjın durduğunu; nedenin 12V akü arızası çıktığını ve dört haftalık servis sonrası akünün değiştirildiğini anlatıyor; kısmi doğrulama."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Arka elektrik motorunun (ERAD) rulmanı dağılıyor",
+   "url": "https://www.vehicleservicepros.com/tsbs/article/55332252/volvo-electric-drive-noise",
+   "not": "Mitchell 1 kaynaklı Volvo servis bülteni özeti: 2018 XC60 T8'lerde elektrikli modda arkadan hızla artan sesin en olası nedeninin ERAD motor rulmanı olduğunu, rulman kiti değişimiyle giderildiğini söylüyor (Kasım 2025)."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Arka elektrik motorunun (ERAD) rulmanı dağılıyor",
+   "url": "https://m.carcomplaints.com/Volvo/XC60/2018/tsbs/tsb-tj3666530.shtml",
+   "not": "2018 Volvo XC60 için Eylül 2023 tarihli TJ3666530 numaralı 'ERAD (arka elektrikli aks) rulman sesi' servis bültenini (NHTSA 10244098) listeliyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Arka elektrik motorunun (ERAD) rulmanı dağılıyor",
+   "url": "https://insideevs.com/features/772711/volvo-erad-problems-solutions/",
+   "not": "2015 sonrası SPA tabanlı tüm Volvo plug-in hibritlerde (XC60/XC90/S60/V60/S90/V90 T8) ERAD arızalarını; diferansiyel yağının kirlenip mil ve rulmanları aşındırarak ünitenin değişmesine yol açtığını, bazı sahiplerin 160 bin km altında birden çok ERAD değiştirdiğini anlatıyor (Eylül 2025)."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Arka elektrik motorunun (ERAD) rulmanı dağılıyor",
+   "url": "https://evclinic.eu/2026/02/12/volvo-hybrid-xc60-erad-disaster/",
+   "not": "Atölye blogu, XC60 hibritlerde ERAD diferansiyel rulmanını tutan segmanın kırılıp dişlilere sıkıştığını ve arızanın 50 bin km'den itibaren görülebildiğini yazıyor; yalnızca daha iyisi istenmezse yedek."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Klima, park sensörü, kilit ve far gibi elektrik arızaları",
+   "url": "https://www.carcomplaints.com/Volvo/XC60/2019/electrical/electrical_system.shtml",
+   "not": "2019 XC60 için NHTSA kaynaklı 8 elektrik şikâyetinde direksiyonun sağ tuş takımının çalışmaması (2023, 2024) ve multimedya/gösterge ekranının sürüşte kararıp yeniden başlaması, orta ekranın On Call dahil kapanması (2021, 2022) anlatılıyor; klima, park sensörü, kilit ve far alt sorunlarını doğrulamıyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Cam tavandan su sızması, bagaj kapağı ve havalı süspansiyon",
+   "url": "https://www.carcomplaints.com/Volvo/XC60/2019/electrical/electrical_system.shtml",
+   "not": "2019 XC60 elektrik şikâyetlerinden üçü (2023-2024) cam tavan contası ve tahliye borusundan giren suyun halı altındaki elektronik modüllere ulaşıp hava yastığı, süspansiyon ve gateway arızasına yol açtığını anlatıyor; ana alt sorun olan cam tavan sızıntısını doğruluyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Cam tavandan su sızması, bagaj kapağı ve havalı süspansiyon",
+   "url": "https://carcomplaints.com/Volvo/XC60/2018/recalls/tailgate-lifting-arms-may-freeze-and-separate-19v046000.shtml",
+   "not": "2018-2019 XC60'larda (45.990 araç) soğukta elektrikli bagaj kapağı kaldırma kollarının donup yerinden ayrılabildiği için Ocak 2019'da açılan 19V046 (Volvo R89910) geri çağırmasını anlatıyor; yalnızca bagaj kapağı alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Cam tavandan su sızması, bagaj kapağı ve havalı süspansiyon",
+   "url": "https://www.consumerreports.org/car-recalls-defects/volvo-xc60-recalled-for-faulty-power-liftgate/",
+   "not": "2018-2019 elektrikli bagaj kapaklı yaklaşık 43.000 XC60'ın bagaj kapağı kaldırma kolu kusuru nedeniyle geri çağrıldığını yazıyor; yalnızca bagaj kapağı alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Ön farlarda buğu, çatlak ve arıza",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10204693-9999.pdf",
+   "not": "Volvo'nun Ekim 2021 tarihli TJ 35662.2.0 servis bülteni, 2016-2021 XC90'larda tamponun far kılavuz pimine baskı yapıp pimi kırması sonucu farlara su girip buğulandığını, çözüm olarak tampon gerginliğinin alınıp farın değiştirildiğini anlatıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Ön farlarda buğu, çatlak ve arıza",
+   "url": "https://www.carcomplaints.com/Volvo/XC90/2016/tsb/tsb-tj3566210-2020.shtml",
+   "not": "2016 XC90 için Ekim 2020 tarihli TJ35662.1.0 'kırık kılavuz pimi nedeniyle far buğulanması' bültenini (NHTSA 10182705) listeliyor; aynı bültenin önceki sürümü olduğundan bağımsızlığı sınırlı."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Cam tavandan su girmesi",
+   "url": "https://volvoforums.com/forum/volvo-xc90-9/2017-xc90-t6-r-design-front-sunroof-drain-tube-leak-116410/",
+   "not": "2017 XC90 T6 sahibi, ön sağ cam tavan tahliye borusunun bağlantısı gevşeyip suyun yolcu ayak boşluğuna (yaklaşık 15 litre) dolduğunu anlatıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Cam tavandan su girmesi",
+   "url": "https://www.sikayetvar.com/en/volvo-us/2019-volvo-xc90-mechanical-water-leakage-issuesno-real-solution",
+   "not": "Aralık 2024 tarihli şikâyette sıfır alınan 2019 XC90'ın içeri su aldığı, İzmir'deki yetkili servisin sızıntıyı cam tavana bağladığı ama üç ziyarete rağmen çözemediği anlatılıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 'On Call' hatası, sürekli 'servis gerekli' uyarısı",
+   "url": "https://www.sikayetvar.com/en/volvo-us/volvo-on-call-service-required-warning",
+   "not": "Mayıs 2024 tarihli şikâyette Türkiye'deki bir Volvo sahibi 'Volvo On Call servis gerekli' uyarısının servisteki bilgisayar bağlantısından sonra arttığını, Volvo Türkiye'nin güncelleme üzerinde çalıştığını söylediğini yazıyor; model ve SIM kart belirtilmemiş."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Sağ taraftan ses, direksiyon kutusu arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10148803-9999.pdf",
+   "not": "Volvo TJ 32978 servis bülteni, havalı süspansiyonlu 2016-2017 XC90'da bozuk yolda ve kasislerde önden gelen tıkırtı/takırtı sesini anlatıyor ve ön amortisörlerin değişimini öneriyor; yalnızca 'önden tıkırtı' alt belirtisini doğruluyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Sağ taraftan ses, direksiyon kutusu arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10188869-9999.pdf",
+   "not": "Volvo TJ 35842 servis bülteni (Ocak 2021), 2016 sonrası XC90 dahil SPA modellerde direksiyon çevrilirken gelen sürtünme/gıcırtı sesini anlatıyor; direksiyon çevrilirken ses alt belirtisini doğruluyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 12V akü ve el freni arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10167862-9999.pdf",
+   "not": "Volvo TJ 32288 servis bülteni (Ocak 2017), 2017 model XC90 ve S90'da VCM yazılımı yüzünden birkaç gün kullanılmayan aracın 'düşük akü' uyarısı verdiğini ve 12V akünün tamamen boşaldığını anlatıyor; akü alt sorununu doğruluyor, el frenini değil."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 12V akü ve el freni arızası",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10234700-9999.pdf",
+   "not": "Volvo TJ 34647 servis bülteni (Eylül 2019), 2016-2018 model XC90, XC60, S90 ve V90'da gösterge panelinde 'Parking brake not fully released' ya da 'Auto Hold service required' uyarısının çıktığını ve yazılım güncellemesiyle giderildiğini anlatıyor; el freni uyarısı alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 12V akü ve el freni arızası",
+   "url": "https://carcomplaints.com/Volvo/XC90/2016/electrical/low_battery_charge.shtml",
+   "not": "2016 XC90 için iki şikâyet var: 47 milde yeni araçta arka akünün arızalı çıkıp değiştirildiği ve 88.000 milde T8'de 12V akünün bir haftada boşalıp aracın çalışmadığı; akü alt sorununu doğruluyor, el frenini değil."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: ABS, dört çeker, şanzıman ve ekran arızaları",
+   "url": "https://carcomplaints.com/Volvo/XC90/2021/electrical/electrical_system.shtml",
+   "not": "2021 XC90 için iki şikâyette multimedya ekranının (bir vakada telefon USB'ye bağlıyken) karardığı, bir şikâyette 11.000 milde arka aks tahrikini yöneten IEM modülünün değiştirildiği anlatılıyor; ekran ve dört çeker alt sorunlarını kısmen doğruluyor, CarPlay'i açıkça anmıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: ABS, dört çeker, şanzıman ve ekran arızaları",
+   "url": "https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V716-2752.pdf",
+   "not": "Volvo R10120 geri çağırması (Eylül 2021), 2020-2021 XC90, XC60 ve S90L'de fren hidrolik ünitesi motor milindeki eksik kaynak yüzünden fren desteğinin kesilip ABS ve ESC'nin devre dışı kaldığını, ünitenin değiştirildiğini anlatıyor; ABS alt sorununu doğruluyor (ABD'de yalnızca 9 araç)."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: ABS, dört çeker, şanzıman ve ekran arızaları",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10218323-9999.pdf",
+   "not": "Volvo S10177 servis kampanyası (Temmuz 2022), 2021-2023 XC90, S90/V90 ve diğer modellerde donanımda olan Apple CarPlay'in eksik işlev yüzünden kullanılamadığını ve yazılım güncellemesiyle giderildiğini anlatıyor; CarPlay alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Suzuki | Swift (2011-2016) | Tüm motorlar (model geneli) :: 4 ileri otomatik şanzımanla zayıf performans",
+   "url": "https://www.autoexpress.co.uk/suzuki/swift/20396/2010-2017-hatchback",
+   "not": "Auto Express'in 2010-2017 Swift incelemesi (Ocak 2017) otomatik şanzımanın yumuşak ama tepkisinin yavaş olduğunu, manuelin otomatikten belirgin biçimde daha iyi çalıştığını ve 4 ileri otomatiğin tüketimde de geride kaldığını yazıyor."
+  },
+  {
+   "sorun": "Suzuki | Swift (2011-2016) | Tüm motorlar (model geneli) :: 4 ileri otomatik şanzımanla zayıf performans",
+   "url": "https://www.carsguide.com.au/car-reviews/suzuki-swift-review-10779",
+   "not": "CarsGuide'ın Nisan 2011 tarihli dördüncü nesil Swift incelemesi, aracın hâlâ yalnızca dört ileri otomatik sunduğunu ve 1.4 motorun dört ileri otomatikle geri kaldığını belirtiyor."
+  },
+  {
+   "sorun": "Suzuki | Vitara (2015-) | Tüm motorlar (model geneli) :: Ön koltuk başları ve raylarında pas",
+   "url": "https://www.sikayetvar.com/en/suzuki-us/my-new-suzuki-vitara-glx-premiums-rusty-iron-and-faulty-parking-assistant",
+   "not": "Ocak 2023'te sıfır alınan Suzuki Vitara GLX Premium sahibi Nisan 2023'te koltuk donanımındaki demir aksamın paslı olduğunu bildiriyor; pasın tam yeri (ray mı, koltuk iskeleti mi) belirtilmemiş."
+  },
+  {
+   "sorun": "Suzuki | Vitara (2015-) | Tüm motorlar (model geneli) :: Ekran donuyor, CarPlay kopuyor, kamera kararıyor",
+   "url": "https://www.sikayetvar.com/en/suzuki-us/suzuki-vitara-multimedia-system-error",
+   "not": "Ocak 2024 tarihli Şikâyetvar şikâyeti, 2017'den beri sorun yaşanan bir Vitara'da multimedya ekranı ve geri görüş kamerasının arızalandığını, ekranın açılmadığını ve değiştirilen yeni ekranın da kısa sürede bozulduğunu anlatıyor; donma ya da CarPlay kopması ayrıca geçmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Sıfır araçta gündüz farı ve stop lambası arızası",
+   "url": "https://www.sikayetvar.com/en/tesla-us/tesla-model-y-led-light-bar-not-workingwarranty-denied",
+   "not": "Temmuzda teslim alınan Model Y Juniper'in ön LED ışık çubuğunda (gündüz farı işlevi gören ön aydınlatma) ilk yıkamadan beri nem olduğu ve yaklaşık beş ay sonra tamamen söndüğü, garantinin reddedildiği anlatılıyor; 'gündüz farı arızalı' uyarısı ve stop lambası geçmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Jant kapaklarından ve direksiyondan tıkırtı",
+   "url": "https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-25-34-002_Replace_19_Inch_Crossflow_Wheel_Covers.pdf",
+   "not": "Tesla'nın 27 Kasım 2025 tarihli SB-25-34-002 servis bülteni, Giga Berlin'de üretilen 2025 model yılı Model Y'lerde (Avrupa, Orta Doğu, Afrika, Kanada, Tayvan) 19 inç Crossflow jant kapaklarının düşük hızda dışarıdan duyulan tıkırtı/gıcırtı yapabildiğini ve dört kapağın güncel kitle değiştirileceğini yazıyor; direksiyon çevrilince gelen çıt çıt sesten söz etmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Montaj ve işçilik hataları",
+   "url": "https://www.torquenews.com/17998/my-60k-2026-tesla-model-y-had-crooked-light-bar-and-burnt-plastic-delivery-i-almost-refused",
+   "not": "TorqueNews'in 27 Mayıs 2025 tarihli haberi, r/TeslaModelY'deki bir sahibin 2026 Model Y Juniper'i teslim alırken ön ışık çubuğunun ortalanmamış ve eğri, arka tavan bölgesinde belirgin panel boşluğu ve ön çamurluk iç panelinde yanık plastik bulduğunu aktarıyor; boya tonu farkı ve iç mekân geçmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Geniş dönüş çapı (12,1 m)",
+   "url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6542-tesla-model-y-maximum-range/tesla-model-y-maximum-range.pdf",
+   "not": "ADAC'ın Kasım 2025 tarihli makyajlı (MY2025) Model Y Maximum Range testi, 12,4/12,6 m ölçülen dönüş çapı nedeniyle aracın şehir içi için ideal olmadığını yazıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Geniş dönüş çapı (12,1 m)",
+   "url": "https://www.tcs.ch/mam/Digital-Media/PDF/Auto-Test/tesla-model-y-rwd.pdf",
+   "not": "İsviçre TCS'nin Juniper (ikinci nesil) Model Y RWD testi 12,6 m dönüş çapını eksiler arasında 'büyük dönüş çapı' ve 'manevrada hantal' diye sayıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Geniş dönüş çapı (12,1 m)",
+   "url": "https://www.autobild.de/artikel/tesla-model-y-long-range-rwd-test-28245019.html",
+   "not": "AUTO BILD'in 2025 makyajlı Model Y Long Range RWD testi 12,5 m'lik 'muazzam' dönüş çapıyla sürücünün idare etmek zorunda kaldığını yazıyor."
+  },
+  {
+   "sorun": "Togg | T10F (2025-) | Tüm motorlar (model geneli) :: Araç çalışmıyor, güç kesiliyor, 12V akü ve şarj arızaları",
+   "url": "https://www.sikayetvar.com/togg/togg-t10f-arac-arizasi-ve-uzun-cekici-bekleme-suresi",
+   "not": "Şubat 2026'da sıfır alınan Togg T10F'nin trafikte 'Enerji Sistem Arızası' uyarısıyla boşa alıp kavşakta durduğu, yeniden çalışmadığı ve servisin 'PEU' ünitesinin değişmesi gerektiğini söylediği şikâyet."
+  },
+  {
+   "sorun": "Togg | T10F (2025-) | Tüm motorlar (model geneli) :: Şarj başlamıyor, soket kilitli kalıyor, ekran donuyor",
+   "url": "https://www.webtekno.com/togg-kullaniyorsaniz-bilmeniz-dikkat-etmeniz-gerekenler-h221443.html",
+   "not": "Webtekno'nun 31.07.2026 tarihli kullanıcı bildirimlerine dayanan yazısı, T10F'de bazı kullanıcıların AC ya da DC şarjda bağlantı kurulamaması / şarjın başlamaması ve ekran donmaları yaşadığını yazıyor; soket kilitlenmesini doğrulamıyor."
+  },
+  {
+   "sorun": "Togg | T10X (2023-) | Tüm motorlar (model geneli) :: Araç çalışmıyor, güç kesiliyor, 12V akü ve şarj arızaları",
+   "url": "https://www.sikayetvar.com/togg/togg-t10x-uzun-menzil-aracta-tekrarlayan-arizalar-ve-yetersiz-yardim-iade-istegi",
+   "not": "06.05.2026'da teslim alınan Togg T10X v2 Uzun Menzil'in 'enerji sistemi arızası' ve termal sistem arızası uyarısıyla iki kez çalışmaz hale gelip çekiciyle servise gittiği şikâyet."
+  },
+  {
+   "sorun": "Togg | T10X (2023-) | Tüm motorlar (model geneli) :: Araç çalışmıyor, güç kesiliyor, 12V akü ve şarj arızaları",
+   "url": "https://www.sikayetvar.com/togg/arac-calismazken-uzun-yol-yardimi-bekleyisi-ve-degisim-talebi",
+   "not": "8.868 km'deki Togg T10X'in iki gün kullanılmadıktan sonra 3 Şubat 2026'da hiç çalışmadığı, yol yardımının çözemeyip çektiği ve daha önce 'enerji sistemi arızası' yaşandığı şikâyet."
+  },
+  {
+   "sorun": "Togg | T10X (2023-) | Tüm motorlar (model geneli) :: Araç çalışmıyor, güç kesiliyor, 12V akü ve şarj arızaları",
+   "url": "https://forum.donanimhaber.com/yerli-otomobil-togg-ana-konu--141391586-664",
+   "not": "DonanımHaber Togg ana konusunda Ocak 2025 tarihli mesajlar T10X'te bir yılı aşkın süredir 'gündemden düşmeyen' enerji sistem arızasını, reset/DTC sıfırlama çözümlerini ve otoyolda ani güç kaybı aktarımını anlatıyor."
+  },
+  {
+   "sorun": "Togg | T10X (2023-) | Tüm motorlar (model geneli) :: Şarj başlamıyor, soket kilitli kalıyor, ekran donuyor",
+   "url": "https://www.sikayetvar.com/togg/ilk-uc-gunde-sarj-kilit-ve-kamera-arizalari-guvenim-sarsildi",
+   "not": "27.07.2026'da teslim alınan T10X 4more'da şarjın başlayıp hemen 0 kW'da durduğu, ev şarjında kapıların kilitlenip açılmadığı, kameraların 'Kamera Hatası' verdiği, sonraki yorumlarda ekranların tamamen karardığı anlatılıyor."
+  },
+  {
+   "sorun": "Togg | T10X (2023-) | Tüm motorlar (model geneli) :: Şarj başlamıyor, soket kilitli kalıyor, ekran donuyor",
+   "url": "https://forum.donanimhaber.com/yerli-otomobil-togg-ana-konu--141391586-1324",
+   "not": "DonanımHaber Togg ana konusunda Ağustos 2026 mesajları T10X'te ekranların donduğunu, kameraların hata verdiğini, yolculukta ekranların gittiğini ve şarj olmama arızalarını anlatıyor."
+  },
+  {
+   "sorun": "Togg | T10X (2023-) | Tüm motorlar (model geneli) :: Şarj başlamıyor, soket kilitli kalıyor, ekran donuyor",
+   "url": "https://www.webtekno.com/togg-kullaniyorsaniz-bilmeniz-dikkat-etmeniz-gerekenler-h221443.html",
+   "not": "Webtekno'nun 31.07.2026 tarihli yazısı Togg'da ekranın nadiren tamamen kapanıp yeniden başlatılması gerektiğini ve elektronik kilit gecikmelerini kullanıcı bildirimlerine dayanarak yazıyor; şarj başlamama kısmını T10F için anıyor."
+  },
+  {
+   "sorun": "Toyota | Auris (E150 / E180, 2007-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://toyotaownersclub.com/forums/topic/181215-2011-auris-hybrid-steering-wheel-clunkknock",
+   "not": "2011 Auris Hybrid (E150) sahibi düşük hızda direksiyon çevrilirken kolondan gelen tık/vuruntuyu anlatıyor; 2013 ve 2016 Auris (E180) sahipleri de aynısını yaşadığını, nedenin ara mil kardan mafsalının gevşemesi/yağsız kalması olduğunu ve Toyota'nın milin değişimini önerdiğini yazıyor."
+  },
+  {
+   "sorun": "Toyota | Auris (E150 / E180, 2007-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://honestjohn.co.uk/askhj/answer/70159/toyota-auris-steering-fault",
+   "not": "2013'te ikinci el alınan Auris HSD'de 2015'te direksiyondan garip ses geldiği ve bayinin direksiyon milinin 'vuruntu yaptığını' söyleyip 600 sterlinlik değişim istediği okur sorusu; Honest John bilinen sorun olup olmadığını söylemiyor."
+  },
+  {
+   "sorun": "Toyota | Avensis (T27, 2009-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://toyotaownersclub.com/forums/topic/201144-steering-noise-is-it-steering-rack-or-steering-column-t27-avensis",
+   "not": "T27 Avensis sahipleri (biri 2010 model) direksiyon çevrilirken hissedilen tık/vuruntuyu anlatıyor; bir üye kolonun kayar kamalı kaplinindeki vuruntunun Toyota'larda yaygın olduğunu, bir diğeri sesin ara milden geldiğini ve garantiden değiştiğini yazıyor."
+  },
+  {
+   "sorun": "Toyota | Avensis (T27, 2009-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "url": "https://toyotaownersclub.com/forums/topic/212839-t27-avensis-clonk-from-bottom-of-steering-column",
+   "not": "T27 Avensis'te direksiyon çevrilirken kolonun altından gelen 'clonk' sesi; bir üye ara mili (45260) değiştirdiğini, kamaları gresleyince sesin yalnızca birkaç hafta kesildiğini yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf R (Mk8, 2021-) | 2.0 TSI 320 / 333 (EA888 Evo4, DQ381, 4Motion) :: Seyahat asistanı ve SOS hataları, ekran donması",
+   "url": "https://www.carcomplaints.com/Volkswagen/Golf_R/2022/electrical/electrical_system.shtml",
+   "not": "2022 Golf R sahiplerinin 2023-2024 şikâyetleri sürekli 'Travel Assist is currently not available' ve 'Emergency Assist is currently not available' uyarılarını ve multimedya ekranının düzensiz çalıştığını anlatıyor; SOS/eCall adı geçmiyor, ekran donması birebir yok."
+  },
+  {
+   "sorun": "Volkswagen | Golf R (Mk8, 2021-) | 2.0 TSI 320 / 333 (EA888 Evo4, DQ381, 4Motion) :: Radyatör hortumu kayışa sürtüp delinir (2022-2023)",
+   "url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V707-6594.PDF",
+   "not": "NHTSA 22V-707 geri çağırma raporu, 9 Mart 2021-14 Temmuz 2022 üretimi 2022-2023 Golf R (A8) ve GTI'larda radyatörün intercooler'a doğru sabitlenmemiş olabileceğini, gevşeyen radyatör nedeniyle soğutma hortumunun V-kayış kasnağına değip hasarlanarak soğutma suyu kaçırabileceğini yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf R (Mk8, 2021-) | 2.0 TSI 320 / 333 (EA888 Evo4, DQ381, 4Motion) :: Radyatör hortumu kayışa sürtüp delinir (2022-2023)",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2022533-volkswagen",
+   "not": "Transport Canada 2022533 geri çağırması, 2022 Golf R ve GTI'da radyatörün sağlam bağlanmamış olabileceğini, soğutma hortumunun kanallı kayış kasnağına sürtünüp delinerek sıvı kaçırabileceğini ve motorun aşırı ısınabileceğini yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf R (Mk8, 2021-) | 2.0 TSI 320 / 333 (EA888 Evo4, DQ381, 4Motion) :: Radyatör hortumu kayışa sürtüp delinir (2022-2023)",
+   "url": "https://www.carcomplaints.com/news/2022/vw-recalls-golf-r-golf-gti-coolant-leak.shtml",
+   "not": "CarComplaints haberi, 2022-2023 Golf R ve GTI'da (8.000'i aşkın araç, kampanya 19Q8) intercooler'a doğru bağlanmamış radyatörün soğutma hortumlarına zarar verip sıvı kaçırabileceğini ve hortumlarla V-kayışların kontrol edileceğini yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: Far ve stoplara su girmesi (Taigo)",
+   "url": "https://www.sikayetvar.com/volkswagen/volkswagen-taigo-kalici-bugulanma-sorunu",
+   "not": "Haziran 2024'te alınan VW Taigo'nun arka sol, sağ ve orta stop lambalarının içinde soğuk ve yağışlı havalarla kalıcı buğulanma olduğu, bayinin garantiden değiştirmediği 13 Ocak 2025 şikâyeti; yorumda 2023 Taigo sahibi aynı sorunu yaşadığını yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: 48V sistem arızası, 'Tahrik sistemi hatası'",
+   "url": "https://www.sikayetvar.com/en/volkswagen-us/2024-volkswagen-tiguan-48v-error-strands-owner-three-times",
+   "not": "2024 model Tiguan'da tekrarlayan 48V sistem hatası ve aktarma organı uyarısıyla aracın üç kez yolda kalıp çekildiğini, voltaj regülatörü değişimi ve yazılım güncellemesinin sorunu çözmediğini anlatıyor; nesil ve motor belirtilmemiş."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Erken volan ve enjektör arızası, hararet",
+   "url": "https://www.sikayetvar.com/ford/courier-titanium",
+   "not": "Şikâyetvar Courier Titanium liste sayfasında 2024 model Tourneo Courier'de yaklaşık 30.000 km'de garanti kapsamında volan arızası için 69 bin TL istendiği şikâyeti yer alıyor; enjektör ve hararet şikâyeti sayfada yok."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Arka frenden ses ve ani fren tutması",
+   "url": "https://www.sikayetvar.com/ford/courier-titanium",
+   "not": "Şikâyetvar Courier Titanium liste sayfasında 2024 model Courier'de düşük hızda, yokuşta ve kalkışta arka frenlerin kapması ile 2025 model Courier Titanium'da yaklaşık üç ayda bir tekrarlayan arka fren arızası şikâyetleri var."
+  },
+  {
+   "sorun": "Honda | Accord (X, 2017-2023) | Tüm motorlar (model geneli) :: CVT hızı sınırlıyor, şehir içi tüketim yüksek",
+   "url": "https://paultan.org/2020/08/24/first-drive-honda-accord-1-5-tc-p-msian-review/",
+   "not": "Malezya'da satılan 10. nesil Accord 1.5 turbo CVT (2020) için azami hızı 190 km/s olarak veriyor; hız sınırını CVT'ye bağlamıyor, şehir içi tüketim, arka koltuk ve bagaj amortisörü konularına değinmiyor."
+  },
+  {
+   "sorun": "Honda | CR-V (RS, 2023-) | 2.0 e:HEV hibrit 184 PS (e-CVT, 4x4) :: Direksiyonda takılma, yakıt pompası çatlağı, conta kaçağı",
+   "url": "https://static.nhtsa.gov/odi/rcl/2024/RCRIT-24V763-7243.pdf",
+   "not": "Honda'nın 24V763 geri çağırma belgesi, 2023-2025 CR-V Hybrid'i de kapsayan yüksek basınçlı yakıt pompasının hatalı üretim nedeniyle kırılıp yakıt sızdırabileceğini söylüyor."
+  },
+  {
+   "sorun": "Honda | CR-V (RS, 2023-) | 2.0 e:HEV hibrit 184 PS (e-CVT, 4x4) :: Direksiyonda takılma, yakıt pompası çatlağı, conta kaçağı",
+   "url": "https://www.wardsauto.com/news/archive-auto-honda-recalls-721k-vehicles-high-pressure-fuel-pump-cracks-leaking-nhtsa/730608/",
+   "not": "Yüksek basınçlı yakıt pompası çatlağı geri çağırmasının 2023-2025 CR-V Hybrid'i (Kasım 2022-Eylül 2024 üretim) kapsadığını aktarıyor; yalnızca yakıt pompası alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Honda | CR-V (RS, 2023-) | 2.0 e:HEV hibrit 184 PS (e-CVT, 4x4) :: Direksiyonda takılma, yakıt pompası çatlağı, conta kaçağı",
+   "url": "https://www.carcomplaints.com/Honda/CR-V/2023/steering/steering-9.shtml",
+   "not": "2023 CR-V sahipleri (biri hibrit) otoyolda direksiyonun takılıp yapışmasını, bazı bayilerin kremayer değiştirdiğini ve NHTSA EA23-003 soruşturmasını anlatıyor; direksiyon alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Honda | CR-V (RS, 2023-) | 2.0 e:HEV hibrit 184 PS (e-CVT, 4x4) :: Direksiyonda takılma, yakıt pompası çatlağı, conta kaçağı",
+   "url": "https://www.theautopian.com/honda-hybrid-head-gasket-problems/",
+   "not": "2.0 hibrit (LF) motorda silindir kapağı contasından silindirlere soğutma suyu geçtiğini, 2023-2026 CR-V Hybrid için Honda Kanada'nın Q79 kampanyasını ve 2023-2024 CR-V hibrit sahip vakalarını anlatıyor; conta alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Honda | CR-V (RW, 2017-2022) | Tüm motorlar (model geneli) :: Yüksek şehir içi tüketim, bagaj kapağı arızası",
+   "url": "https://www.truedelta.com/2017-Honda-CR-V/electrical-problems-110",
+   "not": "TrueDelta sahip anketinde 2017 CR-V AWD'de 8.000 milde ayakla açılan (eller serbest) bagaj kapağı işlevinin durduğu ve garantide kod sıfırlanarak düzeltildiği tek bir kayıt var; yalnızca bagaj kapağı alt sorununu zayıf biçimde doğruluyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.4 MPI 100 :: Otomatik şanzıman ısınınca vızıltı ve çekiş kaybı",
+   "url": "https://forum.donanimhaber.com/hyundai-bayon-1-4-at-sanziman--156997446",
+   "not": "2021-2024 Bayon 1.4 AT sahipleri yaklaşık bir saatlik sürüşten sonra dik ve uzun yokuşlarda 3.000 devrin üstünde tiz bir vızıltı başladığını, düzlükte kesildiğini anlatıyor; bir sahip de yokuşta aracın devirlenip hareket etmediğini yazıyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | Tüm motorlar (model geneli) :: Akü, sürücü camı modülü, direksiyon kilidi ve korna arızası",
+   "url": "https://www.sikayetvar.com/hyundai-motor/sifir-araba-zayif-aku-sorunu-ve-servis-magduriyeti",
+   "not": "Sıfır alınan 2024 model Bayon'da teslimden günler sonra zayıf akü uyarısı verildiğini, aracın iki günde dört kez akü takviyesiyle çalıştırılabildiğini anlatıyor; akü alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | Tüm motorlar (model geneli) :: Akü, sürücü camı modülü, direksiyon kilidi ve korna arızası",
+   "url": "https://www.sikayetvar.com/hyundai-motor/korna",
+   "not": "Şikâyetvar Hyundai korna liste sayfasında 2023 ve 2024 (1.4 MPI Elite dahil) Bayon'larda korna arızası ve 2023 Bayon 1.4 Style'da cam kumanda modülü arızası şikâyetleri var; korna ve cam modülü alt sorunlarını doğruluyor (ikinci Şikâyetvar adresi, yeni site sayılmaz)."
   }
  ],
  "celiskiler": [

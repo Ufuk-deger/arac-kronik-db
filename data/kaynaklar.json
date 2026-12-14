@@ -1443,6 +1443,78 @@
       "guven": "orta",
       "ana_sayfa": "https://www.torquenews.com/",
       "not": "ABD merkezli otomotiv haber sitesi; sahip deneyimlerini ve marka haberlerini yayımlıyor."
+    },
+    "kolesa.ru": {
+      "ad": "Kolesa.ru",
+      "ulke": "RU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.kolesa.ru/",
+      "not": "Rusya'nın köklü otomobil dergisi sitesi; ayrıntılı ikinci el model incelemeleri yayımlıyor."
+    },
+    "truedelta.com": {
+      "ad": "TrueDelta",
+      "ulke": "US",
+      "tur": "anket",
+      "guven": "orta",
+      "ana_sayfa": "https://www.truedelta.com/",
+      "not": "Araç sahiplerinden toplanan arıza kayıtlarına dayanan ABD güvenilirlik anketi sitesi."
+    },
+    "volvoforums.com": {
+      "ad": "VolvoForums.com",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://volvoforums.com/",
+      "not": "ABD merkezli büyük Volvo sahipleri forumu (volvoforums.org.uk'den ayrı site)."
+    },
+    "tesla.com": {
+      "ad": "Tesla Service (servis bültenleri)",
+      "ulke": "US",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://service.tesla.com",
+      "not": "Tesla'nın resmî servis el kitabı ve servis bülteni yayın sitesi."
+    },
+    "adac.de": {
+      "ad": "ADAC Autotest",
+      "ulke": "DE",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.adac.de/",
+      "not": "Almanya'nın en büyük otomobil kulübünün bağımsız ölçümlü araç testleri."
+    },
+    "tcs.ch": {
+      "ad": "TCS Auto-Test",
+      "ulke": "CH",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.tcs.ch/",
+      "not": "İsviçre Touring Club'ın ölçümlü bağımsız araç test raporları."
+    },
+    "webtekno.com": {
+      "ad": "Webtekno",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.webtekno.com/",
+      "not": "Türkiye'nin büyük teknoloji haber sitelerinden biri."
+    },
+    "canada.ca": {
+      "ad": "Transport Canada Recalls and Safety Alerts",
+      "ulke": "CA",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://recalls-rappels.canada.ca/",
+      "not": "Kanada hükümetinin resmî araç geri çağırma ve güvenlik uyarıları veritabanı."
+    },
+    "paultan.org": {
+      "ad": "paultan.org",
+      "ulke": "MY",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://paultan.org/",
+      "not": "Malezya'nın köklü otomotiv haber ve inceleme sitesi."
     }
   }
 }
