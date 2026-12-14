@@ -1705,6 +1705,361 @@
    "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Merkezi kilit arızası, ön takım burçları aşınıyor",
    "url": "https://classics.honestjohn.co.uk/reviews/ford/focus-mk1/",
    "not": "Honest John Classics Focus 1998-2004 rehberi 1.4/1.6'da merkezi kilidi de yöneten GEM modülünün buji parazitiyle bozulabildiğini, Eylül-Kasım 1998 üretiminde kapı mandalı geri çağırmasını ve bozuk yolda ön süspansiyondan vuruntu için servis bültenini (yay ile takoz arası lastik) anlatıyor; salıncak burcu/rot başı aşınması geçmiyor."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Çamurluklarda pas, geri vitese zor geçme",
+   "url": "https://www.fordownersclub.com/forums/topic/51245-rust-issues-mk-1/",
+   "not": "Ford Owners Club forumunda 1999 model 1.6 Focus Mk1 sahibi çamurluk kenarlarında pas bildiriyor; üyeler kumaş çamurluk astarının nemi tutup kenar kıvrımını paslandırdığını söylüyor (geri vites konusuna değinmiyor)."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Çamurluklarda pas, geri vitese zor geçme",
+   "url": "https://classics.honestjohn.co.uk/reviews/ford/focus-mk1/",
+   "not": "Honest John'un Focus Mk1 (1998-2004) alım rehberi ön çamurluk kemerlerinin arka alt kenarında, özellikle station wagon ve plastik marşpiyel koruması olmayan araçlarda pas olduğunu yazıyor; yıl ayrımı ve geri vites sorunu yok."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Sebepsiz çarpışma uyarısı, ekran donması",
+   "url": "https://www.sikayetvar.com/en/ford-us/2024-ford-courier-titanium-safety-systems-failing-for-two-years",
+   "not": "Şikâyetvar'da 2024 Ford Courier Titanium sahibi çarpışma önleme ve kör nokta uyarı sistemlerinin sürüş sırasında kendiliğinden kapandığını, servisteki yazılım güncellemelerinin kalıcı çözüm getirmediğini anlatıyor (ana sürücü destek/elektronik arıza kısmını kısmen doğruluyor)."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Sebepsiz çarpışma uyarısı, ekran donması",
+   "url": "https://www.sikayetvar.com/en/ford-us/new-ford-tourneo-couriersoftwareerrors-should-be-fixed",
+   "not": "Şikâyetvar'da Haziran 2024'te alınan yeni Tourneo Courier'da teslimden kısa süre sonra çeşitli yazılım hataları çıktığı ve servis onarımından sonra tekrarladığı anlatılıyor; belirti ayrıntısı verilmiyor."
+  },
+  {
+   "sorun": "Honda | Civic (FE1, 2021-) | Tüm motorlar (model geneli) :: Direksiyon takılıyor, direksiyon kutusu değişiyor",
+   "url": "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23005-12724.pdf",
+   "not": "NHTSA PE23-005 kapanış belgesi 2022-2023 Honda Civic'te (238.271 araç) özellikle otoyol hızında anlık direksiyon sertleşmesi ('sticky steering') şikâyetlerini inceliyor; Honda'nın 23-037 servis bülteni bayilere elektrikli direksiyon kutusunu söküp yenisiyle değiştirmeyi öngörüyor ve inceleme EA23-003 olarak genişletilmiş."
+  },
+  {
+   "sorun": "Honda | Civic (FE1, 2021-) | Tüm motorlar (model geneli) :: Direksiyon takılıyor, direksiyon kutusu değişiyor",
+   "url": "https://carcomplaints.com/Honda/Civic/2022/steering/steering.shtml",
+   "not": "CarComplaints'te 2022 Civic için 697 direksiyon şikâyeti var; sahipler direksiyonun takıldığını/sertleştiğini, yaklaşık 16.000-100.000 mil arasında, ve direksiyon kutusunun yanlış montajı ile geri çağırma parçası beklendiğini anlatıyor."
+  },
+  {
+   "sorun": "Honda | Civic (FE1, 2021-) | Tüm motorlar (model geneli) :: Direksiyon takılıyor, direksiyon kutusu değişiyor",
+   "url": "https://www.consumerreports.org/cars/car-recalls-defects/honda-civic-sedans-hatchbacks-recalled-for-steering-problem-a7538780192",
+   "not": "Consumer Reports, 2022-2024 Civic sedan/hatchback'lerde daha önce değiştirilmiş direksiyon kutularının fabrikada yanlış ayarlandığı için yeniden geri çağrıldığını yazıyor; bu, direksiyon kutusu değişiminin yaygın onarım olduğunu dolaylı doğruluyor."
+  },
+  {
+   "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, sertleşme ve EPS arızası",
+   "url": "https://www.araclo.com/vehicles/hyundai-getz/kronik-sorunlar",
+   "not": "Getz kronik sorunlar sayfası kullanıcı bildirimlerine dayanarak seyir halinde EPS lambasının yandığını ve direksiyonun aniden ağırlaştığını yazıyor; direksiyon tıkırtısını doğrulamıyor (düşük güvenli derleme)."
+  },
+  {
+   "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Anahtar okunmuyor, rölanti dalgalanıyor",
+   "url": "https://www.startmycar.com/hyundai/getz/problems/error-code",
+   "not": "2008 Getz 1.1 sahibi çalışmama sorununun kontak silindiri çevresindeki immobilizer anten bobininden kaynaklandığını, bağlantıyı temizleyip ECU'yu sıfırlayınca düzeldiğini yazıyor; bir kullanıcı aynı sorunu yaşadığını ekliyor."
+  },
+  {
+   "sorun": "Hyundai | Getz (2002-2011) | Tüm motorlar (model geneli) :: Anahtar okunmuyor, rölanti dalgalanıyor",
+   "url": "https://www.araclo.com/vehicles/hyundai-getz/kronik-sorunlar",
+   "not": "Getz için marşa basıldığında motorun çalışmadığı ve göstergede anahtar simgesinin yanıp söndüğü immobilizer sorununu ve kirli gaz kelebeği/rölanti motoru kaynaklı rölanti dalgalanmasını yazıyor (düşük güvenli derleme)."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Yakıt pompası ve su pompası arızası",
+   "url": "https://www.pistonheads.com/news/ph-buying-guides/jaguar-xj-x351-ph-used-buying-guide/43655",
+   "not": "PistonHeads X351 XJ ikinci el rehberi su pompası sızıntısının 2012 sonrası araçlarda da sürdüğünü, genelde 30-40 bin milde çıktığını ve pompaların 2015'ten sonra güvenilir hale geldiğini yazıyor; yakıt pompasından söz etmiyor."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Ön süspansiyon sesi, havalı süspansiyon kaçağı",
+   "url": "https://www.pistonheads.com/news/ph-buying-guides/jaguar-xj-x351-ph-used-buying-guide/43655",
+   "not": "PistonHeads X351 XJ (2010-2019) rehberi önden gelen tak tak sesinin genelde yorulmuş ön salıncak burçlarından kaynaklandığını ve arka havalı amortisörlerin yaklaşık 10 yıl sonra kaçırmaya başladığını yazıyor."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Cam tavan raylarında pas, klima ve alternatör arızası",
+   "url": "https://www.pistonheads.com/news/ph-buying-guides/jaguar-xj-x351-ph-used-buying-guide/43655",
+   "not": "PistonHeads X351 XJ rehberi panoramik tavanın çelik raylarının özellikle 2012 öncesi araçlarda paslanmaya yatkın olduğunu ve ünitenin işçilik hariç 3.000 sterlini aştığını yazıyor; klima kompresörü ve alternatörü doğrulamıyor."
+  },
+  {
+   "sorun": "Kia | XCeed (2019-) | 1.5 T-GDI 160 / 140 (7DCT) :: Soğukta düşük devirde titreme (karbon birikmesi)",
+   "url": "https://www.carchecker.pro/reports/kia_xceed_1.5_tgdi.html",
+   "not": "XCeed 1.5 T-GDI (2021 sonrası) raporu direkt enjeksiyon nedeniyle emme supaplarında karbon biriktiğini ve 50-80 bin km'den sonra düzensiz çalışmaya yol açtığını yazıyor; soğukta 1.500-2.500 devir titremesini ayrıca anmıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Ekran donuyor, cam tavan ve klima çalışmıyor",
+   "url": "https://www.whatcar.com/land-rover/range-rover-velar/estate/used-review/n17576/reliability",
+   "not": "What Car? ikinci el Velar (2017-) güvenilirlik yazısı sahiplerin sorun çıkaran multimedya ekranları, arızalı geri görüş kameraları ve kalıcı uyarı lambaları bildirdiğini yazıyor; 2018'de iç camlarda buğulanmaya yol açan klima hava giriş kapağı geri çağırmasını da anıyor; cam tavan ve stop lambasından söz etmiyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Kapı kilidi, kapı kolları ve bagaj kapağı arızası",
+   "url": "https://carcomplaints.com/Land_Rover/Range_Rover_Velar/2020/tsbs/tsb-sfcc-jan2021-40.shtml",
+   "not": "2020 Velar için Land Rover servis bülteni (NHTSA TSB 10186733, Ocak 2021) elektrikli bagaj kapağının düğmeyle açıldığında tam açılmayıp yalnızca aralandığını anlatıyor; kapı kolu, kapı kilidi ve vites topuzunu doğrulamıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Ön panjur soluyor, fitillerden su giriyor",
+   "url": "https://www.carcomplaints.com/Land_Rover/Range_Rover_Velar/2019/tsb/tsb-sfcc-slide40.shtml",
+   "not": "2019 Velar için Land Rover servis bülteni (NHTSA TSB 10155641, Şubat 2019) müşterilerin tavan açılır panelinden su sızdığını bildirebileceğini yazıyor; panjur solmasını ve yan cam fitillerini doğrulamıyor."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: 12V akü çabuk bitiyor, kapılar açılmıyor",
+   "url": "https://www.which.co.uk/news/article/toyota-lexus-12v-battery-failures-arkOC4N9honL",
+   "not": "Which? (Ağustos 2026) anketinde Lexus LBX'te %29,2 ile en yüksek 12V akü sorunu oranı bulunduğunu, akü bitince elektrikli kapı kollarının çalışmadığını ve bir sahibin torunlarının araçta kilitli kaldığını, akünün değişimden bir yıl sonra yine bittiğini anlatıyor."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: 12V akü çabuk bitiyor, kapılar açılmıyor",
+   "url": "https://www.motor1.com/news/804635/toyota-lexus-battery-fault-leaves/",
+   "not": "Motor1, Which? verisine dayanarak Lexus LBX'te %29,2 akü sorunu oranı, akü bitince akıllı giriş ve elektrikli kapı açmanın devre dışı kaldığını ve Lexus'un Nisan 2025'ten itibaren üretilen LBX'lere daha yüksek kapasiteli 12V akü taktığını yazıyor."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: 12V akü çabuk bitiyor, kapılar açılmıyor",
+   "url": "https://www.sikayetvar.com/en/lexus-us/lexus-lbx-battery-keeps-failing-despite-10-year-warranty",
+   "not": "Temmuz 2025'te Lexus Çankaya'dan alınan bir LBX'in aküsü Aralık 2025 ve Mayıs 2026'da bitip aracın çalışmadığını, yol yardımıyla şarj edildiğini anlatan tekil şikâyet (kapı kilidinden söz etmiyor)."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: Benzinli motor sesi kabine giriyor, dar arka alan",
+   "url": "https://honestjohn.co.uk/lexus/lbx",
+   "not": "Honest John LBX incelemesi motor sesini eksi olarak sayıyor (zorlanınca ve otoyolda yüksek devirde bağırıyor), arka diz mesafesini kısıtlı ve arka alanı dar buluyor; bagajı sürüme göre 315-402 litre veriyor."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: Benzinli motor sesi kabine giriyor, dar arka alan",
+   "url": "https://www.whatcar.com/lexus/lbx/hatchback/review/n26399",
+   "not": "What Car? LBX incelemesi sürüşün sert olduğunu ve şehir hızlarında huzursuzlaştığını, arkada oturanların Audi Q2 ve VW T-Roc'a göre sıkışık kaldığını yazıyor; motor sesini ise bastırılmış buluyor."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: Benzinli motor sesi kabine giriyor, dar arka alan",
+   "url": "https://www.autocar.co.uk/car-review/lexus/lbx",
+   "not": "Autocar LBX incelemesi arka yolcu alanının kısıtlı olduğunu, uzun boylu test sürücülerinde arkaya yalnızca küçük çocukların sığdığını yazıyor (motor sesi ve süspansiyon konusuna değinmiyor)."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KE, 2012-2017) | 2.2 SkyActiv-D :: Eksantrik mili parçalanıyor, yatak sarıyor",
+   "url": "https://www.largus.fr/actualite-automobile/fiabilite-mazda-3-6-et-cx-5-risque-de-casse-du-22-skyactiv-d-7851388.html",
+   "not": "L'argus, Nisan 2012'de CX-5 ile gelen 2.2 Skyactiv-D'de (CX-5, Mazda3, Mazda6) 17 Eylül 2013'e kadar üretilenlerde eksantrik mili, külbütörler, vakum pompası ve turbo kaynaklı güç kaybı ve beyaz duman ile enjektör contası sızıntısının yağ süzgecini tıkayıp yağlamasız kalarak motoru bozabildiğini yazıyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KE, 2012-2017) | 2.2 SkyActiv-D :: Eksantrik mili parçalanıyor, yatak sarıyor",
+   "url": "https://www.parkers.co.uk/mazda/cx-5/estate-2012/22d-se-l-nav-5d/owner-reviews/cms-222985/",
+   "not": "Parkers'taki bir CX-5 2.2d (2012-2017 kasa) sahibi, 7 yaşı aşkın aracın yaklaşık 100 bin milde otoyolda vuruntu ve düşük yağ basıncı uyarısıyla durduğunu, Mazda servisinin üretim hatası kaynaklı aşırı eksantrik yatağı aşınması tespit ettiğini anlatıyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Marka Türkiye'den çekildi: parça ve ikinci el riski",
+   "url": "https://tr.motor1.com/news/695376/mazda-turkiye-operasyonu-gecici-durduruldu/",
+   "not": "Motor1 Türkiye (9 Kasım 2023), Mazda Motor Türkiye'nin satış ağını belirsiz süre durdurduğunu, mevcut müşterilere satış sonrası hizmet ve yedek parça tedarikinin süreceğini duyurduğunu yazıyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Marka Türkiye'den çekildi: parça ve ikinci el riski",
+   "url": "https://www.donanimhaber.com/mazda-ve-dogan-trend-turkiye-deki-servis-agi-icin-anlasti--197806",
+   "not": "DonanımHaber (27 Ekim 2025), 2023'te satışları durduran Mazda'nın Türkiye servis ağını (21 nokta) Doğan Trend Otomotiv'in devraldığını, satış operasyonunun ise planlanmadığını yazıyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Marka Türkiye'den çekildi: parça ve ikinci el riski",
+   "url": "https://www.sikayetvar.com/mazda/mazda-3-camurluk-parcasi-gecikmesi-ve-aciklama-eksikligi",
+   "not": "Şikâyetvar Mazda marka sayfasında özetlenen tekil şikâyet: bir Mazda3 için Ağustos 2026'dan beri çamurluk parçası beklendiği ve aracın serviste onarılmadan kaldığı anlatılıyor (CX-5 değil, marka geneli parça gecikmesi örneği)."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Vasat performans, yüksek şehir içi tüketim",
+   "url": "https://www.autoexpress.co.uk/mazda/cx-5/357250/new-mazda-cx-5-2022-review",
+   "not": "Auto Express 2022 makyajlı CX-5 incelemesi 2.0 benzinli (165 PS, 213 Nm) motorun düşük devirde torkunun zayıf olduğunu, hızlanma için vites küçültmek gerektiğini ve zorlanınca tüketimin 30 mpg'nin (yaklaşık 9,4 l/100 km) altına düştüğünü yazıyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Vasat performans, yüksek şehir içi tüketim",
+   "url": "https://completecar.ie/car-reviews/article/Mazda/CX-5/CX-5_2.0_SkyActiv-G_petrol_(2021)/1806/10820/2021-Mazda-CX-5-2.0-SkyActiv-G-petrol-(2021)-review.html",
+   "not": "CompleteCar.ie 2021 CX-5 2.0 SkyActiv-G (165 hp) incelemesi iyi ilerleme için devri yüksek tutmak gerektiğini, karma kullanımda resmî 6,7 yerine yaklaşık 7,5 l/100 km'ye ulaşılabildiğini ve 0-100'ü 10,3 sn olarak veriyor."
+  },
+  {
+   "sorun": "Mazda | RX-8 (2003-2012) | 1.3 Wankel (Renesis) :: Erken motor değişimi, çok yüksek benzin ve yağ tüketimi",
+   "url": "https://parkers.co.uk/mazda/rx-8/review/mpg-running-costs",
+   "not": "Parkers RX-8 işletme maliyeti sayfası Wankel motorun pistonlu motordan daha az dayanıklı olduğunu, İngiltere'deki çoğu örneğin yaklaşık 75.000 milde (yaklaşık 120.000 km) yıprandığını ve er geç revizyon gerektireceğini, resmî 24-26 mpg değerine gerçekte ulaşılamayacağını yazıyor."
+  },
+  {
+   "sorun": "Mazda | RX-8 (2003-2012) | 1.3 Wankel (Renesis) :: Erken motor değişimi, çok yüksek benzin ve yağ tüketimi",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/19903/mazda-rx-8-poor-compression",
+   "not": "Honest John okur sorusunda 52.000 milde (yaklaşık 84.000 km) kompresyonu minimumun altına düşen bir RX-8 anlatılıyor; Honest John motor revizyonu yapıp araçtan bir an önce kurtulmayı öneriyor."
+  },
+  {
+   "sorun": "Mazda | RX-8 (2003-2012) | 1.3 Wankel (Renesis) :: Erken motor değişimi, çok yüksek benzin ve yağ tüketimi",
+   "url": "https://m.carcomplaints.com/Mazda/RX-8/2004/engine/engine_failure.shtml",
+   "not": "CarComplaints'te 2004 RX-8 için 4 motor arızası şikâyeti var; arıza ortalama 97.850 milde (yaklaşık 157.000 km), 61.000-166.000 mil aralığında görülmüş."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | C200 1.5 turbo benzin 204 PS (M254, 48V hafif hibrit) :: Buji porseleni kırılıp motora düşüyor (üretim hatası)",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/my-2022-mercedes-c200-4matic-has-chronic-spark-plug-failures",
+   "not": "Şikâyetvar'da (Haziran 2025) 2022 model C200 4Matic sahibi, bujiler nedeniyle iki kez yolda kaldığını, 45.000 km'de iki arızalı bujinin garantiden değiştiğini ve kalan ikisinin 60.000 km bakımında değiştirilmediğini anlatıyor; porselen kırılması veya motor değişimi geçmiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://www.vehiclerecalls.gov.au/recalls/rec-005028",
+   "not": "Avustralya resmî geri çağırma kaydı, 2020-2021 model Mercedes A250 e Hatch'te yüksek gerilim batarya kasasının sızdırmazlığının zamanla azalıp nem girebileceğini ve araç yangını riski doğurduğunu belirtiyor (batarya yangın riski alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://forums.mbclub.co.uk/threads/w177-a200-petrol-dct-transmission-juddering-on-hills-aggressive-engagement.288271",
+   "not": "MBClub UK'de Ocak 2019 W177 A200 1.3T (7G-DCT, 33 bin mil) sahibi kalkışta gecikme ve sert kavrama, yokuşta neredeyse dururken birinci viteste şiddetli titreme yaşadığını anlatıyor; başka sahip aynısını bildirmemiş (şanzıman alt sorununu kısmen doğruluyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://mbworld.org/forums/class-w177-v177/772034-a250-w177-problems.html",
+   "not": "MBWorld'de (Şubat 2020) yeni bir W177 A250 sahibi ıslak yolda patinajda 'kör nokta asistanı ve aktif fren sistemi çalışmıyor' uyarılarının birkaç saniye çıktığını anlatıyor (emniyet sistemi uyarıları alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://mbworld.org/forums/class-w177-v177/772034-a250-w177-problems.html",
+   "not": "MBWorld'de (Şubat 2020) yeni bir W177 A250 sahibi panoramik cam tavanın güneşliğinin (perde) açıldıktan sonra kapanmadığını, tavanın ise çalıştığını anlatıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://mbworld.org/forums/class-w177-v177/914661-a220-2019-problems-roller-sun-blind.html",
+   "not": "MBWorld'de (Haziran 2025) 2019 A220 4Matic (W177) sahibi panoramik tavan perdesinin sonuna kadar geri çekilmeyip durduğunu, arıza kodu çıkmadığını anlatıyor (aynı alan adından ikinci adres)."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V354-4961.pdf",
+   "not": "NHTSA belgesi (Mercedes kampanya 2021050012, Mayıs 2021), 2019-2021 model A-Serisi dahil birçok modelde MBUX yazılımının belirli koşullarda açılmayabildiğini ya da açılıştan 50 saniye sonra kendiliğinden yeniden başlayabildiğini ve geri görüş kamerası görüntüsünün gösterilmeyebildiğini belirtiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-a200-command-screenfailure",
+   "not": "Şikâyetvar'da (Mayıs 2025) 2019 model W177 A200 sahibi multimedya ekranının sol tarafının çalışmadığını, bağımsız ustanın kontrol ünitesini arızalı bulduğunu ve parçanın üç ay gecikebileceğini anlatıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://www.araclo.com/vehicles/mercedes-benz-a-serisi/w177/kronik-sorunlar",
+   "not": "Araclo'nun W177 kronik sorun sayfası (düşük güvenli derleme) MBUX ekranının kararması ya da kendiliğinden yeniden başlamasını ve acil çağrı (eCall/SOS) sisteminde yazılım hatası geri çağırmasını sayıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://mbpassion.de/2018/11/erster-rueckruf-fuer-die-neue-a-klasse-wegen-esp-einheit/",
+   "not": "MBpassion (26 Kasım 2018), Nisan 2018'de üretilen yeni A-Serisi (W177) araçlarda ABS/ESP hidrolik ünitesinde metal talaş olabileceği ve aşırı koşullarda fren pedalı yolu ile fren mesafesinin uzayabileceği için KBA 8287 numaralı geri çağırma yapıldığını yazıyor (ABS/ESP alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | A Serisi (W177, 2018-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://www.araclo.com/vehicles/mercedes-benz-a-serisi/w177/kronik-sorunlar",
+   "not": "Araclo'nun W177 kronik sorun sayfası (düşük güvenli derleme) 1.5 dCi'de yakıt pompası talaşı ve enjektör arızasını, 1.3 TCe'de enjeksiyon uyarısını ve ABS/ESP hidrolik ünitesi talaş geri çağırmasını sayıyor; direksiyon kilidi ve aküden söz etmiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://mbworld.org/forums/c-class-w205/831756-main-comand-freezing-rebooting-etc.html",
+   "not": "MBWorld'de (Aralık 2021) 2020 model W205 C200 sahibi COMAND ana ünitesinin rastgele donduğunu veya yeniden başladığını, bir 2019 C300 sahibi de aynı belirtilerden sonra ünitenin tamamen bozulup garantiden değiştiğini anlatıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://mbworld.org/forums/c-class-w205/612011-205-water-leak-boot.html",
+   "not": "MBWorld'de iki W205 sahibi (biri 2015 C220) bagaj havuzunda yağmur suyu biriktiğini anlatıyor; birinde suyun bagaj kapağı fitilinden, diğerinde stop lambası contasından girdiği bulunup bayi tarafından giderilmiş (cam tavan kaynaklı değil)."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Ekran kapanıyor, CarPlay düzgün çalışmıyor",
+   "url": "https://mbworld.org/forums/c-class-w206/918919-screen-blackout.html",
+   "not": "W206 C-Serisi (C220d, 2022 C300) sahipleri orta ekranın kararıp yeniden başladığını, bazen tüm sürüş boyunca kapalı kaldığını anlatıyor; kalıcı bayi çözümü yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Ekran kapanıyor, CarPlay düzgün çalışmıyor",
+   "url": "https://mbworld.org/forums/c-class-w206/883328-2023-c300-apple-carplay-disconnects.html",
+   "not": "2022-2024 C300 (W206) sahipleri CarPlay'in sürüş sırasında koptuğunu ya da bağlanmadığını, 30 dakikada 10 kez düşebildiğini yazıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Ekran kapanıyor, CarPlay düzgün çalışmıyor",
+   "url": "https://carcomplaints.com/Mercedes-Benz/C300/2022/tsbs",
+   "not": "2022 C300 (W206) için servis bültenleri arasında orta ekranda görüntü bozulması (LI82.85-P-074738), kablosuz CarPlay'in açılışta başlamaması (LI82.70-P-075186) ve Wi-Fi CarPlay'de kısa kopmalar (LI82.85-P-076157) var."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Ekran kapanıyor, CarPlay düzgün çalışmıyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10228816-0001.pdf",
+   "not": "Mercedes'in 206 serisi için 28.12.2022 tarihli servis bülteni, orta ekranda görüntünün bozuk ya da pikselli çıkmasını ve genel arızayı ekran yazılımına bağlayıp yazılım güncellemesiyle gideriyor (ekranın kapanmasını değil, görüntü bozulmasını anlatıyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://www.whatcar.com/mercedes-benz/c-class/saloon/used-review/n26283/reliability",
+   "not": "What Car? 2021 sonrası C-Serisi (W206) güvenilirlik bölümünde sahiplerin motor, yakıt sistemi ve motor dışı elektrik arızaları bildirdiğini yazıyor; direksiyon kilidi, akü ve ABS/ESP'yi ayrıca anmıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://carcomplaints.com/Mercedes-Benz/C300/2022/tsbs",
+   "not": "2022 C300 (W206) servis bültenleri arasında marşta gösterge panelinde 12V mesajı (LI54.10-P-076896) ve Aktif Fren Asistanı'nın kısıtlanması (LI54.71-P-075704) var; yalnızca akü/12V alt sorununu kısmen doğruluyor, direksiyon kilidi (ELV) bülteni yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://www.whatcar.com/mercedes-benz/c-class/saloon/used-review/n26283/reliability",
+   "not": "What Car? 2021 sonrası C-Serisi (W206) için sahiplerin şanzıman ve motor arızaları bildirdiğini, frenlemede yana çekme ve güçte dalgalanma kontrol edilmesini öneriyor; 2022-2023 yakıt pompası geri çağırmasını anıyor, batarya yangını geri çağırmasını anmıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://carcomplaints.com/Mercedes-Benz/C300/2022/tsbs",
+   "not": "2022 C300 (W206) servis bültenleri Mercedes me connect hizmetlerinin (me-Call, uzaktan durum vb.) çalışmamasını (LI82.95-P-076991), göstergede ara ara 'SOS çalışmıyor' mesajını (LI82.85-P-076800) ve iletişim modülü OTA yazılımını içeriyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://carcomplaints.com/Mercedes-Benz/C300/2022/tsbs",
+   "not": "2022 C300 (W206) servis bültenleri arasında panoramik cam tavanın sürgülü panelinin ters hareketi (LI77.21-P-074971) ve arka kapı B direği trim contasının üstten çatlaması (LI72.12-P-076175) var; bagaja su ve silecek bülteni yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://www.whatcar.com/mercedes-benz/c-class/saloon/used-review/n26283/reliability",
+   "not": "What Car? 2021 sonrası C-Serisi (W206) için sahiplerin iç trim tıkırtıları, kasislerde süspansiyon vuruntusu ve klima arızaları bildirdiğini yazıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQA / EQB (H243 / X243, 2021-) | Elektrik (EQA 250+ / EQB 250+; 70,5 kWh) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://www.kbb.com/car-news/mercedes-benz-eqb-recalled-over-fire-risk",
+   "not": "Kelley Blue Book, 2022-2024 EQB'lerden 7.362 aracın yüksek gerilim bataryasında kısa devre ve yangın riski nedeniyle geri çağrıldığını, çözümün batarya yönetim yazılımı güncellemesi olduğunu yazıyor (Şubat 2025)."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQA / EQB (H243 / X243, 2021-) | Elektrik (EQA 250+ / EQB 250+; 70,5 kWh) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://carexpert.com.au/car-news/mercedes-benz-eqa-ev-recalled",
+   "not": "Avustralya'da 2020-2021 üretimi 234 EQA 250'de ana kablo demetinin elektrikli aktarma çerçevesine sürtüp hasarlanabileceği, aracın acil durum moduna geçip duruştan kalkamayacağı için geri çağrıldığı yazıyor (Ocak 2023)."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQA / EQB (H243 / X243, 2021-) | Elektrik (EQA 250+ / EQB 250+; 70,5 kWh) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://www.yatirimx.com.tr/foto-galeri/otomobil/mercedes-eqb-250de-bitmeyen-ariza-iddiasi-ailece-magdur-oldular/20559",
+   "not": "Türkiye'de bir EQB 250 sahibinin ekranda art arda hata mesajları, iki-üç ayda defalarca yolda kalma, seyirde soğutma sıvısı arızası ve sonunda hiçbir vitese geçememe yaşadığı iddiasını aktarıyor (Mayıs 2026 haberi, model yılı yok)."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQA / EQB (H243 / X243, 2021-) | Elektrik (EQA 250+ / EQB 250+; 70,5 kWh) :: Bağlantı özellikleri çalışmıyor, ekran ve SOS kilitleniyor",
+   "url": "https://mbworld.org/forums/eqb-x243-suv/925699-latest-eqb-woes.html?nojs=1",
+   "not": "2023 EQB 300 sahibi MBUX'un sürüş sırasında kendiliğinden yeniden başladığını, geri vitese takınca geri görüş kamerasının çalışmadığını ve ön kameranın siyah ekran verdiğini; 2024 EQB 300 sahibi MBUX arızası yüzünden radyo/multimedya ünitesinin değiştirildiğini yazıyor (Mart 2026; 250+ değil 300 4MATIC sürümü)."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQE (2022-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-me-app-unavailable-in-our-country-urgent-resolution-needed",
+   "not": "Türkiye'den bir Mercedes sahibi Ağustos 2024'te Mercedes me uygulamasının ülkede kullanılamadığını, önceden çalışırken bir önceki yıl Ağustos'ta kapatıldığını ve birçok araç özelliğine erişemediğini yazıyor; araç modeli belirtilmemiş."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQS (2021-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-me-app-unavailable-in-our-country-urgent-resolution-needed",
+   "not": "Türkiye'den bir Mercedes sahibi Ağustos 2024'te Mercedes me uygulamasının ülkede kullanılamadığını, önceden çalışırken bir önceki yıl Ağustos'ta kapatıldığını ve birçok araç özelliğine erişemediğini yazıyor; araç modeli belirtilmemiş."
+  },
+  {
+   "sorun": "Mercedes-Benz | GLB (X247, 2019-) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://mbworld.org/forums/glb-class-x247/916939-glb-2020-o-esp-issue-car-wonit-move-properly-when-activated.html",
+   "not": "2020 model otomatik GLB sahibi ESP açıkken yalnızca ESP lambası yanıp aracın titreyerek ilerlemediğini, ESP kapalıyken normal gittiğini yazıyor; yanıtta ABS ünitesi, direksiyon açısı ve tekerlek hız sensörü arızası olasılık olarak sayılıyor (Ağustos 2025, kesin çözüm yok)."
+  },
+  {
+   "sorun": "Mercedes-Benz | GLB (X247, 2019-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://www.carcomplaints.com/Mercedes-Benz/GLB250/",
+   "not": "GLB250 için tek kayıtlı şikâyet 2021 model yılında panoramik cam tavanın seyir halinde patlaması (yaklaşık 12.000 mil); bagaja su ve kapı gıcırtısını doğrulamıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | GLB (X247, 2019-) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "url": "https://mbworld.org/forums/glb-class-x247/876603-water-intrusion-issues-glb-2021-a.html",
+   "not": "2021 GLB sahibi araca su girdiğini, bayinin ön cam yakınındaki tıkalı tahliye kanalını gösterip garantiyi reddettiğini yazıyor; suyun bagaja girdiği belirtilmiyor, başka üye doğrulamıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | S Serisi (W223, 2020-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "url": "https://www.sikayetvar.com/en/mercedes-benz-us/mercedes-me-app-unavailable-in-our-country-urgent-resolution-needed",
+   "not": "Türkiye'den bir Mercedes sahibi Ağustos 2024'te Mercedes me uygulamasının ülkede kullanılamadığını, önceden çalışırken bir önceki yıl Ağustos'ta kapatıldığını ve birçok araç özelliğine erişemediğini yazıyor; araç modeli belirtilmemiş."
+  },
+  {
+   "sorun": "Mini | Countryman E (U25, 2024-) | Elektrik (Countryman E 41GA / SE ALL4 81GA; 66,5 / 64,7 kWh) :: Direksiyon kutusu arızası, dönüşte takılma",
+   "url": "https://www.sikayetvar.com/en/mini-us/2025-mini-countryman-steering-noise-sticking-issue-unresolved",
+   "not": "Şikâyetvar başlığı 2025 model bir Countryman'de direksiyondan ses gelmesi ve takılmasının çözülemediğini söylüyor; sayfa açılmadığı için motor türü (E mi benzinli mi) ve direksiyon kutusu değişimi doğrulanamadı."
+  },
+  {
+   "sorun": "Mini | Countryman E (U25, 2024-) | Elektrik (Countryman E 41GA / SE ALL4 81GA; 66,5 / 64,7 kWh) :: Cam krikosu, cam tavan, fren gıcırtısı ve diğer kusurlar",
+   "url": "https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V104-8521.pdf",
+   "not": "NHTSA 24V104 geri çağırma bildirimi: 2025 model MINI Cooper ve Cooper Countryman'de entegre fren (IB) modülü arızalanıp fren servo desteğini azaltabiliyor, ABS/DSC devre dışı kalabiliyor; çözüm IB sisteminin ücretsiz değişimi (SE ALL4 ayrıca belirtilmiyor)."
+  },
+  {
+   "sorun": "Nissan | Juke (F16, 2020-) | Tüm motorlar (model geneli) :: Gaza geç tepki, akü, turbo ve enjektör arızaları",
+   "url": "https://www.sikayetvar.com/nissan/nissan-juke-ile-yolda-kalmak-ve-yetersiz-servis-destegi",
+   "not": "2023 model (2024 tescilli) Juke, yaklaşık 15.000 km'de 'Sistem Hatası' uyarısının ardından akü, çarpışma önleme sistemi ve motor arızasıyla otoyolda aniden durup çekiciyle taşınmış (Mayıs 2025)."
+  },
+  {
+   "sorun": "Nissan | Juke (F16, 2020-) | Tüm motorlar (model geneli) :: Gaza geç tepki, akü, turbo ve enjektör arızaları",
+   "url": "https://www.sikayetvar.com/nissan/garantisi-devam-eden-aracta-enjektor-sorunu-ve-yetersiz-servis-cozumu",
+   "not": "Yaklaşık 2 yaşındaki (2023 civarı) Juke'ta 45.000 km'de enjektör arızası çıkmış, servis değiştirmek yerine yalnızca temizlemiş (Eylül 2025)."
+  },
+  {
+   "sorun": "Nissan | Juke (F16, 2020-) | Tüm motorlar (model geneli) :: Gaza geç tepki, akü, turbo ve enjektör arızaları",
+   "url": "https://www.honestjohn.co.uk/owner-reviews/nissan/juke-2019",
+   "not": "Juke (2019 sonrası) 1.0 DIG-T 117 PS sahibi, 26 bin milde aldığı araçta 7,5 bin mil sonra turbo sorunu çıktığını ve bu yaş/kilometrede olmaması gerektiğini yazıyor (Kasım 2025)."
   }
  ],
  "celiskiler": [

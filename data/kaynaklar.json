@@ -1307,6 +1307,46 @@
       "guven": "orta",
       "ana_sayfa": "https://classicsworld.co.uk/",
       "not": "İngiliz klasik ve modern klasik otomobil dergisinin sitesi; model alım rehberleri yayımlar."
+    },
+    "startmycar.com": {
+      "ad": "StartMyCar",
+      "ulke": "AR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.startmycar.com/",
+      "not": "Çok dilli araç sahibi topluluğu; model bazında kullanıcı arıza bildirimlerini ve soru-cevapları toplar."
+    },
+    "which.co.uk": {
+      "ad": "Which?",
+      "ulke": "UK",
+      "tur": "anket",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.which.co.uk",
+      "not": "İngiltere'nin bağımsız tüketici örgütü; araç güvenilirlik anketleri ve tüketici haberleri yayımlar."
+    },
+    "autocar.co.uk": {
+      "ad": "Autocar",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.autocar.co.uk",
+      "not": "1895'ten beri yayımlanan İngiliz otomobil dergisi; yol testleri ve uzun dönem testleri yapar."
+    },
+    "mbpassion.de": {
+      "ad": "MBpassion",
+      "ulke": "DE",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://mbpassion.de",
+      "not": "Mercedes-Benz odaklı bağımsız Alman haber ve blog sitesi."
+    },
+    "kbb.com": {
+      "ad": "Kelley Blue Book",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.kbb.com/",
+      "not": "ABD'nin köklü araç fiyat rehberi ve otomotiv haber sitesi."
     }
   }
 }
