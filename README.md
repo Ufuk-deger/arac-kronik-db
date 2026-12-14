@@ -442,6 +442,7 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
   Modeller rhasspy/piper-voices'tan ya da k2-fsa/sherpa-onnx GitHub sürümlerindeki `vits-piper-tr_TR-<ad>-medium.tar.bz2`'den gelir.
 - Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
+- Videoya yalnız en az 2 bağımsız kaynağı (farklı alan adı) olan sorunlar girer (`--min-kaynak`). `--sorunlar "wastegate|Enjeksiyonu"` ile sorunlar elle seçilir.
 - `--vurgu` verilen sözcükleri içeren sorun öne alınır ve ilk sözcük ekranda "dahil" diye yazılır. Ses -14 LUFS'a ayarlanır.
 - Çıktı `videolar/kisa/<model yolu>/` altına `.mp4` ve paylaşım metni `.txt` (YouTube başlığı, açıklama, etiketler; Instagram açıklaması).
 
