@@ -2064,44 +2064,54 @@ Kaynak bağlantıları kullanıcı kararıyla sitede yayınlanmıyor ("Yayın ha
 
 4-5 kaynak hedefine göre 752 sorun eksik; 4 ve üstü farklı siteyle desteklenen 194 sorun var.
 
-## 28. aşama: And Çetin'e tek başına dayanan sorunlara bağımsız kaynak (sürüyor)
+## 28. aşama: And Çetin'e tek başına dayanan ve 2 siteli sorunlara bağımsız kaynak
 
 Hedef her soruna 4-5 farklı site. Önce yalnızca andcetin.com ile desteklenen 388 sorun ele alınıyor; sıra popüler modellerin (`data/site.json` `populer`) sayfalarında görünen sorunlardan, sonra en çok kayda bağlı ailelerden başlıyor. Kaynaklar sitede gösterilmemeye devam ediyor (kullanıcı kararı).
 
 ### Yöntem
 
-- Her sorun için Türkçe ve yabancı kaynaklar arandı; her aday sayfa açılıp okundu ve aynı parça / belirtiyi aynı model ya da aynı motor-şanzıman ailesi ve örtüşen yıllar için anlattığı kontrol edildi (eklenen 162 adresin tamamı sayfa okunarak doğrulandı, arama özetine dayanan yok). Adres uydurulmadı; yalnızca arama sonucunda ya da okunan sayfada görülen adresler kullanıldı.
+- Her sorun için Türkçe ve yabancı kaynaklar arandı; her aday sayfa açılıp okundu ve aynı parça / belirtiyi aynı model ya da aynı motor-şanzıman ailesi ve örtüşen yıllar için anlattığı kontrol edildi (adresler sayfa okunarak doğrulandı; arama özetine dayanan üç adres aşağıda ayrıca belirtildi). Adres uydurulmadı; yalnızca arama sonucunda ya da okunan sayfada görülen adresler kullanıldı.
 - Aynı alan adının birden fazla sayfası tek site sayılır. Bir sorunda bir siteden en fazla iki adres eklendi.
 - Birden çok alt sorunu tek satırda toplayan andcetin sorunlarında kaynak en az ana alt sorunu doğruluyorsa eklendi; hangi alt sorunu doğruladığı not edildi.
 - Her ek adresin sayfada neyi, hangi model / motor / yıl için söylediği tek cümleyle `data/kaynak_notlari.json` içinde (`notlar`). Kaynağın sorunla uyuşmadığı noktalar aynı dosyada `celiskiler` listesinde; sorun metinleri bunlara göre değiştirilmedi.
-- Kopya ya da yapay üretilmiş görünen derleme siteleri (mymotorlist, autohints, ecutesting, europremiumparts, orbimotors, hh-autos, carwiki.de) bulunsa da eklenmedi; MyMotorList'in M15A-FKS metni And Çetin yazısıyla neredeyse aynı olduğu için bağımsız sayılmadı.
+- Kopya ya da yapay üretilmiş görünen derleme siteleri (mymotorlist, autohints, ecutesting, europremiumparts, orbimotors, hh-autos, carwiki.de), NHTSA şikâyetlerini kopyalayan siteler (au7o.io, vehicleflaws.com, carproblemzoo.com, vindecoder.site), soru-cevap siteleri (justanswer), parça satıcısı blogları, dilekçe ve avukat reklam sayfaları bulunsa da eklenmedi; MyMotorList'in M15A-FKS metni And Çetin yazısıyla neredeyse aynı olduğu için bağımsız sayılmadı.
 
-### Şu ana kadar (12 parti, 192 sorun)
+### Sonuç (60 parti)
 
-- Popüler modellerin sayfalarında görünen sorunlar ve en çok kayda bağlı aileler önce; ardından BMW, Land Rover, Mercedes, VAG dizel, Nissan e-POWER, Volvo, Alfa Romeo, Chery, Citroën, Dacia, Daihatsu, Fiat Bravo / Freemont ve Ford Focus 1 sorunları tarandı.
-- 341 adres eklendi; 58 yeni site kayıt defterine girdi (toplam site 102 → 160). Üç adres yalnızca arama sonucunun başlığıyla doğrulandı (sayfa okuma kotası dolduğu için; `kaynak_notlari.json` içinde ayrı işaretli değil, rapordaki bu not geçerli), geri kalanı sayfa açılıp okunarak.
-- `vehiclerecalls.gov.au` doğru site sayılsın diye `scripts/dogrula.py` içinde `gov.au` iki parçalı uzantılara eklendi.
+- Önce yalnızca andcetin.com ile desteklenen 388 sorun (25 parti, ardından kaynak çıkmayanlar için 9 tekrar partisi), sonra yalnızca 2 siteyle desteklenen sorunlar (21 parti, 322 sorun) tarandı. Sıra popüler modellerin sayfalarında görünen sorunlardan ve en çok kayda bağlı ailelerden başladı.
+- 925 adres eklendi (veri setindeki toplam kaynak adresi 3.704 → 4.629). 141 yeni site kayıt defterine girdi (103 → 244). Her ek adresin sayfada neyi söylediği `data/kaynak_notlari.json` `notlar` içinde (925 not). İlk 12 partide üç adres yalnızca arama sonucunun başlığıyla doğrulandı (sayfa okuma kotası dolduğu için); geri kalanı sayfa açılıp okunarak.
+- İki parçalı uzantılar doğru site sayılsın diye `scripts/dogrula.py` içinde `gov.au`, `me.uk` ve `org.au` eklendi (`vehiclerecalls.gov.au`, `jamescooke.me.uk`, `toymods.org.au`).
 - Farklı site sayısına göre dağılım (946 sorun, aile sorunları dahil):
 
-| Farklı kaynak sitesi | 27. aşama | Şimdi |
-|---|---|---|
-| 1 (yalnızca andcetin) | 388 | 243 |
-| 2 | 191 | 243 |
-| 3 | 173 | 206 |
-| 4 | 90 | 142 |
-| 5 ve üstü | 104 | 112 |
+| Farklı kaynak sitesi | 27. aşama | 12 parti sonra | Son |
+|---|---|---|---|
+| 1 (yalnızca andcetin) | 388 | 243 | 79 |
+| 2 | 191 | 243 | 150 |
+| 3 | 173 | 206 | 361 |
+| 4 | 90 | 142 | 230 |
+| 5 ve üstü | 104 | 112 | 126 |
 
-- 4 ve üstü siteyle desteklenen sorun 194 → 254. Taranan 192 sorundan yaklaşık 145'ine en az bir bağımsız site eklendi; kalanında bağımsız kaynak bulunamadı. Bulunamayanlar çoğunlukla And Çetin'in yeni (2024 sonrası) araçlar için topladığı takipçi şikâyetleri (ë-C3 Aircross, Transit Custom / Caddy 5, Freemont, iX3) ve tek alt ayrıntılar (ör. Clio 5 buji erimesi, Corolla E210 direksiyon kolonu sesi, U2 CRDi yağ eksiltme).
+- 4 ve üstü siteyle desteklenen sorun 194 → 356; 4'ün altında kalan sorun 752 → 590. Tek siteli 388 sorunun 309'una en az bir bağımsız site bulundu.
+- `tests/test_kisa_video.py` içinde Clio 5 H4Dt "Silkeleme, vuruntu ve buji erimesi" sorununun videoya girmemesini bekleyen satır kaldırıldı: sorun artık iki bağımsız sitede geçiyor. Her video sorununun en az iki kaynaklı olması kuralı testte duruyor.
+- **Kaynak güveni notu:** `carverif.fr` (bu aşamadan önce kayıtlı) bir taramada yapay zekâyla derlenmiş ve bazı geri çağırma numaraları uydurulmuş olabilecek bir site olarak işaretlendi. Veride 12 adresi duruyor; kaldırılmadı ama bu adreslerin ayrıca kontrol edilmesi iyi olur.
+
+### Bağımsız kaynak bulunamayan sorunlar (79, hâlâ yalnızca andcetin)
+
+Hiçbiri silinmedi. Çoğu And Çetin'in 2024 sonrası araçlar için topladığı takipçi şikâyetleri ya da tek bir alt ayrıntı:
+
+- **Aileler:** Fiat 6 ileri kuru DCT birinci-ikinci vites sesi; Getrag 7HDT300 "Şanzımanı kontrol ettirin" uyarısı; FireFly motor takozu; U2 CRDi 100 bin km sonrası yağ eksiltme; 1.2 hibrit 136 yüksek rakımda motorun kapanmaması ve rejeneratif fren / hidrolik sızıntısı; Opel SIDI yağ soğutucusu ve supap uzaması; EA211 1.0 TSI termostat; B37 zincir ve DPF; 3.0 TDI CRT krank yatağı; OM607 kol yatağı ve kızdırma bujisi; K9 direksiyon kutusu sesi; T7 / Transit Custom park freni ve ekran; Caddy 5 / Tourneo Connect AdBlue-DPF-EGR; 1.4 TDI CUS EGR / turbo; Magna DW23 "P arızalı" uyarısı.
+- **Modeller:** Giulia kaput titremesi; F30 LCI B47 yağ pompası; iX3 gündüz farı; ë-C3 Aircross ve Frontera Electric (CarPlay / stop lambası, boya ve su, yokuşta kalkamama); Terios, YRV; Bravo tavan döşemesi ve direksiyon kutusu; Freemont akü; Tourneo Courier su girmesi; Accord X ayna titremesi; Civic FE1 amortisör ve LPG; Bayon 1.4 MPI şanzıman değişimi; Jaguar XJ 2.0i genleşme kabı; Sportage SL GDI-LPG; XCeed kaput yalıtımı; W205 C180d / C200d piston; W206 ekran; EQA / EQB; GLB; Countryman E; Juke F16; Qashqai J12 klima ve bagaj kapağı; Zafira Tourer bagaj kapağı; Boreal; Superb IV; S-Cross, Swift, Vitara; Model Y Juniper (ESP, cam çatlaması, hayalet fren); Togg T10F / T10X fren ve trim; C-HR yalıtım; T-Cross / Taigo ve Tayron 48V; Tayron ve Tiguan AD1 ekran / asistan; Touareg 7P şaft takozu; XC60 B5 soğutma suyu ve yağ eksiltme; XC90 ön tampon; Corolla E210 direksiyon kolonu sesi.
 
 ### Kaynaklara göre düzeltilen sorun metinleri
 
-Kaynakların açıkça başka söylediği beş ayrıntı düzeltildi (`detay.neden` sonuna düzeltmenin dayanağı yazıldı):
+Kaynakların açıkça başka söylediği altı ayrıntı düzeltildi (`detay.neden` sonuna düzeltmenin dayanağı yazıldı):
 
 - **VAG 1.4 TSI twincharger:** "piston erimesi" yerine "piston ve segman yuvası çatlaması" (Auto Świat, SeatCupra.net, Autoscore).
 - **Hyundai-Kia U2 1.6 CRDi:** "DPF doluluk göstergesi ve uyarı yok" yerine "doluluk ve rejenerasyon gösterilmez, uyarı lambası ancak filtre tıkanınca yanar" (Hyundai Tucson NX4 kullanım kılavuzu).
 - **Ford 1.0 EcoBoost:** "yağ pompası tasarım hatası, 2018-2019 geri çağırması" yerine "yağ pompası kayış gergisinin kırılması ya da ufalanan kayışın süzgeci tıkaması"; geri çağırma ABD'de Ocak 2024, 2016-2018 Focus ve 2018-2022 EcoSport (NHTSA 23V-905).
 - **Stellantis 1.2 hibrit 136:** "hararet ve yangın" yerine "motor bölmesinde ark, aşırı ısınma ve yangın riski"; neden partikül filtresi borusu ile 48V marş-jeneratör kapağı, 2023-2026 üretimi geri çağrıldı.
 - **VAG 1.4 TDI 3 silindir:** "denge şaftı yok" ifadesi kaldırıldı (EA188'de zincirli denge şaftı var); titreşim iddiası korundu.
+- **Golf 8 SOS acil çağrı hatası:** "resmî geri çağırma kaydı bulunamadı" yerine 2020 başında erken üretimde acil çağrı modülü (OCU3) yazılımı yüzünden teslimat durdurma ve KBA'ya bildirilen gönüllü geri çağırma yazıldı (Auto Bild, auto motor und sport, Autocar).
 
 Hiçbir kaynağın doğrulamadığı iddialar silinmedi; aşağıdaki listede ve `data/kaynak_notlari.json` `celiskiler` alanında duruyor.
 
@@ -2122,6 +2132,12 @@ Hiçbir kaynağın doğrulamadığı iddialar silinmedi; aşağıdaki listede ve
 - **BMW B38 VANOS:** servis bültenleri arızayı DME yazılımına ve merkez valfe de bağlıyor. **Renault-Mercedes 1.3 TCe termostat:** Autoscore küçük kaçak diyor, forum kaynağı çatlama ve conta yakmayı anlatıyor. **FireFly zinciri:** kaynak kopma değil 120 bin km üstü uzama diyor. **Duster 2024:** L'argus işçilik kalitesini övüyor, yalnızca rüzgâr sesini eleştiriyor.
 - **Sonraki partiler (6-12):** BMW B37'de kaynaklar kronik zincir sorunu olmadığını, B37 mazot sızıntısı için geri çağırma olmadığını yazıyor; B47 zincir riski 2017 sonrası %1'in altında (auto motor und sport). BMW iX1 / Countryman E geri çağırması aks kırılması değil ön aks milinin eDrive ünitesinden ayrılması; Countryman E için kaynak yok. Land Rover Ingenium zincir kopması kaynaklarda 80-150 bin km, 10 bin km'lik değişim doğrulanmadı. Nissan e-POWER istemsiz hızlanma geri çağırması (2023) Note / Serena / Kicks ve Leaf için, Qashqai J12 ve X-Trail T33 için değil. Opel A14NET'in LPG ile supap sorunu yaşadığını yazan kaynak yok. K9 (Berlingo / Partner / Rifter) zincir kopması 2017-2023 üretimi ve 10-100 bin km arasında; "2020-2022, 50 bin km" doğrulanmadı. BMW N20 buji değişim aralığı 20 bin km değil yaklaşık 30 bin km. Volvo D4 / D5 turbo arızası kaynaklarda 80-130 bin km. ë-C3 Aircross soğukta menzil kaynakta -10 °C'de 205 km (150 km yalnızca otoyol hızında). Daihatsu Terios ve YRV motorları kaynaklarda dayanıklı sayılıyor.
 
+- **Sonraki partiler (13-60), öne çıkanlar** (tam liste `data/kaynak_notlari.json` `celiskiler`, toplam 270 kayıt):
+  - **Yanlış nesle ya da modele ait olabilecek iddialar:** Tiguan AD1 ve T-Cross / Taigo'daki "48V sistem arızası" 48V eTSI'ın yalnızca 2024 sonrası Tiguan III'te olduğu kaynaklarla çelişiyor; Şikâyetvar kaydı muhtemelen yeni nesil. Mini Countryman E geri çağırmaları kaynaklarda benzinli S / JCW ALL4 için. Mercedes CLA C119 kaynakları elektrikli C174'e ait. Civic FB7 boya ve FC5 klima kondenseri kaynakları Kuzey Amerika araçları için.
+  - **Neden farklı:** Volvo On Call uyarısını yabancı / Türk SIM kartına bağlayan kaynak yok; forum ve NHTSA bülteni VCM modülü, yedek batarya ve yazılımı gösteriyor. Model Y Juniper fren uyarıları Tesla servisine göre fren değil yazılım hatası; "gölgeyi engel sanma" nedenini anan kaynak yok. Hyundai i20 elektrikli direksiyon "arızası" Hella'ya göre aşırı ısınma koruması. U2 CRDi yağ sorunu otomoto.pl'ye göre yağ pompası kayışının dağılması. Ford 1.5 EcoBoost sızıntısı Ford bülteninde silindir kapağı değil blok. Subaru EE20 dizelde ana arıza blok çatlağı değil krank yatağı ve krank mili kırılması.
+  - **Yıl ve kapsam:** Clio 5 klima kompresörü L'argus'a göre 13 Mayıs 2020 öncesi üretimle sınırlı. Bayon yakıt pompası geri çağırmasının üretim aralığı kaynağa göre değişiyor (Nisan 2021 - Aralık 2022 / Ocak 2023). Volvo XC60 cam tavan geri çağırması 2018-2019 model yılı. Golf 8 SOS geri çağırması yalnızca erken üretim. Toyota 1NR-FE yağ tüketimi ağırlıkla 2009-2011 üretimi.
+  - **Rakam farklı:** Model Y Juniper dönüş çapı üç bağımsız ölçümde 12,1 m değil 12,4-12,6 m. Accord X azami hızı paultan.org'da 190 km/s. Tourneo Courier volan arızası Şikâyetvar'da yaklaşık 30 bin km'de. ë-C3 Aircross / Frontera soğukta menzil -10 °C'de 205 km.
+  - **Kaynağın sorunu görmediği:** B37'de kronik zincir sorunu yok (autoscore); Bayon süspansiyonu incelemelerde konforlu; C-HR otoyolda sessiz (Honest John); XCeed benzinli sessiz; Taigo'da bazı sahipler DSG sorunu yaşamamış.
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.
@@ -2145,4 +2161,4 @@ Hiçbir kaynağın doğrulamadığı iddialar silinmedi; aşağıdaki listede ve
 19. **23. aşama sonrası:** (a) Yayında gelen "eksik sorun" bildirimleri aynı iki bağımsız kaynak kuralıyla doğrulanıp eklenmeli; bu, aramayla bulunamayan sorunlara ulaşmanın en verimli yolu. (b) (24. aşamada yapıldı.) (c) DonanımHaber model ana konuları `oku.py dh` ile sayfa sayfa okunarak devam edilebilir.
 20. **24. aşama sonrası:** (a) Alan adı, iletişim adresi ve bildirim formu `YAYIN.md` tablosundaki gibi verilince site yayına hazır. (b) Kia Sportage QL (2015-2018) ve QL makyaj / NQ5 (2018-) ayrı sayfalarda; bir QL model geneli kaydı açılırsa birleşir. (c) Lisanslı model fotoğrafları eklenene kadar kasa tipi çizimi gösteriliyor.
 21. **27. aşama sonrası:** (a) `tests/tarayici/test_site.js` tarayıcısı olan bir makinede (ya da yayından sonra `*.pages.dev` adresinde) çalıştırılıp telefon / tablet / masaüstü görünümü gerçek tarayıcıda doğrulanmalı. (b) İlk video Playwright'ın çalıştığı bir makinede üretilip yazı tipi ve güvenli alan kontrol edilmeli. (c) 4-5 kaynak hedefi için önce 1 siteyle (andcetin) ve 2 siteyle desteklenen sorunlara ek kaynak aranmalı (28. aşamada başladı).
-22. **28. aşama sonrası:** (a) Kalan 196 andcetin-tek sorun (13 parti; 243 sorun hâlâ tek siteli, bir kısmı tarandı ama kaynak çıkmadı) ve ardından 2 siteli 212 sorun aynı yöntemle taranacak. (b) `data/kaynak_notlari.json` `celiskiler` listesindeki sorunların yıl, belirti ve neden metinleri kullanıcı kararıyla düzeltilebilir.
+22. **28. aşama sonrası:** (a) Hâlâ tek siteli 79 sorun (yukarıdaki liste) ve 2 siteli 150 sorun için arama sürdürülebilir; 3 siteli 361 sorun 4. siteye bir adım uzakta. Partilerin `aciklama` notlarında okunamayan aday sayfalar (motor-talk.de, NHTSA PDF'leri, kota yüzünden açılamayanlar) kayıtlı; ilk bakılacak yer onlar. (b) `carverif.fr` adreslerinin (12) geri çağırma numaraları resmî kayıtlarla kontrol edilmeli. (c) `data/kaynak_notlari.json` `celiskiler` listesindeki sorunların yıl, belirti ve neden metinleri kullanıcı kararıyla düzeltilebilir.

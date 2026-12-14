@@ -27908,7 +27908,7 @@
           "belirtiler": "Göstergede SOS acil çağrı hatası çıkar. Güncellemeyle geçen uyarı bir süre sonra yeniden başlayabilir.",
           "risk_seviyesi": "Orta",
           "detay": {
-            "neden": "Şikâyetvar'daki bir kaynak sorunun hem yazılım hem donanım kaynaklı olabileceğini yazıyor; bir sahip bunu VW grubunda kronik olarak bilinen bir arıza olarak tanımlıyor. Resmî bir geri çağırma kaydı ya da üretici açıklaması bulunamadı.",
+            "neden": "Şikâyetvar'daki bir kaynak sorunun hem yazılım hem donanım kaynaklı olabileceğini yazıyor; bir sahip bunu VW grubunda kronik olarak bilinen bir arıza olarak tanımlıyor. 2020 başında erken üretim Golf 8'lerde acil çağrı modülünün (OCU3) yazılımı yüzünden teslimat durduruldu ve KBA'ya bildirilen gönüllü bir geri çağırma yapıldı (Auto Bild, auto motor und sport, Autocar); sonraki üretim için resmî kayıt bulunamadı.",
             "maliyet": "Bir Şikâyetvar kullanıcısı garanti bitimi sonrası SOS arızası için yaklaşık 37 bin TL (yaklaşık 1.000 euro) ödediğini yazıyor (tarih belirtilmemiş); bir diğeri garanti dışı ücretsiz onarım talep ediyor.",
             "onlem": "Garanti süresindeyken uyarıyı yazılı arıza kaydı olarak açtırmak ve hata kodu çıktısını almak (kaynak önerisi)."
           },
