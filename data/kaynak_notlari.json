@@ -4440,6 +4440,191 @@
    "sorun": "Subaru | XV (2012-2017) | 2.0 benzinli boxer :: Aşırı yağ tüketimi",
    "url": "https://www.torquenews.com/1084/subaru-issues-updated-tsb-excessive-oil-consumption-issue",
    "not": "Torque News (2015) güncellenen TSB 02-157-14R'nin 2.0 litre 2013 XV Crosstrek'i de kapsadığını, yağ tüketim testinden sonra segman yerine kısa bloğun değiştirildiğini aktarıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Montaj ve işçilik hataları",
+   "url": "https://teslamotorsclub.com/tmc/threads/how-is-freemont-built-quality-of-juniper-model-y.347339/",
+   "not": "Juniper Model Y sahipleri (2025 teslimat) bazı araçlarda boya pul dağılımının düzensiz olduğunu, arka döşeme parçasının yerinden çıkık geldiğini, rozet eksikliğini ve boya çizik/çiplerini, cam kenarı contasının kötü takıldığını bildiriyor."
+  },
+  {
+   "sorun": "Togg | T10F (2025-) | Tüm motorlar (model geneli) :: Şarj başlamıyor, soket kilitli kalıyor, ekran donuyor",
+   "url": "https://www.sikayetvar.com/togg/meridian-ses-sistemi-donmasi-ve-5-aylik-servis-beklemesi-magduriyetim",
+   "not": "12 Kasım 2025'te teslim alınan bir Togg T10F'te Meridian ses sisteminin her 10-15 saniyede donup takıldığı ve multimedya sisteminin zaman zaman yavaşlayıp donduğu, sıfırlamaların işe yaramadığı bildiriliyor (30 Aralık 2025)."
+  },
+  {
+   "sorun": "Togg | T10F (2025-) | Tüm motorlar (model geneli) :: Şarj başlamıyor, soket kilitli kalıyor, ekran donuyor",
+   "url": "https://www.sikayetvar.com/togg/togg-t10f-aracta-surekli-arizalar-ve-servis-cozum-eksikligi",
+   "not": "Yaklaşık bir yıllık bir Togg T10F sahibi aracın zaman zaman şarj olmadığını, klimanın çalışmadığını, güncelleme almadığını ve multimedya sisteminin düzgün çalışmadığını yazıyor; soket kilitlenmesi geçmiyor."
+  },
+  {
+   "sorun": "Toyota | Auris (E150 / E180, 2007-2018) | 1.4 D-4D (1ND-TV) :: Aşırı yağ tüketimi",
+   "url": "https://toyotaownersclub.com/forums/topic/160533-excessive-oil-consumption-toyota-14-d4d-engines",
+   "not": "Romanya'dan bir 2010 Auris 1.4 D-4D sahibi yağ tüketiminin yeniyken 10.000 km'de 1 litreden 40.000 km'de 4.000 km'de 1 litreye çıktığını, serviste Toyota TSB kontrollerinin yapıldığını ve turbonun değiştirildiğini, ardından tüketimin arttığını yazıyor."
+  },
+  {
+   "sorun": "Toyota | Auris (E150 / E180, 2007-2018) | 1.4 D-4D (1ND-TV) :: Aşırı yağ tüketimi",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/44175/my-yaris-is-consuming-oil",
+   "not": "Aynı 1.4 D-4D motorlu bir Yaris sahibi 2013'te 2.000 milde 1,4 litre yağ eksildiğini bildiriyor (Auris değil, aynı motor)."
+  },
+  {
+   "sorun": "Toyota | Land Cruiser Prado (J150, 2009-2015) | 3.0 D-4D (1KD-FTV) :: Enjektör arızası ve enjektör yuvasından sızıntı",
+   "url": "https://unsealed4x4.com.au/toyota-prado-150-problems/",
+   "not": "Prado 150 sorunları yazısı 3.0 1KD-FTV motorlu ilk 150 serisinde kalitesiz enjektör pullarının arızalandığını, belirtinin vuruntu sesi, kötü yakıt tüketimi, gürültülü rölanti, siyah duman ve aşırı karter basıncı olduğunu, Toyota'nın enjektörlerin 100.000 km'de değiştirilmesini önerdiğini yazıyor."
+  },
+  {
+   "sorun": "Toyota | Land Cruiser Prado (J150, 2009-2015) | 3.0 D-4D (1KD-FTV) :: Enjektör arızası ve enjektör yuvasından sızıntı",
+   "url": "https://www.carsguide.com.au/car-advice/q-and-a/toyota-wont-fix-what-i-think-is-a-common-fault-covered-by-warranty-on-my-prado",
+   "not": "CarsGuide uzmanı (26 Ağustos 2016) 166.000 km'deki 2010 Prado'nun motor arızasını yüksek kilometrede tipik Prado sorunu sayıyor ve nedeni sızdıran enjektör contasından yağa karışan yakıtın karterdeki yağ emme süzgecinde karbon birikimi yapmasına bağlıyor."
+  },
+  {
+   "sorun": "Volkswagen | Caddy (2K, 2010-2015) | 1.6 TDI (EA189 CAYC) :: Enjektör arızası",
+   "url": "https://www.elektroda.com/rtvforum/topic3394792.html",
+   "not": "Polonya forumunda 2011 VW Caddy 1.6 TDI 102 PS sahipleri enjektörlerin elektronik kısmının art arda arızalandığını, ayrıca 115.000 km'de soğukta yüksek rölanti ve yük altında tekleme, 89.000 km'de soğuk sabah zor çalışma ve tekleme sesiyle enjektör arızası teşhisini bildiriyor (2017-2024)."
+  },
+  {
+   "sorun": "Volkswagen | Caddy (2K, 2010-2015) | 1.6 TDI (EA189 CAYC) :: Enjektör arızası",
+   "url": "https://singletrackworld.com/forum/off-topic/vag-1-6tdi-engine-injector-failure-time-to-get-rid/",
+   "not": "2020 tarihli başlıkta 1.6 TDI enjektör bobini arızası anlatılıyor; yanıt verenler bunun 2011-2013 (61-63 plaka) 1.6 Caddy motorlarında bilinen bir arıza ve 2009-2013 1.6 TDI'larda yaygın olduğunu yazıyor (konu sahibinin aracı 2011 Audi A1 1.6 TDI)."
+  },
+  {
+   "sorun": "Volkswagen | Caddy (2K, 2010-2015) | 1.6 TDI (EA189 CAYC) :: Enjektör arızası",
+   "url": "https://pmmonline.co.uk/?p=37314",
+   "not": "Professional Motor Mechanic dergisi (25 Ocak 2024) 2014 VW Caddy 1.6 TDI (CAYD) aracında uzun marş, düzensiz rölanti ve egzoz dumanıyla gelen tekleme arızasında iki enjektörün arızalı çıktığını ve yüksek basınç pompası kaynaklı metal talaşının dört enjektörü de etkilediğini anlatıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 8 / 8.5 (2020-) | Tüm motorlar (model geneli) :: Multimedya ekranı açılmıyor ya da geç açılıyor",
+   "url": "https://carcomplaints.com/Volkswagen/Golf_GTI/2022/accessories-interior/touch_screen_errors_and_reboots_in_cold_weather.shtml",
+   "not": "2022 Golf GTI (Golf 8) sahibi Aralık 2022'de yaklaşık 4.000 km'de dokunmatik multimedya ekranının -5 ile 10 °C arasında siyah kalıp yanıt vermediğini ya da sürekli yeniden başladığını, bu yüzden klima, koltuk ısıtma ve sese erişemediğini, bayinin yazılım güncellemesi önerdiğini bildiriyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 8 / 8.5 (2020-) | Tüm motorlar (model geneli) :: SOS acil çağrı hatası",
+   "url": "https://www.autobild.de/artikel/golf-8-auslieferung-probleme-mit-dem-notruf-ecall-16859311.html",
+   "not": "AUTO BILD (15 Mayıs 2020) Golf 8'de çevrimiçi bağlantı birimi (OCU3) yazılımının güvenilir aktarılamaması nedeniyle eCall acil çağrı işlevinin tam garanti edilemediğini ve VW'nin teslimatları durdurduğunu yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 8 / 8.5 (2020-) | Tüm motorlar (model geneli) :: SOS acil çağrı hatası",
+   "url": "https://www.auto-motor-und-sport.de/kompaktklasse/vw-golf-8-auslieferungsstopp-rueckruf-e-call-notruf-koennte-versagen/",
+   "not": "auto motor und sport (Haziran 2020) Golf 8'de OCU3 yazılımı yüzünden eCall/acil çağrı asistanının tam çalışmayabileceğini, SOS tuşunun işlevsiz kalabileceğini ve düzeltmenin servis ziyaretiyle yazılım güncellemesi olduğunu yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf 8 / 8.5 (2020-) | Tüm motorlar (model geneli) :: SOS acil çağrı hatası",
+   "url": "https://autocar.co.uk/node/102316",
+   "not": "Autocar (Mayıs 2020) Mk8 Golf'te eCall acil çağrı işlevinin güvenilir çalışmadığını, kontrol ünitesi yazılım güncellemesiyle giderildiğini ve Almanya'da yaklaşık 15.000 aracın gönüllü geri çağrıldığını yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Jetta (2013-2018) | 1.2 TSI / 1.4 TSI / 1.6 TDI (7 ileri kuru kavramalı DSG DQ200) :: DSG mekatronik arızası, vites göstergesinde anahtar işareti",
+   "url": "https://www.pressreader.com/uk/car-mechanics-uk/20191201/281582357456976",
+   "not": "Car Mechanics (UK) dergisinin Aralık 2019 sayısı 2008'den beri VW grubunda kullanılan 7 ileri kuru kavramalı DQ200'de en sık şikâyetin vites seçilememesiyle tam çekiş kaybı olduğunu, vites sembolünün yanıp sönebildiğini ve nedenin mekatronik ünitesinin elektronik kartı olduğunu yazıyor; Jetta adı geçmiyor (şanzıman ailesi geneli)."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B6, 2005-2010) | Tüm motorlar (model geneli) :: Elektronik park freni arızası",
+   "url": "https://honestjohn.co.uk/askhj/answer/49851/is-the-electric-parking-brake-fault-on-my-passat-common-",
+   "not": "Honest John, 2008 Passat'ta elektrikli park freninin aralıklı olarak devreye girmemesini ve bırakmak için motorun yeniden çalıştırılması gerekmesini 2005-2011 Passat'ın 'standart sorunu' olarak tanımlıyor."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B6, 2005-2010) | Tüm motorlar (model geneli) :: Elektronik park freni arızası",
+   "url": "https://www.carcomplaints.com/Volkswagen/Passat/2008/brakes/parking_brake_auto_sticks_on_intermittently.shtml",
+   "not": "2008 Passat sahipleri park freninin zaman zaman bırakmadığını, bir sahip yaklaşık 101 bin milde 'handbrake fault' uyarısıyla önce sağ sonra sol park freni motorunun sıkıştığını ve bunu su girişine bağladığını yazıyor (2 kayıt)."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B6, 2005-2010) | Tüm motorlar (model geneli) :: Elektronik park freni arızası",
+   "url": "https://haynes.com/en-gb/tips-tutorials/vw-passat-common-problems-2005-2010",
+   "not": "Haynes'in 2005-2010 Passat sık sorunlar yazısı Mk6 (B6) Passat'ta elektronik park freni uyarısının gereksiz yandığını, 02845 ve 0B1D hata kodlarının park freni kontrol ünitesini işaret ettiğini ve ünitenin değişmesi gerektiğini yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B7, 2010-2014) | 1.6 TDI 105 (CAYC / CAYB) :: Enjektör şakırtısı ve arızası",
+   "url": "https://honestjohn.co.uk/askhj/answer/35046/injector-issue-with-a-1-6-passat-diesel-",
+   "not": "Üç yaşını biraz geçmiş, 40 bin milin altındaki bir Passat 1.6 dizelde iki enjektörün arızalandığını yazan okura Honest John VW'den iyi niyet desteği istemesini öneriyor (yıl/kasa açıkça yazmıyor, 1.6 dizel Passat B7 dönemine uyuyor)."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B7, 2010-2014) | 1.6 TDI 105 (CAYC / CAYB) :: Enjektör şakırtısı ve arızası",
+   "url": "https://www.torquecars.com/volkswagen/1-6-tdi-problems.php",
+   "not": "TorqueCars, CAYC/CAYB kodlarını da sayan VAG 1.6 TDI motorunda 2009-2013 arasında Siemens enjektörlerin yalıtım kusuru nedeniyle enjektör sorunları yaşandığını yazıyor (model adı vermiyor)."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B9, 2024-) | Tüm motorlar (model geneli) :: Park ve sürüş destek sensörleri arıza veriyor",
+   "url": "https://gebrauchtwagenberater.de/vw-passat-b9-probleme-und-rueckrufe/",
+   "not": "Sayfa Passat B9'un (2023 sonu üretim başlangıcı) en belirgin sorununun ACC, Front Assist, Lane Assist ve trafik işareti tanımada aynı anda çıkan hata mesajları olduğunu, nedenin ön cam arkasındaki çok işlevli kamera yazılımı/kontrol ünitesi olduğunu ve yazılım güncellemelerinin her araçta kalıcı çözmediğini yazıyor; park sensörü hatası değil aşırı hassas manevra frenlemesi anılıyor."
+  },
+  {
+   "sorun": "Volkswagen | Polo (9N / 6R, 2002-2014) | 1.2 3 silindir (BMD / BME / CGPA) :: Triger zinciri uzaması",
+   "url": "https://forums.moneysavingexpert.com/discussion/5546982/vw-polo-timing-chain-nightmare/p7",
+   "not": "2011 Polo 1.2 (yaklaşık 49 bin mil, düzensiz bakım) P0016 kodu, dalgalanan rölanti ve stop etme yaşıyor; yanıt verenler zincirin uzamış ya da diş atlamış olabileceğini, 1.2 Polo'larda uzamış zinciri sık gördüklerini yazıyor (motor kodu belirtilmiyor)."
+  },
+  {
+   "sorun": "Volkswagen | Polo (9N / 6R, 2002-2014) | 1.2 3 silindir (BMD / BME / CGPA) :: Triger zinciri uzaması",
+   "url": "https://www.techtips.ie/Contitech/timing-chain-replacement-vw-polo-12-bmd-engine.pdf",
+   "not": "AUTOBIZ ticari dergisinin Nisan 2018 Tech Tips yazısı (Contitech) VW Polo 1.2 BMD motorunda triger zincirinin kullanım süresiyle uzadığını ve değişim gerektirdiğini anlatıyor; belirti listesi vermiyor."
+  },
+  {
+   "sorun": "Volkswagen | Polo 6R / 6C (2009-2017) | 1.6 TDI (EA189 CAYC / CAYE) :: Enjektör arızası",
+   "url": "https://www.uk-polos.net/viewtopic.php?p=598549",
+   "not": "2012 Polo 6R 1.6 TDI (CAYB) sahibi soğuk çalıştırmada ilk 1-2 dakika devrin zıpladığını, motorun kötü çalıştığını ve enjektörlerden ses geldiğini, dört enjektör değiştirdiği halde sorunun sürdüğünü yazıyor (CAYC değil CAYB, aynı EA189 1.6 TDI ailesi)."
+  },
+  {
+   "sorun": "Volkswagen | Polo 6R / 6C (2009-2017) | 1.6 TDI (EA189 CAYC / CAYE) :: Enjektör arızası",
+   "url": "https://www.torquecars.com/volkswagen/1-6-tdi-problems.php",
+   "not": "TorqueCars, CAYC ve CAYE kodlarını da sayan VAG 1.6 TDI motorunda 2009-2013 arasında Siemens enjektörlerin yalıtım kusuru nedeniyle enjektör sorunları yaşandığını yazıyor (model adı vermiyor)."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: Far ve stoplara su girmesi (Taigo)",
+   "url": "https://forum.donanimhaber.com/taigo-kullananicilari-ana-forum--154441487",
+   "not": "DonanımHaber Taigo kullanıcıları ana forumunda bir sahip 23 Aralık 2024'te arka far (stop) grubunun içine böcek girdiğini ve buğu yaptığını, bu sorunun kendisinde de olduğunu yazıyor; ön farda su alma anılmıyor."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: Kalkışta tekleme, şanzıman ısınması ve yağ eksiltme",
+   "url": "https://parkers.co.uk/volkswagen/t-cross/suv-2019/se-10-tsi-115ps-dsg-auto-5d/owner-reviews/61c2ace8-158a-4981-baa0-5d9bcbf1f792",
+   "not": "2019-2024 T-Cross 1.0 TSI 115 DSG sahibi (yaklaşık 43 bin mil) otomatik şanzımanın kalkışta sarsıntılı ve tereddütlü olduğunu, kavşaklarda doğru vitesi seçmenin yaklaşık bir saniye sürdüğünü yazıyor; yağ eksiltme ya da ısınma anılmıyor."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: Cam tavandan su sızması",
+   "url": "https://www.carcomplaints.com/Volkswagen/Tiguan/2018/tsb/tsb-circular60e5rev2.shtml",
+   "not": "VW'nin 27 Şubat 2020 tarihli servis bülteni (NHTSA TSB 10171973, Circular 60E5 Rev 2) 2018 Tiguan dahil sunroof'lu araçlarda ön sunroof tahliye kanallarının nemli kirle tıkanabildiğini ve suyun yolcu kabinine sızabildiğini söylüyor."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: Kalkışta tekleme, şanzıman ısınması ve yağ eksiltme",
+   "url": "https://honestjohn.co.uk/15-tsi-engine-issues",
+   "not": "Honest John, 2017'den itibaren 1.5 TSI Evo motorlu VW Grubu araçlarda (Tiguan ve Tiguan Allspace dahil, çoğunlukla manuel) soğukken kalkışta tekleme, titreme ve 'kanguru' hareketi görüldüğünü, Şubat 2020'de yazılım güncellemesi çıktığını ama bazı sahiplerde sürdüğünü yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Transporter (T5, 2003-2015) | Tüm motorlar (model geneli) :: Yan cam ve sürgülü kapıdan kabine su girmesi",
+   "url": "https://vwcaliforniaclub.com/goto/post?id=474262",
+   "not": "2010 T5.1 California sahibi lavabonun üstündeki sürgülü yan camın sızdırdığını ve suyun dolaplara aktığını yazıyor; üyeler camın ince tahliye kanalının ve tahliye deliklerinin tıkanmasını neden gösterip temizleme, fitil değişimi ve garantiden cam değişimini öneriyor."
+  },
+  {
+   "sorun": "Volkswagen | Transporter (T5, 2003-2015) | Tüm motorlar (model geneli) :: Yan cam ve sürgülü kapıdan kabine su girmesi",
+   "url": "https://www.t6forum.com/threads/sliding-window-leak.724",
+   "not": "Ekim 2016 tarihli başlık T6'nın sürgülü yan camından zemine su sızmasını anlatıyor; iki üye aynı sorunu T5'lerinde de yaşadığını ve T5 forumunda birçok çözüm bulunduğunu yazıyor."
+  },
+  {
+   "sorun": "Volvo | S60 / V40 (2011-2018) | 1.6 D DRIVe (Powershift) :: Powershift kuru kavrama titremesi",
+   "url": "https://volvoforums.org.uk/showthread.php?p=2317958",
+   "not": "Volvo Owners Club forumunda PowerShift başlığında V40 D2 (2016-19) anılıyor; bir yanıt sıkışan kavramaya bağlı kalkışta titremeyi, 2.0 litre altı motorlarda kuru kavramalı kutu kullanıldığını ve Volvo'nun 2019 sonuna kadar bakım geçmişi tam araçları kapsayan bir politika uygulaması yaptığını yazıyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Plug-in hibritte arıza lambası, 70 km/s sınırı",
+   "url": "https://carcomplaints.com/Volvo/XC60/2019/engine/engine_light_on.shtml",
+   "not": "2019 XC60 Inscription Hybrid sahibi 75 milde motor arıza lambasının yandığını ve 'hybrid engine failure' mesajı çıktığını, onarımın yaklaşık dört hafta sürdüğünü yazıyor (tek kayıt; T8 ve hız sınırlaması açıkça yazmıyor)."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Klima, park sensörü, kilit ve far gibi elektrik arızaları",
+   "url": "https://www.volvocars.com/al/support/topic/4b1887d95c2cc86cc0a801517cf0c655/",
+   "not": "Volvo'nun resmî destek sayfası 2018-2021 XC60 dahil Sensus'lu modellerde orta ekranın donması ya da yeniden başlaması, park sensörü ve emniyet kemeri uyarı seslerinin kapanmaması, ses gelmemesi gibi sorunlar için çözüm adımları veriyor; CarPlay anılmıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 'On Call' hatası, sürekli 'servis gerekli' uyarısı",
+   "url": "https://volvoforums.com/forum/volvo-xc90-9/2017-xc90-volvo-call-service-required-117158/",
+   "not": "2017 XC90 T6 ve 2018 S90 T6 sahipleri gösterge panelinde sürekli 'Volvo On Call Service Required' uyarısı çıktığını, VCM bataryası değişimi ve sigorta/akü sökmenin uyarıyı yalnızca geçici sildiğini yazıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 'On Call' hatası, sürekli 'servis gerekli' uyarısı",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10234659-9999.pdf",
+   "not": "Volvo servis kampanyası: 2017-2018 XC90, 2018 XC60 ve S90'da (şarjlı hibritler) VCM yedek bataryası boşalınca DIM'de 'Volvo On Call Service Required' mesajı çıkıyor, çözüm yazılım güncellemesi."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Sağ taraftan ses, direksiyon kutusu arızası",
+   "url": "https://www.truedelta.com/Volvo-XC90/suspension-problems-292",
+   "not": "İkinci kasa XC90 (twincharged 2.0 I4, 316 hp, 2016+) sahibi 9.500 mil'de frenleme ve sağa dönüşte 'pop' sesi bildirdiğini, salıncak ve amortisör değişiminden sonra 11.000 mil'de sızdıran direksiyon kutusunun komple değişmesiyle sesin kesildiğini yazıyor."
   }
  ],
  "celiskiler": [
@@ -5442,6 +5627,86 @@
   {
    "sorun": "Subaru | XV (2012-2017) | 2.0 benzinli boxer :: Aşırı yağ tüketimi",
    "celiski": "Bültenler ABD pazarı için 2012-2013 (manuelde 2014-2015) XV/Crosstrek'i kapsıyor; 2016-2017 XV için kaynakta kapsama yok."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Montaj ve işçilik hataları",
+   "celiski": "TMC başlığında sahiplerin çoğu Fremont üretimi Juniper'larda panel aralıklarının ve boyanın iyi olduğunu yazıyor; farklı tonda boyalı parça ya da sarkan kablo bildirilmiyor. Notebookcheck (3 Şubat 2025) ön kaput aralığındaki kayık görüntünün paralaks yanılsaması olduğunu, üretim kalitesinde sorun olmadığını yazıyor."
+  },
+  {
+   "sorun": "Toyota | Auris (E150 / E180, 2007-2018) | 1.4 D-4D (1ND-TV) :: Aşırı yağ tüketimi",
+   "celiski": "Honest John sayfasında bayi bu tüketimi 'tamamen normal' sayıyor; toyotaownersclub'da Toyota'nın 1.000 km'de 1 litreye kadar tüketimi kabul edilebilir saydığı aktarılıyor."
+  },
+  {
+   "sorun": "Toyota | Land Cruiser Prado (J150, 2009-2015) | 3.0 D-4D (1KD-FTV) :: Enjektör arızası ve enjektör yuvasından sızıntı",
+   "celiski": "Unsealed 4X4 sorunun çok az sayıda aracı etkilediğini söylüyor. CarsGuide sorusunda bayi enjektörlerin sağlam olduğunu, hasarın yalnızca pistonda olduğunu bildiriyor; uzman bunun nedeni zayıflattığını not ediyor."
+  },
+  {
+   "sorun": "Volkswagen | Caddy (2K, 2010-2015) | 1.6 TDI (EA189 CAYC) :: Enjektör arızası",
+   "celiski": "PMM makalesindeki araç CAYC değil CAYD (aynı EA189 1.6 TDI ailesi) ve arızanın kökü yüksek basınç pompasından gelen metal talaşı. Singletrack'te bir yanıt arızayı Siemens enjektörün yalıtım bozulmasına bağlıyor; mevcut kayıttaki 'Siemens değil Continental' iddiasıyla farklı (Siemens VDO 2007'de Continental'e geçti)."
+  },
+  {
+   "sorun": "Volkswagen | Golf 8 / 8.5 (2020-) | Tüm motorlar (model geneli) :: SOS acil çağrı hatası",
+   "celiski": "Mevcut kayıttaki 'resmî geri çağırma kaydı bulunamadı' ifadesiyle çelişiyor: 2020'de KBA'ya bildirilen gönüllü geri çağırma ve teslimat durdurma var (OCU3 yazılımı). Kaynaklar yalnızca 2020 başı üretimi erken Golf 8'leri anlatıyor ve sorunu yazılım kaynaklı sayıyor; güncelleme sonrası uyarının geri gelmesi bu kaynaklarda geçmiyor."
+  },
+  {
+   "sorun": "Volkswagen | Jetta (2013-2018) | 1.2 TSI / 1.4 TSI / 1.6 TDI (7 ileri kuru kavramalı DSG DQ200) :: DSG mekatronik arızası, vites göstergesinde anahtar işareti",
+   "celiski": "Kaynak Jetta'yı adıyla anmıyor ve anahtar işaretinden söz etmiyor; DQ200 ailesi geneli için yazılmış."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B6, 2005-2010) | 2.0 TDI PD 16V (BKP) :: DSG (DQ250) mekatronik ve kavrama sorunları",
+   "celiski": "Kaynak vites harflerinin yanıp sönmesinden söz etmiyor; yıl aralığını 2005-2017 Passat olarak geniş veriyor."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B6, 2005-2010) | Tüm motorlar (model geneli) :: Elektronik park freni arızası",
+   "celiski": "Haynes nedeni kontrol ünitesine bağlıyor, CarComplaints'teki sahip ise park freni motorlarının su girişiyle sıkışmasına; ikisi de mevcut kaynaklardaki şüpheli parça listesiyle uyumlu."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B7, 2010-2014) | 1.6 TDI 105 (CAYC / CAYB) :: Enjektör şakırtısı ve arızası",
+   "celiski": "TorqueCars enjektörleri Siemens olarak anıyor; mevcut kaynaktaki forum yorumu CAYC'de Continental VDO piezo olduğunu söylüyor (Continental, Siemens VDO'yu 2007'de satın aldığı için aynı ürün ailesi olabilir)."
+  },
+  {
+   "sorun": "Volkswagen | Passat (B9, 2024-) | Tüm motorlar (model geneli) :: Park ve sürüş destek sensörleri arıza veriyor",
+   "celiski": "Kaynak sürüş destek arızalarını doğruluyor; park sensörü arızası yerine manevra freninin aşırı hassas/ani devreye girmesinden söz ediyor."
+  },
+  {
+   "sorun": "Volkswagen | Polo 6R / 6C (2009-2017) | 1.6 TDI (EA189 CAYC / CAYE) :: Enjektör arızası",
+   "celiski": "TorqueCars enjektörleri Siemens olarak anıyor; mevcut kaynaktaki yorum CAYC'de Continental VDO piezo olduğunu söylüyor."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: DSG, EPC ve fren servosu arızaları (Taigo)",
+   "celiski": "DonanımHaber Taigo ana forumunun okunan ilk kısmında iki sahip DSG sorunu yaşamadığını yazıyor; EPC ve fren servosu şikâyeti görülmedi."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: Kalkışta tekleme, şanzıman ısınması ve yağ eksiltme",
+   "celiski": "DonanımHaber Taigo forumunda bir sahip 1000 km'de 1 litreye kadar yağ eksiltmenin VW için normal sayıldığını yazıyor."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: 48V sistem arızası, 'Tahrik sistemi hatası'",
+   "celiski": "Aramalarda 48V sistem ve 'tahrik sistemi hatası' kayıtları Tiguan III (CT1, 2024-, 1.5 eTSI) ile eşleşiyor (araclo CT1 sayfası); AD1 (2016-2024) kasada 48V hafif hibrit yok gibi görünüyor, sorun yanlış kasaya bağlanmış olabilir."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: Kalkışta tekleme, şanzıman ısınması ve yağ eksiltme",
+   "celiski": "Honest John sorunu ağırlıkla manuel şanzımanlı 1.5 TSI'lara bağlıyor; şanzıman ısınması ve yağ eksiltme anılmıyor."
+  },
+  {
+   "sorun": "Volkswagen | Transporter (T5, 2003-2015) | Tüm motorlar (model geneli) :: Yan cam ve sürgülü kapıdan kabine su girmesi",
+   "celiski": "t6forum başlığı ağırlıkla T6 için; T5 yalnızca karşılaştırma olarak geçiyor."
+  },
+  {
+   "sorun": "Volvo | S60 / V40 (2011-2018) | 1.6 D DRIVe (Powershift) :: Powershift kuru kavrama titremesi",
+   "celiski": "Aynı başlıkta altı yıllık bir V40 D2 PowerShift sahibi ara sıra hafif vuruntu dışında ciddi sorun yaşamadığını yazıyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Klima, park sensörü, kilit ve far gibi elektrik arızaları",
+   "celiski": "Volvo sayfası sorunları arıza değil sorun giderme olarak sunuyor; klima, kilit ve far alt sorunlarını doğrulamıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 'On Call' hatası, sürekli 'servis gerekli' uyarısı",
+   "celiski": "İki kaynak da aynı uyarıyı XC90/S90 için doğruluyor ama nedeni yabancı/Türk SIM kartı değil: volvoforums.com'da VCM modülü/batarya/yazılım ya da abonelik olmaması, NHTSA bülteninde (yalnızca şarjlı hibritler, 2017-2018) VCM yedek bataryasının şarj sırasında boşalması gösteriliyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Sağ taraftan ses, direksiyon kutusu arızası",
+   "celiski": "TrueDelta kaydında ses 'tıkırtı' değil 'pop' sesi olarak geçiyor ve direksiyon kutusu sızıntı nedeniyle değişmiş; model yılı sayfada belirtilmiyor (motor tipinden 2016+ olduğu çıkarılıyor)."
   }
  ]
 }

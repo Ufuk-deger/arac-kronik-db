@@ -1931,6 +1931,54 @@
       "guven": "orta",
       "ana_sayfa": "https://garagewire.co.uk",
       "not": "İngiltere'de bağımsız servisler için yayımlanan otomotiv sektör/teknik dergisi."
+    },
+    "singletrackworld.com": {
+      "ad": "Singletrack World",
+      "ulke": "UK",
+      "tur": "forum",
+      "guven": "düşük",
+      "ana_sayfa": "https://singletrackworld.com/",
+      "not": "İngiliz dağ bisikleti dergisinin genel konular bölümü olan forumu."
+    },
+    "pmmonline.co.uk": {
+      "ad": "Professional Motor Mechanic (PMM Online)",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://pmmonline.co.uk/",
+      "not": "İngiltere'de bağımsız tamircilere yönelik teknik otomotiv dergisi."
+    },
+    "techtips.ie": {
+      "ad": "TechTips.ie (AUTOBIZ)",
+      "ulke": "IE",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://www.techtips.ie/",
+      "not": "İrlanda otomotiv ticaret dergisi AUTOBIZ'in parça üreticileriyle hazırladığı atölye teknik ipuçları arşivi."
+    },
+    "vwcaliforniaclub.com": {
+      "ad": "VW California Club",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.vwcaliforniaclub.com/",
+      "not": "T5/T6 tabanlı VW California karavan sahiplerinin İngiliz forumu."
+    },
+    "t6forum.com": {
+      "ad": "T6 Forum",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.t6forum.com/",
+      "not": "VW Transporter T6 sahiplerinin İngiliz forumu."
+    },
+    "volvocars.com": {
+      "ad": "Volvo Cars destek",
+      "ulke": "SE",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.volvocars.com/",
+      "not": "Üreticinin resmî destek ve kullanım kılavuzu sayfaları."
     }
   }
 }
