@@ -2020,6 +2020,50 @@ Kullanıcının isteğiyle Caronic adı ve gösterge logosu siteden çıkarıld�
 
 Kullanıcının isteğiyle Caronic adı ve gösterge logosu geri kondu. `data/site.json` içinde `ad` "Caronic", `ad_bulunma` "Caronic'te", `adres` `https://caronic.com`, `logo` açık; tanıtım metni yine "Caronic," ile başlar. Üst şeritte işaret ve ad, sayfa başlıklarında site adı, favicon, uygulama simgeleri, web manifest ve paylaşım görseli yeniden üretilir. `caronic.com` alan adının alınıp alınmadığı henüz doğrulanmadı.
 
+## 27. aşama: sitenin uçtan uca denetimi ve düzeltmeler
+
+Yayın öncesi site, üretilen `site/` klasörü üzerinden denetlendi. Bu ortamda tarayıcı indirilemediği için (Playwright tarayıcı indirmesi kapalı)
+telefon / tablet / masaüstü görünümü gerçek tarayıcıda ölçülemedi; yerleşim ve dokunma hedefleri CSS'ten, kontrast renk değerlerinden hesaplandı,
+arama ve süzgeç betiği jsdom içinde çalıştırılarak sınandı. Gerçek tarayıcı denetimi için `tests/tarayici/test_site.js` eklendi (README).
+
+### Bulunan ve düzeltilen hatalar
+
+- **404 sayfası alt adreslerde bozuktu:** bağlantıları göreliydi (`stil.css`, `dizin.js`). Cloudflare Pages olmayan bir adreste (ör. `/renault/yok/`) 404 sayfasını
+  o adreste gösterdiği için stil, arama ve menü bağlantıları kırılıyordu. Artık kökten (`/stil.css`) kuruluyor ve sayfa `noindex` taşıyor (`tests/test_site.py`).
+- **Arama önerileri ekran okuyucuya kapalıydı:** kutular `role="combobox"`, öneri listesi `role="listbox"` oldu; ok tuşuyla seçilen öneri
+  `aria-activedescendant` ve `aria-selected` ile bildiriliyor, açık / kapalı durumu `aria-expanded` ile veriliyor.
+- **Koyu temada mavi düğmelerin yazısı okunaksızdı:** beyaz yazı / `#4f8cff` zemin 3,2:1 idi (WCAG AA 4,5:1 ister). Ara düğmesi, seçili motor düğmesi ve
+  "bu kilometrede" etiketi koyu temada koyu yazıyla 5,7:1. Açık temada tüm yazı / zemin çiftleri 4,5:1'in üstünde.
+- **Küçük dokunma hedefleri:** telefonda üst menü, alt şerit ve "Tümünü gör" bağlantıları yaklaşık 22 px yüksekti; 44 px'e, yol izi ve marka bağlantısı 32 px'e çıkarıldı.
+- **Meta açıklamalar uzundu ve kelime ortasında kesiliyordu:** 451 model sayfasının 299'unda açıklama 160 karakteri aşıyor ve 300. karakterde kesiliyordu.
+  Artık 158 karakter sınırında, yalnızca tam sorun adlarıyla kuruluyor. Ana sayfa, marka, markalar, hakkında ve gizlilik açıklamaları da 75-160 karaktere getirildi (404 hariç).
+- **Uzun başlıklar:** 65 karakteri aşan 29 model sayfasında site adı başlıktan düşüyor (model adı arama sonucunda kesilmesin diye); 4 sayfa adı gereği yine uzun.
+- **Yapısal veri:** ana sayfaya WebSite ve Organization (logo ile), marka sayfalarına BreadcrumbList eklendi. Model sayfalarında BreadcrumbList zaten vardı.
+- **Site haritası:** her derlemede bugünün tarihi yazılan `lastmod` kaldırıldı; sürekli değişen tarih arama motorlarınca güvenilmez sayılıp yok sayılır.
+- **Video şablonu yazı tipi:** şablon Inter'in makinede kurulu olduğunu varsayıyordu; kurulu değilse DejaVu Sans'a düşüyordu. `kaydet.js` artık sitenin yazı tiplerini
+  (`data/fontlar`) yüklüyor, başlıklar sitedeki gibi Manrope. Video üretimi tarayıcı gerektirdiği için bu ortamda çalıştırılamadı; 451 modelin 2487 sorun kartının
+  video verisi ve paylaşım metni hatasız üretildi, hiçbir sorun adı 60 karakteri aşmıyor.
+
+### Sorunsuz bulunanlar
+
+- 106 birim testi geçiyor (kırık iç bağlantı, kaynak sızıntısı, yazım kuralları, dağıtım dosyaları dahil). Kırık iç bağlantı ve eksik sayfa yok.
+- Her sayfada tek `h1`, başlık sırası atlamıyor, alt metni eksik görsel yok, yinelenen başlık ya da açıklama yok; her sayfada kanonik adres ve Open Graph var.
+- CSP satır içi stil ya da betik içermiyor; sayfalar dışarıya istek atmıyor. Sayfa ağırlığı küçük: model sayfası ~20 KB HTML, ortak `dizin.js` 93 KB, yazı tipleri 188 KB (bir kez önbelleğe alınır), `og.png` 332 KB.
+
+### Kaynak sayısı (sitede gösterilmez)
+
+Kaynak bağlantıları kullanıcı kararıyla sitede yayınlanmıyor ("Yayın hazırlığı" bölümü); sayım veritabanından yapıldı. 946 sorunun (aile sorunları dahil):
+
+| Farklı kaynak sitesi | Sorun |
+|---|---|
+| 1 | 388 (tamamı andcetin.com; 19. aşamada tek başına yeterli sayıldı) |
+| 2 | 191 |
+| 3 | 173 |
+| 4 | 90 |
+| 5 ve üstü | 104 |
+
+4-5 kaynak hedefine göre 752 sorun eksik; 4 ve üstü farklı siteyle desteklenen 194 sorun var.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.
@@ -2042,3 +2086,4 @@ Kullanıcının isteğiyle Caronic adı ve gösterge logosu geri kondu. `data/si
 18. **22. aşama sonrası:** (a) Derin tarama modele özgü sorunu hiç olmayan 188 sayfaya kaydırılmalı (Türkiye'de ilanı çok olanlardan başlayarak); bu sayfalar şu an dizine kapalı. (b) DonanımHaber model ana konuları sayfa sayfa okunarak (curl ile düz okunabiliyor) tekrar eden şikâyetler çıkarılabilir; yöneticilerin özet mesajları (ör. Astra K kolon kilidi bülteni E172113370) iyi bir ikinci kaynak. (c) Sandero II far / sinyal kolu, Taliant SOS uyarısı ve i30 PD fren desteği geri çağırması için nesle ve Türkiye'ye özgü ikinci kaynak aranabilir.
 19. **23. aşama sonrası:** (a) Yayında gelen "eksik sorun" bildirimleri aynı iki bağımsız kaynak kuralıyla doğrulanıp eklenmeli; bu, aramayla bulunamayan sorunlara ulaşmanın en verimli yolu. (b) (24. aşamada yapıldı.) (c) DonanımHaber model ana konuları `oku.py dh` ile sayfa sayfa okunarak devam edilebilir.
 20. **24. aşama sonrası:** (a) Alan adı, iletişim adresi ve bildirim formu `YAYIN.md` tablosundaki gibi verilince site yayına hazır. (b) Kia Sportage QL (2015-2018) ve QL makyaj / NQ5 (2018-) ayrı sayfalarda; bir QL model geneli kaydı açılırsa birleşir. (c) Lisanslı model fotoğrafları eklenene kadar kasa tipi çizimi gösteriliyor.
+21. **27. aşama sonrası:** (a) `tests/tarayici/test_site.js` tarayıcısı olan bir makinede (ya da yayından sonra `*.pages.dev` adresinde) çalıştırılıp telefon / tablet / masaüstü görünümü gerçek tarayıcıda doğrulanmalı. (b) İlk video Playwright'ın çalıştığı bir makinede üretilip yazı tipi ve güvenli alan kontrol edilmeli. (c) 4-5 kaynak hedefi için önce 1 siteyle (andcetin) ve 2 siteyle desteklenen sorunlara ek kaynak aranmalı.
