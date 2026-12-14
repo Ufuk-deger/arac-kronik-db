@@ -246,15 +246,38 @@ def gorsel_html(g, kok, buyuk=False):
     return f'<figure class="gorsel cizim" data-kasa="{tip}">{kasa_svg(tip)}</figure>'
 
 
-def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", ust_ara=True):
-    kok = "../" * derinlik
+def kirp(metin, sinir=158):
+    """Meta açıklamayı arama sonucunda kesilmeyecek uzunluğa indirir; kelime ortasından kesmez."""
+    metin = " ".join(metin.split())
+    if len(metin) <= sinir:
+        return metin
+    kesik = metin[:sinir - 1].rsplit(" ", 1)[0].rstrip(" ,;:–-")
+    return kesik + "…"
+
+
+def model_aciklamasi(ad_tam, sorun_say, adlar, sinir=158):
+    """Model sayfası açıklaması: sabit giriş, ardından sığdığı kadar tam sorun adı (yarım ad yazılmaz)."""
+    metin = f"{ad_tam} için bilinen {sorun_say} kronik sorun: belirtiler, risk ve tahmini kilometre."
+    ekler = []
+    for ad in adlar:
+        aday = metin + " " + ", ".join(ekler + [ad.rstrip(".")]) + "."
+        if len(aday) > sinir:
+            break
+        ekler.append(ad.rstrip("."))
+    return (metin + " " + ", ".join(ekler) + ".") if ekler else kirp(metin, sinir)
+
+
+def sayfa(ayar, derinlik, baslik, aciklama, govde, kanonik, ekbas="", sinif="", ust_ara=True, kok=None):
+    # kok verilmezse bağlantılar göreli kurulur; 404 sayfası her adreste açıldığı için kökten ("/") kurar
+    kok = "../" * derinlik if kok is None else kok
     ara_html = ""
     if ust_ara:
         ara_html = ('<div class="ust-ara" role="search"><label class="gizli" for="ust-ara-kutu">Araç ara</label>'
                     '<svg class="ara-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
                     '<input id="ust-ara-kutu" class="ara-girdi" type="search" placeholder="Marka, model ya da motor ara" '
-                    'autocomplete="off" enterkeyhint="search" data-ara>'
-                    '<ul class="oneriler" data-oneriler hidden></ul></div>')
+                    'autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" '
+                    'aria-controls="ust-ara-oneriler" data-ara>'
+                    '<ul class="oneriler" id="ust-ara-oneriler" role="listbox" aria-label="Öneriler" data-oneriler hidden></ul></div>')
     return f"""<!doctype html>
 <html lang="tr">
 <head>
@@ -537,8 +560,9 @@ def uret(hedef=VARSAYILAN_HEDEF):
     for g in gruplar:
         ad_tam = f"{g['marka']} {g['taban']} ({g['yil']})"
         baslik = basliga_ad(f"{ad_tam} kronik sorunları", ayar)
-        ilk = ", ".join(c["s"]["sorun_adi"] for c in g["kartlar"][:2])[:150]
-        aciklama = f"{ad_tam} için bilinen {g['sorun_say']} kronik sorun: belirtiler, risk ve tahmini kilometre. {ilk}"[:300]
+        if len(baslik) > 65:   # uzun adlarda site adı düşer, model adı arama sonucunda kesilmesin
+            baslik = f"{ad_tam} kronik sorunları"
+        aciklama = model_aciklamasi(ad_tam, g["sorun_say"], [c["s"]["sorun_adi"] for c in g["kartlar"]])
         motorlar, kartlar = g["motorlar"], g["kartlar"]
         kardes = [x for x in markalar[g["marka"]]["gruplar"] if x is not g and aile_adi(x["taban"]) == aile_adi(g["taban"])]
         kardes_html = ""
@@ -593,8 +617,13 @@ def uret(hedef=VARSAYILAN_HEDEF):
                  f'<header class="marka-bas">{logo_html(marka, "logo-b")}<div><h1>{e(marka)}</h1>'
                  f'<p class="model-meta"><span>{len(b["gruplar"])} model ve nesil</span><span>{sum(g["sorun_say"] for g in b["gruplar"])} sorun kaydı</span></p></div></header>'
                  f'<div class="model-bloklar">{bloklar}</div>')
+        marka_ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": adres},
+            {"@type": "ListItem", "position": 2, "name": marka, "item": adres + b["yol"] + "/"}]}, ensure_ascii=False).replace("</", "<\\/")
+        model_adlari = ", ".join(dict.fromkeys(aile_adi(g["taban"]) for g in sirali))
         yaz(b["yol"], sayfa(ayar, 1, basliga_ad(f"{marka} kronik sorunları: model ve yıla göre", ayar),
-                            f"{marka} modellerinin bilinen kronik sorunları, model ve üretim yılına göre.", govde, adres + b["yol"] + "/"))
+                            kirp(f"{marka} modellerinin bilinen kronik sorunları, model ve üretim yılına göre: {model_adlari}."),
+                            govde, adres + b["yol"] + "/", f'<script type="application/ld+json">{marka_ld}</script>\n'))
 
     def marka_izgara(kok):
         return '<ul class="markalar">' + "".join(
@@ -602,7 +631,7 @@ def uret(hedef=VARSAYILAN_HEDEF):
             f'<span class="mrk-say">{len(b["gruplar"])} model</span></a></li>'
             for m, b in sorted(markalar.items(), key=lambda x: x[0].lower())) + "</ul>"
 
-    yaz("markalar", sayfa(ayar, 1, basliga_ad("Markalar", ayar), "Kronik sorunları listelenen tüm markalar.",
+    yaz("markalar", sayfa(ayar, 1, basliga_ad("Markalar", ayar), f"Kronik sorunları listelenen {len(markalar)} marka ve {len(gruplar)} model ve nesil, alfabetik sırayla.",
                           f'<header class="sayfa-bas"><h1>Markalar</h1><p class="model-meta"><span>{len(markalar)} marka</span><span>{len(gruplar)} model ve nesil</span></p></header>'
                           f'{marka_izgara("../")}', adres + "markalar/"))
 
@@ -620,9 +649,9 @@ def uret(hedef=VARSAYILAN_HEDEF):
   <div class="ana-ara" role="search">
     <label for="ana-ara-kutu" class="gizli">Marka ve model ara</label>
     <svg class="ara-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="ana-ara-kutu" class="ara-girdi buyuk" type="search" placeholder="Clio 5, Egea 2018, Golf 7, 1.5 dCi…" autocomplete="off" enterkeyhint="search" data-ara>
+    <input id="ana-ara-kutu" class="ara-girdi buyuk" type="search" placeholder="Clio 5, Egea 2018, Golf 7, 1.5 dCi…" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ana-ara-oneriler" data-ara>
     <button type="button" class="ara-dugme" data-ara-git>Ara</button>
-    <ul class="oneriler genis" data-oneriler hidden></ul>
+    <ul class="oneriler genis" id="ana-ara-oneriler" role="listbox" aria-label="Öneriler" data-oneriler hidden></ul>
   </div>
   <div class="cipler hizli">{cipler}</div>
   <ul class="sayilar"><li><b>{len(gruplar)}</b> model ve nesil</li><li><b>{nokta_say(toplam_sorun)}</b> kronik sorun</li><li><b>{len(markalar)}</b> marka</li></ul>
@@ -637,10 +666,21 @@ def uret(hedef=VARSAYILAN_HEDEF):
     <div><span class="nasil-ikon" aria-hidden="true">3</span><h3>Kilometreni gir</h3><p>O kilometrede çıkması beklenen sorunlar işaretlenir. Ekspertizde bunlara özellikle baktır.</p></div>
   </div>
 </section>"""
-    yaz("", sayfa(ayar, 0, (f"{ayar['ad']}: araçların kronik sorunları" if ayar.get("ad") else "Araçların kronik sorunları: model, yıl ve motora göre"), f"{ayar['slogan']}. Model, yıl ve motora göre bilinen sorunlar.", govde, adres, "", "s-ana", ust_ara=False))
+    ana_ld = ""
+    if ayar.get("ad"):
+        site_ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "WebSite", "@id": adres + "#site", "name": ayar["ad"], "url": adres, "inLanguage": "tr-TR",
+             "publisher": {"@id": adres + "#kurulus"}},
+            {"@type": "Organization", "@id": adres + "#kurulus", "name": ayar["ad"], "url": adres}]}
+        if ayar.get("logo"):
+            site_ld["@graph"][1]["logo"] = adres + "icon-512.png"
+        ana_ld = '<script type="application/ld+json">' + json.dumps(site_ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+    yaz("", sayfa(ayar, 0, (f"{ayar['ad']}: araçların kronik sorunları" if ayar.get("ad") else "Araçların kronik sorunları: model, yıl ve motora göre"),
+                  kirp(f"{ayar['slogan']}. {len(markalar)} markanın {len(gruplar)} model ve neslinde bilinen kronik sorunlar: belirtiler, risk ve tahmini kilometre."),
+                  govde, adres, ana_ld, "s-ana", ust_ara=False))
 
     # sabit sayfalar
-    yaz("hakkinda", sayfa(ayar, 1, basliga_ad("Hakkında ve yöntem", ayar), "Sorunların nasıl derlendiği ve nasıl okunacağı.", f"""
+    yaz("hakkinda", sayfa(ayar, 1, basliga_ad("Hakkında ve yöntem", ayar), "Kronik sorunların hangi yöntemle derlendiği; risk, kilometre ve motor etiketlerinin nasıl okunacağı ve sınırları.", f"""
 <header class="sayfa-bas"><h1>Hakkında ve yöntem</h1></header>
 <div class="metin">
 <p>{e(ayar.get('tanitim') or (ayar.get('ad') or "Bu site") + ", ikinci el ya da sıfır araç bakan biri için Türkiye'de yaygın araçların bilinen kronik sorunlarını tek yerde toplar.")}</p>
@@ -660,18 +700,20 @@ def uret(hedef=VARSAYILAN_HEDEF):
 <h2>Hata bildirimi</h2>
 <p>{iletisim_html(ayar)}.</p>
 </div>""", adres + "hakkinda/"))
-    yaz("gizlilik", sayfa(ayar, 1, basliga_ad("Gizlilik", ayar), "Gizlilik bilgilendirmesi.", f"""
+    yaz("gizlilik", sayfa(ayar, 1, basliga_ad("Gizlilik", ayar), "Gizlilik bilgilendirmesi: site çerez kullanmaz, üyelik istemez ve ziyaretçilerden kişisel veri toplamaz.", f"""
 <header class="sayfa-bas"><h1>Gizlilik</h1></header>
 <div class="metin">
 <p>Bu site çerez kullanmaz, üyelik istemez ve ziyaretçilerden kişisel veri toplamaz. Arama kutusuna ve kilometre alanına yazdıklarınız yalnızca tarayıcınızda işlenir, bize gönderilmez.</p>
 <p>Barındırma hizmeti, tüm web sitelerinde olduğu gibi teknik güvenlik amacıyla standart sunucu kayıtları tutabilir.</p>
 <p>{iletisim_html(ayar)}.</p>
 </div>""", adres + "gizlilik/"))
+    # 404 sayfası olmayan her adreste (ör. /renault/yok/) gösterilir; bu yüzden bağlantıları kökten kurulur ve dizine girmez
     (hedef / "404.html").write_text(sayfa(ayar, 0, basliga_ad("Sayfa bulunamadı", ayar), "Sayfa bulunamadı.",
-                                          '<header class="sayfa-bas"><h1>Sayfa bulunamadı</h1></header><p>Aradığınız sayfa taşınmış ya da hiç olmamış olabilir. Yukarıdaki kutudan aracınızı arayın.</p>', adres), encoding="utf-8")
-    bugun = date.today().isoformat()
+                                          '<header class="sayfa-bas"><h1>Sayfa bulunamadı</h1></header><p>Aradığınız sayfa taşınmış ya da hiç olmamış olabilir. Yukarıdaki kutudan aracınızı arayın.</p>',
+                                          adres, '<meta name="robots" content="noindex">\n', kok="/"), encoding="utf-8")
+    # lastmod yazılmaz: her derlemede bugünün tarihi olurdu, arama motorları güvenilmez bulup yok sayar
     (hedef / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                       + "".join(f"<url><loc>{e(u)}</loc><lastmod>{bugun}</lastmod></url>\n" for u in sayfalar)
+                                       + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in sayfalar)
                                        + "</urlset>\n", encoding="utf-8")
     # Cloudflare Pages ve Netlify aynı biçimi okur: güvenlik başlıkları ve önbellek süreleri.
     (hedef / "_headers").write_text(BASLIKLAR, encoding="utf-8")
@@ -724,24 +766,31 @@ SITE_JS = r"""
     const kutu = girdi.parentElement;
     const liste = kutu.querySelector("[data-oneriler]");
     let secili = -1, sonuc = [];
+    // Ekran okuyucu için açılır liste (combobox) durumu: açık mı, ok tuşuyla hangi öneri seçili
+    const ac = (acik) => { liste.hidden = !acik; girdi.setAttribute("aria-expanded", String(acik)); if (!acik) girdi.removeAttribute("aria-activedescendant"); };
     const ciz = () => {
-      sonuc = bul(girdi.value); secili = -1; liste.textContent = "";
-      if (!girdi.value.trim()) { liste.hidden = true; return; }
+      sonuc = bul(girdi.value); secili = -1; liste.textContent = ""; girdi.removeAttribute("aria-activedescendant");
+      if (!girdi.value.trim()) { ac(false); return; }
       if (!sonuc.length) {
         const li = document.createElement("li"); li.className = "oneri-yok";
+        li.setAttribute("role", "option"); li.setAttribute("aria-disabled", "true");
         li.textContent = "Eşleşen araç yok. Yalnızca model adını yazmayı deneyin (ör. clio, egea).";
         liste.append(li);
       }
-      for (const d of sonuc) {
-        const li = document.createElement("li");
+      sonuc.forEach((d, i) => {
+        const li = document.createElement("li"); li.setAttribute("role", "presentation");
         const a = document.createElement("a"); a.href = git(d.u);
+        a.id = liste.id + "-" + i; a.setAttribute("role", "option"); a.tabIndex = -1;
         a.innerHTML = '<span class="o-ad"></span><span class="o-yil"></span><span class="o-say"></span>';
         a.children[0].textContent = d.a; a.children[1].textContent = d.y; a.children[2].textContent = d.s + " sorun";
         li.append(a); liste.append(li);
-      }
-      liste.hidden = false;
+      });
+      ac(true);
     };
-    const isaretle = () => liste.querySelectorAll("a").forEach((a, i) => a.classList.toggle("aktif", i === secili));
+    const isaretle = () => liste.querySelectorAll("a").forEach((a, i) => {
+      a.classList.toggle("aktif", i === secili); a.setAttribute("aria-selected", String(i === secili));
+      if (i === secili) { girdi.setAttribute("aria-activedescendant", a.id); a.scrollIntoView({ block: "nearest" }); }
+    });
     const ilkeGit = () => { if (sonuc.length) location.href = git(sonuc[Math.max(0, secili)].u); else { ciz(); girdi.focus(); } };
     girdi.addEventListener("input", ciz);
     girdi.addEventListener("focus", () => { if (girdi.value.trim()) ciz(); });
@@ -750,11 +799,11 @@ SITE_JS = r"""
       if (ev.key === "ArrowDown" && n) { secili = (secili + 1) % n; isaretle(); ev.preventDefault(); }
       else if (ev.key === "ArrowUp" && n) { secili = (secili - 1 + n) % n; isaretle(); ev.preventDefault(); }
       else if (ev.key === "Enter") { ilkeGit(); ev.preventDefault(); }
-      else if (ev.key === "Escape") { liste.hidden = true; }
+      else if (ev.key === "Escape") { ac(false); }
     });
     const dugme = kutu.querySelector("[data-ara-git]");
     if (dugme) dugme.addEventListener("click", () => { sonuc = bul(girdi.value); ilkeGit(); });
-    document.addEventListener("click", (ev) => { if (!kutu.contains(ev.target)) liste.hidden = true; });
+    document.addEventListener("click", (ev) => { if (!kutu.contains(ev.target)) ac(false); });
   }
 
   // ---- model sayfası: motor ve kilometre süzgeci
@@ -811,7 +860,7 @@ STIL = r"""/* Modern uygulama görünümü. Beyaz üst şerit + arama, gri zemin
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --zemin: #0c111d; --yuzey: #161b26; --yuzey-2: #1f242f; --yazi: #f5f5f6; --soluk: #94969c; --cizgi: #252b37; --cizgi-koyu: #333741;
-    --ana: #4f8cff; --ana-koyu: #6ea1ff; --ana-acik: #172554; --ana-yazi: #ffffff;
+    --ana: #4f8cff; --ana-koyu: #6ea1ff; --ana-acik: #172554; --ana-yazi: #0c111d;
     --yuksek: #fda29b; --yuksek-z: #3b1210; --yuksek-c: #912018;
     --orta: #fec84b; --orta-z: #3a2606; --orta-c: #93370d;
     --dusuk: #75e0a7; --dusuk-z: #0b2e1e; --dusuk-c: #085d3a;
@@ -822,7 +871,7 @@ STIL = r"""/* Modern uygulama görünümü. Beyaz üst şerit + arama, gri zemin
 }
 :root[data-theme="dark"] {
   --zemin: #0c111d; --yuzey: #161b26; --yuzey-2: #1f242f; --yazi: #f5f5f6; --soluk: #94969c; --cizgi: #252b37; --cizgi-koyu: #333741;
-  --ana: #4f8cff; --ana-koyu: #6ea1ff; --ana-acik: #172554; --ana-yazi: #ffffff;
+  --ana: #4f8cff; --ana-koyu: #6ea1ff; --ana-acik: #172554; --ana-yazi: #0c111d;
   --yuksek: #fda29b; --yuksek-z: #3b1210; --yuksek-c: #912018;
   --orta: #fec84b; --orta-z: #3a2606; --orta-c: #93370d;
   --dusuk: #75e0a7; --dusuk-z: #0b2e1e; --dusuk-c: #085d3a;
@@ -854,7 +903,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .logo-isaret svg { width: 34px; height: 34px; }
 .ust-ara { position: relative; flex: 1 1 18rem; min-width: 0; max-width: 28rem; }
 .ust-nav { display: flex; gap: 22px; margin-left: auto; font-weight: 600; font-size: 0.93rem; }
-.ust-nav a { color: var(--soluk); }
+.ust-nav a { color: var(--soluk); display: inline-flex; align-items: center; min-height: 44px; }
 .ust-nav a:hover { color: var(--yazi); text-decoration: none; }
 .ara-ikon { position: absolute; left: 12px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: var(--soluk); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
 .ara-girdi { width: 100%; font: inherit; font-size: 0.95rem; padding: 9px 12px 9px 38px; min-height: 42px; border-radius: 10px; border: 1px solid var(--cizgi-koyu); background: var(--yuzey-2); color: var(--yazi); }
@@ -889,7 +938,7 @@ main > * { min-width: 0; }
 .sayilar b { color: var(--yazi); font-family: var(--f-baslik); font-size: 1.05rem; margin-right: 4px; font-variant-numeric: tabular-nums; }
 .blok { display: grid; gap: 14px; }
 .blok-bas { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-.blok-link { font-weight: 600; font-size: 0.93rem; }
+.blok-link { font-weight: 600; font-size: 0.93rem; display: inline-flex; align-items: center; min-height: 44px; }
 
 /* model kartları (görselli) */
 .mkartlar { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); }
@@ -933,11 +982,11 @@ main > * { min-width: 0; }
 
 /* model sayfası */
 .iz { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 0.88rem; color: var(--soluk); }
-.iz a { color: var(--soluk); }
+.iz a { color: var(--soluk); display: inline-flex; align-items: center; min-height: 32px; }
 .model-bas { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 20px 28px; align-items: center; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 20px; padding: 18px; box-shadow: var(--golge); }
 .model-bas .gorsel { border-radius: 14px; }
 .model-bilgi { display: grid; gap: 8px; align-content: center; }
-.model-marka { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.92rem; color: var(--soluk); justify-self: start; }
+.model-marka { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.92rem; color: var(--soluk); justify-self: start; min-height: 32px; }
 .model-marka .logo-k { width: 20px; height: 20px; color: var(--yazi); }
 .model-meta { margin: 0; display: flex; flex-wrap: wrap; color: var(--soluk); font-size: 0.95rem; }
 .model-meta span + span::before { content: "·"; margin-inline: 8px; }
@@ -995,8 +1044,8 @@ main > * { min-width: 0; }
 .alt-ic { padding-block: 28px 36px; display: grid; gap: 10px; }
 .alt p { margin: 0; }
 .alt-ad { font-family: var(--f-baslik); font-weight: 800; color: var(--yazi); font-size: 1rem; margin-bottom: 4px !important; }
-.alt-baglanti { display: flex; flex-wrap: wrap; gap: 6px 20px; }
-.alt-baglanti a { color: var(--yazi); font-weight: 500; }
+.alt-baglanti { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.alt-baglanti a { color: var(--yazi); font-weight: 500; display: inline-flex; align-items: center; min-height: 44px; }
 .alt-not { font-size: 0.8rem; }
 .secilebilir { user-select: all; }
 

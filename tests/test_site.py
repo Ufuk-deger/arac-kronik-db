@@ -128,7 +128,8 @@ class BaglantiTest(unittest.TestCase):
                 if re.match(r"^(https?:|mailto:|tel:|#|data:)", adres):
                     continue
                 yol = adres.split("#")[0].split("?")[0]
-                hedef = (sayfa.parent / yol).resolve()
+                # kökten bağlantı ("/stil.css") site klasörüne göre çözülür
+                hedef = (self.hedef / yol.lstrip("/")).resolve() if yol.startswith("/") else (sayfa.parent / yol).resolve()
                 if hedef.is_dir():
                     hedef = hedef / "index.html"
                 if not hedef.exists():
@@ -150,6 +151,43 @@ class BaglantiTest(unittest.TestCase):
                 if 'rel="canonical"' in etiket or 'type="application/ld+json"' in etiket:
                     continue
                 self.assertNotRegex(etiket, r'(?:href|src)="https?://', f"{sayfa}: {etiket}")
+
+    def test_meta_aciklama_ve_yapisal_veri(self):
+        """Her sayfada 160 karakteri aşmayan, kelime ortasında kesilmeyen açıklama; dizinlenen sayfalarda geçerli JSON-LD."""
+        import html as h
+        for sayfa in self.hedef.rglob("*.html"):
+            metin = sayfa.read_text(encoding="utf-8")
+            aciklama = h.unescape(re.search(r'<meta name="description" content="([^"]*)"', metin).group(1))
+            self.assertLessEqual(len(aciklama), 160, sayfa)
+            self.assertRegex(aciklama, r"[.…]$", sayfa)
+            ld = re.findall(r'<script type="application/ld\+json">(.*?)</script>', metin, re.S)
+            for parca in ld:
+                json.loads(parca)
+            ust = sayfa.relative_to(self.hedef).parts[0]
+            if 'content="noindex' not in metin and ust not in ("markalar", "hakkinda", "gizlilik"):
+                self.assertTrue(ld, sayfa)
+
+    def test_arama_onerileri_erisilebilir(self):
+        """Arama kutuları combobox olarak işaretli ve öneri listesine bağlı; betik seçili öneriyi bildirir."""
+        for yol in ("index.html", "renault/index.html"):
+            metin = (self.hedef / yol).read_text(encoding="utf-8")
+            for girdi in re.findall(r"<input[^>]*data-ara[^>]*>", metin):
+                self.assertIn('role="combobox"', girdi)
+                liste = re.search(r'aria-controls="([^"]+)"', girdi).group(1)
+                self.assertIn(f'id="{liste}" role="listbox"', metin)
+        betik = (self.hedef / "site.js").read_text(encoding="utf-8")
+        self.assertIn("aria-activedescendant", betik)
+        self.assertIn("aria-expanded", betik)
+
+    def test_404_her_derinlikte_calisir(self):
+        """404 sayfası olmayan her adreste gösterilir; stil, betik ve menü bağlantıları kökten kurulmalı, sayfa dizine girmemeli."""
+        html = (self.hedef / "404.html").read_text(encoding="utf-8")
+        for adres in re.findall(r'(?:href|src)="([^"]+)"', html):
+            if re.match(r"^(https?:|mailto:|#|data:)", adres):
+                continue
+            self.assertTrue(adres.startswith("/"), adres)
+        self.assertIn('data-kok="/"', html)
+        self.assertIn('name="robots" content="noindex"', html)
 
     def test_dagitim_dosyalari(self):
         for ad in ("_headers", "robots.txt", "sitemap.xml", "404.html"):
