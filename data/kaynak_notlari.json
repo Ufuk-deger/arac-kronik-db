@@ -1435,6 +1435,276 @@
    "sorun": "BMW | 5 Serisi (G30, 2017-2023) | Tüm motorlar (model geneli) :: 120-140 km/s arasında titreşim",
    "url": "https://g30.bimmerpost.com/forums/showthread.php?p=28934869",
    "not": "G30 5 Serisi sahipleri (2021 G30 LCI, 2017 530e ve iki G30 daha) ~140 km/s sabit hızda gelip giden titreşimi, balans, rot ayarı, yol kuvveti testi ve birden çok lastik setinin sorunu çözmediğini anlatıyor; kök neden kesinleşmemiş (aks mili, diferansiyel ya da arka süspansiyon tasarımı şüphesi)."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Akü, start-stop, motor ve şanzıman arızaları",
+   "url": "https://forum.donanimhaber.com/cherry-tiggo-8-magduriyeti--162017695",
+   "not": "Ağustos 2025 tarihli başlıkta 2 yaşındaki Tiggo 8 Pro'nun yolda giderken triger zincirinin koptuğu ve Chery'nin motor değişimi önerdiği anlatılıyor (yalnız zincir alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Akü, start-stop, motor ve şanzıman arızaları",
+   "url": "https://www.sikayetvar.com/chery/yeni-chery-tiggo-8-proda-motor-ariza-lambasi-yanmasi-ve-tekleme-sorunu",
+   "not": "2024 model Tiggo 8 Pro'da yaklaşık 25.000 km'de motor arıza lambası yanıp hızlanırken tekleme başladığı anlatılıyor (motor tekleme alt sorunu)."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Akü, start-stop, motor ve şanzıman arızaları",
+   "url": "https://t-j.ru/guide/chery-tiggo-7-pro-max-plus/",
+   "not": "Tiggo 7 Pro 1.5 ACTECO'da 5.000 km'de tekleme ve motor değişimi, Pro Max 1.6'da motor beyni değişimi, 2021 Tiggo 7 Pro'larda 15-64 bin km'de CVT arızaları ve değişimleri derleniyor (motor ve şanzıman alt sorunları; akü, start-stop, su pompası ve disk anılmıyor)."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Ekran, kamera, park sensörü ve hava yastığı arızaları",
+   "url": "https://www.sikayetvar.com/en/chery-us/chery-tiggo-8-pro-screen-goes-blank-while-driving-cameras-fail",
+   "not": "Tiggo 8 Pro sahibi (Gana, yıl belirtilmemiş) multimedya sisteminin sürüşte tamamen kapandığını, ekranların karardığını ve geri vites ile direksiyon çevirince kameraların çalışmadığını yazıyor."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Ekran, kamera, park sensörü ve hava yastığı arızaları",
+   "url": "https://www.sikayetvar.com/en/chery-us/chery-tiggo-7-pro-defective-airbag-wiring-refusal-for-replacement",
+   "not": "Temmuz 2023'te alınan Tiggo 7 Pro Luxury'de Ekim 2024'te hava yastığı uyarısı yandığı, serviste hava yastığı kablo demetinde üretim hatası bulunup tüm demetin değiştirilmesi önerildiği anlatılıyor."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Ekran, kamera, park sensörü ve hava yastığı arızaları",
+   "url": "https://t-j.ru/guide/chery-tiggo-7-pro-max-plus/",
+   "not": "Tiggo 7 Pro Max'te multimedya ekranı ve gösterge panelinin zaman zaman karardığı, klima panelinin kapandığı, klima kompresörünün tekrar tekrar değiştiği ve geri görüş kamerasının nemlenip garantiden değiştiği yazıyor."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Su girmesi, boya, pas ve işçilik kusurları",
+   "url": "https://www.milligazete.com.tr/haber/16474062/chery-tiggo-7-pro-alanlar-bin-pisman-bu-sefer-de-ici-gol-oldu",
+   "not": "18 Eylül 2023 tarihli haberde bir Tiggo 7 Pro sahibinin şiddetli yağmurda aracın içine su dolduğunu gösteren videosu aktarılıyor (su girmesi alt sorunu; yıl belirtilmemiş)."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Su girmesi, boya, pas ve işçilik kusurları",
+   "url": "https://t-j.ru/guide/chery-tiggo-7-pro-max-plus/",
+   "not": "Tiggo 7 Pro / Pro Max için sunroof contasından tavan lambasına su damlaması, arka kapı altlarında boya kabarması ve pas (2021'de ek conta eklendi), çatlayan arka stoplar, 16-43 bin km'de direksiyon kutusu arızası ve çatlayan koltuk döşemeleri anlatılıyor."
+  },
+  {
+   "sorun": "Chery | Tiggo 7 / Tiggo 8 (2020-) | Tüm motorlar (model geneli) :: Su girmesi, boya, pas ve işçilik kusurları",
+   "url": "https://www.sikayetvar.com/en/chery-us/chery-tiggo-8-pro-max-rust-and-corrosion-problem-on-new-car",
+   "not": "Kasım 2025'te sıfır alınan Tiggo 8 Pro Max'te teslimden beş gün sonra kapı çevrelerinde pas ve korozyon başladığı şikâyet ediliyor (pas alt sorunu)."
+  },
+  {
+   "sorun": "Chevrolet | Aveo (T300, 2012-2013) | Tüm motorlar (model geneli) :: Hararet göstergesi yok",
+   "url": "https://m.carcomplaints.com/Chevrolet/Sonic/2012/cooling_system/water_pump_leakage.shtml",
+   "not": "Aveo T300'ün ABD adı olan 2012 Chevrolet Sonic'in sahibi (İsrail, Nisan 2015, ~85.000 km) araçta hararet göstergesi olmadığını, uyarı lambası yandığında motorun çoktan ısınıp silindir kapağının hasar gördüğünü yazıyor."
+  },
+  {
+   "sorun": "Chevrolet | Aveo (T300, 2012-2013) | Tüm motorlar (model geneli) :: Hararet göstergesi yok",
+   "url": "https://www.iatn.net/techhelp/71/6515/2014-chevrolet-sonic-ls-1-8l",
+   "not": "Teknisyen ağındaki vaka kaydı 2014 Chevrolet Sonic LS 1.8'de (T300) hararet göstergesi bulunmadığını, yalnız uyarı lambasına güvenildiğini belirtiyor (yalnız önizleme okunabildi)."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Hibritte elektrik-benzin geçişinde silkeleme",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/citroen-c3-aircross-hybrid-136-compact-performant",
+   "not": "C3 Aircross Hybrid 136 için bazı kullanıcıların benzinli motor yeniden devreye girerken sarsıntı (à-coups) bildirdiği yazıyor; model yılı ayrımı yapılmıyor."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Hibritte elektrik-benzin geçişinde silkeleme",
+   "url": "https://www.fiches-auto.fr/essai-citroen/moteur-essai-763-3-citroen-c3-aircross-ii-_-1l2-puretech-hybrid-e-dcs6-_-145.php",
+   "not": "Yeni C3 Aircross (2025) 1.2 PureTech Hybrid e-DCS6 145 testinde, batarya düşükken şanzıman yönetiminin tereddüt ettiği ve tempo artınca sarsıntılar (à-coups) olduğu yazıyor; 145'in eski 136 ile aynı mekanik olduğu belirtiliyor."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Tekerlek tarafından 'çıt çıt' sesi ve yangın riski",
+   "url": "https://www.quechoisir.org/actualite-stellantis-des-dizaines-de-milliers-de-voitures-concernees-par-plusieurs-rappels-n175390/",
+   "not": "22 Şubat 2024 - 22 Aralık 2025 arası üretilen 48V hibrit (100/136 PS) C3 Aircross'ların, partikül filtresinin 48V marş-jeneratör kapağına 10 mm'den yakın durması ve ıslakta elektrik arkı oluşması nedeniyle yangın riskiyle geri çağrıldığını yazıyor (yalnız yangın riski alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Motor arızası, vites sarsıntısı, erken start-stop",
+   "url": "https://www.fiches-auto.fr/fiabilite-citroen/fiabilite-683-pannes-citroen-c4.php",
+   "not": "C4 X'in de türediği C4 III (2021-) için 1.2 PureTech'te motor stop etme ve zamanlama sorunları, 2025'te motor beyni (ECU) yazılımı hatası nedeniyle geri çağırma ve özellikle e-DCS6 hibrit şanzımanda vites sorunları bildiriliyor; start-stop'un erken kapatması anılmıyor."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Boya soyulması, pas, disk eğilmesi ve su girmesi",
+   "url": "https://www.sikayetvar.com/citroen/stop-lambasi-su-almasi-ve-garanti-kapsami-disi-tutulmasi",
+   "not": "Citroen C4 X (You) sahibi Aralık 2025'te stop lambasına su girdiğini, lambanın sonunda çalışmaz hale geldiğini ve servisin garantiyi reddettiğini yazıyor; benzer km'deki en az dört C4 X'te aynı sorunun olduğunu belirtiyor."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Boya soyulması, pas, disk eğilmesi ve su girmesi",
+   "url": "https://www.sikayetvar.com/en/citroen-us/new-citroen-c4x-rust-and-paint-defects-found-demand-replacement",
+   "not": "Kasım 2025'te teslim alınan sıfır C4 X'te yaklaşık 2.500 km'de bagajdaki stepne yuvasında pas ve renk farkı, arka kapı içi ve arka çamurlukta boya dalgalanması bulunduğu anlatılıyor."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Klima, kamera, hız sabitleyici ve asistan arızaları",
+   "url": "https://www.fiches-auto.fr/fiabilite-citroen/fiabilite-683-pannes-citroen-c4.php",
+   "not": "C4 X'in türediği C4 III (2021-) için geri görüş kamerasının siyah, donuk ya da gecikmeli görüntü verdiği, hız sabitleyicinin devreye girmediği (1.2 PureTech 100), sürüş asistanı arızaları ve sıcak yazda klimanın yetersiz kaldığı (ë-C4) sahip bildirimleri var."
+  },
+  {
+   "sorun": "Citroen | C5 Aircross (2019-) | Tüm motorlar (model geneli) :: Tavanda boya atması",
+   "url": "https://www.sikayetvar.com/en/citroen-us/citroen-c5-aircross-2020-roof-paint-peeling-and-warranty-refusal-issue",
+   "not": "2020 model C5 Aircross'ta 55.000 km'de tavan boyasının atmaya başlayıp yayıldığı, garanti dışı sayıldığı ve 2019 modellerde ücretsiz onarım yapıldığının söylendiği şikâyet (Kasım 2025)."
+  },
+  {
+   "sorun": "Citroen | C5 Aircross (2019-) | Tüm motorlar (model geneli) :: Tavanda boya atması",
+   "url": "https://www.sikayetvar.com/en/citroen-us/citroen-denied-roof-paint-defect-on-my-c5-aircross-despite-clear-evidence",
+   "not": "Kasım 2023'te sıfır alınan C5 Aircross'ta garanti bitmeden tavanda dört noktada boya atması olduğu, Citroen'in bunu çevresel etkene bağladığı şikâyet (Aralık 2024)."
+  },
+  {
+   "sorun": "Citroen | C5 Aircross (2019-) | Tüm motorlar (model geneli) :: Tavanda boya atması",
+   "url": "https://forum.donanimhaber.com/sizce-hangi-c5-aircross--159942157",
+   "not": "Kasım 2024 tarihli C5 Aircross başlığında kullanıcılar çift renkli PSA tavan boyalarının kronik olarak attığını yazıyor; bir 2019 sahibi kendi aracında sorun olmadığını belirtiyor."
+  },
+  {
+   "sorun": "Citroen | ë-C3 Aircross (2024-) | Elektrik (44 kWh LFP, 113 PS) :: Çekiş sistemi, batarya, şarj soketi ve fren uyarıları",
+   "url": "https://www.sikayetvar.com/en/stellantis-us/citroen-e-c3-aircross-problem-twosystem-failures-in-threemonths",
+   "not": "Temmuz 2025'te Antalya'da alınan ë-C3 Aircross'ta Ağustos 2025'te elektrik motoru 'System failure' uyarısı, Ekim 2025'te 'Electric Drive System Failure' uyarısıyla aracın çalışmayıp çekiciyle servise götürüldüğü anlatılıyor (çekiş sistemi ve çalışmama alt sorunları)."
+  },
+  {
+   "sorun": "Citroen | ë-C3 Aircross (2024-) | Elektrik (44 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "url": "https://ev-database.org/car/2224/Citroen-e-C3-Aircross-Comfort-Range-44-kWh",
+   "not": "ë-C3 Aircross 44 kWh için WLTP menzil 301-309 km, ısı pompası 'yok'; -10°C'de ısıtma açıkken gerçek menzil tahmini şehirde 245, otoyolda (110 km/s) 170, karma 205 km."
+  },
+  {
+   "sorun": "Citroen | ë-C3 Aircross (2024-) | Elektrik (44 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "url": "https://www.autoexpress.co.uk/citroen/e-c3-aircross",
+   "not": "ë-C3 Aircross incelemesi ısı pompası olmamasını eksi olarak sayıyor ve sıcaklık sıfıra yaklaşınca menzilin daha da düşeceğini yazıyor."
+  },
+  {
+   "sorun": "Citroen | ë-C3 Aircross (2024-) | Elektrik (44 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "url": "https://www.caradisiac.com/voyager-a-130-km-h-en-citroen-e-c3-l-hiver-a-trois-un-enfer-213402.htm",
+   "not": "Ocak 2025'te aynı platform ve bataryayı paylaşan ë-C3 ile ~0°C'de üç kişi ve 130 km/s'de yapılan testte gerçek menzilin 170 km'den başlayıp yokuşlu bölümlerde %15-80 arasında ancak 100 km'yi geçtiği ölçülüyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://www.sikayetvar.com/en/dacia-us/turbo-failure-dacia-sandero-stepway",
+   "not": "2022 model Sandero Stepway 1.0'da Kasım 2025'te gösterge panelinde çok sayıda uyarı yandıktan sonra turbonun arızalandığı, turbo kolunun çürüdüğünün söylendiği anlatılıyor (turbo alt sorunu)."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://forum.donanimhaber.com/dacia-sandero-gelen-garip-ses--159687395",
+   "not": "2021 Sandero Stepway 1.0T sahibi gaz verip bırakınca gelen sesin serviste turbodan kaynaklandığının bulunduğunu ve yazılım güncellemesiyle giderildiğini, tekrarlarsa turbonun garantiden değişeceğini yazıyor (Nisan 2025)."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://www.carwow.es/noticias/3216/fallo-motor-dacia-glp-jf-calero",
+   "not": "Ağustos 2022 haberi, ECO-G 100 (benzin/LPG) motorlu Dacia Sandero'larda göstergede motor arızası uyarısı çıkaran elektronik bir hata olduğunu ve Renault'nun çözüm hazırladığını yazıyor (LPG motor arızası alt sorunu; yıl belirtilmemiş)."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Kalkışta titreme, turbo, enjektör ve LPG arızaları",
+   "url": "https://carverif.fr/blogs/fiabilite-voitures/fiabilite-de-la-dacia-sandero-stepway-2021-analyse-complete",
+   "not": "Sandero Stepway III (2021-) için turbo wastegate titreşimi (P0299 düşük turbo basıncı) ve ECO-G'de yakıt geçişinde motorun stop ettiği bildirimleri derleniyor (düşük güvenli derleme)."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Sert direksiyon, akü ve ekran gibi elektrik arızaları",
+   "url": "https://www.fiches-auto.fr/avis-dacia/avis-unique-671-97686-dacia-sandero-3-10-tce-90-ch-cvt-7400-kms-2021-acier-stepway-confort.php",
+   "not": "2021 Sandero 3 Stepway 1.0 TCe sahibi (Temmuz 2022, 7.400 km) çok sayıda elektronik hata, ekranın sebepsiz kararması, akünün sık arızalanması ve eller serbest kit hatalarını anlatıyor; yorumcular garantinin aküyü karşılamadığını ekliyor; direksiyon sertleşmesini doğrulamıyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Sert direksiyon, akü ve ekran gibi elektrik arızaları",
+   "url": "https://www.autocentrum.pl/usterki/dacia/sandero/iii/stepway/",
+   "not": "Sandero III Stepway kullanıcı arıza kayıtlarında SOS sistemi GPS anteni hatası (30 bin km) ve hava yastığı/SOS uyarısı (çarpma sensörü, 56 bin km) var; yalnızca SOS alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Sert direksiyon, akü ve ekran gibi elektrik arızaları",
+   "url": "https://www.carbuyer.co.uk/dacia/sandero/sandero-stepway-hatchback/owner-reviews",
+   "not": "2022 Sandero Stepway Prestige sahibi aracın sık sık çalışmadığını, hiçbir elektrik donanımının çalışmadığını ve kilitlenmediğini yazıyor; genel elektrik arızası alt sorununu destekliyor, akü/ekran/direksiyon adı geçmiyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve montaj kusurları",
+   "url": "https://www.sikayetvar.com/en/dacia-us/2025-dacia-sandero-stepway-is-taking-in-water",
+   "not": "2025 Sandero Stepway sahibi Nisan 2025'te yoğun yağmurdan sonra sol ön kapının alt fitilinden içeri su girdiğini, servisin kaynağı bulamadığını anlatıyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve montaj kusurları",
+   "url": "https://www.autocentrum.pl/usterki/dacia/sandero/iii/stepway/",
+   "not": "Sandero III Stepway arıza kayıtlarında kötü oturmuş kapı fitilleri yüzünden ön ve arka sürücü tarafı kapılara su girdiği iki kullanıcı tarafından bildiriliyor; ayrıca egzoz esnek bağlantısı tıkırtısı var."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve montaj kusurları",
+   "url": "https://www.caradisiac.com/avis--modele--dacia-sandero-3-stepway/a1bae92e22e845fee80ece0fa2a27667/",
+   "not": "2022 Sandero III Stepway 1.0 ECO-G sahibi yağmurda bagajdan kabine su girip arka paspasların ıslandığını ve bunun bagaj bölgesinde üretim hatası olduğunu yazıyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve montaj kusurları",
+   "url": "https://www.sikayetvar.com/en/dacia-us/new-dacia-sandero-stepway-leaks-water-during-rain",
+   "not": "Eylül 2023'te sıfır alınan 2023 Sandero Stepway'de Kasım 2025'ten beri her yağmurda sol arka kapıdan içeri su girdiği şikâyet ediliyor."
+  },
+  {
+   "sorun": "Dacia | Sandero / Sandero Stepway (2021-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve montaj kusurları",
+   "url": "https://forum.donanimhaber.com/yeni-sandero-stepway-in-kalitesi--155302167",
+   "not": "Mart 2023 tarihli yeni Sandero Stepway kalite başlığında kullanıcılar ince kaporta, paslanan ucuz vidalar, kolay çizilen iç plastikler ve gürültülü, yalıtımı zayıf arka kapılardan söz ediyor; bireysel görüşler, su girmesi ve boya atmasından söz edilmiyor."
+  },
+  {
+   "sorun": "Daihatsu | Terios (1998-2007) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, zayıf yol tutuş",
+   "url": "https://carsguide.com.au/car-reviews/daihatsu-terios-used-review-1997-2005-28847",
+   "not": "1997-2005 Terios ikinci el incelemesi dar gövde ve yüksek ağırlık merkezi yüzünden sert virajlarda aracın devrilmeye meyilli ('tippy') olduğunu ve yaşlandıkça yedek parça bulmanın sorun olmaya başladığını söylüyor; diferansiyel uğultusundan söz etmiyor."
+  },
+  {
+   "sorun": "Daihatsu | Terios (1998-2007) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, zayıf yol tutuş",
+   "url": "https://www.irishtimes.com/life-and-style/motors/buying-a-used-daihatsu-terios-1.1013406",
+   "not": "İkinci el Terios rehberi ilk kasanın sarsıntılı sürüşünü ve virajda yüksek ağırlık merkezinden kaynaklanan dengesizlik hissini anlatıyor; diferansiyel ve parça konusu yok."
+  },
+  {
+   "sorun": "Daihatsu | Terios (1998-2007) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, zayıf yol tutuş",
+   "url": "https://www.rac.co.uk/drive/car-reviews/daihatsu/terios/terios-1997-2006/",
+   "not": "RAC 1997-2006 Terios incelemesi otoyolda derz geçişlerinde aracın zıpladığını ve direksiyonun elde tepindiğini, alıcıların özellikle arazide kullanılmış araçlarda direksiyon ve diferansiyelin durumunu kontrol etmesini öneriyor; diferansiyel uğultusunu kronik arıza olarak söylemiyor."
+  },
+  {
+   "sorun": "Daihatsu | YRV (2001-2007) | Tüm motorlar (model geneli) :: Kaporta parçası bulmak zor",
+   "url": "https://www.honestjohn.co.uk/daihatsu/yrv",
+   "not": "Honest John 2001-2006 YRV sayfasındaki okur sorusuna verilen yanıtta 'bazı parçaların bulunabilirliği sorun olacaktır' tahmini yer alıyor; kaporta parçası özelinde değil ve kesin bilgi değil."
+  },
+  {
+   "sorun": "Daihatsu | YRV (2001-2007) | Tüm motorlar (model geneli) :: Kaporta parçası bulmak zor",
+   "url": "https://www.whatcar.com/daihatsu/yrv/hatchback/used-review/n314/reliability",
+   "not": "What Car? 2001-2005 YRV güvenilirlik bölümü sahiplerin bayi ağının çok seyrek olmasından şikâyet ettiğini söylüyor; parça bulmayı dolaylı destekliyor, kaporta parçası adı geçmiyor."
+  },
+  {
+   "sorun": "Fiat | Bravo (2007-2014) | Tüm motorlar (model geneli) :: Dualogic şanzıman robotunun bozulması",
+   "url": "https://www.fiatforum.com/threads/advice-on-the-fiat-bravo-t-jet-dualogic.346837/post-3449232",
+   "not": "Bravo (2007+) T-Jet Dualogic başlığında bir sahip Dualogic'in hidrolik debriyaj ana silindirinin (MEP) arızalandığını, parçanın 713 sterlin ve onarımın toplam yaklaşık 1.400 sterlin tuttuğunu, sonrasında aracın zaman zaman geri vitese geçmediğini yazıyor; diğer iki sahip (biri 2010 1.6 Multijet) sorun yaşamamış."
+  },
+  {
+   "sorun": "Fiat | Bravo (2007-2014) | Tüm motorlar (model geneli) :: Dualogic şanzıman robotunun bozulması",
+   "url": "https://www.fiches-auto.fr/articles-auto/boites-automatiques/s-1232-boite-dualogic.php",
+   "not": "Dualogic şanzıman makalesindeki kullanıcı yorumlarında 2009 Dualogic Bravo'da 120 bin km'de debriyaj, rulman ve şanzıman takozu işlemi, 2008 Bravo 1.6 MJT'de sert geçişler anlatılıyor; robot/aktüatör arızası açıkça yok, 500'lerde boşa düşme ve şanzıman arızası var."
+  },
+  {
+   "sorun": "Fiat | Bravo (2007-2014) | Tüm motorlar (model geneli) :: EGR kapağı çatlar, soğutma suyu boşalır (2011)",
+   "url": "https://www.fiatforum.com/threads/coolant-leak.440823",
+   "not": "Bravo 2 (2007+) bölümünde 1.6 MJT sahibi plastik parçadaki küçük bir yarıktan 1.300 devrin üstünde soğutma suyu fışkırdığını yazıyor; üyeler parçayı EGR gaz soğutucusu olarak tanımlıyor, 180 bin km'lik başka bir 1.6 MJT ve 2.0 MJet'te aynı sızıntı bildiriliyor; yıl belirtilmemiş."
+  },
+  {
+   "sorun": "Fiat | Bravo (2007-2014) | Tüm motorlar (model geneli) :: EGR kapağı çatlar, soğutma suyu boşalır (2011)",
+   "url": "https://m.carcomplaints.com/Fiat/Linea/2011/cooling_system/egr_heat_exchanger_cover_rupture.shtml",
+   "not": "Aynı 1.6 motor ailesini kullanan 2011 Fiat Linea 1.6 (45 bin km) şikâyetinde EGR ısı eşanjörü kapağının yırtıldığı, Fiat'ın enjeksiyon kalıplı kapağın hatalı olduğunu bilip parçayı yeniden tasarladığı ancak geri çağırmadığı ve soğutma suyu kaybının turbo/conta hasarına yol açabileceği anlatılıyor; Bravo değil Linea."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Otomatik şanzıman beyni arızası (62TE)",
+   "url": "https://carsguide.com.au/car-advice/q-and-a/my-2016-fiat-freemont-is-stuck-in-second-gear-when-driving-97692",
+   "not": "CarsGuide soru-cevabında 2016 Freemont sahibi aracın sürüşte ikinci viteste kaldığını, akü sökülüp takılınca vitesler bir süre düzelip sonra yine ikincide kaldığını yazıyor; uzman (Nisan 2025) şanzımanın değil aktarma organı bilgisayarına veri veren sensörün ya da bilgisayarın (ECU) arızalı olabileceğini ve beyin değişiminin nihai çözüm olabileceğini söylüyor; P084B ve yağ ihmali geçmiyor."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Otomatik şanzıman beyni arızası (62TE)",
+   "url": "https://www.elektroda.com/rtvforum/topic3327815.html",
+   "not": "Freemont 2.0 Multijet AWD 62TE sahibi uzun yolda şanzımanın acil moda geçtiğini, P0732 (2. vites oranı), P0735, P0792, P1790 kodları çıktığını, şanzıman revizyonu ve selenoid bloğu değişimine rağmen sorunun sürdüğünü yazıyor; P084B ve beyin değişimi doğrulanmıyor, yıl belirtilmemiş."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: LPG'li benzinlide rölanti dalgalanması",
+   "url": "https://www.fordownersclub.com/forums/topic/129223-mk1-zetec-se-self-revving/",
+   "not": "Focus Mk1 Zetec SE sahibi rölantide devrin kendiliğinden yükseldiğini anlatıyor; üyeler yapışan rölanti hava valfini (IACV) gösteriyor, valf ve gaz kelebeği temizliği yetmeyince IACV değişimi sorunu çözmüş; LPG'den söz edilmiyor, yıl yok."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: LPG'li benzinlide rölanti dalgalanması",
+   "url": "https://groups.google.com/g/uk.rec.cars.maintenance/c/chTG-eS1kTQ",
+   "not": "2001 Focus Mk1 1.6 benzinli sahibi rölantinin 800 ile 900-1000 devir arasında dalgalandığını yazıyor; temizliğin geçici olacağı söylenip IAC valfi değiştirilince sorun büyük ölçüde gitmiş; LPG ve Zetec adı geçmiyor."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: LPG'li benzinlide rölanti dalgalanması",
+   "url": "https://classicsworld.co.uk/guides/ford-focus-mk1-buyers-guide/",
+   "not": "Focus Mk1 alım rehberi düzensiz rölantiyi kirli ya da bozuk rölanti hava valfine (IACV), enjektörlere ve sertleşen vakum hortumlarına bağlıyor; LPG ve gaz kelebeği temizliği özel olarak geçmiyor."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Merkezi kilit arızası, ön takım burçları aşınıyor",
+   "url": "https://www.fordownersclub.com/forums/topic/48275-ford-focus-mk1-common-problems-thread/",
+   "not": "Focus Mk1 yaygın sorunlar başlığında merkezi kilit arızasının sürücü kapısı kilit modülüne su girmesinden kaynaklandığı ve 'oldukça yaygın' olduğu yazıyor; burç olarak yalnızca arka salıncak burçlarının 5 yıl civarında gittiği söyleniyor, ön burç ve rot başı yok."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Merkezi kilit arızası, ön takım burçları aşınıyor",
+   "url": "https://classicsworld.co.uk/guides/ford-focus-mk1-buyers-guide/",
+   "not": "Focus Mk1 alım rehberi arızalı merkezi kilit ve elektrikli camların kontrol ünitelerine su ulaşmasından ya da kapı-gövde arası kopuk kablolardan kaynaklandığını, aşınmış rotil ve burçların ucuza değiştiğini ve direksiyon kutusu ile bağlantılarındaki aşınmanın kontrol edilmesi gerektiğini söylüyor."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Merkezi kilit arızası, ön takım burçları aşınıyor",
+   "url": "https://classics.honestjohn.co.uk/reviews/ford/focus-mk1/",
+   "not": "Honest John Classics Focus 1998-2004 rehberi 1.4/1.6'da merkezi kilidi de yöneten GEM modülünün buji parazitiyle bozulabildiğini, Eylül-Kasım 1998 üretiminde kapı mandalı geri çağırmasını ve bozuk yolda ön süspansiyondan vuruntu için servis bültenini (yay ile takoz arası lastik) anlatıyor; salıncak burcu/rot başı aşınması geçmiyor."
   }
  ],
  "celiskiler": [
