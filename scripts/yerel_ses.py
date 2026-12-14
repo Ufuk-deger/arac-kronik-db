@@ -56,13 +56,14 @@ def _ses(ad):
     return _sesler[ad]
 
 
-def sentezle(metin, ad=VARSAYILAN_SES, hiz=0.92):
-    """Metni seslendirir; (örnekler float32 -1..1, örnekleme hızı) döndürür. hiz < 1 daha hızlı konuşur (length_scale)."""
+def sentezle(metin, ad=VARSAYILAN_SES, hiz=0.92, canli=None, ritim=None):
+    """Metni seslendirir; (örnekler float32 -1..1, örnekleme hızı) döndürür. hiz < 1 daha hızlı konuşur (length_scale).
+    canli (noise_scale, model varsayılanı 0.667) ve ritim (noise_w, 0.8) büyüdükçe tonlama daha değişken, daha az düz olur."""
     from piper_tts import SynthesisConfig  # noqa: E402
     v = _ses(ad)
     tampon = io.BytesIO()
     with wave.open(tampon, "wb") as w:
-        v.synthesize_wav(okunur(metin), w, syn_config=SynthesisConfig(length_scale=hiz))
+        v.synthesize_wav(okunur(metin), w, syn_config=SynthesisConfig(length_scale=hiz, noise_scale=canli, noise_w_scale=ritim))
     tampon.seek(0)
     with wave.open(tampon) as w:
         hz = w.getframerate()

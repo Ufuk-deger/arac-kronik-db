@@ -437,8 +437,8 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --motor "1.0 TCe" --vu
 python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # modelin her motoru
 ```
 
-- Ses modelleri `.ses_modelleri/<ad>/<ad>.onnx` ve `.onnx.json` olarak durur (git dışı, ~60 MB). Varsayılan `tr_TR-fahrettin-medium`,
-  diğeri `--ses tr_TR-fettah-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
+- Ses modelleri `.ses_modelleri/<ad>/<ad>.onnx` ve `.onnx.json` olarak durur (git dışı, ~60 MB). Varsayılan `tr_TR-fettah-medium` (daha canlı tonlama:
+  `--canli 0.8 --ritim 1.1 --hiz 0.93`), diğeri `--ses tr_TR-fahrettin-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
   Modeller rhasspy/piper-voices'tan ya da k2-fsa/sherpa-onnx GitHub sürümlerindeki `vits-piper-tr_TR-<ad>-medium.tar.bz2`'den gelir.
 - Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
