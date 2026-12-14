@@ -1403,6 +1403,46 @@
       "guven": "orta",
       "ana_sayfa": "https://www.autoevolution.com/",
       "not": "Romanya merkezli, İngilizce yayın yapan otomotiv haber ve inceleme sitesi; bu yazı sahip videoları ve BriSkoda forumunu derliyor."
+    },
+    "theautopian.com": {
+      "ad": "The Autopian",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.theautopian.com/",
+      "not": "Eski Jalopnik yazarlarının kurduğu ABD otomobil haber ve yorum sitesi."
+    },
+    "tessie.com": {
+      "ad": "Tessie Stats",
+      "ulke": "US",
+      "tur": "toplayici",
+      "guven": "orta",
+      "ana_sayfa": "https://stats.tessie.com/",
+      "not": "Tesla araç takip uygulaması Tessie'nin araçlardan toplanan uyarı kodlarını ve görülme sıklığını listeleyen veritabanı."
+    },
+    "drive.com.au": {
+      "ad": "Drive (eski CarAdvice)",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.drive.com.au/",
+      "not": "Avustralya'nın köklü otomobil haber ve test sitesi."
+    },
+    "carsales.com.au": {
+      "ad": "carsales editorial",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.carsales.com.au/",
+      "not": "Avustralya'nın büyük ilan sitesinin editoryal haber bölümü."
+    },
+    "torquenews.com": {
+      "ad": "Torque News",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.torquenews.com/",
+      "not": "ABD merkezli otomotiv haber sitesi; sahip deneyimlerini ve marka haberlerini yayımlıyor."
     }
   }
 }
