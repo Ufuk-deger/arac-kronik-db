@@ -2064,6 +2064,49 @@ Kaynak bağlantıları kullanıcı kararıyla sitede yayınlanmıyor ("Yayın ha
 
 4-5 kaynak hedefine göre 752 sorun eksik; 4 ve üstü farklı siteyle desteklenen 194 sorun var.
 
+## 28. aşama: And Çetin'e tek başına dayanan sorunlara bağımsız kaynak (sürüyor)
+
+Hedef her soruna 4-5 farklı site. Önce yalnızca andcetin.com ile desteklenen 388 sorun ele alınıyor; sıra popüler modellerin (`data/site.json` `populer`) sayfalarında görünen sorunlardan, sonra en çok kayda bağlı ailelerden başlıyor. Kaynaklar sitede gösterilmemeye devam ediyor (kullanıcı kararı).
+
+### Yöntem
+
+- Her sorun için Türkçe ve yabancı kaynaklar arandı; her aday sayfa açılıp okundu ve aynı parça / belirtiyi aynı model ya da aynı motor-şanzıman ailesi ve örtüşen yıllar için anlattığı kontrol edildi (eklenen 162 adresin tamamı sayfa okunarak doğrulandı, arama özetine dayanan yok). Adres uydurulmadı; yalnızca arama sonucunda ya da okunan sayfada görülen adresler kullanıldı.
+- Aynı alan adının birden fazla sayfası tek site sayılır. Bir sorunda bir siteden en fazla iki adres eklendi.
+- Birden çok alt sorunu tek satırda toplayan andcetin sorunlarında kaynak en az ana alt sorunu doğruluyorsa eklendi; hangi alt sorunu doğruladığı not edildi.
+- Her ek adresin sayfada neyi, hangi model / motor / yıl için söylediği tek cümleyle `data/kaynak_notlari.json` içinde (`notlar`). Kaynağın sorunla uyuşmadığı noktalar aynı dosyada `celiskiler` listesinde; sorun metinleri bunlara göre değiştirilmedi.
+- Kopya ya da yapay üretilmiş görünen derleme siteleri (mymotorlist, autohints, ecutesting, europremiumparts, orbimotors, hh-autos, carwiki.de) bulunsa da eklenmedi; MyMotorList'in M15A-FKS metni And Çetin yazısıyla neredeyse aynı olduğu için bağımsız sayılmadı.
+
+### İlk dalga (80 sorun: popüler modeller ve onlara bağlı aileler)
+
+- 162 adres eklendi; 23 yeni site kayıt defterine girdi (ör. Auto Express, What Car?, alVolante, Auto Świat, ACM ve Avrupa Komisyonu, Hyundai kullanıcı kılavuzu, Team-BHP, Autocar India, Telex, Quattroruote forumu, Toyota-Club.net). Toplam site 102 → 125.
+- Farklı site sayısına göre dağılım (946 sorun, aile sorunları dahil):
+
+| Farklı kaynak sitesi | 27. aşama | Şimdi |
+|---|---|---|
+| 1 (yalnızca andcetin) | 388 | 325 |
+| 2 | 191 | 212 |
+| 3 | 173 | 183 |
+| 4 | 90 | 120 |
+| 5 ve üstü | 104 | 106 |
+
+- 4 ve üstü siteyle desteklenen sorun 194 → 226. İlk dalgadaki 80 sorundan 63'üne en az bir bağımsız site eklendi; 17'sinde (ör. DDCT soğukta 1-2. vites sesi, 7HDT300 acil mod, FireFly motor takozu, Opel 1.6T yağ soğutucusu ve supap uzaması, Corolla E170 / E210 direksiyon kolonu sesi, E210 akü ve ses yalıtımı, i20 PB direksiyon kaplini, U2 CRDi 100 bin km sonrası yağ eksiltme, 1.2 hibrit 136 yüksek rakım ve rejeneratif fren) bağımsız kaynak bulunamadı ya da arama sınırı nedeniyle henüz aranmadı (H4Dt buji erimesi ve yakıt tüketimi, 1.0 TSI CJZ termostat).
+
+### Kaynakların sorunla uyuşmadığı noktalar (sorunlar değiştirilmedi)
+
+- **Getrag 7DCT300:** 3-4 geçiş sesi şikâyetlerde 10-60 bin km arasında başlıyor, Renault "normal" diyor; volan aşınmasını anan kaynak yok. Şanzıman beyni arızası kaynakları 6 ileri kuru EDC'ye ait, bu aileye uymuyor (eklenmedi). "Yağ sızıntısı" için bulunan tek kaynakta sızan sıvı şanzıman yağ soğutucusu bağlantısından antifriz.
+- **Clio 5 1.0 TCe:** buji erimesi, klimada tekleme, katalizör, yüksek tüketim ve termostat arızasını doğrulayan kaynak yok; turbo sesi kaynaklarda çoğunlukla yazılımla çözülüyor. L'argus akü boşalmasını tüm motorlarda UPC beynine bağlıyor.
+- **Toyota M15A-FKS EGR:** Toyota nedeni klor içeren düşük kaliteli yakıta bağlıyor; tortu kurum değil sızan antifrizin bıraktığı kristal ve düşük kilometrede görülüyor. 100 bin km bilgisi yalnızca And Çetin'de.
+- **Corolla E120:** yağ eksiltme Honest John'da 2000-2005 ortası üretimi için; bir Toyota teknisyeni sorunu en çok 2000-2002 motorlarına bağlıyor. **E150 direksiyon sesi:** servis bülteni sesi direksiyonu çevirirken veriyor, çukurda değil.
+- **VAG 1.5 TSI evo kanguru etkisi:** soğuk motorla ilişkili, bazı DSG'lilerde de var; çözüm Şubat 2020 yazılımı (yeni motor sürümü değil) ve sonrasında da şikâyet sürmüş. **1.4 TSI twincharger:** kaynaklar "erime" değil segman yuvası kırılması diyor ve 122 / 125 PS tek turbolu sürümleri de sayıyor.
+- **Hyundai-Kia 7DCT:** aşırı ısınma kılavuzda arıza değil koruma modu; 2016 Tucson geri çağırması (16V628) gecikmeli kavrama için. Yokuş vakaları Hindistan'daki Seltos için ve senaryo birebir değil. Kavrama değişimi kaynaklarda genelde 100 bin km sonrası, tek raporda 12 bin km.
+- **U2 1.6 CRDi:** "rejenerasyon uyarısı yok" iddiası, resmî NX4 kılavuzundaki DPF uyarı lambasıyla çelişiyor (eksik olan rejenerasyonun sürdüğünü gösteren gösterge). AdBlue arızaları carchecker'da 2021 sonrası NX4 için. Yağ eksiltme için bulunan tek resmî kayıt farklı bir mekanizma: 2018-2020 i30 / Tucson 1.6'da yağ süzgeci tıkanması ve tandem pompa arızası (KBA geri çağırması, auto motor und sport, Şubat 2024); eklenmedi.
+- **Hyundai-Kia 1.0 T-GDI:** karbon birikimi vakaları 60-85 bin km'de sürüşü bozacak düzeyde ("nadir" değil). Turbo çatlağını anan kaynak yok (yalnızca wastegate sesi ve yağ sızıntısı).
+- **i20 / Bayon yakıt pompası:** Bayon geri çağırması 25 Ekim 2024'e kadar üretilenleri kapsıyor; kaynaklar ani durma değil uyarı lambası sonrası güç kaybı anlatıyor.
+- **Stellantis:** 1.2 hibrit yangın riskini kaynaklar motor hararetine değil BSG kapağı ile partikül filtresi borusu arasındaki arka bağlıyor. e-DCS6 sesi kaynaklarda 25-30 km/s'de tıkırtı (30-50 km/s yalnızca carchecker'da); vites seçici arızası 2024 yazına kadar üretilen şanzımanlarla sınırlı; ani durmaların şanzımandan olduğu doğrulanmadı. EV tahrik arızasında kök neden batarya kontrol ünitesi yazılımı; direksiyon ağırlaşmasını yazan kaynak yok. BlueHDi AdBlue tazminatında yıl aralığı Ocak ya da Ağustos 2014 - Ağustos 2020.
+- **VW MEB tahrik arızası:** geri çağırma haberleri direksiyon ve frenin etkilenmediğini yazıyor.
+- **Opel 1.6 SIDI turbo:** Auto Świat bu motorda ciddi arıza bulmadığını yazıyor; yağ soğutucusu ve supap uzamasını doğrulayan kaynak yok.
+- **BMW B38 VANOS:** servis bültenleri arızayı DME yazılımına ve merkez valfe de bağlıyor. **Renault-Mercedes 1.3 TCe termostat:** Autoscore küçük kaçak diyor, forum kaynağı çatlama ve conta yakmayı anlatıyor. **FireFly zinciri:** kaynak kopma değil 120 bin km üstü uzama diyor. **Duster 2024:** L'argus işçilik kalitesini övüyor, yalnızca rüzgâr sesini eleştiriyor.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.
@@ -2086,4 +2129,5 @@ Kaynak bağlantıları kullanıcı kararıyla sitede yayınlanmıyor ("Yayın ha
 18. **22. aşama sonrası:** (a) Derin tarama modele özgü sorunu hiç olmayan 188 sayfaya kaydırılmalı (Türkiye'de ilanı çok olanlardan başlayarak); bu sayfalar şu an dizine kapalı. (b) DonanımHaber model ana konuları sayfa sayfa okunarak (curl ile düz okunabiliyor) tekrar eden şikâyetler çıkarılabilir; yöneticilerin özet mesajları (ör. Astra K kolon kilidi bülteni E172113370) iyi bir ikinci kaynak. (c) Sandero II far / sinyal kolu, Taliant SOS uyarısı ve i30 PD fren desteği geri çağırması için nesle ve Türkiye'ye özgü ikinci kaynak aranabilir.
 19. **23. aşama sonrası:** (a) Yayında gelen "eksik sorun" bildirimleri aynı iki bağımsız kaynak kuralıyla doğrulanıp eklenmeli; bu, aramayla bulunamayan sorunlara ulaşmanın en verimli yolu. (b) (24. aşamada yapıldı.) (c) DonanımHaber model ana konuları `oku.py dh` ile sayfa sayfa okunarak devam edilebilir.
 20. **24. aşama sonrası:** (a) Alan adı, iletişim adresi ve bildirim formu `YAYIN.md` tablosundaki gibi verilince site yayına hazır. (b) Kia Sportage QL (2015-2018) ve QL makyaj / NQ5 (2018-) ayrı sayfalarda; bir QL model geneli kaydı açılırsa birleşir. (c) Lisanslı model fotoğrafları eklenene kadar kasa tipi çizimi gösteriliyor.
-21. **27. aşama sonrası:** (a) `tests/tarayici/test_site.js` tarayıcısı olan bir makinede (ya da yayından sonra `*.pages.dev` adresinde) çalıştırılıp telefon / tablet / masaüstü görünümü gerçek tarayıcıda doğrulanmalı. (b) İlk video Playwright'ın çalıştığı bir makinede üretilip yazı tipi ve güvenli alan kontrol edilmeli. (c) 4-5 kaynak hedefi için önce 1 siteyle (andcetin) ve 2 siteyle desteklenen sorunlara ek kaynak aranmalı.
+21. **27. aşama sonrası:** (a) `tests/tarayici/test_site.js` tarayıcısı olan bir makinede (ya da yayından sonra `*.pages.dev` adresinde) çalıştırılıp telefon / tablet / masaüstü görünümü gerçek tarayıcıda doğrulanmalı. (b) İlk video Playwright'ın çalıştığı bir makinede üretilip yazı tipi ve güvenli alan kontrol edilmeli. (c) 4-5 kaynak hedefi için önce 1 siteyle (andcetin) ve 2 siteyle desteklenen sorunlara ek kaynak aranmalı (28. aşamada başladı).
+22. **28. aşama sonrası:** (a) Kalan 308 andcetin-tek sorun (20 parti) ve ardından 2 siteli 212 sorun aynı yöntemle taranacak. (b) `data/kaynak_notlari.json` `celiskiler` listesindeki sorunların yıl, belirti ve neden metinleri kullanıcı kararıyla düzeltilebilir.

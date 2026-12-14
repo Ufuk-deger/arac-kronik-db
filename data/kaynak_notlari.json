@@ -1,5 +1,5 @@
 {
- "aciklama": "28. aşamada eklenen ek kaynakların her biri için sayfanın neyi, hangi model / motor / yıl için söylediğinin kısa notu. Sitede gösterilmez; kaynakların dayanak kaydıdır.",
+ "aciklama": "28. aşamada eklenen ek kaynakların her biri için sayfanın neyi, hangi model / motor / yıl için söylediğinin kısa notu. Sitede gösterilmez; kaynakların dayanak kaydıdır. 'celiskiler' listesi: ek kaynakların mevcut sorun metniyle (yıl, motor, belirti, neden) uyuşmadığı noktalar; sorun metinleri bunlara göre değiştirilmedi.",
  "notlar": [
   {
    "sorun": "aile fiat-ddct-6 / eco-mod-vites-kararsizligi :: Eco modunda kararsız vites geçişleri",
@@ -810,6 +810,164 @@
    "sorun": "aile bmw-b38-1-5 / yag-kacagi :: Conta ve keçelerden yağ kaçağı",
    "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/silnik-bmwmini-15t-b38-usterki-awarie-technika-eksploatacja/ypsyqv5",
    "not": "BMW/Mini 1.5T B38'in sorunları arasında örneğin karterden yağ kaçaklarını sayıyor."
+  }
+ ],
+ "celiskiler": [
+  {
+   "sorun": "aile fiat-firefly-1-0-turbo / zincir-kopmasi :: Triger zincirinin kopması",
+   "celiski": "Carchecker kopmadan değil 120 bin km üstünde zincir uzamasından söz ediyor."
+  },
+  {
+   "sorun": "aile renault-mercedes-1-3-tce / termostat-govdesi :: Plastik termostat gövdesi çatlar, su kaçırır",
+   "celiski": "Autoscore sorunu 'küçük kaçak, düşük önem' olarak niteliyor; hararet ve motor hasarından söz etmiyor."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / kavrama-volan-sesi :: Üçten dörde geçerken sürtünme sesi",
+   "celiski": "Şikâyetlerde ses 56-60 bin km civarında, bazılarında 10-38 bin km gibi daha erken başlıyor; Renault ve bazı servisler sesin 'normal' olduğunu söylüyor. Kadjar başlığında ses 3-4 değil 5., 6. ve 7. viteste. Volan aşınması hiçbir kaynakta anılmıyor, yalnızca kavrama."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / kontrol-unitesi :: Şanzıman beyni arızası",
+   "celiski": "Planète Renault'daki Megane IV GT EDC7 başlığında moderatör 7DCT300 için internette az sorun bildirildiğini yazıyor; DonanımHaber'deki EDC beyin arızası başlıkları 6 ileri kuru kavramalı Fluence/Clio 4 EDC'ye ait, bu aileye uymuyor."
+  },
+  {
+   "sorun": "aile getrag-7dct300 / yag-sizintisi :: Şanzımandan yağ sızıntısı",
+   "celiski": "Bulunan tek kaynakta sızan sıvı şanzıman yağı değil, şanzıman yağ soğutucusu bağlantısından sızan antifriz; sorun adı 'yağ sızıntısı' olduğu için dikkatli kullanılmalı."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Titreşim, rölanti dalgalanması ve buji erimesi",
+   "celiski": "Hiçbir kaynakta buji erimesi, klima açınca tekleme, katalizör hatası ya da yüksek yakıt tüketimi bulunamadı; carverif ve fiches-auto yakıt tüketimini olumlu buluyor, fiches-auto katalizör için sıfır bildirim veriyor."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Turbo tıkırtısı, termostat ve su pompası arızası",
+   "celiski": "L'argus ve Fiches-Auto sesi ciddi saymıyor, çözüm çoğunlukla yazılım güncellemesi; turbo değişimini doğrudan anlatan kaynak yok. Termostat hiçbir kaynakta yok; Şikâyetvar'daki 2025 Clio 1.0 TCe 'motor ısınmıyor' şikâyetinde servis termostat arızası bulmadığını söylemiş."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.0 TCe 90/100 (H4Dt) :: Şarj sistemi, far ve ön bilya arızaları",
+   "celiski": "L'argus akü sorununu tüm motorlar için ve UPC beyniyle bağlantılı veriyor, alternatör arızası değil."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-sogutucu-sizintisi :: EGR soğutucusu sızıntısı, antifriz silindire karışır",
+   "celiski": "Toyota sorunu tasarım hatası değil düşük kaliteli, klor içeren yakıta bağlıyor; forumda bazı üyeler sorunun yaygın olmadığını, İngiltere'de vakaya rastlanmadığını ve İtalya yakıtına özgü olabileceğini söylüyor. MyMotorList metni And Çetin'in yazısıyla neredeyse aynı cümleleri içeriyor; And Çetin'in kaynağı olabilir, bu yüzden bağımsızlığı zayıf."
+  },
+  {
+   "sorun": "aile toyota-m15a-fks / egr-valfi-tikanmasi :: EGR valfinin kurumla tıkanması",
+   "celiski": "Toyota-Club ve forum kaynaklarında tortu ve valf sıkışması kurum değil, EGR soğutucusundan sızan antifrizin bıraktığı toz/kristal tortu olarak anlatılıyor ve düşük km'li yeni araçlarda görülüyor; 100 bin km bilgisi yalnızca And Çetin ile neredeyse aynı metni taşıyan MyMotorList'te var."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Direksiyonda tıkırtı, benzinlide yağ eksilmesi",
+   "celiski": "Honest John sorunu 2000-2005 ortası üretimi için veriyor (And Çetin 2002-2004 diyor); Toyota Owners Club'da bir Toyota teknisyeni sorunun en çok 2000-2002 motorlarında olduğunu, 2002 sonrası E120'lerde özel sorun görmediğini söylüyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E120, 2002-2007) | Tüm motorlar (model geneli) :: Robotize şanzıman (MMT) aktüatör arızası",
+   "celiski": "Toyota-Club'daki TSB CP-0009T-0113 parça numaraları Auris ZRE151 içindir; ECU Testing sayfası yokuşta geri kaçmayı anmıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150, 2007-2013) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "celiski": "Servis bülteni sesi çevirirken veriyor, çukur ve kasisleri anmıyor; DonanımHaber başlığında bazı üyeler sesi direksiyon kutusu boşluğuna ya da rotlara bağlıyor, kolon olduğu kesinleşmiyor."
+  },
+  {
+   "sorun": "aile vag-1-5-tsi-evo / kanguru-etkisi :: Düşük devirde sarsıntı ('kanguru etkisi')",
+   "celiski": "Kaynaklar sorunu özellikle soğuk motorla ilişkilendiriyor ve bazı DSG'li araçlarda da görüldüğünü söylüyor; çözüm olarak Şubat 2020 yazılım güncellemesini veriyor (yeni motor sürümü değil), güncellemeden sonra da şikâyet sürdüğünü belirtiyor."
+  },
+  {
+   "sorun": "aile vag-ea111-tsi / twincharger-piston-yag :: Piston erimesi ve yağ tüketimi (1.4 TSI twincharger)",
+   "celiski": "Kaynaklar 'erime' değil 'çatlama/segman yuvası kırılması' diyor; auto-swiat sorunun 122/125 PS tek turbolu sürümlerde de görüldüğünü belirtiyor; seatcupra motorun 2010'da çıktığını yazıyor (andcetin 2006-2012 CAV diyor)."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / asiri-isinma :: Dur-kalk trafikte şanzımanın aşırı ısınması",
+   "celiski": "Kılavuz bunu bir arıza değil, sert kullanım koşulunda devreye giren koruma olarak anlatıyor; 2016 Tucson geri çağırması (NHTSA 16V628) aşırı ısınma değil kalkışta gecikmeli kavrama için."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / yokus-vites-kucultmeme :: Yokuşta vites küçültmeyip motoru boğması",
+   "celiski": "Team-BHP vakası aşırı ısınma sonrası koruma moduyla bağlantılı ve Seltos (Türkiye'de satılmayan, aynı 7DCT) için; yazıdaki 'genel nadir hata' tarifiyle birebir değil."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / yokus-asagi-geri-vites :: Yokuş aşağı geri viteste aracın öne kayması",
+   "celiski": "Autocar India vakası D viteste yokuş yukarı geri kayma (ters yön) ve 2026 Seltos için; mekanizma aynı (kavramanın geç devreye girmesi) ama yazıdaki 'geri viteste yokuş aşağı öne kayma' senaryosuyla birebir değil."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / adblue-mazot-pompasi-2018 :: AdBlue ve mazot pompası arızası (2018-2021)",
+   "celiski": "carchecker.pro NX4 1.6 CRDi raporu AdBlue/SCR (NOx sensörü, AdBlue enjektörü) arızalarını 2021 sonrası NX4 için veriyor, 2018-2021 için değil."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / yag-eksiltme-revizyon :: 100.000 km'den sonra yağ eksiltme",
+   "celiski": "Bulunan tek ilgili resmî kayıt farklı bir mekanizma: auto-motor-und-sport (15.02.2024) 2018-2020 i30 ve Tucson 1.6'da yağ süzgecinin tıkanıp yağ/vakum (tandem) pompasının arızalanması ve motor hasarı riski nedeniyle KBA geri çağırmasını haber veriyor (https://www.auto-motor-und-sport.de/verkehr/rueckruf-hyundai-bremsen-und-motorschaeden-drohen/); bu yağ eksiltme değil, yağ basıncı kaybı."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / dpf-rejenerasyon-uyarisi-yok :: DPF temizlenirken motor durdurulursa filtre tıkanıyor",
+   "celiski": "Hyundai'nin resmî Tucson NX4 kılavuzu (https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/id9f0217514da.html) DPF uyarı lambası ve 'Check exhaust system' mesajı olduğunu söylüyor; yani doluluk uyarısı var, ancak rejenerasyonun sürdüğünü gösteren gösterge yok. Şikâyetvar vakası 2020 (TL, NX4 öncesi) model."
+  },
+  {
+   "sorun": "aile hyundai-kia-1-0-t-gdi / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "celiski": "Telex ve Kassa vakaları birikimin 'nadir' değil, 60-85 bin km civarında sürüş sorununa yol açacak düzeyde olduğunu gösteriyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-1-0-t-gdi / turbo-catlagi :: Turbo çatlaması (seyrek)",
+   "celiski": "otomoto.pl turbo için yalnızca kumanda çubuğu sesi ve turbo çevresinde yağ sızıntısı, carchecker.pro ise wastegate aktüatör arızası bildiriyor; çatlak bildiren kaynak yok."
+  },
+  {
+   "sorun": "aile hyundai-kia-7dct / baski-balata-volan :: Baskı balata ve volanın erken değişmesi",
+   "celiski": "Telex genelde 100 bin km sonrası diyor (yazıdaki 50-100 bin km aralığının üst ucu); NHTSA bülteni değişimi titreme (judder) şikâyetine bağlıyor; carchecker.pro Tucson TL 1.6 T-GDI raporu Alman forumlarına dayanarak 12 bin km'de bile kavrama arızası bildiriyor. Çift kütleli volan değişimini 7DCT için açıkça anan kaynak bulunamadı."
+  },
+  {
+   "sorun": "aile hyundai-i20-bayon-yakit-pompasi / yakit-pompasi :: Yakıt pompası arızası, araç yolda aniden duruyor",
+   "celiski": "Bayon geri çağırması 25 Ekim 2024'e kadar üretilen araçları kapsıyor (yazıdaki '2024 makyajıyla çözüldü' ile uyumlu); İngiltere'deki i20 geri çağırması Ocak 2023'e kadar üretilenleri kapsıyor. Kaynaklar aracın 'aniden durduğunu' değil, uyarı lambası sonrası güç kaybını anlatıyor; 1.4 MPI / 1.0 T-GDI ayrımı yapan kaynak yok."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: 1.2 MPI'de sert debriyaj, arka camın kırılması",
+   "celiski": "Kaynak kalkışta titremeyi doğruluyor ama 'pedalın sertleşmesinden' söz etmiyor."
+  },
+  {
+   "sorun": "Dacia | Duster (2024-) | Tüm motorlar (model geneli) :: Su girmesi, boya atması, pas ve oturmayan paneller",
+   "celiski": "L'argus denemesi Duster 3'ün işçilik kalitesini övüyor, panel oturmazlığı ya da trim sesi bildirmiyor; yalnızca rüzgâr sesini eleştiriyor."
+  },
+  {
+   "sorun": "aile stellantis-yazilim-iscilik / elektronik-2 :: Seyir halinde elektrik kesilip motorun durması",
+   "celiski": "forum-peugeot kaynağındaki araç önceki kasa 3008 II (P84) Hybrid4 300 plug-in hibrit; And Çetin'in vurguladığı güncel 308/Astra/3008 III değil."
+  },
+  {
+   "sorun": "aile stellantis-1-2-hibrit-136 / hararet-yangin :: Hararet ve yangın riski",
+   "celiski": "Kaynaklar yangın riskini motorun kendisinin hararet yapmasına değil, BSG kapağıyla partikül filtresi borusu arasındaki temas sonucu oluşan elektrik arkına bağlıyor; geri çağırma Fransa'da 110 ve 145 PS sürümleri için anılıyor (136 PS sürüm 2025'te 145 PS'ye güncellendi)."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / viteste-takilma :: Viteste takılma ve yavaş vites geçişleri",
+   "celiski": "fiches-auto, vites seçici arızasının 2024 yazına kadar üretilen şanzımanlarla sınırlı olduğunu söylüyor; hh-autos sert vites geçişi yazıyor, yavaş geçiş yazmıyor."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / ani-durma :: Aracın yolda aniden durması",
+   "celiski": "Şikâyetvar ve forum-peugeot kayıtlarında duruşun nedeni şanzıman olarak doğrulanmamış (akü/çekiş ya da genel motor arızası); KBA 50C geri çağırması şanzımanın kendisi değil elektrikli park kilidiyle ilgili."
+  },
+  {
+   "sorun": "aile stellantis-e-dcs6 / gurultu-30-50 :: 30-50 km/s hızda şanzıman uğultusu",
+   "celiski": "forum-peugeot.com ve fiches-auto.fr sesi 25-30 km/s aralığında, tıkırtı/takılma (uğultu değil) olarak tarif ediyor; 30-50 km/s aralığını yalnızca carchecker.pro veriyor."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / yag-sogutucusu :: Yağ soğutucusu arızası (en çok 1.6T)",
+   "celiski": "auto-swiat.pl'nin 1.6 SIDI turbo yazısı (A16XHT/A16SHT/B16SHT) bu motorda ciddi arıza vakasına rastlamadıklarını, yalnızca supap kapağı, ön keçe kaçağı ve buji sorunlarını sayıyor; yağ soğutucusundan söz etmiyor."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / supap-uzamasi :: Supap uzaması (en çok 1.6T)",
+   "celiski": "auto-swiat.pl 1.6 SIDI turbo için ciddi arıza bulmadığını yazıyor; autohints.com A16XHT için supap uzaması değil emme supaplarında karbon birikmesinden söz ediyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "celiski": "Geri çağırma kaynakları kök nedeni batarya kontrol ünitesi yazılımı olarak veriyor; direksiyonun ağırlaşması ve fren pedalının sertleşmesi belirtilerini hiçbir kaynak açıkça söylemiyor."
+  },
+  {
+   "sorun": "aile stellantis-ev-tahrik-arizasi / kilitlenme-sarj-menzil :: Araç kendini kilitliyor, vitese geçmiyor",
+   "celiski": "largus.fr'deki Corsa-e yazısı (Mayıs 2021) o tarihe kadar şarj sorunu yaşanmadığını söylüyor; evclinic.eu şarj sorununu hızlı şarj iletişim hatası değil OBC (AC şarj) arızası olarak anlatıyor."
+  },
+  {
+   "sorun": "aile psa-bluehdi-adblue / adblue-yazilim-durma :: AdBlue yazılımı yüzünden motor duruyor (2014-2020)",
+   "celiski": "Yıl aralığı kaynaklara göre Ocak 2014 (AB, Que Choisir) ya da Ağustos 2014 (ACM, satın alma tarihi) - Ağustos 2020; europa.eu ve quechoisir.org motor durmasını açıkça yazmıyor, yalnızca ACM yazıyor."
+  },
+  {
+   "sorun": "aile vag-ev-tahrik-arizasi / tahrik-arizasi :: Tahrik arızası: gaz kesiyor, direksiyon ağırlaşıyor",
+   "celiski": "insideevs.com ve carcomplaints.com, VW'nin 2021 ID.4 BMS geri çağırmasında direksiyon ve fren işlevlerinin etkilenmediğini, aracın kontrol edilebilir kaldığını belirttiğini aktarıyor; direksiyonun ağırlaşması belirtisi bu kaynaklarda yok (NHTSA 12V akü tamamen bitince 'elektronik destekli işlevlerin' kaybından söz ediyor)."
+  },
+  {
+   "sorun": "aile bmw-b38-1-5 / vanos-solenoid :: VANOS selenoid arızası",
+   "celiski": "Servis bültenleri arızayı yalnızca selenoide değil, DME yazılımına (EPM parametreleri) ve VANOS aktüatörü / merkez valfine bağlıyor; NHTSA belgesi motorun mekanik olarak sağlam olduğu yazılım kaynaklı kayıtlardan söz ediyor."
   }
  ]
 }
