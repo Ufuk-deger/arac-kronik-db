@@ -3288,6 +3288,506 @@
   {
    "sorun": "aile bmw-b38-1-5 / vanos-solenoid :: VANOS selenoid arızası",
    "celiski": "Servis bültenleri arızayı yalnızca selenoide değil, DME yazılımına (EPM parametreleri) ve VANOS aktüatörü / merkez valfine bağlıyor; NHTSA belgesi motorun mekanik olarak sağlam olduğu yazılım kaynaklı kayıtlardan söz ediyor."
+  },
+  {
+   "sorun": "aile vag-ea888-gen2 / karbon-birikimi :: Emme supaplarında karbon birikmesi",
+   "celiski": "carchecker.pro Gen3 CJEB'de ek port enjeksiyonu sayesinde karbon birikiminin belirgin azaldığını yazıyor; And Çetin CJEB'de karbon birikiminin hâlâ ciddi olduğunu söylüyor (CJEB bu ailenin değil Gen3'ün motoru)."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / yakit-musuru :: Mazot konnektöründen beyne yakıt sızması (geri çağırma)",
+   "celiski": "Bulunan tek kaynak sorunu B37 için değil, aynı yakıt besleme sensörünü kullanan B47 (X1 18d, 2016) için anlatıyor ve geri çağırma yapılmadığını, garanti dışı kaldığını söylüyor; And Çetin etkilenen tüm araçların geri çağrıldığını yazıyor. NHTSA'daki benzer servis bülteni (MC-10154822) yalnızca G30 540d (B57) içindi."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / zamanlama-zinciri :: Triger zinciri aşınması ve sesi",
+   "celiski": "autoscore.pro/engine/b37 B37'nin N47 gibi kronik zincir sorunu yaşamadığını, carchecker.pro 116d F20 raporu da arkadaki zincirin N47 oranında arızalanmadığını yazıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / dpf :: DPF tıkanması",
+   "celiski": "carchecker.pro 116d F20 raporu DPF ömrünü 200.000-250.000 km veriyor ve tıkanmayı B37'ye değil kısa şehir içi kullanıma bağlıyor; autoscore.pro B37 sayfası DPF'yi bilinen sorun olarak saymıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / rolanti-titresimi :: Rölantide aşırı titreşim (ilk üretimler)",
+   "celiski": "autoscore.pro B37 sayfası denge milinin zaten bulunduğunu ve titreşimi yaklaşık 120.000 km'de motor takozu aşınmasına bağlıyor; denge mili 2017'de eklenmiş değil, 2017'de iyileştirilmiş olabilir."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / turbo-arizasi :: Turbo arızası",
+   "celiski": "Honest John turbo arızasını yağ beslemesinden çok sıcakken motoru kapatmaya bağlıyor; Ford Owners Club'daki vakalarda neden kayış parçacıklarıyla tıkanan yağ süzgecinden gelen yağsızlık."
+  },
+  {
+   "sorun": "aile ford-1-0-ecoboost / yag-pompasi :: Yağ pompası tasarım hatası (geri çağırma)",
+   "celiski": "Kaynaklara göre geri çağırma ABD'de Ocak 2024'te (NHTSA 23V-905) 2016-2018 Focus ve 2017/2018-2022 EcoSport için yapıldı; neden yağ pompasının kendisi değil, yağ pompası kayış gergisi ve ufalanan kayış. And Çetin 2018-2019 geri çağırması ve 'yağ pompası tasarım hatası' diyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / cp4-yakit-pompasi :: Yüksek basınç yakıt pompası (CP4.2) talaş yapıyor",
+   "celiski": "Kaynaklar sorunu Amarok DAVA / DBGC için değil, aynı aileden Q7 / A6 3.0 TDI (2009-2016 civarı) için anlatıyor; bir audizine üyesi CP4 arıza oranının %1'in altında olduğunu ve çoğunun kötü yakıttan kaynaklandığını söylüyor (audiworld)."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / krank-mili-rulmani :: Krank mili yatağı aşınması (CRT)",
+   "celiski": "carwiki.de'deki CRT sahip derlemesinde (carwiki.de/nockenwelle-probleme-audi-3-0-tdi) yatak hasarı yalnızca bir sahibin tahmini olarak geçiyor; ana sorun eksantrik mili aşınması olarak anlatılıyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / eksantrik-zincir-gergisi :: Eksantrik zinciri gergisi sorunu (CRT)",
+   "celiski": "carwiki.de CRT'de asıl yaygın sorunun eksantrik mili / külbütör aşınması olduğunu, gerginin kök neden olarak doğrulanmadığını belirtiyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / yag-pompasi :: Yağ pompası arızası (CRT, yüksek kilometrede)",
+   "celiski": "carwiki.de'de bir CRT sahibinin Audi muayenesinde yağ pompasının sağlam bulunduğu aktarılıyor (yalnızca tek örnek)."
+  },
+  {
+   "sorun": "aile bmw-n20 / buji-omru :: Bujiler sık değişiyor",
+   "celiski": "Bujiler kısa ömürlü ama ~20.000 km değil: bimmerpost'ta erken N20 için her yağ bakımı (~30.000 km / ABD'de 15.000 mil), sonra iki bakımda bir; bimmerworld.com (Ignition Service Package for N20/N26) BMW'nin standart N20 için 60.000 mil önerdiğini, bmwtuning.co ise standart motorda 50-60 bin mil, yalnızca yazılımlı motorlarda 20-25 bin mil gerektiğini yazıyor."
+  },
+  {
+   "sorun": "aile opel-a14net-1-4-turbo / sicak-calisma-lpg :: Motor sıcak çalışıyor, LPG'de supaplar uzuyor",
+   "celiski": "autocentrum.pl (Encyklopedia silników: Opel 1.4 Turbo) motorun fabrika LPG'li versiyonlarında güçlendirilmiş kafa olduğunu, ama güçlendirme olmadan da doğru seçilmiş bir LPG sistemiyle çok iyi çalıştığını yazıyor; autohints de düzgün ayarlı standart motorun LPG ile yıllarca sorunsuz çalışabildiğini belirtiyor."
+  },
+  {
+   "sorun": "aile psa-k9-ticari-ortak / ortak-1 :: Eksantrik zinciri kırılması ve şanzıman vuruntusu",
+   "celiski": "Parkers üretim aralığını Ekim 2017-Ocak 2023 olarak veriyor ve kopma kilometresi belirtmiyor; car-recalls.eu'daki NY5 geri çağırması yalnızca 4-20 Ekim 2017 üretimini kapsıyor; DonanımHaber'de kopmalar 10.000-100.000 km arasında anlatılıyor. Sorundaki '2020-2022, ~50.000 km' bilgisi kaynaklarda bu kesinlikte yok."
+  },
+  {
+   "sorun": "aile bmw-ev-tahrik-arizasi / tahrik-arizasi :: 'Tahrik arızası, kenara çekin' uyarısı, yolda kalma",
+   "celiski": "Kaynaklar uyarıdan sonraki kesilme süresini 15-20 sn veriyor (And Çetin 20-30 sn). Yıl kapsamı kaynağa göre hafif değişiyor: NHTSA raporu i4'ü 2022-2025, i5'i yalnızca 2024 olarak veriyor; InsideEVs i5'i 2024-2025, i7'yi yalnızca 2024 diyor."
+  },
+  {
+   "sorun": "aile bmw-mini-ev-on-aks / aks-kirilmasi :: Ön aksın kırılması, tekerleğin katlanması",
+   "celiski": "Resmî geri çağırmalar iX1 xDrive (2022-2023) için ön aks milinin eDrive ünitesinden gevşeyip ayrılmasını ve tahrik kaybını anlatıyor; aksın kırılması ya da tekerleğin katlanmasından söz etmiyor. Mini Countryman E için geri çağırma bulunamadı."
+  },
+  {
+   "sorun": "aile bmw-n13 / su-pompasi :: Su pompasının erken aşınması, hararet",
+   "celiski": "Europremiumparts pompanın 60-90 bin milde (~100-145 bin km) bozulduğunu söylüyor; 'erken aşınma' ifadesiyle tam örtüşmüyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / egr-oksijen-sensoru :: EGR ve oksijen sensörü arızası",
+   "celiski": "AutoHints oksijen sensörü yerine NOx sensörünü anıyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / degisken-supap-zamanlamasi :: Değişken supap zamanlama arızası",
+   "celiski": "A2-Freun.de örneği ailenin listesinde olmayan BAD kodlu ilk 1.6 FSI (Audi A2) için ve arıza nedeni kesinleşmemiş."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / yakit-pompasi-enjektor :: Yakıt pompası ve enjektör sorunları",
+   "celiski": "AutoHints enjektörleri genelde dayanıklı diye niteliyor; yalnızca kötü yakıta hassasiyetten söz ediyor."
+  },
+  {
+   "sorun": "aile vag-1-6-fsi / tuketim-performans :: Yüksek yakıt tüketimi ve düşük performans",
+   "celiski": "DonanımHaber'de bazı sahipler (Jetta FSI) az yaktığını ve performansın MPI ile aynı olduğunu söylüyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / zincir-10bin :: Triger zinciri çok erken değişiyor",
+   "celiski": "Bağımsız kaynaklar zincir arızasını 50 bin mil (~80 bin km) ile 150 bin km arasında veriyor; 10 bin km gibi çok erken değişimi doğrulayan kaynak bulunamadı. Zincirin motorun arkasında olduğu lrdirect.com ve autoscore.pro'da geçiyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / enjektor-soketi-v-kayisi :: Enjektör soketi hatası, V kayışı kopması",
+   "celiski": "Bülten ailenin listesinde olmayan Discovery 5 (2017) için ve dizel motorun 2.0 Ingenium mu 3.0 TDV6 mı olduğunu söylemiyor."
+  },
+  {
+   "sorun": "aile land-rover-ingenium-2-0d / turbo-yatak :: Turbo arızası ve yatak sarması",
+   "celiski": "Yatak hasarı kaynaklarda yaklaşık 100 bin km eşiğiyle değil, yağ seyrelmesi ve denge mili yataklarıyla ilişkilendiriliyor."
+  },
+  {
+   "sorun": "aile bmw-n13 / vanos-solenoid :: VANOS selenoid arızası",
+   "celiski": "carchecker.pro sorunu yalnızca N13'e değil B38'e de bağlıyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / jenerator-gurultusu :: Benzinli motorun jeneratör gürültüsü",
+   "celiski": "Parkers motor incelemesi e-Power'ın motoru sert devirlendirmediğini ve hibritlerdeki 'böğürme' sesinin olmadığını söylüyor; Auto Express uzun dönem testi (2026) de motor sesinin çok az olduğunu yazıyor. Auto Express ve AutoTrader NZ'ye göre ses ağırlıklı olarak 2025 öncesi motorda ve hızlanma anında belirgin."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / kis-tuketimi :: Kışın soğuk motorla yakıt tüketimi artıyor",
+   "celiski": "Forumda yüksek tüketim soğuk motora değil boş bataryayla yola çıkmaya bağlanıyor; What Car? ve Auto Express uzun dönem testleri (2026) kış/soğuk koşullara özgü bir artış bildirmiyor, tüketimi 50-55 mpg (yaklaşık 5,1-5,6 L/100 km) bandında veriyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / e-guc-arizasi :: 'e-GÜÇ Sistemi Arızası' uyarısı, yolda kalma",
+   "celiski": "Honest John'daki sahip ve Telegraph'taki okur uyarıyı alıp yolda kalmadıklarını belirtiyor; yolda kalma (çekiş kaybı) Avustralya X-Trail geri çağırmasında tanımlanıyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / bms-yazilim :: Batarya yönetim yazılımı hatası, güç kaybı (geri çağırma)",
+   "celiski": "Qashqai BMS geri çağırması CarExpert'e göre Nisan 2025'te yayımlandı (araçlar 2023 üretimi); yazıdaki '2023'te geri çağrıldı' ifadesiyle yıl uyuşmuyor olabilir. X-Trail'deki ikinci geri çağırma (Eylül 2026 civarı) BMS değil LBC yazılımı olarak tanımlanıyor."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / vc-turbo-yatak :: 1.5 VC-Turbo motorda yatak sarması",
+   "celiski": "Kaynaklar ABD'deki Rogue'un (e-POWER'sız, motor doğrudan tekerlekleri çeviren) 1.5 VC-Turbo sürümüyle ilgili; e-POWER'daki jeneratör görevli 1.5 VC-Turbo için ayrıca yatak arızası raporu bulunmadı. NHTSA belgesine göre soruşturma Aralık 2023'te açıldı ve Temmuz 2025'te geri çağırmayla kapandı."
+  },
+  {
+   "sorun": "aile nissan-e-power-sistem / istem-disi-hizlanma :: İstem dışı hızlanma ve yazılım sorunları (geri çağırma)",
+   "celiski": "Kaynakların hiçbiri 2023 küresel geri çağırmasına Qashqai J12 veya X-Trail T33'ü dahil etmiyor; kapsam Note / Note Aura / Serena / Kicks e-POWER ve Leaf. Sorun 'yazılım ve batarya yönetimi' değil, hız sabitleyici sonrası motor kontrol yazılımı ve kısa devre olarak tanımlanıyor."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / yaglama-turbo :: Yağlama sorunları ve turbo arızası (2005-2009)",
+   "celiski": "AutoCentrum.pl turbo aşınmasını kronik kusur değil olağan aşınma sayıyor ve asıl sorunu krank eksenel boşluğu olarak veriyor; kaynakların hiçbiri BNM/BWB motor kodlarını ayrıca anmıyor."
+  },
+  {
+   "sorun": "aile vag-1-4-tdi-3-silindir / titresim-denge-sahfti :: Yüksek titreşim (denge şaftı yok)",
+   "celiski": "motor-car.net ve carchecker.pro'ya göre 3 silindirli 1.4 TDI PD (EA188; AMF/BNM/BWB) motorlarda zincir tahrikli bir denge şaftı VAR; 'denge şaftı yok' ifadesi bu motorlar için yanlış görünüyor (CUS için doğrulanmadı). uk-polos.net'teki 2003 araç muhtemelen AMF motorlu."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / turbo-motor-arizalari :: Motor ve turbo arızaları, erken motor değişimi",
+   "celiski": "carchecker.pro turbo/hortum sorunlarını 80-130 bin km'ye koyuyor (andcetin ~30 bin km diyor); volvoforums.org.uk örnekleri ağırlıkla 2014-2016 V60/S80 D4 (aynı motor ailesinin SPA öncesi uygulaması)."
+  },
+  {
+   "sorun": "aile volvo-drive-e-dizel-d4-d5 / dusuk-performans-uyarisi :: 'Performans düşüklüğü' uyarısı, çekiş kaybı",
+   "celiski": "Honest John örneğinde sorun 'Performans düşüklüğü' mesajı yerine motor arıza lambası/P2262 ile görülüyor ve akü değişimi bir çözüm olarak geçmiyor."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | 2.0 Turbo 200 / 280 (ZF 8HP) :: Yağ soğutucusu çatlıyor, yağ suya karışıyor",
+   "celiski": "Diag.net örneği Giulia değil Stelvio; arızanın motor yağı soğutucusu mu şanzıman yağı soğutucusu mu olduğu netleşmemiş, kalorifer radyatörü anılmıyor."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | 2.0 Turbo 200 / 280 (ZF 8HP) :: Turbo O-ring kaçağı ve wastegate kolu arızası",
+   "celiski": "O-ring kaynakları sızıntıyı turbo soğutma suyu hortumunda (yağ değil su) tarif ediyor ve erken 2016-2017 üretimle sınırlıyor."
+  },
+  {
+   "sorun": "Alfa Romeo | Giulia (952, 2016-) | Tüm motorlar (model geneli) :: Yavaş orta ekran, kapanmayan ESP, yüksek tüketim",
+   "celiski": "auto motor und sport 2020 ekranı 'ne çok hızlı ne yavaş' olarak değerlendiriyor; yavaşlık daha çok 2020 öncesi sistem için geçerli."
+  },
+  {
+   "sorun": "Audi | A4 (B9, 2016-2019) | 2.0 TDI 150/190 (EA288) :: Şanzıman yağı eksilmesi, DPF, EGR ve AdBlue sorunları",
+   "celiski": "NHTSA bültenleri benzinli ABD araçlarına ait (aynı 0CK şanzıman) ve 'yağ eksilmesi'ni kaçak olarak tanımlıyor."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (F30 LCI, 2015-2019) | 320d 2.0 dizel (B47) :: Yağ pompası ve zincir arızası",
+   "celiski": "auto motor und sport (https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/bmw-g30-diesel-vergleich-b47-oder-n47/) B47'de zincirin öne alınıp genişletildiğini ve 2017 sonrası B47'de zincir arıza riskinin %1'in altında olduğunu, büyük zincir sorununun önceki N47'ye ait olduğunu yazıyor; Honest John ve Bimmerpost'taki F30 zincir kopması vakaları da N47 (316d/318d, 2012) motorlu."
+  },
+  {
+   "sorun": "BMW | 3 Serisi (G20, 2019-) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, arka balatalar erken bitiyor",
+   "celiski": "Bimmerpost G20 diferansiyel başlıkları (M340i) uğultudan çok düşük hızda 'klonk' sesi ve diferansiyel kapağı havalandırma kaçağı anlatıyor; NHTSA SIB 26 04 22'deki soğukta uğultu G20 PHEV (330e) kardan orta yatağına bağlanıyor, diferansiyele değil."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "celiski": "Euro NCAP sonradan 'BYD improves Assisted Driving system in response to Euro NCAP's ATTO 3 grading' başlıklı bir yazı yayınlamış (https://www.euroncap.com/press-media/byd-improves-assisted-driving-system-in-response-to-euro-ncap-s-atto-3-grading/); BYD'nin yazılımı güncellediği ve notun değişmiş olabileceği doğrulanmalı (sayfa açılamadı)."
+  },
+  {
+   "sorun": "BMW | 5 Serisi (G30, 2017-2023) | Tüm motorlar (model geneli) :: 120-140 km/s arasında titreşim",
+   "celiski": "Bimmerpost başlığında servis aksları ve takozları sorunsuz bulup diferansiyeli işaret ediyor; arka aks burçları neden olarak doğrulanmıyor."
+  },
+  {
+   "sorun": "Chevrolet | Aveo (T300, 2012-2013) | Tüm motorlar (model geneli) :: Hararet göstergesi yok",
+   "celiski": "Kaynaklar Aveo T300'ün kuzey Amerika eşi Sonic için; iATN kaydı 2014 model yılı (aynı T300 kasası, bağlamdaki 2012-2013 aralığının dışında)."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Hibritte elektrik-benzin geçişinde silkeleme",
+   "celiski": "fiches-auto testi 145 PS sürüm için ve sarsıntıyı ışıkta beklerken değil hızlanırken tarif ediyor; 136 PS ile aynı aktarma organı olduğu belirtiliyor."
+  },
+  {
+   "sorun": "Citroen | C3 Aircross (III, 2024-) | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) :: Tekerlek tarafından 'çıt çıt' sesi ve yangın riski",
+   "celiski": "Que Choisir'e göre yangın riskinin nedeni tekerlek tarafındaki bir sürtünme değil, partikül filtresi ile 48V marş-jeneratörü arasındaki elektrik arkı; tekerlekten gelen 'çıt çıt' sesi hiçbir kaynakta geçmiyor."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Motor arızası, vites sarsıntısı, erken start-stop",
+   "celiski": "Kaynak C4 X'e özel değil, aynı platformdaki C4 III hatchback için; ECU için değişim değil yazılım geri çağırması anlatılıyor."
+  },
+  {
+   "sorun": "Citroen | C4 X (2022-) | Tüm motorlar (model geneli) :: Klima, kamera, hız sabitleyici ve asistan arızaları",
+   "celiski": "Kaynak C4 X'e özel değil, aynı platformdaki C4 III için."
+  },
+  {
+   "sorun": "Citroen | C5 Aircross (2019-) | Tüm motorlar (model geneli) :: Tavanda boya atması",
+   "celiski": "DonanımHaber'de bir 2019 C5 Aircross sahibi tavan boyasında sorun yaşamadığını söylüyor; forumda sorun ağırlıkla çift renkli tavanlara bağlanıyor."
+  },
+  {
+   "sorun": "Citroen | ë-C3 Aircross (2024-) | Elektrik (44 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "celiski": "EV Database -10°C için karma 205 km tahmin ediyor (andcetin'in 150 km'sinden yüksek); 150 km civarı ancak otoyol hızında (170 km) yakalanıyor. Caradisiac testi ë-C3 Aircross değil kardeş model ë-C3 için."
+  },
+  {
+   "sorun": "Daihatsu | Terios (1998-2007) | Tüm motorlar (model geneli) :: 83 PS'lik kayışlı motor conta yakıyor",
+   "celiski": "What Car? (Warranty Direct verisiyle) 1997-2006 Terios motorlarını 'çok sağlam' buluyor, yalnızca soğutma suyunun düzenli kontrol edilmesini öneriyor; Irish Times 1.3 motoru 'son derece güvenilir' ve geri çağırması yok diyor (https://www.whatcar.com/daihatsu/terios/4x4/used-review/n313/advice, https://www.irishtimes.com/life-and-style/motors/buying-a-used-daihatsu-terios-1.1013406). Ayrıca motordoctor.es parça sayfası 86 PS K3-VE için 'kit de correa de distribución' başlığı kullanıyor, ancak bu satıcı başlığı; kayış/zincir ayrımı doğrulanamadı."
+  },
+  {
+   "sorun": "Daihatsu | Terios (1998-2007) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, zayıf yol tutuş",
+   "celiski": "RAC 'henüz bilinen bir arıza yok' diyor."
+  },
+  {
+   "sorun": "Daihatsu | YRV (2001-2007) | Tüm motorlar (model geneli) :: Ateşleme bobini arızası",
+   "celiski": "RAC YRV için 'üretim süresince kayda değer bir arıza geliştirmediği bilinir' diyor (https://www.rac.co.uk/drive/car-reviews/daihatsu/yrv/yrv-2001-2005/); Daihatsu Drivers Club UK'deki 2001 YRV tekleme başlığında servis bobini değil ateşleme yükselticisini (igniter) suçlamış (https://www.daihatsu-drivers.uk/node/16915)."
+  },
+  {
+   "sorun": "Daihatsu | YRV (2001-2007) | Tüm motorlar (model geneli) :: Kaporta parçası bulmak zor",
+   "celiski": "RAC, yedek parçaların ucuz olduğunu söylüyor, bulunabilirlik sorunu belirtmiyor."
+  },
+  {
+   "sorun": "Fiat | Bravo (2007-2014) | Tüm motorlar (model geneli) :: Dualogic şanzıman robotunun bozulması",
+   "celiski": "Honest John Ask HJ yanıtında (2009 Bravo 1.6 Multijet Dualogic) kalkıştaki duraksama arıza değil, Dualogic'in tork sınırlaması ve sürüş tarzı olarak açıklanıyor (https://www.honestjohn.co.uk/askhj/answer/14347/fiat-controller)."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Otomatik şanzıman beyni arızası (62TE)",
+   "celiski": "Kaynaklar arızayı şanzıman beynine değil, sensör/aktarma organı bilgisayarına (CarsGuide) veya hidrolik/selenoid tarafına (Elektroda) bağlıyor."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: LPG'li benzinlide rölanti dalgalanması",
+   "celiski": "Kaynaklar dalgalanmayı LPG'ye değil rölanti hava valfine (IACV) bağlıyor ve temizliğin geçici olduğunu, değişimin gerektiğini söylüyor; Ford Owners Club 30563 numaralı başlıkta (1999 1.6 Zetec) neden manifold arkasındaki çökmüş PCV hortumu çıkmış."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Merkezi kilit arızası, ön takım burçları aşınıyor",
+   "celiski": "Honest John'daki ön takım vuruntusu bülteni burç değil yay takozu kaynaklı; 1999-2000 araçlarda ön yay kırılması bildiriliyor."
+  },
+  {
+   "sorun": "Ford | Focus 1 (1998-2004) | Tüm motorlar (model geneli) :: Çamurluklarda pas, geri vitese zor geçme",
+   "celiski": "Kaynaklar pası 1998-2001 makyaj öncesi dönemle sınırlamıyor; Honest John yıl vermiyor, forum örneği 1999 model."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Sebepsiz çarpışma uyarısı, ekran donması",
+   "celiski": "Şikâyet sistemlerin yanlış uyarı vermesinden çok kendiliğinden devre dışı kalmasını anlatıyor."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Yakıt pompası ve su pompası arızası",
+   "celiski": "PistonHeads su pompası sorununu 5.0 V8 benzinli XJ için anlatıyor, 2.0 i4 EcoBoost motor için değil."
+  },
+  {
+   "sorun": "Jaguar | XJ (X351, 2010-2019) | 2.0i turbo benzin 240 PS (Ford EcoBoost; ZF 8HP) :: Cam tavan raylarında pas, klima ve alternatör arızası",
+   "celiski": "Kaynak 2012 öncesi diyor; andcetin 2013 öncesi diyor (örtüşüyor)."
+  },
+  {
+   "sorun": "Kia | XCeed (2019-) | 1.5 T-GDI 160 / 140 (7DCT) :: Soğukta düşük devirde titreme (karbon birikmesi)",
+   "celiski": "Carchecker birikimi emme manifoldunda değil emme supaplarında konumlandırıyor ve belirtiyi soğuk havaya bağlamıyor."
+  },
+  {
+   "sorun": "Land Rover | Range Rover Velar (L560, 2017-) | Tüm motorlar (model geneli) :: Kapı kilidi, kapı kolları ve bagaj kapağı arızası",
+   "celiski": "Bülten bagaj kapağının tam açılmamasını anlatıyor; andcetin kapanmamasından söz ediyor."
+  },
+  {
+   "sorun": "Lexus | LBX (2023-) | 1.5 Hybrid 136 (M15A-FXE, e-CVT) :: Benzinli motor sesi kabine giriyor, dar arka alan",
+   "celiski": "What Car? motor sesini rakiplere (C-HR, Yaris Cross) göre bastırılmış buluyor, yani motor sesi şikâyetini desteklemiyor. Bagaj hacmi kaynaklarda 332 litre değil; önden çekişlide 402, 4x4'te 315-317 litre veriliyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KE, 2012-2017) | 2.2 SkyActiv-D :: Eksantrik mili parçalanıyor, yatak sarıyor",
+   "celiski": "L'argus sorunu belirli bir üretim dönemine (17 Eylül 2013 öncesi) bağlıyor ve eksantrik/külbütör aşınması ile enjektör contası kaynaklı yağlama kaybını ayrı arızalar olarak veriyor; 'eksantrik milinin parçalanması' ifadesi birebir geçmiyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Marka Türkiye'den çekildi: parça ve ikinci el riski",
+   "celiski": "Kaynaklar marka çekilse de servis ve yedek parça tedarikinin sürdüğünü, 2025'te servis ağının Doğan Trend'e devredildiğini söylüyor; bu, parça riskini azaltan bir gelişme. 2033'e kadar yasal servis zorunluluğu kaynaklarda geçmiyor."
+  },
+  {
+   "sorun": "Mazda | CX-5 (KF, 2017-2025) | Tüm motorlar (model geneli) :: Vasat performans, yüksek şehir içi tüketim",
+   "celiski": "Auto Express 2022 makyajında sürüşün yumuşatıldığını ve arka diz/baş mesafesinin bol olduğunu, CompleteCar sürüşün 19 inç jantla bile iyi olduğunu ve arka alanın makul olduğunu söylüyor; bagaj kaynaklara göre 506 değil 522 litre (CompleteCar 506 litre veriyor). Şehir içinde 10 l/100 km üstü tüketim birebir doğrulanmadı."
+  },
+  {
+   "sorun": "Mazda | RX-8 (2003-2012) | 1.3 Wankel (Renesis) :: Erken motor değişimi, çok yüksek benzin ve yağ tüketimi",
+   "celiski": "CarComplaints'teki 2004 RX-8 motor arızalarının ortalaması yaklaşık 157.000 km; Parkers yıpranmayı yaklaşık 120.000 km'ye koyuyor, yani '100.000 km dolmadan' ifadesi her kaynakta birebir değil (Honest John örneği 84.000 km)."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2015-2021) | C180d / C200d 1.6 (R9M kaynaklı dizel) :: Piston ve blok kırılması (makyaj öncesi 136 PS)",
+   "celiski": "Fiches-Auto'nun 200d 136 ch (A, CLA, C, GLA 2012-2021) güvenilirlik sayfası 85 kullanıcı yorumunda piston/segman/biyel sorunu bildirilmediğini, yalnızca bir motor kırılması kaydı olduğunu ve 'büyük kırılma az bildiriliyor' dediğini yazıyor (https://www.fiches-auto.fr/articles-auto/fiabilite-moteurs-diesel/s-3306-fiabilite-200d-bluetec-mercedes.php). motor-car.net OM626 sayfası çelik pistonları güç avantajı olarak anıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W206, 2021-) | C200 1.5 turbo benzin 204 PS (M254, 48V hafif hibrit) :: Buji porseleni kırılıp motora düşüyor (üretim hatası)",
+   "celiski": "Carchecker'ın W206 C200 raporu M254 için eksantrik ayarlayıcı, 48V sistem, karbon birikimi ve zincir gergisi sorunlarını sayıyor, buji porseleni kırılmasından söz etmiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Cam tavan arızası, bagaja su, kapı gıcırtısı",
+   "celiski": "MBWorld'deki W205 bagaja su vakalarında sebep cam tavan değil, bagaj fitili ve stop lambası contası; bayiler bunu W205'te daha önce görmediklerini söylemiş."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "celiski": "Bulunan elektronik direksiyon kilidi (ESL/ELV) arıza başlıkları ve FCP Euro yazıları W204 ve öncesi kasalara ait; W205 için doğrulanamadı."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQE (2022-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "celiski": "Şikâyete göre uygulama Ağustos 2023'te kapatılmış; yazıdaki 'BTK 2019 kısıtlaması' ve 'Ağustos 2024'te yeniden açıldı' bilgisi bu kaynakta yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | EQS (2021-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "celiski": "Şikâyete göre uygulama Ağustos 2023'te kapatılmış; yazıdaki 'BTK 2019 kısıtlaması' ve 'Ağustos 2024'te yeniden açıldı' bilgisi bu kaynakta yok."
+  },
+  {
+   "sorun": "Mercedes-Benz | GLB (X247, 2019-) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "celiski": "carwiki.de GLB'nin çift kavramalı şanzımanlarının göze batmadan çalıştığını söylüyor; şanzıman vuruntusu iddiasını desteklemiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | S Serisi (W223, 2020-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "celiski": "Şikâyete göre uygulama Ağustos 2023'te kapatılmış; yazıdaki 'BTK 2019 kısıtlaması' ve 'Ağustos 2024'te yeniden açıldı' bilgisi bu kaynakta yok."
+  },
+  {
+   "sorun": "Nissan | X-Trail (T33, 2022-) | Tüm motorlar (model geneli) :: Trim gıcırtısı, tıkırtı ve rüzgâr sesi",
+   "celiski": "What Car? X-Trail (T33) uzun dönem testi (18 Mart 2025, https://www.whatcar.com/news/nissan-x-trail-long-term-test/n27166) yaklaşık 13.000 km'de hiç tıkırtı olmadığını ve rüzgâr sesinin az olduğunu yazıyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Boya kalkması, su sızması ve işçilik kusurları",
+   "celiski": "Şikâyette su sızması tavan/dikiz aynası/bagaj yerine arka kapılardan anlatılıyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Soğukta menzil çok düşüyor (ısı pompası yok)",
+   "celiski": "ev-database 44 kWh için -10°C karma menzili 205 km (otoyol 170 km) tahmin ediyor; And Çetin'in 150 km'si ancak en kötü otoyol koşuluna yakın. AUTO BILD ölçümü 54 kWh sürüm için."
+  },
+  {
+   "sorun": "Peugeot | 208 / 2008 (II, 2019-) | Tüm motorlar (model geneli) :: Sol ayak dinlenme yeri geride, sol bacak bükülü kalıyor",
+   "celiski": "Forum kaynağı dinlenme yerinin geride olmasından değil, hiç bulunmamasından söz ediyor; davlumbaz ya da sol bacağın bükülmesinden bahsetmiyor."
+  },
+  {
+   "sorun": "Peugeot | 308 GTI (T9, 2016-2019) | 1.6 THP 270 (EP6FDTX; Peugeot Sport) :: Kanister valfi arızası, araç boğulup çalışmıyor",
+   "celiski": "Kaynak 308 GTI 270 değil, aynı T9 kasadaki 308 GT 205 (THP 205) için; belirti boğulup hiç çalışmama değil, depo doluyken motor kesmesi ve rölantide tekleme."
+  },
+  {
+   "sorun": "Renault | Austral (2022-) | Tüm motorlar (model geneli) :: Su pompası kaçağı, yağ kaçağı ve şanzıman arızası",
+   "celiski": "Kaynaklar su pompası ve yağ kaçağını tüm motorlar için değil ağırlıklı olarak 1.2 E-Tech 200 hibrit için veriyor."
+  },
+  {
+   "sorun": "Seat | Leon (5F, 2013-2020) | Tüm motorlar (model geneli) :: Takata hava yastığı şişiricisi (geri çağırma)",
+   "celiski": "ÖAMTC kaydı Leon 5F için yalnızca 2013-2014 model yıllarını kapsıyor; OCU 2012-2017 üretimi diyor, And Çetin bağlamı 2013-2020."
+  },
+  {
+   "sorun": "Subaru | Forester (SH / SJ, 2008-2018) | 2.0D boxer dizel (EE20) :: Dizel boxer motorda blok çatlaması",
+   "celiski": "Kaynaklar arızanın ana biçimini blok çatlaması değil, yetersiz rijit alüminyum blok nedeniyle krank yatağı hasarı ve krank mili kırılması olarak veriyor; blok çatlaması yalnızca krank kırılmasıyla birlikte tek bir sahip örneğinde (2009 Legacy) geçiyor. Sorunlu dönem çoğunlukla 2008-2010 erken Euro 4 motorlar olarak veriliyor; 2015 sonrası yeni blokla iyileştiği belirtiliyor, yani 2008-2018 aralığının tamamı için geçerli değil."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: 'Fren sıvısı düşük' uyarısı, pedal sertleşiyor",
+   "celiski": "Torque News, Tesla servisinin sorunu fren sıvısı sensörünün konumuna değil bir firmware hatasına bağladığını aktarıyor ve yaygın bir sorun kanıtı bulamadığını söylüyor; Tessie bu uyarıyı son derece nadir (<%0,01) olarak veriyor. Eğimli zeminde sensör konumu açıklaması hiçbir kaynakta doğrulanamadı."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Sert frende araç yeterince yavaşlamıyor",
+   "celiski": "Torque News'te Tesla servisi sorunu fren sistemine yanlış sinyal gönderen bir firmware hatasına bağlıyor ve frenlerin kendisinin etkilenmediğini söylüyor. NHTSA şikâyetindeki 2025 model yılı aracın Juniper mı yoksa eski kasa 2025 Model Y mi olduğu belirtilmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Hayalet fren: gölgeyi engel sanıp ani fren",
+   "celiski": "Kaynakların hiçbiri gölgeyi neden olarak anmıyor; CarProblemZoo şikâyetlerinin bir kısmı adaptif hız sabitleyici açıkken, NHTSA 11669845 ise Autopilot/FSD kapalıyken."
+  },
+  {
+   "sorun": "Toyota | Hilux (AN120, 2016-2020) | Tüm motorlar (model geneli) :: AdBlue ve DPF sorunları (2020 makyajı öncesi)",
+   "celiski": "Kaynakların hepsi Avustralya pazarı ve yalnızca DPF'yi anlatıyor; düzeltme 1 Mayıs 2020 üretiminden itibaren (makyajla aynı anda) geldiği için tarih uyumlu. AdBlue sorunu hiçbir kaynakta geçmiyor."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: 48V sistem arızası, 'Tahrik sistemi hatası'",
+   "celiski": "Bilgi notu (kaynakla doğrulanmadı): T-Cross ve Taigo'nun 48V hafif hibrit (eTSI) sürümü bilinmiyor; '48V' kısmı bu model için hatalı olabilir."
+  },
+  {
+   "sorun": "Volkswagen | T-Cross / Taigo (2019-) | Tüm motorlar (model geneli) :: Ekran, sürüş asistanı ve kumanda arızaları",
+   "celiski": "DonanımHaber'deki üye T-Cross'ta kablosuz CarPlay sorunu olmadığını, sorunun Taigo'ya özgü olduğunu söylüyor."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: 48V sistem arızası, 'Tahrik sistemi hatası'",
+   "celiski": "Bilgi notu (kaynakla doğrulanmadı): Tiguan AD1'in 48V eTSI sürümü bilinmiyor; Şikayetvar'daki 1.5 e-TSI Tiguan şikâyeti 2024 model (büyük olasılıkla yeni nesil Tiguan)."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Eksantrik zincirinin 150.000 km'de değişmesi gerekiyor",
+   "celiski": "Kaynaklar 150.000 km değişim aralığını ve 2013 sonrası iki zincire geçişi doğrulamıyor; yalnızca zincir/gergi aşınmasını doğruluyor."
+  },
+  {
+   "sorun": "Volkswagen | Touareg (7P, 2010-2018) | 3.0 TDI 245 / 262 (Aisin TL-80SN 8 ileri) :: Yüksek basınç yakıt pompası (CP4) arızası",
+   "celiski": "NHTSA incelemesi kusur bulmadan kapatıldı (VW yanlış yakıtı neden gösterdi); kaynaklar CP4 adını ve CP3'e geçişi anmıyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Plug-in hibritte arıza lambası, 70 km/s sınırı",
+   "celiski": "Kaynak düşük güç modunu 12V akü arızasına bağlıyor; 70 km/s sınırı ve motor arıza lambası belirtilmemiş."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | T8 AWD plug-in hibrit (2.0 turbo + kompresör, elektrik) :: Arka elektrik motorunun (ERAD) rulmanı dağılıyor",
+   "celiski": "InsideEVs ve EV Clinic kök nedeni rulmandan çok diferansiyel yağı/segman ve hız sensörü olarak veriyor; servis bülteni ise rulman sesi diyor."
+  },
+  {
+   "sorun": "Volvo | XC60 (2018-) | Tüm motorlar (model geneli) :: Cam tavandan su sızması, bagaj kapağı ve havalı süspansiyon",
+   "celiski": "Geri çağırma 2018-2019 model yılı için; And Çetin 2017-2019 diyor. Kaynaklar parçayı amortisör değil kaldırma kolu olarak tanımlıyor."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Ön farlarda buğu, çatlak ve arıza",
+   "celiski": "Bülten çatlamadan değil kırık kılavuz pimi ve buğulanmadan söz ediyor; gündüz farı arızasını anmıyor. Bülten 2016-2021 XC90 için, S90/V90 için değil."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: Sağ taraftan ses, direksiyon kutusu arızası",
+   "celiski": "NHTSA bültenleri önden gelen tıkırtıyı havalı süspansiyon amortisörlerine (TJ 32978), direksiyon çevrilirken gelen sesi ise torpido duvarındaki direksiyon mili lastiğine bağlıyor ve TJ 35842 açıkça 'direksiyon kutusu ve kolonunu değiştirmeyin' diyor; direksiyon kutusu değişimini doğrulayan bir kaynak bulunamadı."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: 12V akü ve el freni arızası",
+   "celiski": "NHTSA TJ 32288 akü boşalmasını akü arızasına değil 2017 VCM yazılımının parazit tüketimine bağlıyor; TJ 34647 el freni uyarısını yazılımla çözüyor, JustAnswer uzmanı da tuş yerine arka el freni motorunu işaret ediyor; el freni tuşu değişimi doğrulanmadı."
+  },
+  {
+   "sorun": "Volvo | XC90 / S90 / V90 (2015-) | Tüm motorlar (model geneli) :: ABS, dört çeker, şanzıman ve ekran arızaları",
+   "celiski": "NHTSA ABS geri çağırması çok küçük bir araç grubunu (ABD'de 9 araç) kapsıyor; CarPlay kampanyası bağlantı kopmasını değil işlevin hiç çalışmamasını anlatıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Montaj ve işçilik hataları",
+   "celiski": "Notebookcheck (3 Şubat 2025, notebookcheck.net/Model-Y-Juniper-facelift-panel-gap-alignment-looks-off-with-parallax-effect-from-the-sectioned-light-bar.955976.0.html) Juniper'in kaput/ışık çubuğu boşluğunun bölümlü ışık çubuğunun yarattığı paralaks yanılsaması olduğunu, üretim kalitesinde sorun olmadığını savunuyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (Juniper, 2025-) | Tüm motorlar (model geneli) :: Geniş dönüş çapı (12,1 m)",
+   "celiski": "Üç bağımsız ölçümde dönüş çapı 12,1 m değil 12,5-12,6 m bulunmuş (ADAC 12,4 sol/12,6 sağ, TCS 12,6, AUTO BILD 12,5/12,6); 12,1 m muhtemelen üretici verisi, sorunun kendisini çürütmüyor."
+  },
+  {
+   "sorun": "Toyota | Auris (E150 / E180, 2007-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "celiski": "Toyota Owners Club başlığında ses çukur/kasisten çok düşük hızda direksiyon çevrilirken tarif ediliyor; neden olarak kolon içi dişliler yerine ara mil kardan mafsalı (gevşek sıkma cıvatası / gres eksikliği) gösteriliyor."
+  },
+  {
+   "sorun": "Toyota | Avensis (T27, 2009-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "celiski": "Ses forumda çoğunlukla direksiyon çevrilirken / dururken tarif ediliyor; neden kolon içi dişliler yerine ara mil kamaları / kardan mafsalı olarak gösteriliyor."
+  },
+  {
+   "sorun": "Toyota | C-HR (2016-2024) | Tüm motorlar (model geneli) :: Zayıf yalıtım, trim sesleri ve akünün erken bitmesi",
+   "celiski": "Honest John C-HR (2016-2023) sayfası otoyolda aracı 'sessiz ve konforlu' buluyor ve 2019 makyajında kabin sesini azaltan ek yalıtım paketi eklendiğini yazıyor; DonanımHaber'deki 2017 C-HR Hybrid sahibi de lastik/rüzgâr sesinin 'rahatsız edici olmadığını' söylüyor. Bu, zayıf yalıtım iddiasıyla kısmen çelişiyor."
+  },
+  {
+   "sorun": "Volkswagen | Golf R (Mk8, 2021-) | 2.0 TSI 320 / 333 (EA888 Evo4, DQ381, 4Motion) :: Seyahat asistanı ve SOS hataları, ekran donması",
+   "celiski": "CarComplaints'teki bir sahip Travel Assist uyarılarını arızalı direksiyon simidine (kapasitif direksiyon) bağlıyor; 'Emergency Assist' acil durum çağrısı (SOS) değil, sürücü müdahale etmezse aracı durduran asistan olabilir."
+  },
+  {
+   "sorun": "Volkswagen | Golf R (Mk8, 2021-) | 2.0 TSI 320 / 333 (EA888 Evo4, DQ381, 4Motion) :: Radyatör hortumu kayışa sürtüp delinir (2022-2023)",
+   "celiski": "Kanada kaydı yalnızca 2022 model yılını anıyor; NHTSA ve CarComplaints 2022-2023 diyor. Kaynaklar sorunu üretimde radyatörün yanlış sabitlenmesine bağlıyor (Mart 2021-Temmuz 2022 üretimi)."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: 48V sistem arızası, 'Tahrik sistemi hatası'",
+   "celiski": "48V hafif hibrit sistem AD1 Tiguan'da değil 2024'te çıkan yeni nesil Tiguan'ın (1.5 eTSI) yapısında bulunuyor; Şikâyetvar'daki 2024 model kayıt muhtemelen yeni nesle ait, dolayısıyla bu sorun AD1 (2016-2024) yerine yeni nesil Tiguan'a ait olabilir."
+  },
+  {
+   "sorun": "Volkswagen | Tiguan (AD1, 2016-2024) | Tüm motorlar (model geneli) :: Ekran, sürüş asistanı ve kumanda arızaları",
+   "celiski": "ShiftDelete'in VW grubu yazılım krizi haberi (shiftdelete.net/volkswagen-grubu-yazilim-krizi-sikayet) multimedya ekranının çalışmaması ve 'tüm güvenlik sistemleri devre dışı' uyarılarını AD1'e değil 2024 yeni kasa Tiguan'a bağlıyor; sorun yeni nesle ait olabilir."
+  },
+  {
+   "sorun": "Ford | Tourneo Courier (2024-) | Tüm motorlar (model geneli) :: Erken volan ve enjektör arızası, hararet",
+   "celiski": "Şikâyetvar'daki volan arızası 15.000 km öncesi değil yaklaşık 30.000 km'de."
+  },
+  {
+   "sorun": "Honda | Accord (X, 2017-2023) | Tüm motorlar (model geneli) :: CVT hızı sınırlıyor, şehir içi tüketim yüksek",
+   "celiski": "paultan.org azami hızı 200 değil 190 km/s veriyor (Malezya 1.5 TC-P sürümü)."
+  },
+  {
+   "sorun": "Honda | CR-V (RS, 2023-) | 2.0 e:HEV hibrit 184 PS (e-CVT, 4x4) :: Direksiyonda takılma, yakıt pompası çatlağı, conta kaçağı",
+   "celiski": "Yalnızca yakıt pompası ABD'de geri çağırma (24V763) ile doğrulandı; direksiyon takılması NHTSA soruşturması (EA23-003) düzeyinde, conta kaçağı ise Honda Kanada'nın yazılım güncellemesi kampanyası (Q79) olarak geçiyor; üçünün de ABD'de geri çağrıldığı söylemi tam doğrulanmadı."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | 1.4 MPI 100 :: Otomatik şanzıman ısınınca vızıltı ve çekiş kaybı",
+   "celiski": "Aynı konudaki bir 2021 Bayon sahibi, 0W-20 yağa geçince sesin tamamen kesildiğini ve sesin şanzımandan değil motordan geldiğini düşündüğünü yazıyor; yağ soğutucu yetersizliği nedeni sayfada doğrulanmıyor."
+  },
+  {
+   "sorun": "Hyundai | Bayon (2021-) | Tüm motorlar (model geneli) :: Sert süspansiyon ve zayıf ses yalıtımı",
+   "celiski": "CAR Magazine ve Top Gear incelemeleri Bayon'un sürüşünü konforlu/olgun buluyor, süspansiyonu sert bulmuyor; What Car? de sürüş konforunu sınıfına göre iyi diyor. Yüksek yakıt tüketimini doğrulayan kaynak bulunamadı (What Car? 1.0 T-GDi 120 ile 42.1 mpg ölçmüş)."
+  },
+  {
+   "sorun": "Kia | Sportage (SL, 2010-2015) | Tüm motorlar (model geneli) :: Torpidoda çatlak, cam tavandan su ve tıkırtı",
+   "celiski": "Bir Şikâyetvar şikâyetinde Kia'nın 2012 Sportage için kronik göğüs çatlağı sorunu olmadığını söylediği aktarılıyor."
+  },
+  {
+   "sorun": "Kia | XCeed (2019-) | Tüm motorlar (model geneli) :: Kaputta yalıtım yok, içeri motor sesi giriyor",
+   "celiski": "Honest John XCeed incelemesi 1.5 benzinliyi 'pürüzsüz ve sessiz' buluyor; dizel gürültüsüne değinmiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | CLA (C119, 2025-) | Tüm motorlar (model geneli) :: Silecek, cam ve far arızaları, trim sesleri",
+   "celiski": "Bulunan iki kaynak da yeni CLA'nın elektrikli (EQ, C174 kodu) sürümüne ait; benzinli/hibrit C119 için ayrı kayıt bulunamadı."
+  },
+  {
+   "sorun": "Mercedes-Benz | E Serisi (W214, 2023-) | Tüm motorlar (model geneli) :: Me Connect çalışmıyor, araç internete bağlanmıyor",
+   "celiski": "Şikâyet hizmetin 2023 Ağustosu'nda daha önce çalışırken kapatıldığını söylüyor; And Çetin hiç etkinleştirilmediğini anlatıyor. Ayrıca gazeteoksijen.com (19.04.2022) BTK'nın kısıtlamayı 2018'den beri uyguladığını ve 2023 başından itibaren onaylı markalara izin vereceğini yazıyor (And Çetin 2019 diyor); bu haber yalnızca arka planı doğruluyor, Me Connect'in çalışmadığını değil, bu yüzden eklenmedi."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / silkeleme-vuruntu-buji :: Silkeleme, vuruntu ve buji erimesi",
+   "celiski": "DonanımHaber başlığı 90 PS 1.0 TCe X-tronic'ten söz ediyor (And Çetin 100 PS diyor) ve silkelemeyi motordan çok CVT'ye bağlıyor; L'argus à-coups'yu çift kütleli volana bağlıyor ve CVT'yi anmıyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E170, 2013-2018) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "celiski": "vehicleservicepros.com'daki Toyota TSB'si (2013) aynı belirtiyi (direksiyonu çevirirken tık/vuruntu sesi, No.2 ara mil değişimi) 2009-2010 Corolla/Matrix için veriyor; E170 yıllarıyla örtüşmediği için eklenmedi ama sorunun önceki nesilde de bulunduğunu doğruluyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E210, 2019-) | Tüm motorlar (model geneli) :: Direksiyon kolonundan 'lakır lukur' sesi",
+   "celiski": "carcomplaints 2020 Corolla TSB listesinde direksiyonla ilgili tek bülten T-SB-0106-20 (ve Kasım 2022 revizyonu): 2015-2021 Corolla'da tam kilitte 90 dereceden fazla dönüşte tıklama sesi; önceki taramada da belirtildiği gibi aks mili kaynaklı ve kolon sesi olmadığı için eklenmedi."
+  },
+  {
+   "sorun": "Toyota | Corolla (E210, 2019-) | Tüm motorlar (model geneli) :: Zayıf ses yalıtımı ve hissiz direksiyon",
+   "celiski": "CAA-Québec direksiyonu övüyor: eski küçük Toyota'lardaki aşırı hafiflikten nihayet kurtulduğunu ve ön tekerleklerin yolla ilişkisini hissettirdiğini yazıyor; 'hissiz direksiyon' alt sorunuyla çelişiyor. Müzik sisteminin zayıflığını iki kaynak da anmıyor."
+  },
+  {
+   "sorun": "aile hyundai-kia-u2-crdi / yag-eksiltme-revizyon :: 100.000 km'den sonra yağ eksiltme",
+   "celiski": "otomoto.pl Tucson TL rehberi 1.6 CRDi için yağ eksiltmeden değil, yağ banyosunda çalışan yağ pompası kayışının seyrek yağ değişiminde dağılıp parçacıklarını yağlama sistemine bırakmasından ve emmede su birikmesinden söz ediyor."
+  },
+  {
+   "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: Direksiyon kaplininden tıkırtı, iç mekân sesleri",
+   "celiski": "Team-BHP başlığı sorunun makyajlı (2012 sonrası) PB'de daha az görüldüğünü, revize kaplinin sonradan kullanılmış olabileceğini söylüyor (doğrulanmamış); GB (2014-2020) için kayıt yok."
   }
  ]
 }
