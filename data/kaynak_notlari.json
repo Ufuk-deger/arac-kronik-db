@@ -3130,6 +3130,266 @@
    "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: Direksiyon kaplininden tıkırtı, iç mekân sesleri",
    "url": "https://www.team-bhp.com/forum/technical-stuff/289840-solution-steering-column-noise-issue-1st-gen-hyundai-i20-2008-2012-a.html",
    "not": "Ocak 2025 tarihli başlıkta 2009, 2010 ve 2012 model birinci nesil i20 (PB) sahipleri bozuk yolda ve direksiyonu çevirirken direksiyon kolonundan metalik takırtı geldiğini, kolon ve kremayer değişiminin çözmediğini, kolonla kremayer arasındaki kardan kaplininin revize parçayla değişince sesin kesildiğini yazıyor; yalnızca kaplin alt sorununu doğruluyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / rolanti-titresimi :: Rölantide aşırı titreşim (ilk üretimler)",
+   "url": "https://autoscore.pro/engine/b37",
+   "not": "B37 motor sayfası rölantide direksiyon ve pedallarda hissedilen aşırı titreşimi yaklaşık 120.000 km'de yıpranan motor takozlarına bağlıyor; ilk üretimlere ya da 2017 denge şaftı güncellemesine değinmiyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / crt-common-rail-adblue :: Yüksek basınç enjeksiyonu ve AdBlue arızaları (CRT)",
+   "url": "https://www.torquecars.com/volkswagen/3-0-tdi-common-problems.php",
+   "not": "EA897 3.0 TDI rehberi yüksek basınç yakıt pompasının erken arızalanabildiğini ve enjektör arızalarını (güç kaybı, rölanti düzensizliği, zor çalışma) anlatıyor; AdBlue ve 272 PS türevinden söz etmiyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / crt-common-rail-adblue :: Yüksek basınç enjeksiyonu ve AdBlue arızaları (CRT)",
+   "url": "https://www.carchecker.pro/reports/audi_a6_c7_3.0_tdi.html",
+   "not": "Audi A6 C7 3.0 TDI raporu yaklaşık 2014-2018 Euro 6 C7 modellerinde AdBlue/SCR arızalarını (NOx sensörü, AdBlue enjektör kristalleşmesi, dozaj pompası) anlatıyor; yüksek basınç enjeksiyonundan söz etmiyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / crt-common-rail-adblue :: Yüksek basınç enjeksiyonu ve AdBlue arızaları (CRT)",
+   "url": "https://autoscore.pro/engine/3.0-v6-tdi-ea897",
+   "not": "3.0 V6 TDI EA897 sayfası sonraki Euro 6 AdBlue (SCR) modellerinde sensör arızası ve kristalleşme olabildiğini, özellikle 2015 sonrası modellerde AdBlue sensör/enjektör değişimlerinin kontrol edilmesini yazıyor; yüksek basınç pompasından söz etmiyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / eksantrik-zincir-gergisi :: Eksantrik zinciri gergisi sorunu (CRT)",
+   "url": "https://www.torquecars.com/volkswagen/3-0-tdi-common-problems.php",
+   "not": "EA897 3.0 TDI rehberi iki zincir gergisinden birinin arızalanmasının zamanlamayı kaydırabildiğini, gergi arızasıyla zincir uzamasının hızlandığını ve zincir-gergi setinin birlikte değişmesini öneriyor; motor kodu/yıl vermiyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / eksantrik-zincir-gergisi :: Eksantrik zinciri gergisi sorunu (CRT)",
+   "url": "https://www.carchecker.pro/reports/audi_a6_c7_3.0_tdi.html",
+   "not": "Audi A6 C7 3.0 TDI raporu zincir gergisi sorununun genelde 150.000 km üzerinde, uzun bakım aralığında daha erken görüldüğünü, soğuk çalıştırmada metalik tıkırtıyla belirdiğini yazıyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / eksantrik-zincir-gergisi :: Eksantrik zinciri gergisi sorunu (CRT)",
+   "url": "https://autoscore.pro/engine/3.0-v6-tdi-ea897",
+   "not": "3.0 V6 TDI EA897 sayfası arka zincir tıkırtısını en önemli kusur sayıyor; yaklaşık 150.000 km'de zincir uzamasının kılavuz kırılmasına ve motor hasarına yol açabildiğini yazıyor (gergi/kılavuz ve zincir birlikte)."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / yag-pompasi :: Yağ pompası arızası (CRT, yüksek kilometrede)",
+   "url": "https://www.torquecars.com/volkswagen/3-0-tdi-common-problems.php",
+   "not": "EA897 3.0 TDI rehberi Euro 6 sürümlerdeki değişken basınçlı yağ pompasının düşük devirde düşük basınç nedeniyle uzun vadede aşındığını ve bazı motorların 100.000 civarında kilitlendiğini, bunu tasarım hatası olarak yazıyor."
+  },
+  {
+   "sorun": "aile mqb-ticari-caddy-connect / ortak-1 :: Sebepsiz acil fren, airbag ve SOS hataları",
+   "url": "https://www.autocentrum.pl/usterki/volkswagen/caddy/v/caddy/silnik-diesla-2.0-tdi-122km-od-2021/problem-z-wlaczaniem-i-wylaczaniem-sie-radia-calego-systemu-21526/",
+   "not": "AutoCentrum'da 2021 Caddy V 2.0 TDI 122 KM (60.000 km) sahibi, çalıştırmadan sonra 20 dakika boyunca radyo ve tüm multimedya sisteminin 'Zabezpieczenie elementów aktywne' (bileşen koruma etkin) mesajıyla kapanıp açıldığını, beş servis ziyaretinde çözülmediğini yazıyor; bir yorumcu aynı donanımlı Ford Tourneo'da güncellemenin işe yaramadığını söylüyor (yalnızca bileşen koruma / ses sistemi alt sorununu doğruluyor; acil fren ve klima kapanması yok)."
+  },
+  {
+   "sorun": "aile mqb-ticari-caddy-connect / ortak-1 :: Sebepsiz acil fren, airbag ve SOS hataları",
+   "url": "https://www.autocentrum.pl/usterki/volkswagen/caddy/v/usterka-poduszki-powietrznej-22499/",
+   "not": "AutoCentrum'da Caddy V sahibi yaklaşık 4.000 km'de airbag arıza uyarısının sürekli yandığını ve akü sökülünce de sönmediğini yazıyor; çözüm yok, listede aynı belirtili ikinci bir Caddy V kaydı da var (airbag alt sorununu doğruluyor, acil fren / SOS yok)."
+  },
+  {
+   "sorun": "aile mqb-ticari-caddy-connect / ortak-2 :: Akü sık bitiyor, ekran donuyor, kamera arızası",
+   "url": "https://www.autocentrum.pl/usterki/volkswagen/caddy/v/maxi-cargo/silnik-diesla-2.0-tdi-122km-2021-2022/niedzialajace-czujniki-parkowania-21417/",
+   "not": "AutoCentrum'da Caddy V Maxi Cargo 2.0 TDI 122 KM (2021-2022) için park sensörlerinin yağışta hata verdiği, çürüyen kablo demetinin değiştirildiği ama iki ay sonra arızanın döndüğü yazıyor; üç kullanıcı aynı arızayı 5.000 km altında bildirmiş (yalnızca park sensörü alt sorununu doğruluyor)."
+  },
+  {
+   "sorun": "BMW | iX3 (G08, 2020-2025) | Elektrik (eDrive30; 80 kWh) :: Yüksek voltaj ve tahrik arızası",
+   "url": "https://www.mlit.go.jp/en/jidosha/content/001965297.pdf",
+   "not": "Japonya MLIT geri çağırma listesi, BMW iX3 M Sport (ZAA-42DU44, 2021-2024, 1.583 araç) için yalıtım hatası algılamasının fazla hassas olması nedeniyle sürüş sırasında gereksiz yüksek voltaj kapanması olabileceğini söylüyor."
+  },
+  {
+   "sorun": "BMW | iX3 (G08, 2020-2025) | Elektrik (eDrive30; 80 kWh) :: Yüksek voltaj ve tahrik arızası",
+   "url": "https://www.goingelectric.de/forum/viewtopic.php?p=1997521",
+   "not": "GoingElectric forumunda Ocak 2022'den beri iX3 LCI sahibi, batarya aşırı ısınması uyarısıyla tahrik arızası ve güç kesilmesi yaşadığını, aracın çekildiğini ve batarya soğutma pompası değişimiyle düzeldiğini, yazılım güncellemesinden sonra arızanın yokuşta tekrarladığını yazıyor."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Sıcak havada yokuşta hararet",
+   "url": "https://www.sifiraracal.com/fiat-modelleri/freemont-yorumlari",
+   "not": "Kullanıcı yorumlarında 2012 Freemont 2.0 Multijet dizel sahibi araçta 'kronik hararet sıkıntısı' olduğunu yazıyor; yokuş ve sıcak hava ayrıntısı yok."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Bluetooth modülü ve otomatik far arızası",
+   "url": "https://www.sifiraracal.com/fiat-modelleri/freemont-yorumlari",
+   "not": "2012 Freemont sahipleri Bluetooth'un bozulduğunu ve aküyü yediği için iptal ettirildiğini yazıyor; otomatik far geçmiyor."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Bluetooth modülü ve otomatik far arızası",
+   "url": "https://www.carcomplaints.com/Dodge/Journey/2012/accessories-interior/uconnect_not_working.shtml",
+   "not": "Freemont'un ikizi 2012 Dodge Journey'de 7 Uconnect şikâyetinden ikisi hands-free/Bluetooth'un donduğunu ya da bağlanmadığını, bayinin modül değiştirdiğini anlatıyor (57-76 bin mil)."
+  },
+  {
+   "sorun": "Fiat | Freemont (2011-2015) | 2.0 MultiJet II 170 (Ultradrive 62TE otomatik) :: Bluetooth modülü ve otomatik far arızası",
+   "url": "https://dodgejourneyforum.com/topic/5940-nothing-but-problems-with-uconnectnavbluetooth-system",
+   "not": "2012 Dodge Journey (Freemont ikizi) sahibi telefon/Bluetooth fonksiyonunun 'initializing'de kaldığını, bayinin telematik (hands-free) modülünün yanıt vermediğini ve değişim önerdiğini yazıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "url": "https://mbworld.org/forums/c-class-w205/720758-w205-220d-very-mystery-batterydrain-over-night.html?nojs=1",
+   "not": "2014 W205 C220d sahibi 12-15 saat park sonrası aküyü boşaltan gizemli bir deşarj yaşadığını, ana ve yardımcı aküyü değiştirmesine rağmen sürdüğünü yazıyor; başka bir üye de aynı sorunu bildiriyor (ABS/ESP uyarısı geçmiyor)."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://mbworld.org/forums/c-class-w205/742432-2019-c300-harsh-downshifting.html",
+   "not": "2015-2021 W205 C300 sahiplerinden sekizi 9G-Tronic şanzımanın özellikle motor ısınınca sert ve vuruntulu vites küçülttüğünü, bayinin valf gövdesi, yazılım ve adaptasyonla kalıcı çözemediğini yazıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://mbworld.org/forums/c-class-w205/650175-warped-brake-rotor-2-times-since-aug-2015-a.html?nojs=1",
+   "not": "2015 W205 C300 sahibi 10 bin milde fren pedalında titreme nedeniyle ön diskin değiştirildiğini, 30 bin milde titremenin geri döndüğünü yazıyor; diğer üyeler 20 bin milin altında disk/balata değişiminden söz ediyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2017/MC-10158335-9999.pdf",
+   "not": "Mercedes'in Ekim 2017 tarihli servis bülteni, AMG dışı BR 205 (W205 C Serisi) için arka akstan frenlemede hissedilen titreme/sarsıntıyı ve disk-balata değişimi çözümünü anlatıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "url": "https://parkers.co.uk/mercedes-benz/c-class/saloon-2014/used-review",
+   "not": "Parkers 2014-2021 W205 ikinci el incelemesi otomatik şanzımanda tutarsız davranış görülürse araçtan uzak durulmasını öneriyor; dizellerde DPF/NOx/AdBlue ve elektronik arızalarını sayıyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Çekiş sistemi, batarya, şarj soketi ve fren uyarıları",
+   "url": "https://www.sikayetvar.com/en/opel-us/brand-new-opel-frontera-electric-has-brake-failure-and-ecu-defect",
+   "not": "14 Kasım 2025'te teslim alınan Frontera Electric'te 2. km'de fren arızası çıktığını ve kontrol ünitesinin (ECU) değiştirilmesi gerektiğini, parçanın yaklaşık 20 gün bekletildiğini anlatan Aralık 2025 şikâyeti; fren alt sorununu ve servis beklemesini doğruluyor, ABS/ESP uyarısı ve şarj geçmiyor."
+  },
+  {
+   "sorun": "Opel | Frontera Electric (2024-) | Elektrik (44 / 54 kWh LFP, 113 PS) :: Çekiş sistemi, batarya, şarj soketi ve fren uyarıları",
+   "url": "https://www.sikayetvar.com/en/opel-us/2025-opel-frontera-ignition-fault-not-fixed-dealer-denies-loaner",
+   "not": "2025 Opel Frontera sahibi Aralık 2025'te kontak arızası yüzünden aracın çalışmadığını, servisten döndükten sonra arızanın tekrarladığını yazıyor; aracın elektrikli mi hibrit mi olduğu belirtilmiyor."
+  },
+  {
+   "sorun": "Skoda | Kamiq / Scala (2019-) | Tüm motorlar (model geneli) :: Cam, klima, bagaj kapağı, trim sesi ve boya kusurları",
+   "url": "https://www.briskoda.net/forums/topic/497115-rattles-and-creaks/",
+   "not": "Briskoda başlığında 2020-2021 Kamiq sahipleri dijital gösterge çevresindeki, klima ünitesi altındaki paneldeki ve kapı döşemesindeki gevşek sert plastiklerden gelen tıkırtı/gıcırtıları anlatıyor; yalnızca iç trim sesi alt sorununu doğruluyor, parlak siyah kaplama, bagaj, çatlak plastik, cam, klima, bagaj kapağı ve boya maddelerini doğrulamıyor."
+  },
+  {
+   "sorun": "aile fiat-1-3-multijet / enjektor :: Enjektör arızası",
+   "url": "https://fiatforum.com/panda/320248-diesel-injector-failure-twice-few-months.html",
+   "not": "2008 Fiat Panda Cross 1.3 Multijet'te 128.000 km civarında motor iki-üç silindirde çalışır gibi teklemiş, birkaç ay arayla iki enjektör değişmiş ve kalan ikisinin de kötü durumda olduğu söylenmiş."
+  },
+  {
+   "sorun": "aile fiat-1-3-multijet / enjektor :: Enjektör arızası",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/46287/injectors-blown-on-2008-fiat-500---what-can-i-do-",
+   "not": "2008 Fiat 500 1.3 Multijet (1248 cc) dizelde enjektörler sürüş sırasında aniden arızalanmış, garanti dışı kalan araç için Fiat destek vermemiş; Honest John motorda bilinen bir tasarım kusuru olduğunu söylüyor."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Klima açıkken uğultu (çoğunlukla 1.4)",
+   "url": "https://www.fiatforum.com/threads/noisy-air-con.474939/",
+   "not": "2018 Fiat Tipo (Egea'nın Avrupa adı) Lounge 1.4 95 PS'te klima açıkken motoru bastıran ve zamanla artan bir ıslık/uğultu gelmiş, bayi kompresörü bir kez değiştirmiş, ses geçmeyince ikinci kez değiştirilince azalmış."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Tavan, kaput ve çamurluklarda boya atması",
+   "url": "https://www.fiatforum.com/threads/tipo-red-paint-problems.488485/",
+   "not": "2019 kırmızı Fiat Tipo (Egea) sahibi boyanın bozulduğunu, Fiat'ın bunu kuş pisliğine bağlayıp boya garantisinden karşılamadığını yazıyor; hasarın hangi panelde olduğu metinde belirtilmiyor."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Direksiyon kutusundan tıkırtı",
+   "url": "https://www.fiatforum.com/threads/warranty-work-due-to-steering-fault.473934",
+   "not": "2019 Fiat Tipo (Egea) 1.4 T-Jet Lounge'da dururken direksiyon sonuna kadar çevrilince yüksek bir tak sesi gelmiş, bayi önce arıza bulamamış, sonra direksiyon kutusunu (rack) garantiden değiştirmiş; düşük km'de (yaklaşık 2.000-5.000 mil)."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / yuksek-yakit-tuketimi :: Yakıt tüketimi fabrika değerinden çok yüksek",
+   "url": "https://www.largus.fr/actualite-automobile/essai-renault-clio-5-2023-que-vaut-la-version-a-moins-de-20-000-e-30031051.html",
+   "not": "L'argus'un 2023 Clio 5 TCe 90 (1.0 TCe, 6 ileri manuel) testinde 430 km karma kullanımda 5,9 l/100 km ölçülmüş, WLTP değeri 5,2 l/100 km (yaklaşık %13 fazla), şehir içinde 7 litreyi aşmış."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / yuksek-yakit-tuketimi :: Yakıt tüketimi fabrika değerinden çok yüksek",
+   "url": "https://www.fiches-auto.fr/essai-renault/moteur-essai-637-3-renault-clio-5-_-1l0-tce-_-90.php",
+   "not": "Fiches-Auto'nun Clio 5 1.0 TCe 90 sahip yorumları özetinde tüketim 4 kullanıcı tarafından eleştirilmiş, 6 kullanıcı tarafından beğenilmiş; 29.500 km'lik manuel bir araçta 9 l/100 km bildirilmiş."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | Tüm motorlar (model geneli) :: Farlara ve stoplara su girmesi",
+   "url": "https://www.planeterenault.com/forum/clio-v-probleme-de-condensation-importante-dans-les-optiques-avant-t57604.html",
+   "not": "Şubat 2025 tarihli başlıkta 8.000 km'deki garantili bir Clio 5'te her yağmurda iki ön farın içinde yoğun buğu ve su damlaları oluştuğu anlatılıyor, moderatör durumu anormal buluyor; far değişimi ve stoplar konuşulmuyor."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | Tüm motorlar (model geneli) :: Multimedya ekranı kilitleniyor ya da kapanıyor",
+   "url": "https://communaute-etech.renault.fr/forum/RENAULT/EASYLINK/COUPURE-EASYLINK-CLIO-V/5032097/594601",
+   "not": "Renault'nun resmî sahip topluluğu forumunda bir Clio 5 sahibi fabrika Easy Link ekranının motor çalıştıktan birkaç saniye sonra aniden kararıp yeniden açılmadığını, araç durunca Renault logosuyla yeniden başladığını yazıyor; başka bir üye de aynı sorunu yaşayıp servise gitmek gerektiğini belirtiyor."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | 1.3 TCe 130 (H5Ht, EDC) :: Su pompası ve termostat kaçağı, hararet",
+   "url": "https://www.planeterenault.com/forum/captur-surconsommation-liquide-de-refroidissement-captur-tce-130-es-t57454.html?amp=1",
+   "not": "2019 sonu Captur TCe 130 (Clio 5 ile aynı 1.3 TCe motor) sahibinde 69.000 km'de genleşme kabı neredeyse boşalmış; forum üyeleri 1.3 TCe'nin her modelde termostat gövdesinden kaçırmaya yatkın olduğunu, benzinli TCe'lerde su kutusunun bilinen zayıf nokta olduğunu yazıyor, kesin neden ve hararet bildirilmemiş."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | Tüm motorlar (model geneli) :: Klima kompresörü arızası, klima soğutmuyor",
+   "url": "https://www.largus.fr/actualite-automobile/fiabilite-renault-clio-5-et-captur-2-probleme-de-climatisation-10587408.html",
+   "not": "L'argus, 13 Mayıs 2020'ye kadar üretilen Clio 5'lerde klima kompresörünün iç arızası nedeniyle klimanın kesintili çalıştığını, bayinin önce klima beynini güncellediğini, gerekirse kompresörü değiştirdiğini ve resmî geri çağırma olmadığını yazıyor."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | Tüm motorlar (model geneli) :: Klima kompresörü arızası, klima soğutmuyor",
+   "url": "https://communaute-etech.renault.fr/forum/RENAULT/CLIO-E-TECH-FULL-HYBRID/LE-COMPRESSEUR-DE-CLIM-NE-FONCTIONNE-PAS/5621037/594909",
+   "not": "Renault'nun E-Tech topluluk forumunda bir Clio 5 E-Tech hibrit sahibi klimanın hiç çalışmadığını, kompresörü değiştirmesine rağmen sorunun sürdüğünü yazıyor (tek kullanıcı anlatısı)."
+  },
+  {
+   "sorun": "Renault | Clio 4 (2013-2019) | 0.9 TCe 90 (H4Bt) :: Triger zinciri ve gergi sesi (ilk üretim)",
+   "url": "https://www.fiches-auto.fr/avis-renault/avis-unique-357-83540-renault-clio-4-09-tce-90-ch.php",
+   "not": "Fiches-Auto sahip yorumunda bir Clio 4 0.9 TCe 90 sahibi 120.000 km'de motor çalıştırılırken anormal ses geldiğini ve Renault'nun triger zinciri itici/gergi (poussoirs de chaîne) arızası teşhis ettiğini yazıyor (model yılı belirtilmemiş)."
+  },
+  {
+   "sorun": "Renault | Clio 4 (2013-2019) | 0.9 TCe 90 (H4Bt) :: Triger zinciri ve gergi sesi (ilk üretim)",
+   "url": "https://autoscore.pro/engine/0.9-tce-h4bt",
+   "not": "Derleme sitesi 0.9 TCe H4Bt (2012-2020) için uzayan zincirin ilk çalıştırmada metalik takırtı yaptığını, kirli yağda zincir ve gerginin aşındığını ve soğuk çalıştırmada zincir sesinin dinlenmesini öneriyor (düşük güvenli derleme)."
+  },
+  {
+   "sorun": "Renault | Clio 4 (2013-2019) | Tüm motorlar (model geneli) :: Kapı kilidi ve kapı sensörü arızası",
+   "url": "https://www.planeterenault.com/forum/clio-iv-verrouillage-des-portieres-impossible-t56758.html?amp=1",
+   "not": "Planète Renault forumunda 2016 Clio 4 0.9 TCe (100.000 km) sahibi kapının birkaç kez çarpılmadan kapanmış algılanmadığını, kapı açık uyarısının sönmediğini ve sonunda aracın hiç kilitlenmediğini, kapı konum sensörünün kilit gövdesinde olduğundan şüphelendiğini yazıyor."
+  },
+  {
+   "sorun": "Renault | Clio 4 (2013-2019) | Tüm motorlar (model geneli) :: Yüksek hızda ön camdan rüzgar ıslığı",
+   "url": "https://cliosport.net/threads/squeal-from-front-windows-2014-renault-clio.831457",
+   "not": "ClioSport forumunda 2014 model bir Clio (4. nesil dönemi) sahibi yaklaşık 50 mil/s (80 km/s) üstünde ön camlardan rüzgar ıslığı geldiğini, cam biraz indirilince sesin kesildiğini ve bayinin sorunu çözemediğini yazıyor."
+  },
+  {
+   "sorun": "Renault | Clio 4 (2013-2019) | Tüm motorlar (model geneli) :: Yüksek hızda ön camdan rüzgar ıslığı",
+   "url": "https://www.fiches-auto.fr/avis-renault/avis-unique-357-71612-renault-clio-4-nc.php",
+   "not": "Fiches-Auto sahip yorumunda bir Clio 4 (2012-2019) sahibi sol ön camdan ıslık sesi geldiğini kusur olarak yazıyor; hız ve fitil ayrıntısı vermiyor (kısmi doğrulama)."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Far buğulanması ve C şeklindeki LED'in sararması",
+   "url": "https://www.planeterenault.com/forum/kadjar-feu-de-jour-led-kadjar-megane-4-qui-faiblissent-vert-fluo-t56301.html?amp=1",
+   "not": "Planète Renault forumunda 2016 Megane 4 Intens, 2017 Megane 4 GT ve Kadjar sahipleri gündüz farı LED'lerinin iki yılı aşkın araçlarda beyazdan yeşil/sarıya döndüğünü ve söndüğünü, sökülen bir modülün su alıp korozyona uğradığını, bayinin yalnızca komple far değişimi önerdiğini yazıyor."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Multimedya ekranı (R-Link) donuyor, Bluetooth kopuyor",
+   "url": "https://www.planeterenault.com/forum/r-link-2-r-linlk-2-megane-4-planter-par-renault-t51290.html?amp=1",
+   "not": "Planète Renault forumunda bir Megane 4 sahibi (2019 başlığı) fabrika R-Link 2'de telefonun Bluetooth'ta bir saniyeden kısa bağlı kaldığını, bayideki yazılım güncellemesinden sonra sistemin tamamen çöktüğünü ve ünitenin garantiden değiştirildiğini; diğer üyeler de sistemin donup yeniden açılmadığını yazıyor."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Bagaja ve stepne yuvasına su girmesi",
+   "url": "https://www.planeterenault.com/forum/megane-iv-entree-d-eau-a-l-ouverture-du-coffre-a-l-interieur-de-malle-t52643.html",
+   "not": "Planète Renault forumunda bir Megane 4 sahibi (Mart 2020) yağmurdan sonra bagaj açılınca bagaj içinin sol tarafına su girdiğini soruyor; yanıt, neden ve stepne yuvası bilgisi yok (kısmi, tek kullanıcı)."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Kabinde rüzgar sesi ve trim tıkırtıları",
+   "url": "https://www.planeterenault.com/forum/megane-iv-megane-4-2019-bruits-de-vent-sur-vitres-avants-regle-t54778.html?amp=1",
+   "not": "Planète Renault forumunda 2019 Megane 4 1.3 TCe sahibi yaklaşık 80 km/s'den itibaren iki ön camdan rüzgar sesi geldiğini, fitil ve cam kılavuzu değişiminden sonra sesin bir süre kesilip 2022'de geri döndüğünü; diğer üyeler fitil ve ayna kaynaklı benzer sesleri yazıyor (rüzgar sesi alt sorununu doğruluyor, trim tıkırtısını değil)."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Kabinde rüzgar sesi ve trim tıkırtıları",
+   "url": "https://www.planeterenault.com/forum/megane-iv-divers-bruits-sur-megane-4-estate-phase-2-1-3-tce-140-cv-ba-t57715.html?amp=1",
+   "not": "Aynı forumda faz 2 Megane 4 Estate 1.3 TCe 140 sahibi sol kapıdan belirgin aerodinamik ses ve bozuk yolda düşük hızda arka taraftan gıcırtı geldiğini, bayinin cam kalınlığını olası neden saydığını yazıyor (aynı alan adı, yeni site sayılmaz)."
+  },
+  {
+   "sorun": "aile toyota-1nr-fe-1-33 / yag-tuketimi :: Aşırı yağ tüketimi",
+   "url": "https://toyotaownersclub.com/forums/topic/220455-133-1nr-fe-was-oil-usage-issue-fixed-by-toyota-after-2013",
+   "not": "Toyota Owners Club forumunda üyeler 1.33 1NR-FE'de yağ tüketiminin özellikle 2009-2011 ilk Yaris Mk2 motorlarında görüldüğünü, bir sahibin ayda yarım-bir litre yağ eksilttiğini, sonraki motorlarda piston ve segmanların değiştirildiğini yazıyor (model: Yaris)."
+  },
+  {
+   "sorun": "aile toyota-1nr-fe-1-33 / yag-tuketimi :: Aşırı yağ tüketimi",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/125194/why-is-my-toyota-yaris-using-so-much-oil-",
+   "not": "Honest John okuyucu sorusunda 2010 Yaris 1.33'ün aşırı yağ tükettiği anlatılıyor; yanıt olası nedeni aşınmış/kırık piston yağ segmanı ya da supap gövdesi keçeleri olarak veriyor (model: Yaris, km belirtilmemiş)."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150 FL / E170, 2009-2018) | 1.33 Dual VVT-i 99 :: Aşırı yağ tüketimi",
+   "url": "https://toyotaownersclub.com/forums/topic/220455-133-1nr-fe-was-oil-usage-issue-fixed-by-toyota-after-2013",
+   "not": "Toyota Owners Club forumunda üyeler 1.33 1NR-FE'de yağ tüketiminin özellikle 2009-2011 ilk Yaris Mk2 motorlarında görüldüğünü, bir sahibin ayda yarım-bir litre yağ eksilttiğini, sonraki motorlarda piston ve segmanların değiştirildiğini yazıyor (model: Yaris); Corolla değil, aynı 1NR-FE motorlu Yaris için."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150 FL / E170, 2009-2018) | 1.33 Dual VVT-i 99 :: Aşırı yağ tüketimi",
+   "url": "https://www.honestjohn.co.uk/askhj/answer/125194/why-is-my-toyota-yaris-using-so-much-oil-",
+   "not": "Honest John okuyucu sorusunda 2010 Yaris 1.33'ün aşırı yağ tükettiği anlatılıyor; yanıt olası nedeni aşınmış/kırık piston yağ segmanı ya da supap gövdesi keçeleri olarak veriyor (model: Yaris, km belirtilmemiş); Corolla değil, aynı 1NR-FE motorlu Yaris için."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150, 2007-2013) | Tüm motorlar (model geneli) :: Tavan, bagaj kapağı ve kaputta boya kalkması (2010-2013)",
+   "url": "https://m.carcomplaints.com/Toyota/Corolla/2011/body_paint/clear_coat_paint_issues.shtml",
+   "not": "CarComplaints'te 2011 Corolla (ABD pazarı, aynı nesil E140/E150) için 8 vernik/boya şikâyeti var; beyaz araç sahipleri tavan, bagaj kapağı ve kaputta boyanın ortalama 54.000 mil civarında kalktığını, Toyota'nın bir araçta yalnızca bagajı jest olarak boyadığını yazıyor."
   }
  ],
  "celiskiler": [
@@ -3788,6 +4048,86 @@
   {
    "sorun": "Hyundai | i20 (PB / GB, 2009-2020) | Tüm motorlar (model geneli) :: Direksiyon kaplininden tıkırtı, iç mekân sesleri",
    "celiski": "Team-BHP başlığı sorunun makyajlı (2012 sonrası) PB'de daha az görüldüğünü, revize kaplinin sonradan kullanılmış olabileceğini söylüyor (doğrulanmamış); GB (2014-2020) için kayıt yok."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / yag-sogutucusu :: Yağ soğutucusu arızası (en çok 1.6T)",
+   "celiski": "auto-swiat.pl (https://www.auto-swiat.pl/porady/wszystko-o-silniku/opel-silnik-16-sidi-jest-nowoczesny-i-niezly/cgq46xb) 1.6 SIDI Turbo (A16XHT/A16SHT/B16SHT vb., 2013-2019) için ciddi arıza bulunmadığını, yalnızca motor önünden küçük yağ kaçakları, supap kapağı (PCV) ve buji sorunları olduğunu yazıyor; yağ soğutucusu ve supap arızası saymıyor."
+  },
+  {
+   "sorun": "aile opel-sidi-turbo / supap-uzamasi :: Supap uzaması (en çok 1.6T)",
+   "celiski": "auto-swiat.pl (https://www.auto-swiat.pl/porady/wszystko-o-silniku/opel-silnik-16-sidi-jest-nowoczesny-i-niezly/cgq46xb) 1.6 SIDI Turbo (A16XHT/A16SHT/B16SHT vb., 2013-2019) için ciddi arıza bulunmadığını, yalnızca motor önünden küçük yağ kaçakları, supap kapağı (PCV) ve buji sorunları olduğunu yazıyor; yağ soğutucusu ve supap arızası saymıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / zamanlama-zinciri :: Triger zinciri aşınması ve sesi",
+   "celiski": "autoscore.pro B37 sayfası (https://autoscore.pro/engine/b37) B37'nin selefindeki (N47) kronik zincir sorunlarını yaşamadığını yazıyor."
+  },
+  {
+   "sorun": "aile bmw-b37-1-5-dizel / rolanti-titresimi :: Rölantide aşırı titreşim (ilk üretimler)",
+   "celiski": "autoscore.pro titreşimi ilk üretim motor tasarımına değil yaklaşık 120.000 km'de motor takozu aşınmasına bağlıyor; 2017 güncellemesinden söz etmiyor. Wikipedia B37 maddesinde denge şaftı / 2017 güncellemesi yok."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / krank-mili-rulmani :: Krank mili yatağı aşınması (CRT)",
+   "celiski": "autoscore.pro EA897 sayfası (https://autoscore.pro/engine/3.0-v6-tdi-ea897) alt bloğun son derece dayanıklı olduğunu, çoğu zaman 400.000 km'ye kayda değer aşınma olmadan ulaştığını yazıyor."
+  },
+  {
+   "sorun": "aile vag-3-0-tdi-v6 / yag-pompasi :: Yağ pompası arızası (CRT, yüksek kilometrede)",
+   "celiski": "torquecars sorunu CRT/272 PS'e değil Euro 6 sürümlerdeki değişken basınçlı yağ pompasına bağlıyor."
+  },
+  {
+   "sorun": "aile mercedes-om607-om608 / piston-kolu-yatagi :: Kol yataklarının aşınması (bakım aksarsa)",
+   "celiski": "autohints OM607.951 sayfası (https://www.autohints.com/renault-om-607951-15l-109hp-inline-4-cylinder-engine-9153) motorun blok, krank mili ve piston gibi mekanik parçalarının son derece sağlam olduğunu yazıyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Motor, direksiyon kilidi, akü ve ABS/ESP arızaları",
+   "celiski": "MBWorld W205 'steering lock' başlığında (https://mbworld.org/forums/c-class-w205/737323-steering-lock.html) C220 sahipleri W205'te kontak çıkınca direksiyonun hiç kilitlenmediğini ve W204'teki ESL kilit sesinin olmadığını yazıyor; W205'te W204 tipi ELV/ESL arızasının bulunmadığına işaret edebilir. Cars.co.za W205 rehberi yalnızca 2014 araçlarda yanlış takılmış direksiyon kolonu kaplin kilidi için dünya çapında geri çağırmadan söz ediyor (direksiyon kilitlenmesi değil)."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2014-2021) | Tüm motorlar (model geneli) :: Şanzıman, turbo, fren titremesi ve batarya sorunları",
+   "celiski": "Parkers, W205'te turboların 'nadiren' arızalandığını yazıyor; batarya yangın riski geri çağırması ve 'tahrik gücü azaltıldı' uyarısından söz etmiyor."
+  },
+  {
+   "sorun": "Mercedes-Benz | C Serisi (W205, 2015-2021) | C180d / C200d 1.6 (R9M kaynaklı dizel) :: Piston ve blok kırılması (makyaj öncesi 136 PS)",
+   "celiski": "Fiches-Auto'nun Classe C 180d 116 ch (2014-2021, Renault 1.6 dCi kökenli) sahip istatistik sayfası (https://www.fiches-auto.fr/essai-mercedes/moteur-essai-484-13-mercedes-classe-c-_-180d-_-116.php) 7 yorumda motor kırılması, segment/biyel ve conta/kafa arızası sayısını 0 gösteriyor; en sık arıza yağ tüketimi. Küçük örneklem ve 136 PS C200d değil 116 PS C180d."
+  },
+  {
+   "sorun": "aile fiat-ddct-6 / eco-mod-vites-kararsizligi :: Eco modunda kararsız vites geçişleri",
+   "celiski": "DonanımHaber'deki 2017 Egea 1.6 Multijet DCT uzun kullanım başlığında sahip vites geçişlerinin sarsıntısız olduğunu, bir yorumcu da düşük hızda ve trafikte kararsızlık hissetmediğini yazıyor (https://forum.donanimhaber.com/egea-1-6-multijet2-dct-detayli-inceleme-80-bin-km-geride-kaldi--130178669)."
+  },
+  {
+   "sorun": "aile fiat-firefly-1-0-turbo / zincir-kopmasi :: Triger zincirinin kopması",
+   "celiski": "Fiatforum'da Mayıs 2019 alınmış 1.0 FireFly 500X'te 48.000 km'de zincir uzaması/zamanlama sapması şüphesi var ama zincir kopmamış, sahibi sonunda motorda bir arıza kanıtlanmadığını yazıyor (https://www.fiatforum.com/threads/broken-chain-in-firefly-1-0-engine.499473). Araclo (düşük güven) kopma değil, 45.000 km sonrası zincir gergisi arızası ve zincir atlaması diyor."
+  },
+  {
+   "sorun": "Fiat | Egea / Egea Cross (2015-) | Tüm motorlar (model geneli) :: Direksiyon kutusundan tıkırtı",
+   "celiski": "Aynı forumdaki 2017 Tipo 1.4 Easy (63.000 mil) takırtı başlığında kaynak bulunamamış; aks, takoz, z rot gibi parçalar şüpheli gösterilmiş, direksiyon kutusu doğrulanmamış (https://www.fiatforum.com/threads/knocking-noise-on-my-fiat-tipo-2017.506967/). Fiatforum kaydında bayi önce direksiyon kolonunu suçlamış."
+  },
+  {
+   "sorun": "aile renault-h4bt-h4dt / yuksek-yakit-tuketimi :: Yakıt tüketimi fabrika değerinden çok yüksek",
+   "celiski": "İki kaynak da yalnızca ılımlı bir sapma ya da karışık tablo gösteriyor: L'argus'ta fark yaklaşık %13, Fiches-Auto'da başka bir sahip 66.000 km'de 4,9-5,3 l/100 km bildiriyor ve yorumların çoğunluğu tüketimi beğeniyor."
+  },
+  {
+   "sorun": "Renault | Clio 5 (2019-) | Tüm motorlar (model geneli) :: Klima kompresörü arızası, klima soğutmuyor",
+   "celiski": "L'argus sorunu 13 Mayıs 2020 öncesi üretilen Clio 5'lerle sınırlıyor ve sonraki üretimde kompresör tasarımının değiştirildiğini söylüyor; kayıt 2019-sürüyor diyor."
+  },
+  {
+   "sorun": "Renault | Clio 4 (2013-2019) | 0.9 TCe 90 (H4Bt) :: Triger zinciri ve gergi sesi (ilk üretim)",
+   "celiski": "Kaynaklar sesin 2013-2014 ilk üretimde yoğunlaştığını doğrulamıyor; autoscore aşınmayı yaklaşık 150.000 km ve kirli yağa bağlıyor."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Far buğulanması ve C şeklindeki LED'in sararması",
+   "celiski": "Forumda renk değişimi sarı yerine çoğunlukla 'yeşil / fosforlu sarı' olarak tarif ediliyor ve far camının sararmadığı, sorunun LED modülünde olduğu söyleniyor."
+  },
+  {
+   "sorun": "Renault | Megane 4 / Sedan (2016-) | Tüm motorlar (model geneli) :: Kabinde rüzgar sesi ve trim tıkırtıları",
+   "celiski": "Planète Renault anlatısında ses 100 km/s yerine yaklaşık 80 km/s'de başlıyor."
+  },
+  {
+   "sorun": "aile toyota-1nr-fe-1-33 / yag-tuketimi :: Aşırı yağ tüketimi",
+   "celiski": "Toyota Owners Club'a göre sorun ağırlıkla 2009-2011 üretimi ilk 1.33 motorlarda, yaklaşık 2013 sonrası piston/segman revizyonuyla azalmış (kesin tarih doğrulanmamış); kayıt 2009-2018 aralığını veriyor."
+  },
+  {
+   "sorun": "Toyota | Corolla (E150 FL / E170, 2009-2018) | 1.33 Dual VVT-i 99 :: Aşırı yağ tüketimi",
+   "celiski": "Toyota Owners Club'a göre sorun ağırlıkla 2009-2011 üretimi ilk 1.33 motorlarda, yaklaşık 2013 sonrası piston/segman revizyonuyla azalmış (kesin tarih doğrulanmamış); kayıt 2009-2018 aralığını veriyor."
   }
  ]
 }

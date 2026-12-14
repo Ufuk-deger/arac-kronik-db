@@ -1531,6 +1531,38 @@
       "guven": "yüksek",
       "ana_sayfa": "https://www.caaquebec.com",
       "not": "Québec otomobil kulübü; bağımsız yol testleri ve araç tavsiyeleri yayımlıyor."
+    },
+    "torquecars.com": {
+      "ad": "TorqueCars",
+      "ulke": "GB",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.torquecars.com/",
+      "not": "İngiliz otomobil modifiye ve teknik rehber sitesi; motor bazlı yaygın arıza rehberleri yayımlıyor."
+    },
+    "goingelectric.de": {
+      "ad": "GoingElectric",
+      "ulke": "DE",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.goingelectric.de/",
+      "not": "Almanya'nın en büyük elektrikli otomobil sahipleri forumu ve haber sitesi."
+    },
+    "dodgejourneyforum.com": {
+      "ad": "Dodge Journey Forum",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://dodgejourneyforum.com",
+      "not": "Dodge Journey ve Fiat Freemont sahiplerinin İngilizce marka forumu."
+    },
+    "cliosport.net": {
+      "ad": "ClioSport",
+      "ulke": "GB",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://cliosport.net/",
+      "not": "Birleşik Krallık merkezli köklü Renault Clio sahip ve meraklı forumu."
     }
   }
 }
