@@ -15,9 +15,9 @@
     "satir": "Rölantide sert titreşim olur, buji uçları erir",
     "ses": "silkeleme, vuruntu ve buji erimesi. Rölantide sert titreşim olur, bujilerin ucu erir."
   },
-  "silkeleme-vuruntu-ve-buji-erimesi@renault/clio-5": {
-    "baslik": "Silkeleme, vuruntu, buji erimesi",
-    "satir": "En çok X-Tronic otomatikli 100 PS Clio 5'te",
-    "ses": "silkeleme, vuruntu ve buji erimesi. Rölantide sert titreşim olur, bujilerin ucu erir. En çok X-Tronic otomatik, 100 beygirlik Clio 5'te görülüyor."
+  "titresim-rolanti-dalgalanmasi-ve-buji-erimesi@renault/clio-5": {
+    "baslik": "Titreşim ve rölanti dalgalanması",
+    "satir": "Rölantide ve düşük hızda titreme, takozlar sık değişir",
+    "ses": "titreşim ve rölanti dalgalanması. Motor rölantide ve düşük hızda titrer, motor takozları sık değişebiliyor."
   }
 }

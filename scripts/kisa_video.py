@@ -19,6 +19,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from urllib.parse import urlparse
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -245,11 +246,22 @@ def kelimeler(metin):
 
 
 def kaynak_say(c):
-    return len(set(c["s"].get("kaynaklar") or []))
+    """Bağımsız kaynak sayısı: farklı alan adları (aynı sitenin iki sayfası tek sayılır)."""
+    return len({urlparse(u).netloc.lower().removeprefix("www.") for u in c["s"].get("kaynaklar") or []})
 
 
-def secim(g, mi, adet, vurgu):
-    adaylar = [c for c in g["kartlar"] if "genel" in c["etiketler"] or f"m{mi}" in c["etiketler"]]
+def secim(g, mi, adet, vurgu, min_kaynak=2, adlar=None):
+    """Videoya girecek sorunlar. Yalnız en az min_kaynak bağımsız kaynağı olanlar seçilir.
+    adlar verilirse (sorun adından parçalar) seçim o sırayla elle yapılır; kaynak kuralı yine geçerlidir."""
+    adaylar = [c for c in g["kartlar"] if ("genel" in c["etiketler"] or f"m{mi}" in c["etiketler"]) and kaynak_say(c) >= min_kaynak]
+    if adlar:
+        secilen = []
+        for a in adlar:
+            c = next((c for c in adaylar if a.lower() in c["s"]["sorun_adi"].lower()), None)
+            if c is None:
+                raise SystemExit(f"Sorun bulunamadı ya da {min_kaynak} bağımsız kaynağı yok: {a}")
+            secilen.append(dict(c, kaynak=kaynak_say(c)))
+        return secilen
 
     def vurgulu(c):
         metin = (c["s"]["sorun_adi"] + " " + c["s"]["belirtiler"]).lower()
@@ -499,6 +511,8 @@ def main():
     ap.add_argument("--hepsi", action="store_true", help="modelin her motoru için bir video")
     ap.add_argument("--adet", type=int, default=3, help="videodaki sorun sayısı")
     ap.add_argument("--vurgu", default="", help="virgüllü anahtar sözcükler; geçen sorun öne alınır, ilki ekranda 'dahil' diye yazılır (ör. X-Tronic,CVT)")
+    ap.add_argument("--min-kaynak", type=int, default=2, help="videoya girecek sorunun en az kaç bağımsız kaynağı olmalı")
+    ap.add_argument("--sorunlar", default="", help="sorunları elle seç: sorun adından parçalar, '|' ile ayrılmış, gösterim sırasıyla")
     ap.add_argument("--ses", default="tr_TR-fahrettin-medium", help="Piper ses modeli adı (.ses_modelleri altında)")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
@@ -521,7 +535,7 @@ def main():
     klasor.mkdir(parents=True, exist_ok=True)
     for mi in secilenler:
         motor = g["motorlar"][mi]
-        sorunlar = secim(g, mi, a.adet, vurgu)
+        sorunlar = secim(g, mi, a.adet, vurgu, a.min_kaynak, [x.strip() for x in a.sorunlar.split("|") if x.strip()])
         if not sorunlar:
             print("Sorun yok, atlandı:", motor["arac"]["motor"]); continue
         sen = senaryo(g, motor, sorunlar, metinler, ayar, vurgu)
