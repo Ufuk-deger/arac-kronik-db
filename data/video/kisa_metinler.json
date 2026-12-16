@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Kısa videolarda sorunun ekranda ve seste nasıl söyleneceği. Anahtar: sorun adının kisalt() hali. 'baslik' ekrandaki büyük yazı, 'satir' altındaki tek satır, 'ses' seslendirilen cümleler ('Birincisi' gibi sıra sözü kod tarafından eklenir). Kayıt yoksa sorun adı ve belirtilerin ilk cümlesi kullanılır. Metinler veri setindeki belirtilerden çıkmalı, yeni iddia eklenmemeli. Anahtarın sonuna '@marka/model' eklenirse kayıt yalnız o modelin videolarında kullanılır (ör. @renault/clio-5).",
+  "_aciklama": "Kısa videolarda sorunun ekranda ve seste nasıl söyleneceği. Anahtar: sorun adının kisalt() hali. 'baslik' ekrandaki büyük yazı, 'satir' altındaki tek satır, 'ses' seslendirilen cümleler ('Birincisi' gibi sıra sözü kod tarafından eklenir). Kayıt yoksa sorun adı ve belirtilerin ilk cümlesi kullanılır. Metinler veri setindeki belirtilerden çıkmalı, yeni iddia eklenmemeli. Anahtarın sonuna '@marka/model' eklenirse kayıt yalnız o modelin videolarında kullanılır (ör. @renault/clio-5). İsteğe bağlı 'ikon' alanı sorunun ikonunu seçer (zincir, turbo, vites, klima, aku, sicaklik, titresim, ekran, damla, uyari, anahtar).",
   "turbodan-cizirti-sesi-wastegate": {
     "baslik": "Turbodan cızırtı sesi",
     "satir": "Gazı bırakınca cızırtı gelir, çekiş dalgalanır",
@@ -164,5 +164,34 @@
     "baslik": "Kapı kilidi ve sensör arızası",
     "satir": "“Kapı açık” uyarısı sönmez",
     "ses": "kapı kilidi ve kapı sensörü arızası. Kapılar kapalıyken kapı açık uyarısı sönmez, kapılar kilitlenmeyebilir."
+  },
+  "triger-zinciri-gergisi-ve-plastik-kizak-asinmasi@bmw/": {
+    "baslik": "Triger zinciri ve kızak",
+    "satir": "Soğuk çalıştırmada metalik tıkırtı gelir",
+    "ses": "triger zinciri. Soğuk çalıştırmada metalik tıkırtı varsa dikkat, kızak kırılırsa zincir atlar.",
+    "ikon": "zincir"
+  },
+  "yag-eksiltme@bmw/3-serisi-2012": {
+    "baslik": "Yağ eksiltme",
+    "satir": "10.000 km'de 1 litreden fazlası incelenmeli",
+    "ses": "yağ eksiltme. On bin kilometrede bir litreden fazlası normal değil."
+  },
+  "kulbutor-kapagi-pcv-diyaframi-ve-filtre-yuvasi-kacagi@bmw/": {
+    "baslik": "Külbütör kapağı ve PCV kaçağı",
+    "satir": "Motor yağlanır, yüksek devirde mavi duman çıkar",
+    "ses": "külbütör kapağı ve PCV kaçağı. Motor yağlanır, mavi duman yapar.",
+    "ikon": "damla"
+  },
+  "genlesme-kabi-catlagi-ve-sogutma-suyu-eksilmesi@bmw/": {
+    "baslik": "Genleşme kabı çatlağı",
+    "satir": "Su eksilir, hararet uyarısı yanar",
+    "ses": "genleşme kabı çatlar. Su eksilir, hararet uyarısı yanar.",
+    "ikon": "sicaklik"
+  },
+  "tahrik-arizasi-uyarisi-ve-guc-kisitlamasi@bmw/": {
+    "baslik": "“Tahrik arızası” uyarısı",
+    "satir": "Motor güç keser, tekler ve titrer",
+    "ses": "tahrik arızası uyarısı. Motor güç keser, tekler ve titrer.",
+    "ikon": "uyari"
   }
 }

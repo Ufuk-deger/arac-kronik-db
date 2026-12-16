@@ -125,6 +125,32 @@ def whoosh(sure=0.4):
     return (karisim * zarf * 0.6).astype(np.float32)
 
 
+def tikirti(sure=0.9, tohum=3):
+    """Soğuk çalıştırmadaki metalik, dizel benzeri zincir tıkırtısı: düzensiz aralıklı, hızla sönen metal tınıları."""
+    rng = np.random.default_rng(tohum)
+    n = int(sure * HZ)
+    out = np.zeros(n, dtype=np.float32)
+    t, m = 0.0, int(0.03 * HZ)
+    tt = np.arange(m) / HZ
+    while t < sure - 0.03:
+        ton = sum(np.sin(2 * np.pi * f * rng.uniform(0.95, 1.05) * tt) * g for f, g in ((2900, 1), (4700, 0.7), (7300, 0.45), (1150, 0.5)))
+        vur = (ton * np.exp(-tt * rng.uniform(110, 170)) * rng.uniform(0.5, 1.0)).astype(np.float32)
+        _yerlestir(out, vur, t)
+        t += rng.uniform(0.022, 0.05)
+    out *= _zarf(n, 0.02, sure * 0.35)
+    return out / (np.max(np.abs(out)) + 1e-9) * 0.7
+
+
+def darbe():
+    """Kesme anı için tok darbe: aşağı kayan alçak ton + kısa gürültü patlaması."""
+    n = int(0.45 * HZ)
+    t = np.arange(n) / HZ
+    f = 45 + 110 * np.exp(-t * 18)
+    alcak = np.sin(2 * np.pi * np.cumsum(f) / HZ) * np.exp(-t * 7)
+    g = _gurultu(n, 11) * np.exp(-t * 45)
+    return ((alcak * 0.9 + _alcak_hizli(g, 3000, 2) * 0.5)).astype(np.float32)
+
+
 def pop():
     n = int(0.12 * HZ)
     t = np.arange(n) / HZ

@@ -37,6 +37,8 @@ KOK = su.KOK
 W, H, FPS = 1080, 1920, 30
 METIN_DOSYASI = KOK / "data" / "video" / "kisa_metinler.json"
 FONT = KOK / "data" / "fontlar"
+CAGRI = "Kaydet, araba bakarken lazım olur"                       # klasik şablonun kapanış çağrısı (varsayılan)
+CAGRI_PAYLAS = "Kaydet, bu aracı almayı düşünen arkadaşına gönder"   # paylaşım isteyen çağrı (--cagri ile seçilir)
 SIRA_SOZU = ["Birincisi", "İkincisi", "Üçüncüsü", "Dördüncüsü", "Beşincisi"]
 
 # renkler (sitenin koyu teması ve video şablonuyla aynı)
@@ -230,11 +232,21 @@ def secim(g, mi, adet, vurgu, min_kaynak=2, adlar=None):
     return secilen
 
 
+def kisa_kayit(c, g, metinler):
+    """kisa_metinler.json'daki kayıt (modele özel '@marka/model' kaydı önce), yoksa None."""
+    anahtar = su.kisalt(c["s"]["sorun_adi"])
+    return next((v for k, v in metinler.items() if k.startswith(anahtar + "@") and k.split("@", 1)[1] in g["yol"]), None) \
+        or metinler.get(anahtar)
+
+
+def ikon_sec(c, g, metinler):
+    """Kayıtta 'ikon' varsa o (zincir, damla, uyari, sicaklik ...), yoksa sorun adından tahmin."""
+    return (kisa_kayit(c, g, metinler) or {}).get("ikon") or vo.ikon_turu(c["s"])
+
+
 def kisa_metin(c, g, metinler):
     s = c["s"]
-    anahtar = su.kisalt(s["sorun_adi"])
-    kayit = next((v for k, v in metinler.items() if k.startswith(anahtar + "@") and k.split("@", 1)[1] in g["yol"]), None) \
-        or metinler.get(anahtar)
+    kayit = kisa_kayit(c, g, metinler)
     if kayit:
         return kayit["baslik"], kayit["satir"], kayit["ses"]
     ilk = re.split(r"(?<=[.!?])\s+", s["belirtiler"].strip())[0].rstrip(".")
@@ -262,8 +274,8 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
         baslik, satir, ses = kisa_metin(c, g, metinler)
         km = su.km_araligi(c.get("km") or c["s"].get("tahmini_km_araligi"))
         parcalar.append({"tur": "sorun", "no": i + 1, "baslik": baslik, "satir": satir, "risk": c["s"]["risk_seviyesi"],
-                         "km": km, "ikon": vo.ikon_turu(c["s"]), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
-    parcalar.append({"tur": "son", "ses": f"Kaydet, araba bakarken lazım olur. {model} için bilinen tüm kronik sorunlar "
+                         "km": km, "ikon": ikon_sec(c, g, metinler), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
+    parcalar.append({"tur": "son", "ses": f"{ayar.get('_cagri') or CAGRI}. {model} için bilinen tüm kronik sorunlar "
                                           f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
     return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": motor_yili(motor, g), "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
@@ -647,7 +659,8 @@ class SonSahne:
     def __init__(self, sen, p, ayar):
         self.p, self.renk = p, AMBER
         self.ad = ortali_yazi(Y(120), ayar.get("ad") or "", YAZI, en=900, satir_ara=1.0)
-        self.kaydet = yazi_katmani(I(46, 600), "Kaydet, araba bakarken lazım olur", YAZI, en=W)
+        self.kaydet_metin = ayar.get("_cagri") or CAGRI
+        self.kaydet = yazi_katmani(I(46, 600), self.kaydet_metin, YAZI, en=W)
         self.yer_imi = vo.yer_imi(56, AMBER)
         self.cagri = ortali_yazi(I(42, 400), f"{sen['model']} için bilinen tüm kronik sorunlar", SOLUK, en=820)
         adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
@@ -669,7 +682,7 @@ class SonSahne:
         # kaydet çağrısı: yer imi nabız gibi atar
         a = kolay((lt - 0.3) / 0.4)
         f = I(46, 600)
-        metin_en = f.genislik("Kaydet, araba bakarken lazım olur")
+        metin_en = f.genislik(self.kaydet_metin)
         x0 = (W - (metin_en + 76)) / 2
         nab = 1 + 0.12 * max(0, math.sin((lt - 0.6) * 5))
         koy_merkez(L, self.yer_imi, x0 + 28, 935, s=nab, a=a)
@@ -829,6 +842,8 @@ Açıklama:
 {ig_ek}
 {uyari}
 
+📌 {ayar.get("_cagri") or CAGRI}
+
 {" ".join(etiketler)} #reels
 """
 
@@ -845,6 +860,7 @@ def main():
     ap.add_argument("--ses", default="tr_TR-fettah-medium",
                     help="Piper ses modeli adı (.ses_modelleri altında) ya da Google sesi, ör. tr-TR-Chirp3-HD-Charon")
     ap.add_argument("--konusma-hizi", type=float, default=1.0, help="Google sesinde konuşma hızı (1.0 normal)")
+    ap.add_argument("--cagri", default=CAGRI, help=f"kapanış çağrısı (ses, ekran, paylaşım metni); ör. '{CAGRI_PAYLAS}'")
     ap.add_argument("--muziksiz", action="store_true", help="arka plan müziği ekleme")
     ap.add_argument("--hiz", type=float, default=0.9, help="konuşma süresi çarpanı; küçük = hızlı")
     ap.add_argument("--canli", type=float, default=0.8, help="tonlama değişkenliği (Piper noise_scale)")
@@ -853,6 +869,7 @@ def main():
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
     a = ap.parse_args()
     ayar = json.loads(su.AYAR_DOSYASI.read_text(encoding="utf-8"))
+    ayar["_cagri"] = a.cagri
     metinler = json.loads(METIN_DOSYASI.read_text(encoding="utf-8"))
     gs = gruplar()
     if a.model not in gs:

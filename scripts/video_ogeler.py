@@ -95,6 +95,7 @@ class Kasa:
 # ---------------------------------------------------------------- ikonlar
 
 IKON_ANAHTAR = [
+    ("zincir", r"triger|zincir|kızak|gergi"),
     ("turbo", r"turbo|wastegate"),
     ("vites", r"şanzıman|vites|debriyaj|edc|dsg|cvt|x-?tronic|kavrama|mekatronik|tork konvert"),
     ("klima", r"klima|kompresör"),
@@ -220,6 +221,36 @@ def ikon(tur, t, boyut, renk):
         d.polygon(p, fill=AMBER + (int(255 * acik),))
         d.rounded_rectangle((m[0] - u * 0.11, m[1] - h * 0.32, m[0] + u * 0.11, m[1] + h * 0.08), radius=u * 0.08, fill=ZEMIN + (255,))
         d.ellipse((m[0] - u * 0.13, m[1] + h * 0.16, m[0] + u * 0.13, m[1] + h * 0.16 + u * 0.26), fill=ZEMIN + (255,))
+    elif tur == "zincir":
+        # iki dişli arasında dönen zincir; baklalar yol boyunca akar, gergi tarafı titrer
+        r1, r2 = u * 0.5, u * 0.36
+        c1, c2 = (m[0], m[1] + u * 0.55), (m[0], m[1] - u * 0.75)
+        for c, r, yon in ((c1, r1, 1), (c2, r2, -1)):
+            dis = []
+            for i in range(28):
+                a = t * 3 * yon * (r1 / r) + i * 2 * math.pi / 28
+                rr = r * (1.18 if i % 2 else 0.98)
+                dis.append((c[0] + rr * math.cos(a), c[1] + rr * math.sin(a)))
+            d.polygon(dis, outline=B, width=max(2, int(w * 0.5)))
+            d.ellipse((c[0] - r * 0.25, c[1] - r * 0.25, c[0] + r * 0.25, c[1] + r * 0.25), fill=B)
+        pay = u * 0.3
+        titre = math.sin(t * 38) * S * 0.01
+        sol = [(c2[0] - r2 - pay, c2[1]), (c1[0] - r1 - pay + titre, c1[1])]
+        sag = [(c1[0] + r1 + pay, c1[1]), (c2[0] + r2 + pay, c2[1])]
+        yol = []
+        for (x0, y0), (x1, y1) in (sol, sag):
+            for i in range(14):
+                f = i / 14
+                yol.append((x0 + (x1 - x0) * f + (math.sin(f * math.pi) * titre if x0 < m[0] else 0), y0 + (y1 - y0) * f))
+        n = len(yol)
+        kay = (t * 9) % 1
+        for i in range(n):
+            j = (i + kay) % n
+            a, b = yol[int(j) % n], yol[(int(j) + 1) % n]
+            f = j - int(j)
+            x, y = a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f
+            d.rounded_rectangle((x - u * 0.13, y - u * 0.07, x + u * 0.13, y + u * 0.07), radius=u * 0.06,
+                                fill=renk + (255,) if i % 2 else B)
     else:   # anahtar
         aci = math.sin(t * 4) * 0.35 - 0.8
         bas = _dondur((m[0] + u * 0.65, m[1]), m, aci)
@@ -285,6 +316,16 @@ def isaret(boyut, ibre_aci=None):
     aci = math.radians(-41 if ibre_aci is None else ibre_aci)
     d.line((24 * s, 24 * s, (24 + 9.9 * math.cos(aci)) * s, (24 + 9.9 * math.sin(aci)) * s), fill=AMBER, width=int(3 * s))
     d.ellipse((21.2 * s, 21.2 * s, 26.8 * s, 26.8 * s), fill=AMBER)
+    return k.resize((boyut, boyut), Image.LANCZOS)
+
+
+def ucak(boyut, renk=YAZI):
+    """Gönder (kâğıt uçak) işareti."""
+    S = boyut * 2
+    k = katman(S, S)
+    d = ImageDraw.Draw(k)
+    d.polygon([(S * 0.08, S * 0.46), (S * 0.92, S * 0.1), (S * 0.62, S * 0.9), (S * 0.47, S * 0.58)], fill=renk + (255,))
+    d.line((S * 0.47, S * 0.58, S * 0.92, S * 0.1), fill=(11, 16, 32, 255), width=max(2, int(S * 0.04)))
     return k.resize((boyut, boyut), Image.LANCZOS)
 
 

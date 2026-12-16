@@ -1,7 +1,8 @@
 """Yerel (çevrimdışı) Türkçe seslendirme: Piper TTS ile, API anahtarı ve hesap gerektirmez.
 
 Kurulum:  pip install piper-tts
-Ses modeli: .ses_modelleri/<ad>/<ad>.onnx ve <ad>.onnx.json (git dışı). Modeller rhasspy/piper-voices'tan gelir;
+Ses modeli: .ses_modelleri/<ad>/<ad>.onnx ve <ad>.onnx.json (git dışı). piper-tts yerine sherpa-onnx de olur
+(pip install 'sherpa-onnx<2'; 2.x sürümünde espeak ön yüzü yok): o zaman sherpa-onnx sürümündeki tar.bz2 .ses_modelleri/ altına olduğu gibi açılır. Modeller rhasspy/piper-voices'tan gelir;
 k2-fsa/sherpa-onnx GitHub sürümlerinde de "vits-piper-tr_TR-<ad>-medium.tar.bz2" olarak bulunur.
 Ticari kullanıma uygun Türkçe sesler: tr_TR-fahrettin-medium ve tr_TR-fettah-medium (veri seti CC0).
 tr_TR-dfki-medium CC BY-NC-SA lisanslıdır, para kazanılan paylaşımlarda kullanılmamalı.
@@ -31,7 +32,8 @@ OKUNUS = [
     (r"\bRenault\b", "Reno"), (r"\bPeugeot\b", "Pejo"), (r"\bCitroën\b|\bCitroen\b", "Sitroen"), (r"\bVolkswagen\b", "Folksvagen"),
     (r"\bHyundai\b", "Hündai"), (r"\bDacia\b", "Daçya"), (r"\bSkoda\b|\bŠkoda\b", "Şkoda"), (r"\bChevrolet\b", "Şevrole"),
     (r"\bMercedes\b", "Mersedes"), (r"\bBMW\b", "be em ve"), (r"\bCaronic\b", "Karonik"), (r"\bClio\b", "Klio"),
-    (r"\bwastegate\b", "veyst geyt"), (r"\bturbo\b", "turbo"),
+    (r"\bF(\d\d)\b", r"ef \1"), (r"\bG(\d\d)\b", r"ge \1"), (r"\bN(\d\d)\b", r"en \1"), (r"\bB(\d\d)\b", r"be \1"),   # BMW kasa/motor kodu
+    (r"\bPCV\b", "pe ce ve"), (r"\bwastegate\b", "veyst geyt"), (r"\bturbo\b", "turbo"),
 ]
 
 
@@ -47,6 +49,14 @@ def okunur(metin):
 _sesler = {}
 
 
+def _piper_var():
+    try:
+        import piper_tts  # noqa: F401
+        return True
+    except ImportError:
+        return False
+
+
 def _ses(ad):
     if ad not in _sesler:
         from piper_tts import PiperVoice  # noqa: E402  (yalnız seslendirmede gerekir)
@@ -57,18 +67,41 @@ def _ses(ad):
     return _sesler[ad]
 
 
+def _sherpa(ad, hiz, canli, ritim):
+    """piper-tts kurulu değilse aynı Piper modeli sherpa-onnx ile çalıştırılır (pip install 'sherpa-onnx<2'; 2.x sürümünde espeak ön yüzü yok).
+    Model klasörü: .ses_modelleri/vits-piper-<ad>/ (sherpa-onnx sürümündeki tar.bz2 olduğu gibi açılır; espeak-ng-data içinde)."""
+    import sherpa_onnx  # noqa: E402
+    anahtar = (ad, hiz, canli, ritim)
+    if anahtar not in _sesler:
+        d = MODEL_KLASORU / f"vits-piper-{ad}"
+        if not (d / f"{ad}.onnx").exists():
+            raise SystemExit(f"Ses modeli yok: {d}/{ad}.onnx (bkz. scripts/yerel_ses.py başı)")
+        vits = sherpa_onnx.OfflineTtsVitsModelConfig(model=str(d / f"{ad}.onnx"), tokens=str(d / "tokens.txt"),
+                                                     data_dir=str(d / "espeak-ng-data"), length_scale=hiz,
+                                                     noise_scale=0.667 if canli is None else canli,
+                                                     noise_scale_w=0.8 if ritim is None else ritim)
+        ayar = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(vits=vits, num_threads=4))
+        _sesler[anahtar] = sherpa_onnx.OfflineTts(ayar)
+    return _sesler[anahtar]
+
+
 def sentezle(metin, ad=VARSAYILAN_SES, hiz=0.92, canli=None, ritim=None):
     """Metni seslendirir; (örnekler float32 -1..1, örnekleme hızı) döndürür. hiz < 1 daha hızlı konuşur (length_scale).
-    canli (noise_scale, model varsayılanı 0.667) ve ritim (noise_w, 0.8) büyüdükçe tonlama daha değişken, daha az düz olur."""
-    from piper_tts import SynthesisConfig  # noqa: E402
-    v = _ses(ad)
-    tampon = io.BytesIO()
-    with wave.open(tampon, "wb") as w:
-        v.synthesize_wav(okunur(metin), w, syn_config=SynthesisConfig(length_scale=hiz, noise_scale=canli, noise_w_scale=ritim))
-    tampon.seek(0)
-    with wave.open(tampon) as w:
-        hz = w.getframerate()
-        veri = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    canli (noise_scale, model varsayılanı 0.667) ve ritim (noise_w, 0.8) büyüdükçe tonlama daha değişken, daha az düz olur.
+    piper-tts yoksa sherpa-onnx kullanılır (aynı model, aynı ses)."""
+    if _piper_var():
+        from piper_tts import SynthesisConfig  # noqa: E402
+        v = _ses(ad)
+        tampon = io.BytesIO()
+        with wave.open(tampon, "wb") as w:
+            v.synthesize_wav(okunur(metin), w, syn_config=SynthesisConfig(length_scale=hiz, noise_scale=canli, noise_w_scale=ritim))
+        tampon.seek(0)
+        with wave.open(tampon) as w:
+            hz = w.getframerate()
+            veri = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    else:
+        ses = _sherpa(ad, hiz, canli, ritim).generate(okunur(metin), sid=0, speed=1.0)
+        veri, hz = np.asarray(ses.samples, dtype=np.float32), ses.sample_rate
     # baştaki ve sondaki sessizliği kırp (sahne zamanlaması sese göre kurulur)
     esik = 0.01
     dolu = np.nonzero(np.abs(veri) > esik)[0]

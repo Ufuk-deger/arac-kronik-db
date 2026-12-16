@@ -448,4 +448,22 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 - Videoya yalnız en az 2 bağımsız kaynağı (farklı alan adı) olan sorunlar girer (`--min-kaynak`). `--sorunlar "wastegate|Enjeksiyonu"` ile sorunlar elle seçilir.
 - `--vurgu` verilen sözcükleri içeren sorun öne alınır ve ilk sözcük ekranda "dahil" diye yazılır. Ses -14 LUFS'a ayarlanır.
 - Çıktı `videolar/kisa/<model yolu>/` altına `.mp4` ve paylaşım metni `.txt` (YouTube başlığı, açıklama, etiketler; Instagram açıklaması).
+- `--cagri "Kaydet, bu aracı almayı düşünen arkadaşına gönder"` kapanış çağrısını (ses, ekran, paylaşım metni) değiştirir; varsayılan "Kaydet, araba bakarken lazım olur".
+- piper-tts yerine `pip install 'sherpa-onnx<2'` de olur (2.x'te espeak ön yüzü yok); o zaman sherpa-onnx sürümündeki tar.bz2 `.ses_modelleri/` altına olduğu gibi açılır.
+
+#### Vurucu Reels şablonu
+
+`scripts/vurucu_video.py` aynı veri, seçim ve sesle daha sert kurgulu bir Reels üretir: 0. karede iki satırlık kanca (üst satır beyaz,
+alt satır büyük kırmızı), model etiketi, kırmızı ışıkta araç ve ilk sorunun rozeti; ses ve darbe efekti 0. saniyede başlar (ilk sorun
+zincirse metalik tıkırtı efekti de). Sorunlar 4-5 sn'lik sert kesmelerle gelir (çarpan dev numara, flaş, sarsıntı, darbe sesi, ikon,
+risk ve km rozetleri), sonda "Kaydet, bu aracı almayı düşünen arkadaşına gönder" çağrısı ve Caronic kartı. Sorun ikonu
+`kisa_metinler.json` kaydındaki `ikon` alanıyla seçilebilir.
+
+```bash
+python3 scripts/vurucu_video.py bmw/3-serisi-2012-2019 --motor N13 \
+  --ust "Sanayiye uğramak istemiyorsan" --ana "Bu BMW'yi alma" --kanca-ses "Sanayiye uğramak istemiyorsan, bu BMW'yi alma." \
+  --etiket "BMW 3 Serisi F30 · 316i N13" --sorunlar "Triger|Yağ eksiltme|Külbütör|Genleşme|Tahrik" \
+  --hashtag "bmw,bmwf30,f30,316i,n13,bmw3serisi" --hiz 0.8 --cikti videolar/reels
+# Google sesiyle: --ses tr-TR-Chirp3-HD-Charon --konusma-hizi 1.1
+```
 
