@@ -47,8 +47,15 @@ def _sasi(m):
     return "ef" + ONLAR[n // 10] + BIRLER[n % 10]
 
 
+def _motor_kodu(m):
+    """N13 -> 'en on üç' (BMW motor kodları usta ağzında böyle söylenir)."""
+    n = int(m.group(1))
+    return "en " + " ".join(x for x in (ONLAR[n // 10], BIRLER[n % 10]) if x)
+
+
 def okunur(metin):
     m = re.sub(r"\bF(\d{2})\b", _sasi, metin)
+    m = re.sub(r"\bN(\d{2})\b", _motor_kodu, m)
     for desen, yerine in OKUNUS:
         m = re.sub(desen, yerine, m, flags=re.IGNORECASE)
     m = re.sub(r"(\d+)'(?=[a-zçğıöşü])", r"\1 ", m)       # Clio 5'te -> Clio 5 te
