@@ -31,7 +31,7 @@ OKUNUS = [
     (r"\bDPF\b", "partikül filtresi"), (r"\bEGR\b", "e ge er"), (r"\bAdBlue\b", "ad blu"), (r"\bLPG\b", "el pe ge"),
     (r"\bRenault\b", "Reno"), (r"\bPeugeot\b", "Pejo"), (r"\bCitroën\b|\bCitroen\b", "Sitroen"), (r"\bVolkswagen\b", "Folksvagen"),
     (r"\bHyundai\b", "Hündai"), (r"\bDacia\b", "Daçya"), (r"\bSkoda\b|\bŠkoda\b", "Şkoda"), (r"\bChevrolet\b", "Şevrole"),
-    (r"\bMercedes\b", "Mersedes"), (r"\bBMW\b", "be em ve"), (r"\bCaronic\b", "Karonik"), (r"\bClio\b", "Klio"),
+    (r"\bMercedes\b", "Mersedes"), (r"\bBMW\b", "Bemve"), (r"\bF(\d{2})\b", r"ef \1"), (r"\bE(\d{2})\b", r"e \1"), (r"\bG(\d{2})\b", r"ge \1"), (r"\bCaronic\b", "Karonik"), (r"\bClio\b", "Klio"),
     (r"\bF(\d\d)\b", r"ef \1"), (r"\bG(\d\d)\b", r"ge \1"), (r"\bN(\d\d)\b", r"en \1"), (r"\bB(\d\d)\b", r"be \1"),   # BMW kasa/motor kodu
     (r"\bPCV\b", "pe ce ve"), (r"\bwastegate\b", "veyst geyt"), (r"\bturbo\b", "turbo"),
 ]
