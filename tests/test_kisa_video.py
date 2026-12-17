@@ -55,6 +55,12 @@ if __name__ == "__main__":
 
 
 class ZenginSablonTest(unittest.TestCase):
+    def test_kod_okunuslari(self):
+        """Kullanıcının dinleyip seçtiği okunuşlar: kodlar harf harf değil, tek sözcük okunur."""
+        self.assertEqual(ys.okunur("BMW F30"), "Bemve efotuz")
+        self.assertEqual(ys.okunur("N13 motor"), "enonüç motor")
+        self.assertEqual(ys.okunur("1.0 TCe"), "bir nokta sıfır te ce e")
+
     def test_ikon_turu(self):
         import video_ogeler as vo
         self.assertEqual(vo.ikon_turu({"sorun_adi": "Turbodan cızırtı sesi (wastegate)"}), "turbo")

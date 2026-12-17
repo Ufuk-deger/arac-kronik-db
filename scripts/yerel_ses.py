@@ -48,9 +48,9 @@ def _sasi(m):
 
 
 def _motor_kodu(m):
-    """N13 -> 'en on üç' (BMW motor kodları usta ağzında böyle söylenir)."""
+    """N13 -> 'enonüç': ayrı yazılınca ses kesik okuyor; bitişik tek sözcük akıcı çıkıyor (kullanıcı dinleyip seçti)."""
     n = int(m.group(1))
-    return "en " + " ".join(x for x in (ONLAR[n // 10], BIRLER[n % 10]) if x)
+    return "en" + ONLAR[n // 10] + BIRLER[n % 10]
 
 
 def okunur(metin):
