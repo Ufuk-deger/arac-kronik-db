@@ -126,7 +126,8 @@ def senaryo(g, motor, sorunlar, metinler, ayar, a):
     parcalar.append({"tur": "son", "ses": f"{a.cagri}. Tüm liste {ayar.get('ad_bulunma') or 'sitemizde'}."})
     return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": "",
             "yil": kv.motor_yili(motor, g), "kasa": su.kasa_tipi(g), "parcalar": parcalar,
-            "etiket": a.etiket or f"{g['marka']} {model} · {mk}", "ust": a.ust, "ana": a.ana, "cagri": a.cagri}
+            "etiket": a.etiket or f"{g['marka']} {model} · {mk}", "ust": a.ust, "ana": a.ana, "cagri": a.cagri,
+            "foto": a.foto, "foto_atif": a.foto_atif, "foto_atif_kisa": a.foto_atif_kisa}
 
 
 def zaman_cizelgesi(sen):
@@ -149,6 +150,27 @@ class Altyazi(kv.Altyazi):
         super().__init__(kopya)
 
 
+def foto_karti(yol, atif, en=900, boy=500):
+    """Araç fotoğrafını ortadan kırpıp yuvarlak köşeli kart yapar; altına küçük lisans atfı yazar."""
+    im = Image.open(yol).convert("RGB")
+    o = max(en / im.width, boy / im.height)
+    im = im.resize((round(im.width * o), round(im.height * o)), Image.LANCZOS)
+    x, y = (im.width - en) // 2, (im.height - boy) // 2
+    im = im.crop((x, y, x + en, y + boy)).convert("RGBA")
+    if atif:
+        d = ImageDraw.Draw(im)
+        f = I(22, 500)
+        d.rectangle((0, boy - 40, en, boy), fill=(0, 0, 0, 150))
+        f.ciz(d, 18, boy - 12, atif, (230, 232, 238, 255))
+    maske = Image.new("L", (en, boy), 0)
+    ImageDraw.Draw(maske).rounded_rectangle((0, 0, en - 1, boy - 1), radius=30, fill=255)
+    im.putalpha(maske)
+    kart = katman(en + 12, boy + 12)
+    ImageDraw.Draw(kart).rounded_rectangle((0, 0, en + 11, boy + 11), radius=34, fill=KIRMIZI + (200,))
+    kart.alpha_composite(im, (6, 6))
+    return kart
+
+
 # ---------------------------------------------------------------- sahneler
 
 class KancaSahne:
@@ -164,6 +186,7 @@ class KancaSahne:
         self.ana = kenarli_yazi(fa, buyuk(sen["ana"]), KIRMIZI + (255,), en - 120, kenar=9, kenar_renk=(20, 4, 8, 255))
         self.ana_isik = parlak(self.ana, KIRMIZI, 34, 1.4)
         self.kasa = vo.Kasa(su.KASA_SVG[sen["kasa"]], 860)
+        self.foto = foto_karti(sen["foto"], sen.get("foto_atif_kisa", "")) if sen.get("foto") else None
         self.golge = katman(1000, 120)
         ImageDraw.Draw(self.golge).ellipse((60, 30, 940, 92), fill=(0, 0, 0, 170))
         self.golge = self.golge.filter(ImageFilter.GaussianBlur(16))
@@ -175,7 +198,8 @@ class KancaSahne:
         self.y_ust = self.y_etiket + self.etiket.height + 30
         self.y_ana = self.y_ust + self.ust.height - 18
         self.y_kasa = self.y_ana + self.ana.height + 110
-        self.y_rozet = self.y_kasa + self.kasa.boy + 50
+        arac_boy = self.foto.height if self.foto else self.kasa.boy
+        self.y_rozet = self.y_kasa + arac_boy + 50
 
     def ciz(self, t):
         L = katman(W, H)
@@ -192,6 +216,16 @@ class KancaSahne:
         cx, cy = SOL + self.ana.width / 2 + 10, self.y_ana + self.ana.height / 2
         koy_merkez(L, self.ana_isik, cx, cy, s=nab, a=0.55 + 0.35 * yan)
         koy_merkez(L, self.ana, cx, cy, s=nab * (1 + 0.08 * (1 - kolay(lt / 0.22))))
+        if self.foto:
+            # gerçek fotoğraf: hafif yakınlaşma, kırmızı ışık, köşede yanıp sönen uyarı
+            fx, fy = ORTA_X, self.y_kasa + self.foto.height / 2
+            koy_merkez(L, vo.parilti(760, KIRMIZI, 70), fx, fy, s=nab, a=0.8)
+            koy_merkez(L, self.foto, fx, fy, s=1.0 + 0.03 * kolay(lt / 3.0))
+            koy_merkez(L, ucgen(120), fx + self.foto.width / 2 - 70, self.y_kasa + 70, s=1 + 0.12 * math.sin(lt * 10), a=yan)
+            ik = vo.ikon(self.ikon_tur, lt, 160, self.ikon_renk)
+            r = rozet(self.rozet_metin, YAZI + (255,), (60, 10, 18, 235), self.rozet_f, cizgi=KIRMIZI + (255,), ikon=ik)
+            koy_merkez(L, r, ORTA_X, self.y_rozet + r.height / 2, s=1 + 0.05 * math.sin(lt * 8))
+            return L
         # araç: kırmızı ışık altında, motor bölümünde yanıp sönen uyarı
         kx = ORTA_X - self.kasa.govde.width / 2 + math.sin(lt * 31) * 3 * (lt < 0.9)
         koy(L, self.golge, kx - 70, self.y_kasa + self.kasa.boy - 55)
@@ -429,6 +463,7 @@ Açıklama:
 {f"Tüm sorunlar: {adres} (profildeki bağlantı)" if adres else ""}
 {f"YouTube: {hesap['YouTube']}" if "YouTube" in hesap else ""}
 {uyari}
+{sen.get("foto_atif") or ""}
 
 {" ".join(etiketler)}
 
@@ -444,6 +479,7 @@ Açıklama:
 {f"Tüm sorunlar: {adres}" if adres else ""}
 {f"Instagram: {hesap['Instagram']}" if "Instagram" in hesap else ""}
 {uyari}
+{sen.get("foto_atif") or ""}
 
 {" ".join(etiketler[:6])} #shorts
 """
@@ -465,6 +501,9 @@ def main():
     ap.add_argument("--ses", default="tr_TR-fettah-medium", help="Piper modeli ya da Google sesi (tr-TR-Chirp3-HD-Charon)")
     ap.add_argument("--konusma-hizi", type=float, default=1.1, help="Google sesinde konuşma hızı")
     ap.add_argument("--hiz", type=float, default=0.84, help="Piper konuşma süresi çarpanı; küçük = hızlı")
+    ap.add_argument("--foto", default="", help="çizim yerine gösterilecek araç fotoğrafı (yalnız kullanım hakkı olan, ör. CC lisanslı)")
+    ap.add_argument("--foto-atif", default="", help="paylaşım metnine eklenecek tam lisans atfı")
+    ap.add_argument("--foto-atif-kisa", default="", help="fotoğrafın altına yazılacak kısa atıf")
     ap.add_argument("--muziksiz", action="store_true")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmesiz önizleme")
     ap.add_argument("--ad", default="", help="dosya adı (uzantısız)")
