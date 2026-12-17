@@ -40,7 +40,7 @@ from kisa_video import (W, H, FPS, SOL, SAG, ZEMIN, YAZI, SOLUK, ACIK, ANA_ACIK,
 
 CAGRI = kv.CAGRI_PAYLAS
 KIRMIZI = (239, 68, 68)
-SAYI_SOZU = ["Bir", "İki", "Üç", "Dört", "Beş", "Altı"]
+SAYI_SOZU = ["Birincisi", "İkincisi", "Üçüncüsü", "Dördüncüsü", "Beşincisi", "Altıncısı"]   # "Bir:" gibi tek sözcük + iki nokta sesi kesik okutuyordu
 DARBE = 0.14          # kesmede ölçek darbesi ve flaş süresi (sn)
 
 
@@ -122,7 +122,7 @@ def senaryo(g, motor, sorunlar, metinler, ayar, a):
         km = su.km_araligi(c.get("km") or c["s"].get("tahmini_km_araligi"))
         parcalar.append({"tur": "sorun", "no": i + 1, "baslik": baslik, "satir": satir, "risk": c["s"]["risk_seviyesi"],
                          "km": km, "ikon": kv.ikon_sec(c, g, metinler), "kaynak": kv.kaynak_say(c),
-                         "ses": f"{SAYI_SOZU[i]}: {ses}"})
+                         "ses": f"{SAYI_SOZU[i]}, {ses}"})
     parcalar.append({"tur": "son", "ses": f"{a.cagri}. Tüm liste {ayar.get('ad_bulunma') or 'sitemizde'}."})
     return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": "",
             "yil": kv.motor_yili(motor, g), "kasa": su.kasa_tipi(g), "parcalar": parcalar,
