@@ -31,14 +31,24 @@ OKUNUS = [
     (r"\bDPF\b", "partikül filtresi"), (r"\bEGR\b", "e ge er"), (r"\bAdBlue\b", "ad blu"), (r"\bLPG\b", "el pe ge"),
     (r"\bRenault\b", "Reno"), (r"\bPeugeot\b", "Pejo"), (r"\bCitroën\b|\bCitroen\b", "Sitroen"), (r"\bVolkswagen\b", "Folksvagen"),
     (r"\bHyundai\b", "Hündai"), (r"\bDacia\b", "Daçya"), (r"\bSkoda\b|\bŠkoda\b", "Şkoda"), (r"\bChevrolet\b", "Şevrole"),
-    (r"\bMercedes\b", "Mersedes"), (r"\bBMW\b", "Bemve"), (r"\bF(\d{2})\b", r"ef\1"), (r"\bE(\d{2})\b", r"e \1"), (r"\bG(\d{2})\b", r"ge \1"), (r"\bCaronic\b", "Karonik"), (r"\bClio\b", "Klio"),
+    (r"\bMercedes\b", "Mersedes"), (r"\bBMW\b", "Bemve"), (r"\bE(\d{2})\b", r"e \1"), (r"\bG(\d{2})\b", r"ge \1"), (r"\bCaronic\b", "Karonik"), (r"\bClio\b", "Klio"),
     (r"\bF(\d\d)\b", r"ef \1"), (r"\bG(\d\d)\b", r"ge \1"), (r"\bN(\d\d)\b", r"en \1"), (r"\bB(\d\d)\b", r"be \1"),   # BMW kasa/motor kodu
     (r"\bPCV\b", "pe ce ve"), (r"\bwastegate\b", "veyst geyt"), (r"\bturbo\b", "turbo"),
 ]
 
 
+ONLAR = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+BIRLER = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+
+
+def _sasi(m):
+    """F30 -> 'efotuz': ayrı yazılınca ses 'e fe otuz' diye harf harf okuyor; bitişik tek sözcük akıcı çıkıyor."""
+    n = int(m.group(1))
+    return "ef" + ONLAR[n // 10] + BIRLER[n % 10]
+
+
 def okunur(metin):
-    m = metin
+    m = re.sub(r"\bF(\d{2})\b", _sasi, metin)
     for desen, yerine in OKUNUS:
         m = re.sub(desen, yerine, m, flags=re.IGNORECASE)
     m = re.sub(r"(\d+)'(?=[a-zçğıöşü])", r"\1 ", m)       # Clio 5'te -> Clio 5 te
