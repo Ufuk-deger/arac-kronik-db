@@ -150,6 +150,48 @@ class Altyazi(kv.Altyazi):
         super().__init__(kopya)
 
 
+def dekupe_mi(yol):
+    """Zemini saydam (dekupe) araç görseli mi?"""
+    im = Image.open(yol)
+    return im.mode == "RGBA" and im.getchannel("A").getextrema()[0] < 10
+
+
+class DekupeArac:
+    """Zemini kaldırılmış araç: arkada renkli ışık, altta yansıma, yavaş yakınlaşma ve üstünden geçen parlama."""
+
+    def __init__(self, yol, en):
+        im = Image.open(yol).convert("RGBA")
+        o = en / im.width
+        self.arac = im.resize((en, round(im.height * o)), Image.LANCZOS)
+        self.en, self.boy = self.arac.width, self.arac.height
+        y = self.arac.transpose(Image.FLIP_TOP_BOTTOM)
+        m = Image.linear_gradient("L").resize((y.width, y.height)).point(lambda v: max(0, 70 - v * 0.55))
+        a = Image.fromarray((np.asarray(y.getchannel("A")).astype(float) * np.asarray(m).astype(float) / 255).astype("uint8"))
+        y.putalpha(a)
+        self.yansima = y.filter(ImageFilter.GaussianBlur(2))
+        # parlama yalnız gövdeye düşsün: yarı saydam gölge maskeden çıkar
+        self.alfa = self.arac.getchannel("A").point(lambda v: 255 if v > 220 else 0).filter(ImageFilter.GaussianBlur(2))
+
+    def ciz(self, L, cx, y0, lt, renk):
+        s = 1.0 + 0.05 * kolay(lt / 4.0)
+        koy_merkez(L, vo.parilti(int(self.en * 1.05), renk, 90), cx, y0 + self.boy * 0.55, s=1 + 0.03 * math.sin(lt * 3), a=0.85)
+        koy_merkez(L, vo.parilti(int(self.en * 0.8), ANA_ACIK, 60), cx - self.en * 0.25, y0 + self.boy * 0.4, a=0.35)
+        a = olcekle(self.arac, s)
+        koy(L, self.yansima if s == 1.0 else olcekle(self.yansima, s), cx - a.width / 2, y0 + self.boy * s - 6)
+        # parlama: araç üzerinde soldan sağa geçen ince ışık şeridi
+        t = (lt - 0.35) / 0.9
+        if 0 <= t <= 1:
+            serit = katman(self.en, self.boy)
+            x = -200 + t * (self.en + 400)
+            ImageDraw.Draw(serit).polygon([(x, 0), (x + 90, 0), (x - 60, self.boy), (x - 150, self.boy)], fill=(255, 255, 255, 110))
+            serit = serit.filter(ImageFilter.GaussianBlur(14))
+            serit.putalpha(Image.fromarray(np.minimum(np.asarray(serit.getchannel("A")), np.asarray(self.alfa)).astype("uint8")))
+            arac = self.arac.copy()
+            arac.alpha_composite(serit)
+            a = olcekle(arac, s)
+        koy(L, a, cx - a.width / 2, y0 - (a.height - self.boy) / 2)
+
+
 def foto_karti(yol, atif, en=900, boy=500):
     """Araç fotoğrafını ortadan kırpıp yuvarlak köşeli kart yapar; altına küçük lisans atfı yazar."""
     im = Image.open(yol).convert("RGB")
@@ -186,7 +228,12 @@ class KancaSahne:
         self.ana = kenarli_yazi(fa, buyuk(sen["ana"]), KIRMIZI + (255,), en - 120, kenar=9, kenar_renk=(20, 4, 8, 255))
         self.ana_isik = parlak(self.ana, KIRMIZI, 34, 1.4)
         self.kasa = vo.Kasa(su.KASA_SVG[sen["kasa"]], 860)
-        self.foto = foto_karti(sen["foto"], sen.get("foto_atif_kisa", "")) if sen.get("foto") else None
+        self.foto = self.dekupe = None
+        if sen.get("foto"):
+            if dekupe_mi(sen["foto"]):
+                self.dekupe = DekupeArac(sen["foto"], 940)
+            else:
+                self.foto = foto_karti(sen["foto"], sen.get("foto_atif_kisa", ""))
         self.golge = katman(1000, 120)
         ImageDraw.Draw(self.golge).ellipse((60, 30, 940, 92), fill=(0, 0, 0, 170))
         self.golge = self.golge.filter(ImageFilter.GaussianBlur(16))
@@ -198,7 +245,7 @@ class KancaSahne:
         self.y_ust = self.y_etiket + self.etiket.height + 30
         self.y_ana = self.y_ust + self.ust.height - 18
         self.y_kasa = self.y_ana + self.ana.height + 110
-        arac_boy = self.foto.height if self.foto else self.kasa.boy
+        arac_boy = self.dekupe.boy if self.dekupe else self.foto.height if self.foto else self.kasa.boy
         self.y_rozet = self.y_kasa + arac_boy + 50
 
     def ciz(self, t):
@@ -216,6 +263,13 @@ class KancaSahne:
         cx, cy = SOL + self.ana.width / 2 + 10, self.y_ana + self.ana.height / 2
         koy_merkez(L, self.ana_isik, cx, cy, s=nab, a=0.55 + 0.35 * yan)
         koy_merkez(L, self.ana, cx, cy, s=nab * (1 + 0.08 * (1 - kolay(lt / 0.22))))
+        if self.dekupe:
+            self.dekupe.ciz(L, ORTA_X, self.y_kasa, lt, KIRMIZI)
+            koy_merkez(L, ucgen(110), ORTA_X + self.dekupe.en / 2 - 40, self.y_kasa - 10, s=1 + 0.12 * math.sin(lt * 10), a=yan)
+            ik = vo.ikon(self.ikon_tur, lt, 160, self.ikon_renk)
+            r = rozet(self.rozet_metin, YAZI + (255,), (60, 10, 18, 235), self.rozet_f, cizgi=KIRMIZI + (255,), ikon=ik)
+            koy_merkez(L, r, ORTA_X, self.y_rozet + r.height / 2, s=1 + 0.05 * math.sin(lt * 8))
+            return L
         if self.foto:
             # gerçek fotoğraf: hafif yakınlaşma, kırmızı ışık, köşede yanıp sönen uyarı
             fx, fy = ORTA_X, self.y_kasa + self.foto.height / 2
@@ -310,7 +364,7 @@ class SonSahne:
         self.p, self.renk = p, AMBER
         parca = [x.strip() for x in re.split(r",", sen["cagri"], maxsplit=1)]
         ilk, kalan = (parca[0], parca[1]) if len(parca) == 2 else ("", parca[0])
-        self.c1 = kenarli_yazi(Y(140), buyuk(ilk), AMBER + (255,), 900, kenar=7, ortali=True) if ilk else None
+        self.c1 = kenarli_yazi(sigdir(buyuk(ilk), 900, 140, 72, satir=2), buyuk(ilk), AMBER + (255,), 900, kenar=7, ortali=True) if ilk else None
         en = W - 2 * SOL
         self.c2 = kenarli_yazi(sigdir(kalan, en, 70, 50, satir=2), kalan[0].upper() + kalan[1:], YAZI + (255,), en, kenar=5, ortali=True)
         self.yer_imi, self.ucak = vo.yer_imi(130, AMBER), vo.ucak(130, YAZI)
