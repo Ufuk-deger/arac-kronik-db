@@ -20053,6 +20053,22 @@
       },
       "not": "Faz 21 derin tarama: Şikâyetvar ve DonanımHaber'de 1.6 Multidrive S için tekrarlayan, belgelenmiş bir motor ya da şanzıman arızası bulunmadı; forumlarda CVT genel olarak sorunsuz sayılıyor. Tekil şikâyetler: gazdan çekince süzülme / vuruntu hissi, motor bölmesinden ıslık, tekrarlayan elektronik uyarı (akü sökülünce geçiyor), akü sorunları, yüksek şehir içi tüketim.",
       "sonuc": "yetersiz-kanit"
+    },
+    {
+      "marka": "Peugeot",
+      "model": "5008 II",
+      "yillar": "2017-2023",
+      "motor": "1.6 THP 165 / PureTech 180 (EP6FDT / EP6FADTXD, EAT6 / EAT8)",
+      "kademe": 2,
+      "eslesme": {
+        "model": [
+          "5008 (II, 2017"
+        ],
+        "motor": [
+          "1.6 THP 165"
+        ]
+      },
+      "not": "Faz 29 (Instagram yorumundaki istek üzerine): Türkiye'de 2017-2018'de 1.6 THP 165 EAT6 GT Line (epey), 2020-2021'de 1.6 GT 180 hp otomatik (arabalar.com.tr) satıldı. Sorunlar Fransız kaynaklarına dayanır (Forum Peugeot, Fiches-Auto, Caradisiac, L'argus, CarVerif); DonanımHaber (Aralık 2023) ve Techolay (Mayıs 2025) Türk forumlarında 1.6 PureTech için kronik sorun bilinmediği yazılıyor, Türkçe vaka bulunamadı. Aynı motor 3008 II, 508 II, DS 7, C5 Aircross ve Grandland X'te de var; bu modellere kayıt açılmadı. PSA THP (EP6) ailesine bağlanmadı: ailenin kaynakları 2007-2014 ilk nesil THP'ye ait, yüksek basınç pompası sorunu 2013 sonrası seyrek."
     }
   ]
 }

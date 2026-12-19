@@ -2138,6 +2138,24 @@ Hiçbir kaynağın doğrulamadığı iddialar silinmedi; aşağıdaki listede ve
   - **Yıl ve kapsam:** Clio 5 klima kompresörü L'argus'a göre 13 Mayıs 2020 öncesi üretimle sınırlı. Bayon yakıt pompası geri çağırmasının üretim aralığı kaynağa göre değişiyor (Nisan 2021 - Aralık 2022 / Ocak 2023). Volvo XC60 cam tavan geri çağırması 2018-2019 model yılı. Golf 8 SOS geri çağırması yalnızca erken üretim. Toyota 1NR-FE yağ tüketimi ağırlıkla 2009-2011 üretimi.
   - **Rakam farklı:** Model Y Juniper dönüş çapı üç bağımsız ölçümde 12,1 m değil 12,4-12,6 m. Accord X azami hızı paultan.org'da 190 km/s. Tourneo Courier volan arızası Şikâyetvar'da yaklaşık 30 bin km'de. ë-C3 Aircross / Frontera soğukta menzil -10 °C'de 205 km.
   - **Kaynağın sorunu görmediği:** B37'de kronik zincir sorunu yok (autoscore); Bayon süspansiyonu incelemelerde konforlu; C-HR otoyolda sessiz (Honest John); XCeed benzinli sessiz; Taigo'da bazı sahipler DSG sorunu yaşamamış.
+## 29. aşama: Peugeot 5008 II 1.6 THP 165 / PureTech 180
+
+Instagram'daki bir istek üzerine 5008 II'nin (2017-2023) 1.6 benzinli motoru için kayıt açıldı: `5008 (II, 2017-2023) | 1.6 THP 165 / PureTech 180 (EP6FDT / EP6FADTXD, EAT6 / EAT8)`, üretim yılları 2017-2021 (Türkiye'de 2017-2018 THP 165 EAT6, 2020-2021 PureTech 180 otomatik).
+
+| Sorun | Risk | Bağımsız site |
+| --- | --- | ---: |
+| Triger zinciri gergisi ve zincir arızası (1.6 THP 165) | Yüksek | 3 (Forum Peugeot, Fiches-Auto, CarVerif) |
+| Gaz kelebeği arızası, güç kaybı | Orta | 3 (L'argus, Fiches-Auto, CarVerif) |
+| Külbütör kapağı arızası, soğukta ses (PureTech 180) | Orta | 4 (Caradisiac forumu, Forum Peugeot, Fiches-Auto, CarVerif) |
+| Soğutma suyu kaçağı, kalorifer ısıtmıyor | Orta | 3 (Fiches-Auto, L'argus, Araclo) |
+| Yağ eksiltme (1.6 THP 165) | Orta | 3 (Fiches-Auto, CarVerif, Araclo) |
+| Otomatik şanzıman soğukta sert ya da düzensiz vites geçirir | Orta | 3 (Fiches-Auto, Forum Peugeot, Araclo) |
+
+- Kayıt PSA THP (EP6) ailesine bağlanmadı: ailenin kaynakları 2007-2014 ilk nesil THP'ye ait; ailedeki yüksek basınç pompası sorunu 2013 sonrası seyrek ve bu motor için kaynak çıkmadı.
+- Türkçe vaka bulunamadı; DonanımHaber (Aralık 2023) ve Techolay (Mayıs 2025) başlıklarında 1.6 PureTech için kronik sorun bilinmediği yazılıyor. L'argus (Kasım 2018) Euro 6 EP6FDT'yi az sorunlu sayıyor (`celiskiler`).
+- Aynı motor 3008 II, 508 II, DS 7, C5 Aircross ve Grandland X'te de var; bu modellere kayıt açılmadı.
+- Her kaynağın notu `data/kaynak_notlari.json` içinde.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.

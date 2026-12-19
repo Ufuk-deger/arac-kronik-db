@@ -21818,6 +21818,170 @@
     },
     {
       "marka": "Peugeot",
+      "model": "5008 (II, 2017-2023)",
+      "motor": "1.6 THP 165 / PureTech 180 (EP6FDT / EP6FADTXD, EAT6 / EAT8)",
+      "uretim_yillari": {
+        "baslangic": 2017,
+        "bitis": 2021
+      },
+      "kronik_sorunlar": [
+        {
+          "sorun_adi": "Triger zinciri gergisi ve zincir arızası (1.6 THP 165)",
+          "etkilenen_parca": "Triger zinciri, hidrolik zincir gergisi ve gergi kızağı",
+          "belirtiler": "Soğuk motorda ilk saniyelerde dizel gibi takırtı gelir, rölanti sarsılır. Ses ısınınca kesilir ama zamanla sıklaşır. İlerlerse zincir atlar ve motor ağır hasar görür.",
+          "tahmini_km_araligi": "28.000 - 110.000 km",
+          "risk_seviyesi": "Yüksek",
+          "detay": {
+            "neden": "Forum Peugeot'da 1.6 THP 165'li 3008 ve 5008 sahipleri soğuk çalıştırmada kısa süren takırtıyı anlatıyor: bir 3008'de 28.000 km'de zincir değiştikten sonra ses geri gelmiş, Haziran 2020'de gergi yenilenince kesilmiş; 2018 üretimi bir araçta 95.000 km'de gergi değişince ses durmuş. Fiches-Auto'da 2017 bir 5008 1.6 THP 165 EAT6'da 110.000 km'de zincirin kopup motorun hasar gördüğü, 2016 bir 3008'de 66.520 km'de gerginin değiştiği yazılıyor. CarVerif riski en çok 2016-2017 üretiminde ve 60.000-90.000 km arasında görüyor.",
+            "teshis": "Ses yalnızca soğuk ilk çalıştırmada 10-30 saniye sürüyorsa önce zincir ve gergi kontrol edilmeli. Forum Peugeot'da aynı sesin enjektör, yüksek basınç pompası ya da aksesuar kayışı gergisinden de gelebileceği tartışılıyor.",
+            "cozum": "Gergi ya da zincir setinin değişimi. Forum Peugeot'daki 3008 sahibinin onarım bedelinin %60'ını Peugeot karşılamış (Fransa, 2020).",
+            "maliyet": "CarVerif zincir ve gergi için 1.500-4.000 €, motor değişimi için 8.000 €'ya kadar tahmin veriyor (editoryal tahmin, 2026).",
+            "onlem": "CarVerif 2018 sonrası üretimde güçlendirilmiş gergi kullanıldığını yazıyor (tek editoryal kaynak, doğrulanmadı). İkinci elde motoru soğukken dinleyin."
+          },
+          "kaynaklar": [
+            "https://www.forum-peugeot.com/Forum/threads/3008-thp-165-ch-bruit-au-d%C3%A9marrage.117099/",
+            "https://www.forum-peugeot.com/Forum/threads/galet-tendeur-chaine-distribution-1-6-thp-165.134159/",
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-580-pannes-peugeot-5008.php",
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-553-pannes-peugeot-3008-2.php",
+            "https://carverif.fr/blogs/fiabilite-voitures/5008ii-16thp-fiabilite"
+          ],
+          "donem_kirilimi": [
+            {
+              "baslangic": 2017,
+              "bitis": 2018,
+              "durum": "Görülebilir",
+              "not": "1.6 THP 165 (EAT6) sürümü; Forum Peugeot ve Fiches-Auto vakaları 2016-2018 üretimi."
+            },
+            {
+              "baslangic": 2019,
+              "bitis": 2021,
+              "durum": "Seyrek",
+              "not": "PureTech 180 (EAT8) sürümünde bu soruna ait vaka bulunamadı; CarVerif 2018 sonrası güçlendirilmiş gergiden söz ediyor."
+            }
+          ]
+        },
+        {
+          "sorun_adi": "Gaz kelebeği arızası, güç kaybı",
+          "etkilenen_parca": "Motorlu gaz kelebeği (plastik gövde), gerekirse motor beyni ve kablo demeti",
+          "belirtiler": "Motor arıza lambası yanar, araç güç kaybeder ve kısıtlı moda geçer. Rölanti dalgalanır, gaza basınca boşluk olur.",
+          "tahmini_km_araligi": "15.000 - 80.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "L'argus'a göre (Mart 2021) Eylül 2019'a kadar üretilen 1.6 PureTech 180 ve 225 motorlarda (3008, 5008, 508, 308, C5 Aircross, DS 7, Grandland X) motorlu gaz kelebeği arızalanıyor; Eylül 2019'da gövde plastikten alüminyuma geçmiş. Fiches-Auto'da bir 5008 PureTech 180'de 77.000 km'de hava debimetresi ve gaz kelebeğinin değiştiği yazılıyor. CarVerif 508 II PureTech 180 için arızayı 15.000-80.000 km arasında ve en çok 2018-2019 üretiminde görüyor.",
+            "cozum": "Gaz kelebeği değişimi; eski araçlarda motor beyni ve bazen motor kablo demeti de değişebiliyor (L'argus).",
+            "maliyet": "CarVerif onarım için 0-1.500 € aralığı veriyor (editoryal tahmin, 2026; alt sınır üretici katkısı durumu).",
+            "onlem": "L'argus'a göre PSA garanti bittikten sonra da 7 yaşından küçük ve 150.000 km altındaki araçlarda parça ve işçiliği karşılıyordu (Fransa, 2021; yetkili serviste bakım geçmişi aranıyor). Türkiye'de geçerliliği doğrulanmadı."
+          },
+          "kaynaklar": [
+            "https://www.largus.fr/actualite-automobile/moteur-psa-16-puretech-probleme-de-papillon-motorise-pris-en-charge-10563401.html",
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-580-pannes-peugeot-5008.php",
+            "https://carverif.fr/blogs/fiabilite-voitures/peugeot-508-ii-1-6-puretech-180-ep6fadtx"
+          ],
+          "donem_kirilimi": [
+            {
+              "baslangic": 2017,
+              "bitis": 2019,
+              "durum": "Görülebilir",
+              "not": "Eylül 2019'a kadar üretilen plastik gövdeli gaz kelebeği."
+            },
+            {
+              "baslangic": 2020,
+              "bitis": 2021,
+              "durum": "Seyrek",
+              "not": "Eylül 2019'dan sonra gövde alüminyum (L'argus); şasi numarasıyla üretim tarihini kontrol edin."
+            }
+          ]
+        },
+        {
+          "sorun_adi": "Külbütör kapağı arızası, soğukta ses (PureTech 180)",
+          "etkilenen_parca": "Plastik külbütör kapağı ve içindeki karter havalandırma valfi ile yağ buharı ayırıcı zarı",
+          "belirtiler": "Soğuk motorda ilk dakikalarda rölantide ıslık ya da metalik tıkırtı gelir. Yağ dolum kapağı zor açılır, yağ çubuğu çekilince ses kesilir.",
+          "tahmini_km_araligi": "50.000 - 100.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Caradisiac forumunda 2019 bir 508 PureTech 180'de 60.000 km'de soğukta rölantiye dönerken metal sesi anlatılıyor; bir üye nedenin külbütör kapağındaki havalandırma valfinin tıkanması ve motorun üstünde oluşan güçlü vakum olduğunu yazıyor. Forum Peugeot'da bir 5008 PureTech 180'de soğukta ilk dakikalardaki tiz ıslık kapak değişimiyle tamamen geçmiş (Ekim 2024). Fiches-Auto'da 3008 II PureTech 180 yorumlarının üçünde kapak değişimi geçiyor (52.000, 73.000, 75.000 ve 98.000 km; bir araçta iki kez). CarVerif bunun geniş çapta belgelenmiş bir arıza olmadığını belirtiyor.",
+            "teshis": "Yağ çubuğu çekilince ses hemen kesiliyorsa ve dolum kapağı vakumdan zor açılıyorsa sorun büyük olasılıkla külbütör kapağıdır (Caradisiac, Forum Peugeot). Forum Peugeot'daki örnekte bayinin önce suçladığı gergi kasnağı teşhisi tutmamış.",
+            "cozum": "Külbütör kapağının valf ve zarla birlikte değişimi.",
+            "maliyet": "CarVerif onarım için 350-1.100 € aralığı veriyor (editoryal tahmin, 2026)."
+          },
+          "kaynaklar": [
+            "https://forum-auto.caradisiac.com/topic/587349-peugeot-508-16-l-pure-tech-180-cv-bva-2019-60000-km/",
+            "https://www.forum-peugeot.com/Forum/threads/gros-bruit-a-froid-sur-1-a-2-minutes-5008-phase-2-moteur-1-6-165thp.139195/",
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-553-pannes-peugeot-3008-2.php",
+            "https://carverif.fr/blogs/fiabilite-voitures/peugeot-508-ii-1-6-puretech-180-ep6fadtx"
+          ]
+        },
+        {
+          "sorun_adi": "Soğutma suyu kaçağı, kalorifer ısıtmıyor",
+          "etkilenen_parca": "Motor bloğundaki soğutma hortumu, su pompası ve termostat gövdesi",
+          "belirtiler": "Soğutma suyu seviyesi düşer, kalorifer soğuk üfler. Motor geç ısınır ya da hararet yapabilir.",
+          "tahmini_km_araligi": "9.000 - 80.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Fiches-Auto'da 2017 üretimi üç 5008 1.6 THP 165'te 9.000-12.000 km'de soğutma suyu kaçağı ve kalorifer kaybı yazılıyor; neden motor bloğundaki bir hortumun saca sürtmesi. 3008 II 1.6 THP 165'te de 9.900 km'de kaçak geçiyor. L'argus (Mart 2021) su pompasının da kırılgan olduğu için Eylül 2019'da plastikten alüminyuma geçtiğini yazıyor; Araclo termostat gövdesi çatlağını ve su pompası kaçağını 80.000 km sonrası için sayıyor (derleme site).",
+            "cozum": "Erken kilometrede sürtünen hortumun değişimi (Fiches-Auto); yüksek kilometrede su pompası ya da termostat gövdesinin değişimi (Araclo)."
+          },
+          "kaynaklar": [
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-580-pannes-peugeot-5008.php",
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-553-pannes-peugeot-3008-2.php",
+            "https://www.largus.fr/actualite-automobile/moteur-psa-16-puretech-probleme-de-papillon-motorise-pris-en-charge-10563401.html",
+            "https://www.araclo.com/vehicles/peugeot-3008/p84-makyajli/1-6-puretech/kronik-sorunlar"
+          ],
+          "donem_kirilimi": [
+            {
+              "baslangic": 2017,
+              "bitis": 2019,
+              "durum": "Görülebilir",
+              "not": "Hortum vakaları 2017 üretimi; su pompası Eylül 2019'a kadar plastik gövdeli (L'argus)."
+            }
+          ]
+        },
+        {
+          "sorun_adi": "Yağ eksiltme (1.6 THP 165)",
+          "etkilenen_parca": "Segmanlar, turbo yağ besleme hattı ve yağ pompası süzgeci",
+          "belirtiler": "Bakımlar arasında yağ seviyesi düşer, yağ seviye uyarısı yanar. Egzozdan mavi duman, turbo çevresinden yanık yağ kokusu gelebilir.",
+          "tahmini_km_araligi": "30.000 - 160.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Fiches-Auto'da 3008 II 1.6 THP 165 yorumlarında en sık konu yağ tüketimi ya da kaçağı (sitenin sayımında 8 yorum): biri yaklaşık 4.000 km'de yarım litre, diğerleri 78.000 ve 160.000 km'de tüketim yazıyor. CarVerif 5008 II 1.6 THP için 5.000 km'de 1 litreyi aşan tüketimi ve yağ pompası süzgecinin tıkanmasını anıyor; Araclo turbo yağ besleme hattını sayıyor (derleme site). PureTech 180 sürümü için bu konuda bulunan kayıt çok az.",
+            "maliyet": "CarVerif süzgeç temizliği ya da değişimi için 300-800 € veriyor (editoryal tahmin, 2026).",
+            "onlem": "CarVerif yağ pompası süzgecinin 60.000 km civarında temizlenmesini ya da değişmesini öneriyor (editoryal öneri, üretici talimatı değil). Yağ seviyesini her depo dolumunda kontrol edin."
+          },
+          "kaynaklar": [
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-553-pannes-peugeot-3008-2.php",
+            "https://carverif.fr/blogs/fiabilite-voitures/5008ii-16thp-fiabilite",
+            "https://www.araclo.com/vehicles/peugeot-3008/p84-makyajli/1-6-puretech/kronik-sorunlar"
+          ],
+          "donem_kirilimi": [
+            {
+              "baslangic": 2017,
+              "bitis": 2018,
+              "durum": "Görülebilir",
+              "not": "Yorumlar 1.6 THP 165 (EAT6) sürümüne ait."
+            }
+          ]
+        },
+        {
+          "sorun_adi": "Otomatik şanzıman soğukta sert ya da düzensiz vites geçirir",
+          "etkilenen_parca": "EAT6 ya da EAT8 (Aisin) tork konvertörlü otomatik şanzıman ve yazılımı",
+          "belirtiler": "Motor soğukken birinciden ikinciye geçişte vuruntu ya da kayma hissedilir. Şanzıman ara sıra koruma moduna geçer.",
+          "tahmini_km_araligi": "3.000 - 60.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Fiches-Auto 5008 II sayfası EAT6 ve EAT8'de düzensiz geçişleri ve özellikle soğukta koruma moduna geçmeyi tüm motorlarda tekrar eden sorunlar arasında sayıyor; 3008 II'de 2017 bir 1.6 THP 165 EAT6 2.700 km'de soğukta kaymış. Forum Peugeot'da 12/2019 bir 5008 PureTech 180 sahibi 4 °C'nin altında ikinci vitese geçip gaza basınca vuruntu yazıyor (Ocak 2024, 60.000 km'de alınmış araç). Araclo EAT8'de düşük hızda vuruntulu geçişleri sayıp çoğunun yazılım güncellemesiyle düzeldiğini yazıyor (derleme site).",
+            "cozum": "Şanzıman yazılımının güncellenmesi (Araclo). Araclo kalıcı titreme ve kaymada 100.000 km sonrası tork konvertörü ve selenoidlerin kontrolünü öneriyor."
+          },
+          "kaynaklar": [
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-580-pannes-peugeot-5008.php",
+            "https://www.fiches-auto.fr/fiabilite-peugeot/fiabilite-553-pannes-peugeot-3008-2.php",
+            "https://www.forum-peugeot.com/Forum/threads/avis-fiabilit%C3%A9-puretech-180.131338/",
+            "https://www.araclo.com/vehicles/peugeot-3008/p84-makyajli/1-6-puretech/kronik-sorunlar"
+          ]
+        }
+      ]
+    },
+    {
+      "marka": "Peugeot",
       "model": "5008 (III, 2023-)",
       "motor": "1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6)",
       "uretim_yillari": {

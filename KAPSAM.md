@@ -28,14 +28,14 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 
 ## İlerleme
 
-- Plan: **844** model/motor grubu (motor ve şanzıman düzeyi)
-- Tamamlanan (✓, modele özgü kaynaklı sorun var): **210**
+- Plan: **845** model/motor grubu (motor ve şanzıman düzeyi)
+- Tamamlanan (✓, modele özgü kaynaklı sorun var): **211**
 - Yalnızca ortak aile kaynağıyla kayıtlı (◐): **389**
 - Araştırılıp eklenmeyen (–): **243**
 - Sırada (○): **2**
 - Kademe 1: **144/146** işlendi (✓, ◐ ya da –)
-- Model geneli taraması: **352** model nesli arandı (sorun bulunan ✓ **162**, kanıt yetersiz – **190**); 643 motor kaydından **571**'i taranmış bir modele ait, **72**'i henüz taranmadı
-- Veritabanı: **807** kayıt (**643** motor, **164** model geneli), **701** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**245** ortak sorun)
+- Model geneli taraması: **352** model nesli arandı (sorun bulunan ✓ **162**, kanıt yetersiz – **190**); 644 motor kaydından **571**'i taranmış bir modele ait, **73**'i henüz taranmadı
+- Veritabanı: **808** kayıt (**644** motor, **164** model geneli), **707** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**245** ortak sorun)
 
 | Marka | Plan | ✓ | ◐ | – | ○ | Kademe 1 işlenen | Model geneli (✓ / –) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -44,7 +44,7 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 | Toyota | 40 | 5 | 22 | 13 | 0 | 7/7 | 10 / 12 |
 | Fiat | 41 | 13 | 16 | 12 | 0 | 6/6 | 8 / 7 |
 | Hyundai | 48 | 12 | 18 | 18 | 0 | 14/14 | 6 / 8 |
-| Peugeot | 38 | 11 | 20 | 7 | 0 | 7/7 | 8 / 9 |
+| Peugeot | 39 | 12 | 20 | 7 | 0 | 7/7 | 8 / 9 |
 | Opel | 54 | 19 | 26 | 9 | 0 | 5/5 | 10 / 10 |
 | Citroen | 26 | 8 | 11 | 7 | 0 | 3/3 | 6 / 7 |
 | BYD | 3 | 1 | 0 | 2 | 0 | 1/1 | 0 / 1 |
@@ -554,6 +554,7 @@ Durum: **✓** veritabanında kayıtlı ve modele özgü kaynaklı sorunu var, *
 | 2 | 408 | 2022- | Tüm motorlar (model geneli) | ✓ 2 sorun — Faz 16: sunroof / perde ve tabela okuma uyarısı Şikâyetvar ve DonanımHaber'de bulundu. Şikâyetvar'daki motor arıza uyarısı, klima, gösterge / multimedya ekranının kararması, koltuk masajının çalışmaması, kendiliğinden fren ve akü / yedek parça gecikmeleri tek sitede kaldı; DonanımHaber'deki 'kapıdan su alma' başlığının içeriği arama özetinde okunamadığı için ayrı sorun olarak yazılmadı. |
 | 2 | 408 (2023-) | 2023- | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) | ◐ 16 ortak aile sorunu — Faz 19: And Çetin yazıları (tek başına yeterli kaynak): 1.2 PureTech'in ölüm kalım savaşı; Citroën ë-C3 Aircross ve Opel Frontera sorunları; En sorunlu sıfır arabalar; Hibrit PureTech ve e-DCS6 sorunları. |
 | 2 | 5008 (III, 2023-) | 2023- | 1.2 PureTech Hybrid 136 (48V, zincirli, e-DCS6) | ◐ 16 ortak aile sorunu — Faz 19: And Çetin yazıları (tek başına yeterli kaynak): 1.2 PureTech'in ölüm kalım savaşı; Citroën ë-C3 Aircross ve Opel Frontera sorunları; En sorunlu sıfır arabalar; Hibrit PureTech ve e-DCS6 sorunları; VAG-Stellantis yazılım ve işçilik sorunları. |
+| 2 | 5008 II | 2017-2023 | 1.6 THP 165 / PureTech 180 (EP6FDT / EP6FADTXD, EAT6 / EAT8) | ✓ 6 sorun, 4 yıl kırılımı — Faz 29 (Instagram yorumundaki istek üzerine): Türkiye'de 2017-2018'de 1.6 THP 165 EAT6 GT Line (epey), 2020-2021'de 1.6 GT 180 hp otomatik (arabalar.com.tr) satıldı. Sorunlar Fransız kaynaklarına dayanır (Forum Peugeot, Fiches-Auto, Caradisiac, L'argus, CarVerif); DonanımHaber (Aralık 2023) ve Techolay (Mayıs 2025) Türk forumlarında 1.6 PureTech için kronik sorun bilinmediği yazılıyor, Türkçe vaka bulunamadı. Aynı motor 3008 II, 508 II, DS 7, C5 Aircross ve Grandland X'te de var; bu modellere kayıt açılmadı. PSA THP (EP6) ailesine bağlanmadı: ailenin kaynakları 2007-2014 ilk nesil THP'ye ait, yüksek basınç pompası sorunu 2013 sonrası seyrek. |
 | 2 | 508 | 2011-2018 | 1.6 THP 156/165 (EP6) | ◐ 3 ortak aile sorunu, 1 yıl kırılımı — 1.6 THP için tek bir kullanıcı 2011-2012 yüksek basınç pompası sorununu anıyor (308 / 3008 1.6 THP kaydına bakın). Gösterilen sorunlar aynı EP6 motorunu kullanan 308 / 3008 ve Mini Cooper S kaynaklarına dayanır. |
 | 2 | 508 I | 2011-2018 | Tüm motorlar (model geneli) | – eklenmedi: Faz 16: Şikâyetvar ve DonanımHaber'de 508 I için yarı otomatik şanzıman (ETG6) kronik iddiası, eksantrik zinciri, DPF ve enjektör (motor / şanzıman katmanı), akü ve alternatör kayışı / gergi arızasının tekrarı, start-stop arızası ve iç aydınlatmanın kendiliğinden yanması anılıyor; panoramik cam tavanın çatlaması / sızıntısı için bir forum yazısı 2012 model yılında yaygın olduğunu iddia ediyor ama nesli ayırmıyor (Şikâyetvar ve DonanımHaber başlıkları 'yeni 508' II nesline ait, 508 II kaydında). 508 I'e özgü iki bağımsız kayıt çıkmadı. |
 | 2 | 508 II | 2018- | Tüm motorlar (model geneli) | ✓ 1 sorun — Sunroof / panoramik cam tavan şikâyetleri Şikâyetvar ve DonanımHaber'de doğrulandı; 508 I (2011-2018) bu kayda dahil değildir. Şikâyetvar'da cam fitillerinin yırtık olup yıkamada kabine su alması, bagaj kapağı / kapı kilidi sorunları, gönüllü geri çağırma kapsamındaki yazılım güncellemesinden sonra far ve sinyal arızası ve direksiyon kutusundan tak tak sesi tekil; DonanımHaber'deki 'yamuk tavan' başlığı eski tarihli ve nesli belirsiz. |
