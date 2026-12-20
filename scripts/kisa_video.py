@@ -39,6 +39,7 @@ METIN_DOSYASI = KOK / "data" / "video" / "kisa_metinler.json"
 FONT = KOK / "data" / "fontlar"
 CAGRI = "Kaydet, araba bakarken lazım olur"                       # klasik şablonun kapanış çağrısı (varsayılan)
 CAGRI_PAYLAS = "Kaydet, bu aracı almayı düşünen arkadaşına gönder"   # paylaşım isteyen çağrı (--cagri ile seçilir)
+ETIKET_SINIRI = 5   # açıklamada en fazla bu kadar hashtag (#shorts dahil)
 SIRA_SOZU = ["Birincisi", "İkincisi", "Üçüncüsü", "Dördüncüsü", "Beşincisi"]
 
 # renkler (sitenin koyu teması ve video şablonuyla aynı)
@@ -661,6 +662,10 @@ class SonSahne:
         self.ad = ortali_yazi(Y(120), ayar.get("ad") or "", YAZI, en=900, satir_ara=1.0)
         self.kaydet_metin = ayar.get("_cagri") or CAGRI
         self.kaydet = yazi_katmani(I(46, 600), self.kaydet_metin, YAZI, en=W)
+        # uzun çağrı (ör. 'Bu araca sahip olan varsa yorumlara yaz, ...') ekrandan taşmasın: satırlara bölünür
+        self.kaydet_cok = ortali_yazi(I(46, 600), self.kaydet_metin, YAZI, en=880) \
+            if I(46, 600).genislik(self.kaydet_metin) + 76 > 940 else None
+        self.dy = self.kaydet_cok.height - 70 if self.kaydet_cok else 0
         self.yer_imi = vo.yer_imi(56, AMBER)
         self.cagri = ortali_yazi(I(42, 400), f"{sen['model']} için bilinen tüm kronik sorunlar", SOLUK, en=820)
         adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
@@ -681,23 +686,27 @@ class SonSahne:
         koy_merkez(L, self.ad, W / 2, 790 + 30 * (1 - a), a=a)
         # kaydet çağrısı: yer imi nabız gibi atar
         a = kolay((lt - 0.3) / 0.4)
-        f = I(46, 600)
-        metin_en = f.genislik(self.kaydet_metin)
-        x0 = (W - (metin_en + 76)) / 2
-        nab = 1 + 0.12 * max(0, math.sin((lt - 0.6) * 5))
-        koy_merkez(L, self.yer_imi, x0 + 28, 935, s=nab, a=a)
-        koy(L, saydam(self.kaydet, a), x0 + 76, 935 - 42 + 20 * (1 - a))
+        if self.kaydet_cok:
+            koy(L, saydam(self.kaydet_cok, a), (W - self.kaydet_cok.width) / 2, 880 + 20 * (1 - a))
+        else:
+            f = I(46, 600)
+            metin_en = f.genislik(self.kaydet_metin)
+            x0 = (W - (metin_en + 76)) / 2
+            nab = 1 + 0.12 * max(0, math.sin((lt - 0.6) * 5))
+            koy_merkez(L, self.yer_imi, x0 + 28, 935, s=nab, a=a)
+            koy(L, saydam(self.kaydet, a), x0 + 76, 935 - 42 + 20 * (1 - a))
+        dy = self.dy
         a = kolay((lt - 0.5) / 0.4)
-        koy(L, saydam(self.cagri, a), (W - self.cagri.width) / 2, 1030 + 20 * (1 - a))
+        koy(L, saydam(self.cagri, a), (W - self.cagri.width) / 2, 1030 + dy + 20 * (1 - a))
         if self.adres:
             a = kolay((lt - 0.7) / 0.4)
-            koy_merkez(L, self.adres, W / 2, 1030 + self.cagri.height + 70, s=0.9 + 0.1 * vo.zipla((lt - 0.7) / 0.4), a=a)
+            koy_merkez(L, self.adres, W / 2, 1030 + dy + self.cagri.height + 70, s=0.9 + 0.1 * vo.zipla((lt - 0.7) / 0.4), a=a)
         if self.sosyal:
             a = kolay((lt - 0.85) / 0.4)
-            y = 1030 + self.cagri.height + 70 + (self.adres.height // 2 + 40 if self.adres else 0)
+            y = 1030 + dy + self.cagri.height + 70 + (self.adres.height // 2 + 40 if self.adres else 0)
             koy(L, saydam(self.sosyal, a), (W - self.sosyal.width) / 2, y + 20 * (1 - a))
         a = kolay((lt - 1.0) / 0.5)
-        koy(L, saydam(self.uyari, a), (W - self.uyari.width) / 2, 1330)
+        koy(L, saydam(self.uyari, a), (W - self.uyari.width) / 2, 1330 + dy)
         return L
 
     def sarsinti(self, t):
@@ -828,7 +837,7 @@ Açıklama:
 {yt_ek}
 {uyari}
 
-{" ".join(etiketler[:5])} #shorts
+{" ".join(etiketler[:ETIKET_SINIRI - 1])} #shorts
 
 Etiketler (YouTube "Etiketler" alanı):
 {yt_etiket}
@@ -844,7 +853,7 @@ Açıklama:
 
 📌 {ayar.get("_cagri") or CAGRI}
 
-{" ".join(etiketler)} #reels
+{" ".join(etiketler[:ETIKET_SINIRI])}
 """
 
 
