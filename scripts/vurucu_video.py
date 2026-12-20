@@ -512,6 +512,9 @@ def ses_dosyasi(sen, hz, yol, muzik=True):
 
 # ---------------------------------------------------------------- paylaşım metni
 
+ETIKET_SINIRI = 5   # açıklamada en fazla bu kadar hashtag (kullanıcı kuralı)
+
+
 def paylasim_metni(g, sen, sorunlar, metinler, ayar, ekstra_etiket):
     model, motor, marka = sen["model"], sen["motor"], g["marka"]
     arac = sen["etiket"].replace(" · ", " ")          # ör. 'BMW 3 Serisi F30 316i N13'
@@ -524,7 +527,9 @@ def paylasim_metni(g, sen, sorunlar, metinler, ayar, ekstra_etiket):
                                    + ["#kroniksorun", "#ikinciel", "#arabaalırken", "#ekspertiz", "#otomobil", "#araba"]
                                    + (["#" + ayar["ad"].lower()] if ayar.get("ad") else []) + ["#reels"]))
     baslik = f"{sen['ust']}, {sen['ana'][0].lower() + sen['ana'][1:]}"
-    yt_baslik = f"{baslik} | {arac} kronik sorunları"[:91] + " #shorts"
+    # 100 karakter sınırı: uzun başlık kelime ortasında kesilmez, kısa biçime düşülür
+    yt_baslik = next(b for b in (f"{baslik} | {arac} kronik sorunları", f"{baslik} | kronik sorunlar", baslik[:91])
+                     if len(b) <= 91) + " #shorts"
     return f"""=== Instagram Reels ===
 Açıklama:
 {baslik} 👇
@@ -538,7 +543,7 @@ Açıklama:
 {uyari}
 {sen.get("foto_atif") or ""}
 
-{" ".join(etiketler)}
+{" ".join(etiketler[:ETIKET_SINIRI])}
 
 === YouTube Shorts (istersen) ===
 Başlık ({len(yt_baslik)}/100):
@@ -554,7 +559,7 @@ Açıklama:
 {uyari}
 {sen.get("foto_atif") or ""}
 
-{" ".join(etiketler[:6])} #shorts
+{" ".join(etiketler[:ETIKET_SINIRI - 1])} #shorts
 """
 
 

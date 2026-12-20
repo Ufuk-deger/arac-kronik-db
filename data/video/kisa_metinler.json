@@ -196,42 +196,42 @@
   },
   "motor-bolmesinde-ark-asiri-isinma-ve-yangin-riski@peugeot/408": {
     "baslik": "Motor bölmesinde yangın riski",
-    "satir": "Islak havada kıvılcım, motor bölmesi ısınır",
-    "ses": "motor bölmesinde yangın riski. Partikül filtresi borusu marş jeneratörüne çok yakın, ıslak havada kıvılcım çıkabiliyor. 2023 ile 2026 arası üretilenler için geri çağırma yapıldı."
+    "satir": "Geri çağırma yapıldı",
+    "ses": "motor bölmesinde yangın riski. Bu yüzden 2023 ile 2026 arası üretilen bazı araçlar için geri çağırma yapıldı."
   },
   "birkac-bin-km-de-komple-sanziman-degisimi@peugeot/408": {
     "baslik": "Erken şanzıman değişimi",
-    "satir": "Birkaç bin km'de şanzıman komple değişebiliyor",
-    "ses": "erken şanzıman değişimi. Henüz birkaç bin kilometredeki araçlarda bile şanzıman komple değişebiliyor."
+    "satir": "Düşük kilometrede değişim bildirildi",
+    "ses": "erken şanzıman değişimi. Bazı araçlarda düşük kilometrede şanzıman değişimi bildirildi."
   },
   "seyir-halinde-elektrik-kesilip-motorun-durmasi@peugeot/408": {
-    "baslik": "Yolda elektrik kesilip motor duruyor",
-    "satir": "Motor durur, arıza uyarısı yanar",
-    "ses": "seyir halinde elektrik kesilmesi. Yolda giderken elektrik kesilir, motor durur ve arıza uyarısı yanar."
+    "baslik": "Seyir halinde elektrik kesilmesi",
+    "satir": "Motorun durduğu bildiriliyor",
+    "ses": "seyir halinde elektrik kesilmesi. Bazı sürücüler yolda elektriğin kesilip motorun durduğunu bildiriyor."
   },
   "yag-banyolu-triger-kayisinin-dagilmasi@peugeot/408": {
-    "baslik": "Triger kayışı dağılıyor",
-    "satir": "Yağ basıncı uyarısı yanar, fren pedalı sertleşir",
-    "ses": "yağ banyolu triger kayışı. Kayıştan kopan parçalar yağ süzgecini tıkar, yağ basıncı uyarısı yanar ve fren pedalı sertleşir. Kayış 55.000 km'de bile çatlayabiliyor."
+    "baslik": "Yağ banyolu triger kayışı",
+    "satir": "Erken yıpranma şikâyeti var",
+    "ses": "yağ banyolu triger kayışı. Bazı araçlarda kayış erken yıpranıp parça döküyor, bu da yağ süzgecini tıkayabiliyor. Bakım aralığına uymak önemli."
   },
   "asiri-yag-tuketimi@peugeot/408": {
-    "baslik": "Aşırı yağ tüketimi",
-    "satir": "Bakımlar arasında yağ eksiltir",
-    "ses": "aşırı yağ tüketimi. Motor bakımlar arasında yağ eksiltir, egzozdan mavimsi duman çıkar."
+    "baslik": "Yağ tüketimi",
+    "satir": "Bakımlar arasında yağ eksiltme şikâyeti",
+    "ses": "yağ tüketimi. Bazı araçlarda bakımlar arasında yağ eksiltme şikâyeti var."
   },
   "cam-tavan-tam-kapanmiyor-perde-raydan-cikiyor@peugeot/408": {
-    "baslik": "Cam tavan kapanmıyor",
-    "satir": "Yarım ya da yamuk kapanır, perde raydan çıkar",
-    "ses": "cam tavan. Hiç kapanmaz ya da yamuk kapanır, perde raydan çıkar. Servis bunu çoğu zaman kullanım hatası sayıyor."
+    "baslik": "Cam tavan",
+    "satir": "Tam kapanmama şikâyeti var",
+    "ses": "cam tavan. Tam kapanmama ve perdenin raydan çıkması şikâyeti var."
   },
   "trafik-isareti-tanima-ariza-uyarisi-surekli-yaniyor@peugeot/408": {
-    "baslik": "Trafik işareti uyarısı",
-    "satir": "Sarı arıza işareti sürekli yanar",
-    "ses": "trafik işareti tanıma. Göstergedeki sarı arıza işareti sürekli yanar, yeni araçta ilk günlerde bile görülür."
+    "baslik": "Trafik işareti tanıma",
+    "satir": "Arıza uyarısı yanabiliyor",
+    "ses": "trafik işareti tanıma. Bazı araçlarda bu sistem için arıza uyarısı yanıyor."
   },
   "viteste-takilma-ve-yavas-vites-gecisleri@peugeot/408": {
-    "baslik": "Viteste takılıyor",
-    "satir": "Vites geçişleri yavaşlar",
-    "ses": "şanzıman viteste takılı kalıyor, vites geçişleri yavaşlıyor."
+    "baslik": "Vites geçişleri",
+    "satir": "Takılma ve yavaş geçiş şikâyeti",
+    "ses": "vites geçişleri. Viteste takılma ve yavaş geçiş şikâyeti var."
   }
 }
