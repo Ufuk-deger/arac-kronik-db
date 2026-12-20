@@ -218,5 +218,20 @@
     "baslik": "Aşırı yağ tüketimi",
     "satir": "Bakımlar arasında yağ eksiltir",
     "ses": "aşırı yağ tüketimi. Motor bakımlar arasında yağ eksiltir, egzozdan mavimsi duman çıkar."
+  },
+  "cam-tavan-tam-kapanmiyor-perde-raydan-cikiyor@peugeot/408": {
+    "baslik": "Cam tavan kapanmıyor",
+    "satir": "Yarım ya da yamuk kapanır, perde raydan çıkar",
+    "ses": "cam tavan. Hiç kapanmaz ya da yamuk kapanır, perde raydan çıkar. Servis bunu çoğu zaman kullanım hatası sayıyor."
+  },
+  "trafik-isareti-tanima-ariza-uyarisi-surekli-yaniyor@peugeot/408": {
+    "baslik": "Trafik işareti uyarısı",
+    "satir": "Sarı arıza işareti sürekli yanar",
+    "ses": "trafik işareti tanıma. Göstergedeki sarı arıza işareti sürekli yanar, yeni araçta ilk günlerde bile görülür."
+  },
+  "viteste-takilma-ve-yavas-vites-gecisleri@peugeot/408": {
+    "baslik": "Viteste takılıyor",
+    "satir": "Vites geçişleri yavaşlar",
+    "ses": "şanzıman viteste takılı kalıyor, vites geçişleri yavaşlıyor."
   }
 }
