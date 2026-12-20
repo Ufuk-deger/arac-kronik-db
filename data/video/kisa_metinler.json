@@ -193,5 +193,30 @@
     "satir": "Motor güç keser, tekler ve titrer",
     "ses": "tahrik arızası uyarısı. Motor güç keser, tekler ve titrer.",
     "ikon": "uyari"
+  },
+  "motor-bolmesinde-ark-asiri-isinma-ve-yangin-riski@peugeot/408": {
+    "baslik": "Motor bölmesinde yangın riski",
+    "satir": "Islak havada kıvılcım, motor bölmesi ısınır",
+    "ses": "motor bölmesinde yangın riski. Partikül filtresi borusu marş jeneratörüne çok yakın, ıslak havada kıvılcım çıkabiliyor. 2023 ile 2026 arası üretilenler için geri çağırma yapıldı."
+  },
+  "birkac-bin-km-de-komple-sanziman-degisimi@peugeot/408": {
+    "baslik": "Erken şanzıman değişimi",
+    "satir": "Birkaç bin km'de şanzıman komple değişebiliyor",
+    "ses": "erken şanzıman değişimi. Henüz birkaç bin kilometredeki araçlarda bile şanzıman komple değişebiliyor."
+  },
+  "seyir-halinde-elektrik-kesilip-motorun-durmasi@peugeot/408": {
+    "baslik": "Yolda elektrik kesilip motor duruyor",
+    "satir": "Motor durur, arıza uyarısı yanar",
+    "ses": "seyir halinde elektrik kesilmesi. Yolda giderken elektrik kesilir, motor durur ve arıza uyarısı yanar."
+  },
+  "yag-banyolu-triger-kayisinin-dagilmasi@peugeot/408": {
+    "baslik": "Triger kayışı dağılıyor",
+    "satir": "Yağ basıncı uyarısı yanar, fren pedalı sertleşir",
+    "ses": "yağ banyolu triger kayışı. Kayıştan kopan parçalar yağ süzgecini tıkar, yağ basıncı uyarısı yanar ve fren pedalı sertleşir. Kayış 55.000 km'de bile çatlayabiliyor."
+  },
+  "asiri-yag-tuketimi@peugeot/408": {
+    "baslik": "Aşırı yağ tüketimi",
+    "satir": "Bakımlar arasında yağ eksiltir",
+    "ses": "aşırı yağ tüketimi. Motor bakımlar arasında yağ eksiltir, egzozdan mavimsi duman çıkar."
   }
 }

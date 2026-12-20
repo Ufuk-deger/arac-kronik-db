@@ -113,6 +113,20 @@ def darbe_olcek(lt):
 
 # ---------------------------------------------------------------- senaryo ve zamanlama
 
+def bulunma_eki(ad):
+    """'PureTech 130' -> 'da' (yüz otuz), 'Hybrid 136' -> 'da' (yüz otuz altı): ünlü uyumu ve sertleşmeyle bulunma eki."""
+    import yerel_ses as ys
+    son = ad.split()[-1]
+    if son.isdigit():
+        n = int(son)
+        son = (ys.BIRLER[n % 10] or ys.ONLAR[(n // 10) % 10] or ("yüz" if n % 100 == 0 and n >= 100 else "sıfır"))
+    son = son.lower()
+    unlu = [h for h in son if h in "aeıioöuü"]
+    kalin = (unlu[-1] if unlu else "e") in "aıou"
+    sert = son[-1] in "fstkçşhp"
+    return ("t" if sert else "d") + ("a" if kalin else "e")
+
+
 def senaryo(g, motor, sorunlar, metinler, ayar, a):
     model = su.ilk_parca(g["taban"])
     mk = kv.motor_kisa(motor["arac"]["motor"])
@@ -122,10 +136,12 @@ def senaryo(g, motor, sorunlar, metinler, ayar, a):
         km = su.km_araligi(c.get("km") or c["s"].get("tahmini_km_araligi"))
         parcalar.append({"tur": "sorun", "no": i + 1, "baslik": baslik, "satir": satir, "risk": c["s"]["risk_seviyesi"],
                          "km": km, "ikon": kv.ikon_sec(c, g, metinler), "kaynak": kv.kaynak_say(c),
-                         "ses": f"{SAYI_SOZU[i]}, {ses}"})
+                         "motor": c.get("motor_etiket", ""),
+                         "ses": f"{SAYI_SOZU[i]}, {c['motor_etiket']}'{bulunma_eki(c['motor_etiket'])} {ses}" if c.get("motor_etiket") else f"{SAYI_SOZU[i]}, {ses}"})
     parcalar.append({"tur": "son", "ses": f"{a.cagri}. Tüm liste {ayar.get('ad_bulunma') or 'sitemizde'}."})
     return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": "",
             "yil": kv.motor_yili(motor, g), "kasa": su.kasa_tipi(g), "parcalar": parcalar,
+            "arac_ad": f"{g['marka']} {model}",
             "etiket": a.etiket or f"{g['marka']} {model} · {mk}", "ust": a.ust, "ana": a.ana, "cagri": a.cagri,
             "foto": a.foto, "foto_atif": a.foto_atif, "foto_atif_kisa": a.foto_atif_kisa}
 
@@ -315,7 +331,10 @@ class SorunSahne:
         self.risk = rozet(f"{buyuk(p['risk'])} RİSK", ZEMIN + (255,), rk + (255,), f)
         self.km = rozet(f"{p['km'][0] // 1000}-{p['km'][1] // 1000} BİN KM", YAZI + (255,), (255, 255, 255, 24), f,
                         cizgi=(255, 255, 255, 90)) if p["km"] else None
-        self.ust = rozet(buyuk(sen["etiket"]), SOLUK + (255,), (255, 255, 255, 16), I(30, 700))
+        if p.get("motor"):   # birden çok motorlu videoda sorunun hangi motora ait olduğu öne çıkar
+            self.ust = rozet(buyuk(f"{sen['arac_ad']} · {p['motor']}"), ZEMIN + (255,), AMBER + (255,), I(34, 800))
+        else:
+            self.ust = rozet(buyuk(sen["etiket"]), SOLUK + (255,), (255, 255, 255, 16), I(30, 700))
         self.y_no = 380
         self.y_baslik = 900
         self.y_rozet = self.y_baslik + self.baslik.height + 30
@@ -539,6 +558,27 @@ Açıklama:
 """
 
 
+def coklu_secim(g, mis, etiketler, adlar, min_kaynak):
+    """Aynı videoda birden çok motor: her sorun adı parçası, onu (2+ kaynakla) taşıyan ilk motordan seçilir ve
+    o motorun etiketiyle işaretlenir (ekranda ve seste '... motorda' diye söylenir)."""
+    if not adlar:
+        sys.exit("Birden çok motorda sorunları --sorunlar ile sırasıyla seçin.")
+    secilen = []
+    for ad in adlar:
+        for mi, et in zip(mis, etiketler):
+            try:
+                c = kv.secim(g, mi, 1, [], min_kaynak, [ad])[0]
+            except SystemExit:
+                continue
+            if "genel" in c["etiketler"]:
+                et = ""
+            secilen.append(dict(c, motor_etiket=et))
+            break
+        else:
+            sys.exit(f"Sorun hiçbir motorda {min_kaynak} bağımsız kaynakla bulunamadı: {ad}")
+    return secilen
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("model", help="model sayfasının yolu, ör. bmw/3-serisi-2012-2019")
@@ -569,12 +609,19 @@ def main():
     if a.model not in gs:
         sys.exit("Model bulunamadı. Benzerler: " + ", ".join([y for y in gs if a.model.split("/")[-1][:6] in y][:10]))
     g = gs[a.model]
-    uyan = [i for i, m in enumerate(g["motorlar"]) if a.motor.lower() in m["arac"]["motor"].lower()]
-    if len(uyan) != 1:
-        sys.exit("Motor seçin (--motor): " + " | ".join(m["arac"]["motor"] for m in g["motorlar"]))
-    mi = uyan[0]
-    sorunlar = kv.secim(g, mi, a.adet, [], a.min_kaynak, [x.strip() for x in a.sorunlar.split("|") if x.strip()])
-    sen = senaryo(g, g["motorlar"][mi], sorunlar, metinler, ayar, a)
+    motor_adlari = [x.strip() for x in a.motor.split("|") if x.strip()]
+    mis = []
+    for ad in motor_adlari:
+        uyan = [i for i, m in enumerate(g["motorlar"]) if ad.lower() in m["arac"]["motor"].lower()]
+        if len(uyan) != 1:
+            sys.exit(f"Motor seçin (--motor '{ad}'): " + " | ".join(m["arac"]["motor"] for m in g["motorlar"]))
+        mis.append(uyan[0])
+    adlar = [x.strip() for x in a.sorunlar.split("|") if x.strip()]
+    if len(mis) == 1:
+        sorunlar = kv.secim(g, mis[0], a.adet, [], a.min_kaynak, adlar)
+    else:
+        sorunlar = coklu_secim(g, mis, motor_adlari, adlar, a.min_kaynak)
+    sen = senaryo(g, g["motorlar"][mis[0]], sorunlar, metinler, ayar, a)
     if not a.sessiz:
         hz = kv.seslendir(sen, a.ses, a.konusma_hizi, hiz=a.hiz, canli=0.8, ritim=1.0)
     else:

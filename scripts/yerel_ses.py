@@ -24,7 +24,7 @@ VARSAYILAN_SES = "tr_TR-fahrettin-medium"
 # Türkçe harf adlarıyla okunur (TCe = te ce e, dCi = de ce i, CVT = ce ve te).
 OKUNUS = [
     (r"\bX-?Tronic\b", "eks tronik"), (r"\bTCe\b", "te ce e"), (r"\bdCi\b", "de ce i"), (r"\bBlueHDi\b", "blu he de i"),
-    (r"\bHDi\b", "he de i"), (r"\bPureTech\b", "pür tek"), (r"\bEcoBoost\b", "eko bust"), (r"\bTSI\b", "te se i"),
+    (r"\bHDi\b", "he de i"), (r"\bPureTech\b", "pür tek"), (r"\bHybrid\b", "hibrit"), (r"\bEcoBoost\b", "eko bust"), (r"\bTSI\b", "te se i"),
     (r"\bTFSI\b", "te fe se i"), (r"\bTDI\b", "te de i"), (r"\bDSG\b", "de se ge"), (r"\bEDC\b", "e de ce"),
     (r"\bCVT\b", "ce ve te"), (r"\bEAT(\d)\b", r"e a te \1"), (r"\bMultijet\b", "multicet"), (r"\bCRDi\b", "ce er de i"),
     (r"\bDIG-T\b", "de i ge te"), (r"\bPS\b", "beygir"), (r"\bhp\b", "beygir"), (r"\bABS\b", "a be se"), (r"\bESP\b", "e se pe"),
