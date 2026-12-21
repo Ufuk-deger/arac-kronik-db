@@ -876,6 +876,7 @@ def main():
     ap.add_argument("--ritim", type=float, default=1.1, help="hece süresi değişkenliği (Piper noise_w)")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
+    ap.add_argument("--model-ad", default="", help="ortak sayfadaki modellerden birini adlandır, ör. '208 / 2008' sayfası için '2008'")
     a = ap.parse_args()
     ayar = json.loads(su.AYAR_DOSYASI.read_text(encoding="utf-8"))
     ayar["_cagri"] = a.cagri
@@ -884,6 +885,10 @@ def main():
     if a.model not in gs:
         sys.exit("Model bulunamadı. Benzerler: " + ", ".join([y for y in gs if a.model.split("/")[-1][:6] in y][:10]))
     g = gs[a.model]
+    if a.model_ad:
+        if a.model_ad not in g["taban"].split(" / "):
+            sys.exit(f"--model-ad sayfanın modellerinden biri olmalı: {g['taban']}")
+        g = dict(g, taban=a.model_ad)
     if a.hepsi:
         secilenler = list(range(len(g["motorlar"])))
     else:

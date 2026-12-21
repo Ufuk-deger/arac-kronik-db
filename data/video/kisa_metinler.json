@@ -233,5 +233,25 @@
     "baslik": "Vites geçişleri",
     "satir": "Takılma ve yavaş geçiş şikâyeti",
     "ses": "vites geçişleri. Viteste takılma ve yavaş geçiş şikâyeti var."
+  },
+  "yag-banyolu-triger-kayisinin-dagilmasi@peugeot/208-2008": {
+    "baslik": "Yağ banyolu triger kayışı",
+    "satir": "Erken yıpranma şikâyeti var",
+    "ses": "yağ banyolu triger kayışı. Bazı araçlarda kayış erken yıpranıp parça döküyor, bu da yağ süzgecini tıkayabiliyor. Bakım aralığına uymak önemli."
+  },
+  "asiri-yag-tuketimi@peugeot/208-2008": {
+    "baslik": "Yağ tüketimi",
+    "satir": "Bakımlar arasında yağ eksiltme şikâyeti",
+    "ses": "yağ tüketimi. Bazı araçlarda bakımlar arasında yağ eksiltme şikâyeti var."
+  },
+  "multimedya-ekrani-donuyor-kendiliginden-kapaniyor@peugeot/208-2008": {
+    "baslik": "Multimedya ekranı",
+    "satir": "Donma ve kapanma şikâyeti var",
+    "ses": "multimedya ekranı. Bazı araçlarda ekranın donması ya da kendiliğinden kapanması şikâyeti var, Android Auto bağlantısı kopabiliyor."
+  },
+  "sifir-aracta-boya-farki-ve-boya-atmasi@peugeot/208-2008": {
+    "baslik": "Sıfırda boya farkı",
+    "satir": "Ekspertizde boya farkı çıkabiliyor",
+    "ses": "boya farkı. Bazı araçlarda fabrikadan gelen boya kalınlığı farkı var, ekspertizde boyalı sanılabiliyor."
   }
 }
