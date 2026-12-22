@@ -924,6 +924,7 @@ def main():
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
     ap.add_argument("--kontrolsuz", action="store_true", help="sesi otomatik dinleme kontrolünden geçirme")
     ap.add_argument("--tema", choices=["klasik", "akis"], default="klasik", help="akis: tek çekim 3B tema (scripts/tema)")
+    ap.add_argument("--renk", choices=["mavi", "risk"], default="mavi", help="akis teması: mavi zemin ya da sorunun risk rengi")
     ap.add_argument("--veri", help="akis teması: çizmeden zamanlı veriyi bu dosyaya yaz (tema üzerinde çalışırken)")
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
     ap.add_argument("--model-ad", default="", help="ortak sayfadaki modellerden birini adlandır, ör. '208 / 2008' sayfası için '2008'")
@@ -964,9 +965,9 @@ def main():
             if a.tema == "akis":
                 import akis_tema
                 if a.veri:
-                    Path(a.veri).write_text(json.dumps(akis_tema.veri_yap(sen, ayar, a.cagri), ensure_ascii=False), encoding="utf-8")
+                    Path(a.veri).write_text(json.dumps(akis_tema.veri_yap(sen, ayar, a.cagri, a.renk), ensure_ascii=False), encoding="utf-8")
                     continue
-                akis_tema.ciz_ve_kaydet(sen, ayar, a.cagri, hedef)
+                akis_tema.ciz_ve_kaydet(sen, ayar, a.cagri, hedef, a.renk)
             else:
                 ciz_ve_kaydet(sen, ayar, hedef)
             if hz:

@@ -5,7 +5,7 @@ import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 const S = o => new T.MeshStandardMaterial(o);
 export const VURGU = S({color: '#ff3a14', roughness: .35, emissive: '#ff2a08', emissiveIntensity: .35});   // arızalı yer; rengi sahnenin zeminine göre seçilir
 export const KIVILCIM = new T.MeshBasicMaterial({color: '#ff3a14'});
-const M = {
+export const M = {
   celik: S({color: '#cfd0d0', roughness: .26, metalness: .95}), alu: S({color: '#dcdad6', roughness: .42, metalness: .85}), dokum: S({color: '#5b5a59', roughness: .55, metalness: .75}), koyu: S({color: '#23211f', roughness: .4, metalness: .3}),
   bronz: S({color: '#d9a04a', roughness: .3, metalness: .95}), kaucuk: S({color: '#191716', roughness: .85}), krem: S({color: '#f3e8d8', roughness: .5}), kirmizi: S({color: '#e2331a', roughness: .38, metalness: .1}),
   yag: S({color: '#120b06', roughness: .06, metalness: .2, envMapIntensity: 1.6}), su: new T.MeshPhysicalMaterial({color: '#1c9be0', roughness: .04, clearcoat: 1, transparent: true, opacity: .68, envMapIntensity: 1.9, side: 2}), damla: S({color: '#4db9f2', roughness: .04, metalness: .15, envMapIntensity: 1.8}),

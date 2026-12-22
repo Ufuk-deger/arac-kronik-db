@@ -74,7 +74,7 @@ def efektler(sen):
     return out + [(son["bas"] + 1.0, vm.darbe() * 0.7), (son["bas"] + 1.5, vm.tik()), (son["bas"] + 1.74, vm.tik()), (sen["toplam"] - 1.55, vm.whoosh(1.4) * 1.2)]
 
 
-def veri_yap(sen, ayar, cagri):
+def veri_yap(sen, ayar, cagri, renk="mavi"):
     parcalar = []
     for p in sen["parcalar"]:
         q = {k: p[k] for k in ("tur", "bas", "son", "baslik", "risk", "km", "kaynak") if k in p}
@@ -84,7 +84,7 @@ def veri_yap(sen, ayar, cagri):
             q["parca"] = parca_sec(p)
         parcalar.append(q)
     logo = base64.b64encode((KOK / "data" / "logo" / "icon-512.png").read_bytes()).decode()
-    return {"model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
+    return {"renk": renk, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
             "parcalar": parcalar, "montaj": MONTAJ, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
             "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
 
@@ -112,9 +112,9 @@ def ciz(veri, klasor, kareler=None):
     subprocess.run(["node", str(TEMA / "uret.js"), str(vf), str(klasor), *ek], check=True, env=ortam)
 
 
-def ciz_ve_kaydet(sen, ayar, cagri, mp4):
+def ciz_ve_kaydet(sen, ayar, cagri, mp4, renk="mavi"):
     with tempfile.TemporaryDirectory() as gec:
-        ciz(veri_yap(sen, ayar, cagri), gec)
+        ciz(veri_yap(sen, ayar, cagri, renk), gec)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(KARE), "-i", f"{gec}/%05d.jpg", "-c:v", "libx264", "-preset", "medium",
                         "-crf", "18", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                         "-vf", "scale=out_color_matrix=bt709:out_range=tv", str(mp4)], check=True)

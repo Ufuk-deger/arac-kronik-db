@@ -467,8 +467,8 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 #### Akış teması (3B, tek çekim)
 
 `--tema akis` aynı veri ve sesle, kesmesiz tek kamera hareketinden oluşan 3B bir video üretir. Araba katmanlarına ayrılmış halde açılır, parçalar sırayla
-yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan soruna dalar. Zemin rengi sorunun risk seviyesidir (kırmızı yüksek, sarı orta,
-yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
+yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan soruna dalar. `--renk mavi` (varsayılan) zemini mavi tutar, risk rengi etikette, km cetvelinde
+ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (kırmızı yüksek, sarı orta, yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
 
 - Dosyalar: `isleme.js` (her kare 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
   `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; görüntü ve sesler aynı değerleri kullanır.
