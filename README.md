@@ -428,11 +428,21 @@ uygulama içi müzik kütüphanesinden eklenmelidir. Video şablonu `scripts/vid
 ### Kısa videolar: araç + motor başına (Reels / Shorts)
 
 `scripts/kisa_video.py` bir model ve motor için 30-40 saniyelik sesli dikey video üretir: ilk karede model ve motor, araç çizimi
-sürerek girer ve "3 KRONİK SORUN" damgası iner; sonra en önemli 3 sorun (hareketli ikon, risk göstergesi, km sayacı, bağımsız
+sürerek girer ve "3 KRONİK SORUN" damgası iner; sonra en önemli 3 sorun, motor sorunları önde (hareketli ikon, risk göstergesi, km sayacı, bağımsız
 kaynak sayısı), kapanışta "kaydet" çağrılı Caronic kartı. Seslendirmeyle eşzamanlı karaoke altyazı, kaymalı sahne geçişleri,
-arka plan müziği ve geçiş efektleri vardır. Müzik ve efektler `scripts/video_muzik.py` içinde sentezle üretilir (lisans sorunu yok,
+sakin bir arka plan müziği vardır. Müzik `scripts/video_muzik.py` içinde sentezle üretilir (lisans sorunu yok,
 `--muziksiz` ile kapatılır); fotoğraf kullanılmaz, araç sitedeki kasa tipi çiziminden gelir (`scripts/video_ogeler.py`).
 Tarayıcı gerektirmez (kareler Pillow ile çizilir, ffmpeg'e akıtılır), seslendirme çevrimdışı ve ücretsizdir (Piper TTS).
+
+**Video kuralları (kullanıcı kararı, her şablonda geçerli):**
+
+- **Hangi model çekilecek:** kullanıcı söyler. Listede sıradaki model kendiliğinden üretilmez.
+- **Önce motor:** video motora özel sorunlarla açılır ve sorunların çoğu motordan seçilir (termostat, su pompası, zincir, yağ kaçağı, enjeksiyon...).
+  Şanzımandan en çok bir sorun girer; iç trim, ekran, ses gibi konular ancak motor sorunu yetmezse alınır. `secim()` bunu uygular;
+  `--sorunlar` ile elle seçerken de geçerlidir. Elektriklide motorun yerini tahrik, batarya ve şarj tutar.
+  Kayıtta motor sorunu azsa önce o motorun sorunları araştırılıp en az 2 bağımsız kaynakla veriye eklenir, sonra video çekilir.
+- **Ses:** yalnız anlatım ve sakin fon müziği. Geçiş, damla, metal, tıkırtı, çıngırak gibi animasyon sesi yoktur; müzikte zil, alkış ve tiz arpej de yoktur.
+- **Süre:** normalde 30-50 saniye. Aynı ad altında birden çok motor nesli satıldıysa (ör. 520i F10: 2.0 ve 1.6) video uzayabilir; nesiller başta ayrı ayrı tanıtılır.
 
 ```bash
 pip install piper-tts        # bir kez
@@ -471,7 +481,7 @@ yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan
 ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (kırmızı yüksek, sarı orta, yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
 
 - Dosyalar: `isleme.js` (her kare 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
-  `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; görüntü ve sesler aynı değerleri kullanır.
+  `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; `akis.js` bu değerleri kullanır.
 - Süre: 4 çekirdekte video saniyesi başına yaklaşık yarım dakika. `ISCI=4` ortam değişkeni aynı anda çalışan sayfa sayısını belirler.
 - Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
 - Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.

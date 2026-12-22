@@ -30,6 +30,21 @@ class KisaVideo(unittest.TestCase):
         self.assertTrue(all(kv.kaynak_say(c) >= 2 for c in sec))            # tek kaynaklı sorun videoya girmez
         self.assertEqual(len(kv.secim(g, mi, 3, [], min_kaynak=1)), 3)
 
+    def test_once_motor_sorunlari(self):
+        """Kullanıcı kuralı: motor sorunu varsa video onunla açılır, şanzımandan en çok bir sorun girer."""
+        for g in self.gs.values():
+            for mi in range(len(g["motorlar"])):
+                aday = {c["s"]["sorun_adi"] for c in g["kartlar"] if kv.sorun_turu(c) == "motor" and kv.kaynak_say(c) >= 2
+                        and ("genel" in c["etiketler"] or f"m{mi}" in c["etiketler"])}
+                tur = [kv.sorun_turu(c) for c in kv.secim(g, mi, 3, [])]
+                self.assertLessEqual(tur.count("sanziman"), 1)
+                self.assertEqual(tur, sorted(tur, key=lambda x: x != "motor"))
+                if aday:
+                    self.assertEqual(tur[0], "motor", (g["yol"], tur))
+        g = self.gs["dacia/duster-2018-2024"]
+        mi = next(i for i, m in enumerate(g["motorlar"]) if "1.3 TCe" in m["arac"]["motor"])
+        self.assertTrue(any("termostat" in c["s"]["sorun_adi"].lower() for c in kv.secim(g, mi, 3, [])))
+
     def test_her_motorda_secim_var(self):
         for g in self.gs.values():
             for mi in range(len(g["motorlar"])):
@@ -61,18 +76,10 @@ class AkisTemaTest(unittest.TestCase):
                                     ("Vites sesi ve silkeleme", "titresim", "vites"), ("Sıfırda boya farkı", "anahtar", "boya"), ("Kapı kilidi ve sensör arızası", "uyari", "kapi")]:
             self.assertEqual(at.parca_sec({"baslik": baslik, "ikon": ikon}), parca, baslik)
 
-    def test_sesler_goruntuyle_ayni_zamanda(self):
+    def test_cumle_baslari(self):
         import akis_tema as at
-        k = lambda *c: [(w, b, b + 0.3) for w, b in c]  # noqa: E731
-        sen = {"toplam": 20.0, "parcalar": [
-            {"tur": "kanca", "bas": 0, "son": 5, "kelimeler": k(("Duster", 0.1), ("alacaksan,", 1), ("üç", 3), ("soruna", 3.4), ("bak.", 3.8))},
-            {"tur": "sorun", "bas": 5, "son": 13, "baslik": "Su pompası kaçağı", "ikon": "sicaklik", "kelimeler": k(("Birincisi,", 5.3), ("kaçak.", 6), ("Su", 8), ("azalır.", 9))},
-            {"tur": "son", "bas": 13, "son": 20, "kelimeler": k(("Yaz.", 13.3), ("Caronic'te.", 16))}]}
-        self.assertEqual(at.cumle_baslari(sen["parcalar"][1]), [5.3, 8])
-        e = at.efektler(sen)
-        self.assertTrue(all(0 <= t < sen["toplam"] for t, _ in e))
-        self.assertTrue(any(abs(t - at.oturma("tavan")) < 1e-6 for t, _ in e))
-        self.assertAlmostEqual(at.oturma("tavan"), at.MONTAJ["bas"] + at.MONTAJ["yay"] + at.MONTAJ["sure"])
+        p = {"kelimeler": [("Birincisi,", 5.3, 5.6), ("kaçak.", 6, 6.3), ("Su", 8, 8.3), ("azalır.", 9, 9.3)]}
+        self.assertEqual(at.cumle_baslari(p), [5.3, 8])
 
     def test_katmanlar_iki_tarafta_ayni(self):
         import akis_tema as at
@@ -167,3 +174,14 @@ class ZenginSablonTest(unittest.TestCase):
         m = vm.muzik(3.0)
         self.assertGreaterEqual(len(m), int(3.0 * vm.HZ))
         self.assertLessEqual(float(abs(m).max()), 1.0 + 1e-6)
+
+    def test_animasyon_sesi_yok(self):
+        """Kullanıcı kuralı: çıngırak, tıkırtı, damla gibi ses yok. Fonda 2 kHz üstü enerji yok denecek kadar az, efekt işlevi tanımlı değil."""
+        import numpy as np
+        import video_muzik as vm
+        m = vm.karistir(6.0, [], 1.0)
+        g = np.abs(np.fft.rfft(m)) ** 2
+        f = np.fft.rfftfreq(len(m), 1 / vm.HZ)
+        self.assertLess(g[f > 2000].sum() / g.sum(), 1e-4)
+        for ad in ("whoosh", "pop", "tik", "metal", "damla", "tikirti", "darbe"):
+            self.assertFalse(hasattr(vm, ad), ad)

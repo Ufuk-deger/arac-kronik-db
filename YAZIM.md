@@ -24,3 +24,11 @@ Sitede ve uygulamada yalnızca **sorun adı** ve **belirtiler** okunur. Okuyan k
 - "-ması / -mesi" ile biten kopuk ifadeler ("camın kapı içine düşmesi"): bunun yerine "Cam kapının içine düşer".
 - Kaynakta olmayan bilgi: belirti, kilometre ya da neden uydurulmaz. Kaynak belirti vermiyorsa en sade haliyle "… arızalanabiliyor" yazılır.
 - Başka bir sitenin cümlesi aynen ya da kelime sırası değiştirilerek alınmaz; her metin baştan kendi cümlemizle yazılır.
+
+## Video metinleri
+
+`data/video/kisa_metinler.json` içindeki kısa metinler de aynı dille yazılır. Ek kurallar:
+
+- Önce motora özel sorunlar anlatılır (termostat, su pompası, zincir, yağ kaçağı); şanzıman en çok bir sorun, iç trim ancak yer kalırsa. Ayrıntı: README, "Video kuralları".
+- Kesin ve abartılı söz yok: "hiç", "kesin", "her araçta" yazılmaz. Kaynakta kilometre varsa yazılır, yoksa uydurulmaz.
+- Kancada ve kapanışta "dur" denmez; açıklamada en çok 5 etiket olur.

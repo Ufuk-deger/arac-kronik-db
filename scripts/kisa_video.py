@@ -4,8 +4,8 @@
 Tarayıcı gerektirmez: kareler Pillow ile çizilir, ffmpeg'e akıtılır. Ses yerel Piper TTS (scripts/yerel_ses.py) ya da Google Chirp 3 HD (--ses tr-TR-Chirp3-HD-...) ile üretilir.
 Akış: kanca (ilk karede model + motor; araç çizimi sürerek girer, "3 KRONİK SORUN" damgası) -> en önemli 3 sorun
 (hareketli ikon, risk göstergesi, km sayacı, bağımsız kaynak sayısı) -> Caronic kapanış kartı ("kaydet" çağrısı).
-Seslendirmeyle eşzamanlı karaoke altyazı, yatay kaymalı sahne geçişleri, sentezle üretilmiş lisanssız müzik ve efektler
-(scripts/video_muzik.py). Fotoğraf kullanılmaz; araç, sitedeki kasa tipi çiziminden gelir (scripts/video_ogeler.py).
+Seslendirmeyle eşzamanlı karaoke altyazı, yatay kaymalı sahne geçişleri, sentezle üretilmiş lisanssız müzik
+(scripts/video_muzik.py; efekt sesi yok). Fotoğraf kullanılmaz; araç, sitedeki kasa tipi çiziminden gelir (scripts/video_ogeler.py).
 
     python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --motor "1.0 TCe" --vurgu X-Tronic,CVT
     python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # modelin her motoru için bir video
@@ -221,8 +221,23 @@ def kaynak_say(c):
     return len({urlparse(u).netloc.lower().removeprefix("www.") for u in c["s"].get("kaynaklar") or []})
 
 
+SANZIMAN = r"şanzıman|vites|kavrama|mekatronik|debriyaj|volan|\bdsg\b|\bedc\b|\bcvt\b"
+MOTOR = (r"motor|triger|zincir|turbo|termostat|su pompası|devirdaim|soğutma suyu|hararet|enjekt|enjeksiyon|yağ (?:tüket|yak|eksil|kaça|sız|pompa|filtre|soğut|emme|basınc)|"
+         r"yağ eks|yakıt pompası|radyatör|külbütör|pcv|egr|dpf|partikül|buji|bobin|segman|piston|supap|karbon|emme manifold|eksantrik|vanos|genleşme|tekle|"
+         r"tahrik|çekiş sistemi|batarya|şarj|invert")
+
+
+def sorun_turu(c):
+    """'motor' (elektriklide tahrik, batarya, şarj da), 'sanziman' ya da 'diger'. Ortak sorun ailesinin türü varsa o geçerlidir."""
+    tur = (c.get("aile") or {}).get("tur")
+    if tur in ("motor", "sanziman"):
+        return tur
+    ad = c["s"]["sorun_adi"].replace("I", "ı").replace("İ", "i").lower()
+    return "sanziman" if re.search(SANZIMAN, ad) else "motor" if re.search(MOTOR, ad) and not re.search(r"(?:cam|silecek|far|koltuk|klima|bagaj\w*|ayna|kilit) motor|cam kriko|cam tavan|kablosuz şarj|motor sesi|göstergesi yok", ad) else "diger"
+
+
 def secim(g, mi, adet, vurgu, min_kaynak=2, adlar=None):
-    """Videoya girecek sorunlar. Yalnız en az min_kaynak bağımsız kaynağı olanlar seçilir.
+    """Videoya girecek sorunlar. Yalnız en az min_kaynak bağımsız kaynağı olanlar seçilir; motor sorunları önce gelir.
     adlar verilirse (sorun adından parçalar) seçim o sırayla elle yapılır; kaynak kuralı yine geçerlidir."""
     adaylar = [c for c in g["kartlar"] if ("genel" in c["etiketler"] or f"m{mi}" in c["etiketler"]) and kaynak_say(c) >= min_kaynak]
     if adlar:
@@ -238,20 +253,29 @@ def secim(g, mi, adet, vurgu, min_kaynak=2, adlar=None):
         metin = (c["s"]["sorun_adi"] + " " + c["s"]["belirtiler"]).lower()
         return any(v.lower() in metin for v in vurgu)
 
-    adaylar.sort(key=lambda c: (not vurgulu(c), su.RISK_SIRA[c["s"]["risk_seviyesi"]], -kaynak_say(c), "genel" in c["etiketler"]))
+    def onem(c):
+        return (not vurgulu(c), su.RISK_SIRA[c["s"]["risk_seviyesi"]], -kaynak_say(c), "genel" in c["etiketler"])
+
+    # Kullanıcı kuralı: önce motor. Son bir yer hariç hepsi motor sorunlarından dolar; o yer en önemli kalan sorunundur (motor, şanzıman ya da başka).
+    motorlar = sorted((c for c in adaylar if sorun_turu(c) == "motor"), key=onem)
     secilen = []
-    for c in adaylar:
-        kw = kelimeler(c["s"]["sorun_adi"])
-        es = next((x for x in secilen if len(kw & kelimeler(x["s"]["sorun_adi"])) >= 2 or kw == kelimeler(x["s"]["sorun_adi"])), None)
-        if es:
-            if not su.km_araligi(es["s"].get("tahmini_km_araligi")) and su.km_araligi(c["s"].get("tahmini_km_araligi")):
-                es["km"] = c["s"]["tahmini_km_araligi"]
-            es["kaynak"] = max(es.get("kaynak", kaynak_say(es)), kaynak_say(c))
-            continue
-        if len(secilen) < adet:
-            secilen.append(dict(c, kaynak=kaynak_say(c)))
-    # gösterim sırası: risk, sonra kaynak sayısı (en çok anlatılan önce)
-    secilen.sort(key=lambda c: (su.RISK_SIRA[c["s"]["risk_seviyesi"]], -c["kaynak"]))
+
+    def ekle(aday, sinir):
+        for c in aday:
+            kw = kelimeler(c["s"]["sorun_adi"])
+            es = next((x for x in secilen if len(kw & kelimeler(x["s"]["sorun_adi"])) >= 2 or kw == kelimeler(x["s"]["sorun_adi"])), None)
+            if es:
+                if not su.km_araligi(es["s"].get("tahmini_km_araligi")) and su.km_araligi(c["s"].get("tahmini_km_araligi")):
+                    es["km"] = c["s"]["tahmini_km_araligi"]
+                es["kaynak"] = max(es.get("kaynak", kaynak_say(es)), kaynak_say(c))
+                continue
+            if len(secilen) < sinir and not (sorun_turu(c) == "sanziman" and any(sorun_turu(x) == "sanziman" for x in secilen)):
+                secilen.append(dict(c, kaynak=kaynak_say(c)))
+
+    ekle(motorlar, max(1, adet - 1))
+    ekle(sorted(adaylar, key=onem), adet)
+    # gösterim sırası: motor önce, sonra risk ve kaynak sayısı (en çok anlatılan önce)
+    secilen.sort(key=lambda c: (sorun_turu(c) != "motor", su.RISK_SIRA[c["s"]["risk_seviyesi"]], -c["kaynak"]))
     return secilen
 
 
@@ -836,20 +860,10 @@ def ciz_ve_kaydet(sen, ayar, sessiz_mp4):
         raise SystemExit("ffmpeg başarısız")
 
 
-def ses_dosyasi(sen, hz, yol, muzik=True, efekt=None):
-    """Konuşma + sentezle üretilmiş arka plan müziği (konuşmada kısılır) + geçiş efektleri."""
+def ses_dosyasi(sen, hz, yol, muzik=True):
+    """Konuşma + sentezle üretilmiş arka plan müziği (konuşmada kısılır). Efekt sesi yoktur (kullanıcı kuralı)."""
     import yerel_ses as ys
-    sesler = [(p["ses_bas"], p["dalga"], hz) for p in sen["parcalar"]]
-    hazir, efekt = efekt, []
-    for p in sen["parcalar"][1:]:
-        efekt.append((max(0, p["bas"] - 0.22), vm.whoosh(0.4)))
-    for p in sen["parcalar"]:
-        if p["tur"] == "sorun":
-            efekt.append((p["bas"] + 0.05, vm.pop()))
-            if p["km"]:
-                efekt.append((p["bas"] + 1.5, vm.tik()))
-    efekt.append((sen.get("damga_t", 1.5) + 0.15, vm.pop()))
-    karisim = vm.karistir(sen["toplam"], sesler, efekt if hazir is None else hazir, muzik_duzeyi=0.16 if muzik else 0.0)
+    karisim = vm.karistir(sen["toplam"], [(p["ses_bas"], p["dalga"], hz) for p in sen["parcalar"]], muzik_duzeyi=0.16 if muzik else 0.0)
     karisim = karisim / max(1.0, float(np.max(np.abs(karisim))) / 0.95)
     ys.yaz(karisim, vm.HZ, yol)
 
@@ -972,7 +986,7 @@ def main():
                 ciz_ve_kaydet(sen, ayar, hedef)
             if hz:
                 wav = Path(gec) / "s.wav"
-                ses_dosyasi(sen, hz, wav, muzik=not a.muziksiz, efekt=akis_tema.efektler(sen) if a.tema == "akis" else None)
+                ses_dosyasi(sen, hz, wav, muzik=not a.muziksiz)
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sessiz_mp4), "-i", str(wav),
                                 "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7",
                                 "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart",

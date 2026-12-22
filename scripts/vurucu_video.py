@@ -4,9 +4,8 @@
 kisa_video.py'nin verisini, sorun seçimini (yalnız 2+ bağımsız kaynaklı sorunlar), seslendirmesini ve karaoke altyazısını
 kullanır; farkı kurgu ve görüntüdedir:
 - 0. karede ekran dolu: üst satır + kırmızı büyük satır (ör. "Sanayiye uğramak istemiyorsan / Bu BMW'yi alma"),
-  model/motor etiketi, araç çizimi ve ilk sorunun uyarı rozeti. Ses de 0. saniyede başlar; altında darbe ve
-  (zincir sorununda) metalik tıkırtı efekti çalar.
-- Sorunlar 4-5 sn'lik sert kesmelerle gelir: dev sıra numarası çarparak iner, beyaz flaş, sarsıntı, darbe sesi,
+  model/motor etiketi, araç çizimi ve ilk sorunun uyarı rozeti. Ses de 0. saniyede başlar.
+- Sorunlar 4-5 sn'lik sert kesmelerle gelir: dev sıra numarası çarparak iner, beyaz flaş, sarsıntı,
   hareketli ikon, risk ve km rozetleri.
 - Kapanış: "Kaydet, bu aracı almayı düşünen arkadaşına gönder" çağrısı (ses + ekran) ve Caronic kartı.
 
@@ -498,14 +497,7 @@ def ciz_ve_kaydet(sen, ayar, mp4):
 def ses_dosyasi(sen, hz, yol, muzik=True):
     import yerel_ses as ys
     sesler = [(p["ses_bas"], p["dalga"], hz) for p in sen["parcalar"] if "dalga" in p]
-    efekt = [(0.0, vm.darbe() * 2.2)]
-    ilk = next(p for p in sen["parcalar"] if p["tur"] == "sorun")
-    if ilk["ikon"] == "zincir":            # kancada zincir tıkırtısı
-        efekt.append((0.05, vm.tikirti(1.6) * 1.1))
-    for p in sen["parcalar"][1:]:
-        efekt.append((max(0, p["bas"] - 0.2), vm.whoosh(0.3) * 1.2))
-        efekt.append((p["bas"] + 0.12, vm.darbe() * (1.8 if p.get("risk") == "Yüksek" else 1.3)))
-    karisim = vm.karistir(sen["toplam"], sesler, efekt, muzik_duzeyi=0.2 if muzik else 0.0)
+    karisim = vm.karistir(sen["toplam"], sesler, muzik_duzeyi=0.2 if muzik else 0.0)
     karisim = karisim / max(1.0, float(np.max(np.abs(karisim))) / 0.95)
     ys.yaz(karisim, vm.HZ, yol)
 
