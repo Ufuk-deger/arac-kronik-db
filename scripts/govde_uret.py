@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-ADIM = 0.0125
+ADIM = 0.015
 
 
 def yumusat(p, tur=2):
@@ -67,22 +67,22 @@ def basamak(x, a, b):
 
 
 def alan(g):
-    zs, ys, xs = np.arange(-2.2, 2.42, ADIM), np.arange(.1, 1.76, ADIM), np.arange(-1.0, 1.0 + ADIM / 2, ADIM)
+    zs, ys, xs = np.arange(-2.2, 2.42, ADIM), np.arange(.15, 2.15, ADIM), np.arange(-1.2, 1.2 + ADIM / 2, ADIM)
     Z, Y = np.meshgrid(zs, ys, indexing="ij")
-    D = cokgen_uzaklik(yumusat(g["yan"]), Z, Y)
+    D = cokgen_uzaklik(yumusat(g["yan"], 3), Z, Y)
     kesit, ust, ak = ara(g["kesit"], ys), ara(g["ust"], zs), g["aks"]
-    w = kesit[None, :] - (.9 - ust[:, None]) * (1 - .35 * basamak(ys, 1.1, 1.5))[None, :]
+    w = kesit[None, :] - (.9 - ust[:, None]) * (1 - .35 * basamak(ys, g["kemer"], g["kemer"] + .4))[None, :]
     for z0 in (ak["on"], ak["arka"]):   # çamurluk davlumbazı dışa taşar
         r = np.hypot(Z - z0, Y - ak["y"])
-        w = w + .03 * np.exp(-((r - .5) / .075) ** 2) * basamak(Y, .2, .45) * basamak(-Y, -1.0, -.8)
+        w = w + .05 * np.exp(-((r - ak["yuva"] - .07) / .09) ** 2) * basamak(Y, .25, .5) * basamak(-Y, -1.25, -1.0)
     ax = np.abs(xs)
     f = np.empty((len(zs), len(ys), len(xs)), np.float32)
     burun = basamak(Z, .9, 1.4)
     for i, x in enumerate(ax):
         bombe = .05 * (x / .7) ** 2 * (1 - burun) + burun * (.035 * (x / .8) ** 2 - .02 * basamak(-x, -.56, -.48))   # tavan bombesi, kaputta yükseltilmiş orta
         kavis = .10 * (x / .8) ** 2 * basamak(Z, .2, 1.0) - .07 * (x / .8) ** 2 * basamak(-Z, 1.4, 1.9)
-        s = ortme(D, Z + kavis, Y + bombe * basamak(Y, .85, 1.05), zs[0], ys[0])
-        d = smax(x - w, s, .055)
+        s = ortme(D, Z + kavis, Y + bombe * basamak(Y, g["kemer"] - .3, g["kemer"] - .05), zs[0], ys[0])
+        d = smax(x - w, s, g["yuvarlak"])
         if x > .5:
             for z0 in (ak["on"], ak["arka"]):
                 d = np.maximum(d, ak["yuva"] - np.hypot(Z - z0, Y - ak["y"]))

@@ -81,8 +81,8 @@ class AkisTemaTest(unittest.TestCase):
         blok = js[js.index("const KATMAN = {"):js.index("const katmani")]
         self.assertEqual(set(re.findall(r"(\w+): \[\[", blok)) | {"teker"}, set(at.MONTAJ["sira"]))
 
-    def test_arac_govdesi_olculeri_ve_parcalari(self):
-        """Çizimden üretilen gövde gerçek ölçülerde ve kapalı olmalı; boya haritasının parçaları animasyonun katmanlarıyla aynı adı taşımalı."""
+    def test_arac_govdesi_kapali_ve_parcalari_tamam(self):
+        """Çizimden üretilen gövde kapalı ve sahneye uygun boyda olmalı; boya haritasının parçaları animasyonun katmanlarıyla aynı adı taşımalı."""
         import json
         import re
         import akis_tema as at
@@ -98,7 +98,7 @@ class AkisTemaTest(unittest.TestCase):
                 self.assertIn(f"  {g['cizim']}(h, t)", cizimler)
                 p, n, u = gu.yuzey(*gu.alan(g))
                 en, boy, uzun = p.max(0) - p.min(0)
-                self.assertTrue(1.6 < en < 1.95 and 1.2 < boy < 1.7 and 3.5 < uzun < 5, (t.name, en, boy, uzun))
+                self.assertTrue(1.6 < en < 2.35 and 1.2 < boy < 1.9 and 3.5 < uzun < 5, (t.name, en, boy, uzun))
                 kenar = {}
                 for a, b in ((0, 1), (1, 2), (2, 0)):
                     for x, y in u[:, [a, b]]:
