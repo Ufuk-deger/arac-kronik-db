@@ -710,9 +710,9 @@
     },
     {
       "id": "bmw-n20",
-      "ad": "BMW N20 2.0 turbo benzin",
+      "ad": "BMW N20 2.0 / 1.6 turbo benzin",
       "tur": "motor",
-      "aciklama": "BMW'nin 2011-2016 arasında 3, 4 ve 5 Serisi, X1 ve X3'te kullandığı 2.0 litre turbo benzinli (320i / 328i, 420i, 520i / 528i, X1 sDrive20i / xDrive28i, X3 xDrive28i). Sonradan yerini B48 aldı. Kaynak anlatıları ağırlıkla F30 sahiplerine ve ABD forumlarına aittir.",
+      "aciklama": "BMW'nin 2011-2016 arasında 3, 4 ve 5 Serisi, X1 ve X3'te kullandığı turbo benzinli motor. 2.0 litrelik N20B20 (320i / 328i, 420i, 520i / 528i, X1 sDrive20i / xDrive28i, X3 xDrive28i) ve Türkiye gibi birkaç pazar için 520i F10'a takılan 1.6 litrelik, 170 PS'lik N20B16 aynı ailedendir. Sonradan yerini B48 aldı. Kaynak anlatıları ağırlıkla 2.0 litreye, F30 sahiplerine ve ABD forumlarına aittir.",
       "kronik_sorunlar": [
         {
           "id": "triger-zinciri",
@@ -724,14 +724,18 @@
           "detay": {
             "neden": "Bimmerpost'ta plastik zincir kılavuzlarının kırıldığı ve zincirin gevşediği anlatılıyor: bir sahip kılavuzları kırık bulmuş ve parçalarını karterde görmüş; fazla boşluk zincirin plastik kılavuzlara çarpmasına, kılavuzların gevrekleşip kırılarak motora ya da yağ pompasına karışmasına yol açıyor. Bir bayi teşhisinde kılavuz parçaları yağ emme süzgecini tıkamış; yağ pompası tahrik zincirinin de kopup düşük yağ basıncıyla motoru durdurabildiği yazılı.",
             "cozum": "Zincir seti ve kılavuzlar değiştirilir; parça satıcısı FCP Euro işlemi adım adım anlatıyor. CarComplaints'in haberine göre ABD'de zincir sorunuyla ilgili bir toplu dava uzlaşması sağlanmış; Türkiye'deki kapsam doğrulanmadı.",
-            "maliyet": "Bir ABD'li sahip garanti dışı atölye onarımının 4-5 bin dolara, zincir kopup motora zarar verirse 15-18 bin dolara çıkabileceğini yazıyor (birkaç yıl önce, Türkiye için doğrudan geçerli değil)."
+            "maliyet": "Bir ABD'li sahip garanti dışı atölye onarımının 4-5 bin dolara, zincir kopup motora zarar verirse 15-18 bin dolara çıkabileceğini yazıyor (birkaç yıl önce, Türkiye için doğrudan geçerli değil).",
+            "onlem": "2015 başından önce üretilen araçlarda zincir ve kızak değişim kaydı aranmalı. araclo.com 1.6 litrelik 520i F10 için de 2015 başı öncesi üretimde kızak kırılmasını kritik sayıyor. Auto Świat zincir sesinin bazı araçlarda 40-60 bin km'de başladığını, zincirle yağ pompası zincirinin birlikte değiştirilmesi gerektiğini yazıyor."
           },
           "kaynaklar": [
+            "https://static.nhtsa.gov/odi/tsbs/2021/MC-10204534-9999.pdf",
             "https://f30.bimmerpost.com/forums/showthread.php?t=1622988",
             "https://www.carcomplaints.com/news/2020/bmw-timing-chain-lawsuit-settlement-reached.shtml",
             "https://www.fcpeuro.com/blog/how-to-replace-the-bmw-n20-timing-chain-part-1-removal",
             "https://f30.bimmerpost.com/forums/showthread.php?t=2009697",
-            "https://andcetin.com/tutulmayan-en-iyi-arabalar-152-milyon-tl-77/"
+            "https://andcetin.com/tutulmayan-en-iyi-arabalar-152-milyon-tl-77/",
+            "https://www.auto-swiat.pl/porady/wszystko-o-silniku/uwaga-na-bmw-z-silnikiem-n20-to-zly-wybor-za-to-b48-jest-pancerne/ylrdpr5",
+            "https://www.araclo.com/vehicles/bmw-5-serisi/f10-makyajli/520i/kronik-sorunlar"
           ],
           "donem_kirilimi": [
             {
@@ -746,6 +750,30 @@
               "durum": "Görülebilir",
               "not": "Forumlar zincir ve kılavuzların Şubat-Mart 2015 üretiminden itibaren güncellendiğini yazıyor (kaynaklar güncellenenin kılavuz mu yalnızca zincir mi olduğunda çelişiyor); 320i LCI ile B48 motora geçti."
             }
+          ]
+        },
+        {
+          "id": "yag-pompasi-zinciri",
+          "sorun_adi": "Yağ pompası zinciri aşınıyor, kopunca motor yağsız kalıyor",
+          "etkilenen_parca": "Yağ pompası tahrik zinciri ve dişlileri",
+          "belirtiler": "Devir yükselirken ve düşerken motordan ıslık ya da vınlama sesi gelir, düşük yağ basıncı uyarısı çıkabilir. Zincir koparsa motor yağsız kalır ve sarar.",
+          "tahmini_km_araligi": "40.000 - 150.000 km",
+          "risk_seviyesi": "Yüksek",
+          "detay": {
+            "neden": "BMW ABD, Şubat 2015 öncesi N20'lerde (F10 528i dahil) triger zinciriyle yağ pompası zincirinin garantisini 7 yıl / 70.000 mile çıkardı (SIB 11 03 17; geri çağırma değildir). ABD'deki dava uzlaşması bu zincirin kopmasının ani motor hasarına yol açabildiğini yazıyor. Auto Świat'a göre zincir önce ses yapar, belirti dikkate alınmazsa kopar ve motor sarar.",
+            "teshis": "Islık sesi wastegate sesiyle karıştırılabiliyor. Düşük yağ basıncı uyarısı her zaman mekanik değildir, forumlarda önce yağ basıncı kontrol valfine bakılması öneriliyor. Karterde ve yağ filtresinde plastik ya da metal parça aranır.",
+            "cozum": "Zincir, dişliler ve gergi tek takım olarak, tercihen triger zinciriyle aynı anda değiştirilir.",
+            "maliyet": "Otomoto'ya göre iki zincirin birlikte değişimi Polonya'da bağımsız serviste 5-6 bin zlotiyi bulabiliyor (Türkiye fiyatı değildir).",
+            "onlem": "Aralığın altı Auto Świat'tan (en eski araçlarda 40-50 bin km), üstü yaklaşık 91 bin milde (146 bin km) zinciri kopan 2013 model bir X3 sahibinin FCP Euro'daki yorumundan alındı. Bülten ABD araçlarını kapsar, Türkiye'deki 520i için geçerliliği doğrulanmadı."
+          },
+          "kaynaklar": [
+            "https://static.nhtsa.gov/odi/tsbs/2021/MC-10204534-9999.pdf",
+            "https://www.carcomplaints.com/news/2020/bmw-timing-chain-lawsuit-settlement-reached.shtml",
+            "https://www.auto-swiat.pl/porady/wszystko-o-silniku/uwaga-na-bmw-z-silnikiem-n20-to-zly-wybor-za-to-b48-jest-pancerne/ylrdpr5",
+            "https://www.otomoto.pl/news/silnik-bmw-2-0t-n20-a-mialo-byc-tak-pieknie-opinie-usterki-koszty",
+            "https://www.fcpeuro.com/products/bmw-n20-n26-timing-chain-kit-11318648732kt2",
+            "https://www.bimmerfest.com/threads/2013-oil-pump-drive-chain-failure.1183873/",
+            "https://f30.bimmerpost.com/forums/showthread.php?t=2059605"
           ]
         },
         {
@@ -799,6 +827,27 @@
           "kaynaklar": [
             "https://andcetin.com/tutulmayan-en-iyi-arabalar-152-milyon-tl-77/",
             "https://f30.bimmerpost.com/forums/showthread.php?p=11412850"
+          ]
+        },
+        {
+          "id": "kulbutor-kapagi",
+          "sorun_adi": "Külbütör kapağı contası yağ kaçırıyor",
+          "etkilenen_parca": "Plastik külbütör kapağı ve contası",
+          "belirtiler": "Motorun üstünde yağ izi görülür, yanık yağ kokusu gelir. Yağ eksilir.",
+          "tahmini_km_araligi": "80.000 - 160.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Kaynaklar plastik kapağın ve lastik contanın ısınıp soğudukça sertleşip çatladığını yazıyor. Başlangıç için 50.000, 55.000, 80.000 ve 100.000 mil gibi farklı değerler veriliyor; aralık bunlardan çevrildi.",
+            "teshis": "Kapak kenarında ve egzoz tarafında yağ izi, sıcak motorda yanık yağ kokusu.",
+            "cozum": "Conta, kapak çatlaksa kapak komple değiştirilir. Bimmerpost'ta PCV'nin kapağın içinde olduğu, yalnız conta değiştirenlerin bir kısmında kaçağın geri geldiği yazılıyor."
+          },
+          "kaynaklar": [
+            "https://bmwtuning.co/bmw-n20-engine-common-problems/",
+            "https://europremiumparts.com/blogs/bmw-buying-guides/bmw-n20-engine-guide-reliability-common-problems-tuning-potential",
+            "https://cartipsdaily.com/bmw-n20-engine-problems",
+            "https://www.auto-swiat.pl/porady/wszystko-o-silniku/uwaga-na-bmw-z-silnikiem-n20-to-zly-wybor-za-to-b48-jest-pancerne/ylrdpr5",
+            "https://f30.bimmerpost.com/forums/showthread.php?t=1984425",
+            "https://www.bimmerfest.com/threads/n20-plastic-valve-cover-leaking-oil.1462404/"
           ]
         }
       ]
@@ -4059,24 +4108,29 @@
       "id": "renault-mercedes-1-3-tce",
       "ad": "Renault / Mercedes 1.3 TCe (Renault H5Ht, Mercedes M282)",
       "tur": "motor",
-      "aciklama": "Renault-Mercedes ortaklığıyla geliştirilen 1.3 litre turbo benzinli motor (Renault H5Ht, Mercedes M282; 136-163 PS). Renault ve Dacia 1.3 TCe modellerinde ve Mercedes A, B, CLA, GLA, GLB ile Citan'ın benzinli sürümlerinde bulunur. Termostat gövdesi ve su pompası kaynaklı soğutma suyu kaçakları birden çok modelde bildiriliyor.",
+      "aciklama": "Renault-Mercedes ortaklığıyla geliştirilen 1.3 litre turbo benzinli motor (Renault H5Ht, Mercedes M282; 136-163 PS). Renault ve Dacia 1.3 TCe modellerinde ve Mercedes A, B, CLA, GLA, GLB ile Citan'ın benzinli sürümlerinde bulunur. Termostat gövdesi ve su pompası kaynaklı soğutma suyu kaçakları birden çok modelde bildiriliyor; 2020 sonuna kadar üretilen Renault ve Dacia'larda eksantrik faz ayarlayıcı valfi de arızalanabiliyor.",
       "kronik_sorunlar": [
         {
           "id": "termostat-govdesi",
           "sorun_adi": "Plastik termostat gövdesi çatlar, su kaçırır",
           "etkilenen_parca": "Plastik termostat gövdesi",
-          "belirtiler": "Termostat gövdesi çatlar ya da birleşim yerinden su sızdırır. Sızan su motorun üstüne gider, su eksildikçe hararet yapar.",
+          "belirtiler": "Termostat gövdesi çatlar ya da birleşim yerinden su sızdırır. Sızan su motorun üstüne gider, su eksildikçe hararet yapar. Genelde 60.000-100.000 km arasında başlar.",
           "risk_seviyesi": "Orta",
           "detay": {
             "neden": "And Çetin'in yazısına göre M282 kodlu 1.3 TCe'de termostat gövdesi plastikten yapılmış; zamanla çatlıyor ya da birleşme noktasından sızıntı yapıyor, sızan soğutma sıvısı motora kadar gidip hararete yol açıyor. Yazı aynı sorunun Renault modellerinde de görüldüğünü belirtiyor.",
-            "maliyet": "And Çetin'in 'Kroniğin elli tonu' yazısına göre 1.3 TCe motorlarda termostatın kendisi 5-10 bin liralık bir parça; vaktinde değiştirilmezse çatlar, soğutma sıvısı sızar, hararet olur ve 300-400 bin liralık sandık motor masrafına dönüşebilir (tarihsiz yazı beyanı; güncel fiyat olarak okumayın)."
+            "maliyet": "And Çetin'in 'Kroniğin elli tonu' yazısına göre 1.3 TCe motorlarda termostatın kendisi 5-10 bin liralık bir parça; vaktinde değiştirilmezse çatlar, soğutma sıvısı sızar, hararet olur ve 300-400 bin liralık sandık motor masrafına dönüşebilir (tarihsiz yazı beyanı; güncel fiyat olarak okumayın).",
+            "teshis": "Soğutma suyu seviyesi yavaş yavaş düşer, kalorifer ısıtmayabilir. DonanımHaber'de bir kullanıcı suyun eksilmesini termostatın habercisi sayıyor; bir başkası termostatın 100 bin km'ye yakın contadan kaçırdığını, conta ayrı satılmadığı için parçanın komple değiştiğini yazıyor.",
+            "onlem": "DonanımHaber kullanıcıları termostat ve devirdaimi 60-80 bin km arasında birlikte değiştirmeyi öneriyor. Aynı başlıkta garantisi bitmiş bir Qashqai'de suyun fark edilmeden boşalması sonucu yüksek motor masrafı çıktığı anlatılıyor. Kilometre aralığı araclo.com tablosundan alınmıştır, forumdaki anlatımlarla uyumludur."
           },
           "kaynaklar": [
             "https://andcetin.com/renault-motorlu-mercedesler-ve-uzak-durulmas-gerekenler-45/",
             "https://andcetin.com/kronigin-elli-tonu-107/",
             "https://forums.moneysavingexpert.com/discussion/6564869/renault-kadjar-2019-engine-failure/p2",
-            "https://autoscore.pro/engine/renault-1.3-tce-h5ht"
-          ]
+            "https://autoscore.pro/engine/renault-1.3-tce-h5ht",
+            "https://forum.donanimhaber.com/1-3-tce-motoru-nasil-bilirsiniz--160432535",
+            "https://www.araclo.com/vehicles/dacia-duster/duster2/1-3-tce/kronik-sorunlar"
+          ],
+          "tahmini_km_araligi": "60.000 - 100.000 km"
         },
         {
           "id": "su-pompasi",
@@ -4088,14 +4142,36 @@
           "detay": {
             "neden": "Şikâyetvar'da Megane 4 1.3 TCe sahipleri su pompasının patlayıp motorun hararet yaptığını (2023 model bir araçta motor değişimi için yüksek ücret istendiği ve garantinin 'kullanıcı hatası' denilerek reddedildiği), 75.000 km'de kaçırmaya başlayan pompanın 21.000 km sonra yeniden patladığını ve 2020 model bir araçta 20.000 km'den beri suyun eksildiğini yazıyor. Clio 5 1.3 TCe'de de termostat ve su pompası birlikte değişiyor. DonanımHaber'deki Megane 4 kronik sorunlar başlığında bu motorun su pompasının dayanıksız olduğu yazılıyor; Ekşi Sözlük'te 65.000 km'de su pompası ve termostat değişen bir Clio 5 1.3 TCe anlatılıyor.",
             "teshis": "Soğutma sistemi basınç testi; su pompası contası, termostat gövdesi ve hortum bağlantılarında kaçak izi kontrolü.",
-            "onlem": "Soğutma suyu seviyesini her bakımda ve uzun yol öncesi kontrol edin; hararet uyarısında motoru hemen durdurun (motor hasarı riski). Kilometre aralığı kaynaklardaki 20.000, 65.000, 75.000 ve 96.000 km vakalarından kaba tahmindir."
+            "onlem": "Soğutma suyu seviyesini her bakımda ve uzun yol öncesi kontrol edin; hararet uyarısında motoru hemen durdurun (motor hasarı riski). Kilometre aralığı kaynaklardaki 20.000, 65.000, 75.000 ve 96.000 km vakalarından kaba tahmindir. DonanımHaber'de bir kullanıcı fabrika çıkışı pompaların 80 bin km'ye yaklaşınca sızdırdığını yazıyor. Şikâyetvar'da 2023 model bir Duster 1.3 TCe'de devirdaim hortumu kelepçe dibinden delinmiş; sahibi uyarı almadığını, suyun boşaldığını ve motorun sardığını anlatıyor."
           },
           "kaynaklar": [
             "https://www.sikayetvar.com/renault/renault-megane-4-su-pompasi-garanti-sorunu",
             "https://www.sikayetvar.com/renault/renault-megane-su-pompasi-arizasi-garanti-kapsami-reddi-ve-asiri-ucret-talebi",
             "https://www.sikayetvar.com/renault/renault-clio-5te-kronik-termostat-arizasi-icin-yuksek-tespit-ucreti-magduriyeti",
             "https://forum.donanimhaber.com/renault-megane-4-alacaklar-okusun--151709162",
-            "https://eksisozluk.com/renault-clio-5--5922223?p=18"
+            "https://eksisozluk.com/renault-clio-5--5922223?p=18",
+            "https://www.sikayetvar.com/dacia/duster-13-aracimda-devirdaim-hortumu-arizasi-ve-garanti-disi-birakilma-magduriyeti",
+            "https://forum.donanimhaber.com/1-3-tce-motoru-nasil-bilirsiniz--160432535-2"
+          ]
+        },
+        {
+          "id": "faz-ayarlayici-valfi",
+          "sorun_adi": "Eksantrik faz ayarlayıcı valfi arızası, güç kaybı",
+          "etkilenen_parca": "Faz ayarlayıcı kasnağının yağ kontrol valfi ve elektrovalfleri",
+          "belirtiler": "Enjeksiyon uyarı lambası yanar, motor güçten düşer. 2020 sonuna kadar üretilen Renault ve Dacia modellerinde görülür.",
+          "tahmini_km_araligi": "25.000 - 90.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "L'argus üç olası neden sayıyor: eksantrik faz ayarlayıcı kasnağının yağ debisi valfinin arızası, faz ayarlayıcı elektrovalflerinin arızası ya da elektrovalf soketlerinin ters bağlanması. Fiches-auto da ilk üretimlerde enjeksiyon, sensör ve yağ regülasyonu kusurlarını sayıyor.",
+            "teshis": "Önce elektrovalflerin bağlantısı ve çalışması kontrol edilir, sonra arıza kodları silinir (L'argus).",
+            "cozum": "Serviste yağ debisi valfi ya da valfleri değiştirilir. Fabrika düzeltmesi modellerin çoğunda 20 Kasım 2020, Clio ve Captur'de 28 Aralık 2020'de uygulanmış (L'argus).",
+            "onlem": "İkinci elde arıza kodlarını okutun, valf değişim kaydını sorun. L'argus etkilenen modeller arasında Clio 5, Captur 2, Megane 4, Scenic 4, Kadjar, Talisman, Dokker, Lodgy ve Duster'ı sayıyor. Kilometre aralığı araclo.com tablosundan."
+          },
+          "kaynaklar": [
+            "https://www.largus.fr/actualite-automobile/fiabilite-dacia-et-renault-manque-de-puissance-du-moteur-1-3-tce-30030141.html",
+            "https://www.largus.fr/actualite-automobile/renault-dacia-quel-bilan-fiabilite-pour-le-moteur-13-tce-10583412.html",
+            "https://www.araclo.com/vehicles/dacia-duster/duster2/1-3-tce/kronik-sorunlar",
+            "https://www.fiches-auto.fr/articles-auto/fiabilite-moteurs-essence/s-2906-fiabilite-des-13-tce.php"
           ]
         }
       ]
@@ -4363,7 +4439,9 @@
             "https://andcetin.com/elektrikli-vag-stellantislerde-tahrik-arzas-105/",
             "https://www.largus.fr/actualite-automobile/rappel-stellantis-plusieurs-milliers-de-modeles-electriques-concernes-par-un-refus-de-demarrage-30040081.html",
             "https://www.auto-motor-und-sport.de/verkehr/e-fahrzeug-rueckruf-e-motor-koennte-ausfallen/",
-            "https://www.sikayetvar.com/en/peugeot-us/peugeot-e-2008-electric-drive-system-fault-after-10500-km-under-warranty"
+            "https://www.sikayetvar.com/en/peugeot-us/peugeot-e-2008-electric-drive-system-fault-after-10500-km-under-warranty",
+            "https://www.araclo.com/blog/stellantis-kronik-sorunlari-peugeot-citroen-opel-ve-jeep",
+            "https://www.largus.fr/actualite-automobile/citroen-e-c3-2024-premiers-correctifs-pour-les-bugs-de-la-citadine-electrique-30037528.html"
           ]
         },
         {
@@ -4373,13 +4451,15 @@
           "belirtiler": "Araç kendini kilitler ve vitese geçmez, direksiyon sertleşip çekiş kesilebilir. Hızlı şarj istasyonunda iletişim hatası verir, menzil beklenenden kısadır.",
           "risk_seviyesi": "Yüksek",
           "detay": {
-            "neden": "And Çetin'in 'En sorunlu sıfır arabalar' yazısında bu aracın / sistemin sorunları arasında sayılıyor. 'Elektrikli Stellantis'ler' bölümünde yaygın şikâyetler arasında sayılıyor (yolda kalma, elektrikli tahrik sistemi arızası, batarya arızası ile birlikte)."
+            "neden": "And Çetin'in 'En sorunlu sıfır arabalar' yazısında bu aracın / sistemin sorunları arasında sayılıyor. 'Elektrikli Stellantis'ler' bölümünde yaygın şikâyetler arasında sayılıyor (yolda kalma, elektrikli tahrik sistemi arızası, batarya arızası ile birlikte). Şikâyetvar'da bir ë-C3 sahibi 12 günde iki kez aynı arızayı yaşadığını yazıyor: vites göstergesi yanıp sönmüş, araç vitese geçmemiş. Fiches-auto teslimin ertesi günü, 24 km'de çalışmayan bir ë-C3'ü anlatıyor."
           },
           "kaynaklar": [
             "https://andcetin.com/en-sorunlu-sfr-arabalar-97/",
             "https://www.largus.fr/actualite-automobile/opel-corsa-e-electrique-les-problemes-de-jeunesse-et-leurs-correctifs-10612399.html",
             "https://www.sikayetvar.com/en/peugeot-us/peugeot-e-2008-electric-drive-system-fault-after-10500-km-under-warranty",
-            "https://evclinic.eu/2024/10/30/if-you-drive-a-stellantis-vehicle-may-god-help-you-part-1/"
+            "https://evclinic.eu/2024/10/30/if-you-drive-a-stellantis-vehicle-may-god-help-you-part-1/",
+            "https://www.sikayetvar.com/en/citroen-us/brand-new-citroen-e-c3-broke-down-twice-in-12-days-i-demand-a-refund",
+            "https://www.fiches-auto.fr/articles-auto/nouveautes-automobiles/s-3350-c3-et-e-c3-des-soucis-en-pagaille-.php"
           ]
         }
       ]
@@ -8133,9 +8213,22 @@
     {
       "marka": "BMW",
       "model": "5 Serisi (F10, 2011-2016)",
-      "motor": "520i / 528i 2.0 turbo benzin (N20)",
+      "motor": "520i / 528i 2.0 turbo benzin (N20B20)",
       "uretim_yillari": {
         "baslangic": 2011,
+        "bitis": 2016
+      },
+      "kronik_sorunlar": [],
+      "aileler": [
+        "bmw-n20"
+      ]
+    },
+    {
+      "marka": "BMW",
+      "model": "5 Serisi (F10, 2013-2016)",
+      "motor": "520i 1.6 turbo benzin 170 PS (N20B16)",
+      "uretim_yillari": {
+        "baslangic": 2013,
         "bitis": 2016
       },
       "kronik_sorunlar": [],
@@ -9609,6 +9702,64 @@
     {
       "marka": "Citroen",
       "model": "ë-C3 (2024-)",
+      "motor": "Tüm motorlar (model geneli)",
+      "uretim_yillari": {
+        "baslangic": 2024,
+        "bitis": null
+      },
+      "kronik_sorunlar": [
+        {
+          "sorun_adi": "Şarj almıyor ya da kablo sokette kilitli kalıyor",
+          "etkilenen_parca": "Şarj soketi, soket sensörü ve şarj yazılımı",
+          "belirtiler": "Araç evde ya da hızlı şarj istasyonunda şarja başlamaz. Şarj bitince kablo sokette kilitli kalabilir. Bir kısmı yazılım güncellemesiyle düzelir, bir kısmında soket ya da sensör değişir.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Şikâyetvar'da üç ayrı ë-C3 sahibi yazıyor: birinde araç bir aylıkken şarj almadığı için yolda kalmış ve sensör arızası denmiş; birinde yaklaşık bir yıl sonra hızlı şarj çalışmamış, sorun 90 gün sonra yazılım yüklemesiyle çözülmüş; birinde araç evde şarj olmuyor, istasyonda oluyor. L'argus ilk ë-C3'lerde sokette kilitlenmeyi sayıyor. Automobile Propre forumunda şarj sonunda kablonun kilitli kaldığı, güncellemeyle düzeldiği anlatılıyor.",
+            "teshis": "Farklı istasyonlarda ve evde AC, ayrıca DC şarjı deneyin."
+          },
+          "kaynaklar": [
+            "https://www.sikayetvar.com/en/citroen-us/citroen-e-c3-charging-failure",
+            "https://www.sikayetvar.com/citroen/citroen-e-c3-hizli-sarj-sorunu-deger-otomotivde-cozulmedi",
+            "https://www.sikayetvar.com/en/citroen-us/i-face-citroen-e-c3-defects-from-day-one-and-no-replacement",
+            "https://www.largus.fr/actualite-automobile/citroen-e-c3-2024-premiers-correctifs-pour-les-bugs-de-la-citadine-electrique-30037528.html",
+            "https://forums.automobile-propre.com/topic/recensement-pannes-63533/"
+          ]
+        },
+        {
+          "sorun_adi": "Soğukta menzil düşüyor, hızlı şarj yavaşlıyor",
+          "etkilenen_parca": "LFP batarya ve ısıtma sistemi (ısı pompası yok)",
+          "belirtiler": "Kışın ve otobanda menzil belirgin biçimde kısalır. Soğuk bataryada hızlı şarj çok yavaşlar.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "Araçta ısı pompası ve batarya ön ısıtması yok. araclo.com kışın, ısıtma açıkken ve otobanda menzilin yüzde 20-30 düşebildiğini yazıyor. Automobile Propre forumunda bir kullanıcı soğukta hızlı şarjın 20 kW'ta kaldığını anlatıyor. Caradisiac ë-C3 ile kışın 130 km/s yolculuğu ayrıca denemiş."
+          },
+          "kaynaklar": [
+            "https://www.araclo.com/blog/2026da-turkiyede-uygun-fiyatli-elektrikli-araclar-modeller-fiyatlar-ve-karsilastirma",
+            "https://forums.automobile-propre.com/topic/charge-rapide-dc-avec-e-c3-67381/",
+            "https://www.caradisiac.com/voyager-a-130-km-h-en-citroen-e-c3-l-hiver-a-trois-un-enfer-213402.htm"
+          ]
+        },
+        {
+          "sorun_adi": "Kazada 12V akü bağlantısı kopabiliyor (geri çağırma)",
+          "etkilenen_parca": "12V akü braketi ve artı kutup bağlantısı",
+          "belirtiler": "Önden çarpmada akü braketi yerinden çıkıp bağlantıyı koparabilir. Elektrik kesilir, kapılar dışarıdan açılmayabilir. Haziran 2025 - Mart 2026 arası üretilen araçlar geri çağrıldı.",
+          "risk_seviyesi": "Yüksek",
+          "detay": {
+            "neden": "Auto motor und sport'a göre KBA'nın duyurduğu geri çağırmada dünya genelinde 31.511 Citroën C3 ve C3 Aircross var; çarpma sonrası çalışması gereken güvenlik sistemleri devre dışı kalabiliyor. Idéal Investisseur kampanyanın elektrikli C3 ve C3 Aircross ile Opel Frontera ve Fiat Grande Panda'yı kapsadığını yazıyor. Vi Bilägare İsveç'teki araçlar için 22 Ekim 2025 - 23 Mart 2026 üretim aralığını veriyor.",
+            "cozum": "Braket serviste geliştirilmiş parçayla değiştiriliyor; işlem yaklaşık 10 dakika sürüyor (auto motor und sport).",
+            "onlem": "Şasi numarasıyla geri çağırma sorgulayın; Türkiye'deki araçların kapsamı doğrulanmadı. Duyuru tarihinde bilinen bir yaralanma yok."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/verkehr/stellantis-rueckruf-12v-batterie-verliert-anschluss/",
+            "https://www.ideal-investisseur.fr/actions-b/stellantis-rappelle-51-141-voitures-electriques-citroen-opel-et-fiat-pour-un-defaut-de-securite/31446.html",
+            "https://www.vibilagare.se/nyheter/citroen-c3-aterkallas-dorrarna-kan-bli-omojliga-att-oppna"
+          ]
+        }
+      ]
+    },
+    {
+      "marka": "Citroen",
+      "model": "ë-C3 (2024-)",
       "motor": "Elektrik (Smart Car; 44 kWh LFP)",
       "uretim_yillari": {
         "baslangic": 2024,
@@ -9617,6 +9768,33 @@
       "kronik_sorunlar": [],
       "aileler": [
         "stellantis-ev-tahrik-arizasi"
+      ]
+    },
+    {
+      "marka": "Citroen",
+      "model": "ë-C3 Aircross (2024-)",
+      "motor": "Tüm motorlar (model geneli)",
+      "uretim_yillari": {
+        "baslangic": 2024,
+        "bitis": null
+      },
+      "kronik_sorunlar": [
+        {
+          "sorun_adi": "Kazada 12V akü bağlantısı kopabiliyor (geri çağırma)",
+          "etkilenen_parca": "12V akü braketi ve artı kutup bağlantısı",
+          "belirtiler": "Önden çarpmada akü braketi yerinden çıkıp bağlantıyı koparabilir. Elektrik kesilir, kapılar dışarıdan açılmayabilir. Haziran 2025 - Mart 2026 arası üretilen araçlar geri çağrıldı.",
+          "risk_seviyesi": "Yüksek",
+          "detay": {
+            "neden": "Auto motor und sport'a göre KBA'nın duyurduğu geri çağırmada dünya genelinde 31.511 Citroën C3 ve C3 Aircross var; çarpma sonrası çalışması gereken güvenlik sistemleri devre dışı kalabiliyor. Idéal Investisseur kampanyanın elektrikli C3 ve C3 Aircross ile Opel Frontera ve Fiat Grande Panda'yı kapsadığını yazıyor. Vi Bilägare İsveç'teki araçlar için 22 Ekim 2025 - 23 Mart 2026 üretim aralığını veriyor.",
+            "cozum": "Braket serviste geliştirilmiş parçayla değiştiriliyor; işlem yaklaşık 10 dakika sürüyor (auto motor und sport).",
+            "onlem": "Şasi numarasıyla geri çağırma sorgulayın; Türkiye'deki araçların kapsamı doğrulanmadı. Duyuru tarihinde bilinen bir yaralanma yok."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/verkehr/stellantis-rueckruf-12v-batterie-verliert-anschluss/",
+            "https://www.ideal-investisseur.fr/actions-b/stellantis-rappelle-51-141-voitures-electriques-citroen-opel-et-fiat-pour-un-defaut-de-securite/31446.html",
+            "https://www.vibilagare.se/nyheter/citroen-c3-aterkallas-dorrarna-kan-bli-omojliga-att-oppna"
+          ]
+        }
       ]
     },
     {

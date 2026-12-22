@@ -1979,6 +1979,62 @@
       "guven": "yüksek",
       "ana_sayfa": "https://www.volvocars.com/",
       "not": "Üreticinin resmî destek ve kullanım kılavuzu sayfaları."
+    },
+    "bimmerfest.com": {
+      "ad": "Bimmerfest",
+      "ulke": "US",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.bimmerfest.com/",
+      "not": "BMW sahipleri forumu, ağırlıkla ABD."
+    },
+    "bmwtuning.co": {
+      "ad": "BMW Tuning",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "düşük",
+      "ana_sayfa": "https://bmwtuning.co/",
+      "not": "BMW motorlarına ait sorun ve modifiye yazıları."
+    },
+    "europremiumparts.com": {
+      "ad": "Euro Premium Parts",
+      "ulke": "US",
+      "tur": "parca-atolye",
+      "guven": "düşük",
+      "ana_sayfa": "https://europremiumparts.com/",
+      "not": "Parça satıcısının motor rehberleri; ticari kaynak."
+    },
+    "cartipsdaily.com": {
+      "ad": "Car Tips Daily",
+      "ulke": "US",
+      "tur": "editoryal",
+      "guven": "düşük",
+      "ana_sayfa": "https://cartipsdaily.com/",
+      "not": "Genel otomobil bilgi yazıları."
+    },
+    "vibilagare.se": {
+      "ad": "Vi Bilägare",
+      "ulke": "SE",
+      "tur": "haber",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.vibilagare.se/",
+      "not": "İsveç otomobil dergisi; geri çağırma haberleri."
+    },
+    "ideal-investisseur.fr": {
+      "ad": "Idéal Investisseur",
+      "ulke": "FR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.ideal-investisseur.fr/",
+      "not": "Fransız ekonomi haber sitesi; şirketlere ait geri çağırma haberleri."
+    },
+    "automobile-propre.com": {
+      "ad": "Automobile Propre Forum",
+      "ulke": "FR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://forums.automobile-propre.com/",
+      "not": "Fransızca elektrikli araç kullanıcıları forumu."
     }
   }
 }
