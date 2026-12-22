@@ -54,6 +54,21 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class AkisTemaTest(unittest.TestCase):
+    def test_soruna_uygun_parca(self):
+        import akis_tema as at
+        for baslik, ikon, parca in [("Yağ tüketimi", "damla", "yag"), ("Kabine su giriyor", "anahtar", "su"), ("Yağ banyolu triger kayışı", "zincir", "zincir"),
+                                    ("Vites sesi ve silkeleme", "titresim", "vites"), ("Sıfırda boya farkı", "anahtar", "boya"), ("Kapı kilidi ve sensör arızası", "uyari", "kapi")]:
+            self.assertEqual(at.parca_sec({"baslik": baslik, "ikon": ikon}), parca, baslik)
+
+    def test_her_parca_temada_var(self):
+        import akis_tema as at
+        kaynak = (at.TEMA / "parcalar.js").read_text(encoding="utf-8")
+        yer = kaynak[kaynak.index("export const YER"):]
+        for ad in {*at.IKON_PARCA.values(), *(a for a, _ in at.PARCA_DESEN)}:
+            self.assertIn(f"{ad}: {{", yer, ad)
+
+
 class ZenginSablonTest(unittest.TestCase):
     def test_kod_okunuslari(self):
         """Kullanıcının dinleyip seçtiği okunuşlar: kodlar harf harf değil, tek sözcük okunur."""

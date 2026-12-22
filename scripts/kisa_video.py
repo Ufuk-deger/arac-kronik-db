@@ -923,6 +923,8 @@ def main():
     ap.add_argument("--ritim", type=float, default=1.1, help="hece süresi değişkenliği (Piper noise_w)")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
     ap.add_argument("--kontrolsuz", action="store_true", help="sesi otomatik dinleme kontrolünden geçirme")
+    ap.add_argument("--tema", choices=["klasik", "akis"], default="klasik", help="akis: tek çekim 3B tema (scripts/tema)")
+    ap.add_argument("--veri", help="akis teması: çizmeden zamanlı veriyi bu dosyaya yaz (tema üzerinde çalışırken)")
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
     ap.add_argument("--model-ad", default="", help="ortak sayfadaki modellerden birini adlandır, ör. '208 / 2008' sayfası için '2008'")
     a = ap.parse_args()
@@ -958,7 +960,15 @@ def main():
         zaman_cizelgesi(sen)
         with tempfile.TemporaryDirectory() as gec:
             sessiz_mp4 = Path(gec) / "v.mp4"
-            ciz_ve_kaydet(sen, ayar, sessiz_mp4 if hz else klasor / f"{ad}.mp4")
+            hedef = sessiz_mp4 if hz else klasor / f"{ad}.mp4"
+            if a.tema == "akis":
+                import akis_tema
+                if a.veri:
+                    Path(a.veri).write_text(json.dumps(akis_tema.veri_yap(sen, ayar, a.cagri), ensure_ascii=False), encoding="utf-8")
+                    continue
+                akis_tema.ciz_ve_kaydet(sen, ayar, a.cagri, hedef)
+            else:
+                ciz_ve_kaydet(sen, ayar, hedef)
             if hz:
                 wav = Path(gec) / "s.wav"
                 ses_dosyasi(sen, hz, wav, muzik=not a.muziksiz)

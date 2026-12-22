@@ -464,6 +464,16 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 - `--cagri "Kaydet, bu aracı almayı düşünen arkadaşına gönder"` kapanış çağrısını (ses, ekran, paylaşım metni) değiştirir; varsayılan "Kaydet, araba bakarken lazım olur".
 - piper-tts yerine `pip install 'sherpa-onnx<2'` de olur (2.x'te espeak ön yüzü yok); o zaman sherpa-onnx sürümündeki tar.bz2 `.ses_modelleri/` altına olduğu gibi açılır.
 
+#### Akış teması (3B, tek çekim)
+
+`--tema akis` aynı veri ve sesle, kesmesiz tek kamera hareketinden oluşan 3B bir video üretir: araba gelir, gövdesi saydamlaşır, kamera sorundan
+soruna kayar, zemin rengi sorunun risk seviyesini gösterir (kırmızı yüksek, sarı orta, yeşil düşük), arızalı parça arabanın içinde hareket eder.
+
+- Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
+- Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
+- Araba temsilîdir, videodaki modelin kendisi değildir. Model "Car Concept" (Eric Chadwick / DGG) CC BY 4.0 lisanslıdır; kapanıştaki atıf satırı bu yüzden kalmalıdır.
+- `--veri dosya.json` çizmeden zamanlı veriyi yazar; `node scripts/tema/uret.js dosya.json klasor --kareler 2,8,20` yalnız o saniyelerin karelerini çizer.
+
 #### Vurucu Reels şablonu
 
 `scripts/vurucu_video.py` aynı veri, seçim ve sesle daha sert kurgulu bir Reels üretir: 0. karede iki satırlık kanca (üst satır beyaz,

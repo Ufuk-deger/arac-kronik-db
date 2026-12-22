@@ -6,3 +6,5 @@ site/
 videolar/
 .seslendirme/
 .ses_modelleri/
+node_modules/
+.tema_modelleri/

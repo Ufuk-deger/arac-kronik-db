@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Kısa videoların 'akış' teması: tek kesintisiz 3B çekim. Kareler scripts/tema/ içindeki sayfada (three.js, Chromium) çizilir.
+
+Kurulum: cd scripts/tema && npm install. Araba modeli ilk çalıştırmada .tema_modelleri/ altına iner.
+Model: "Car Concept", Eric Chadwick / Darmstadt Graphics Group, CC BY 4.0. Kapanış ekranındaki atıf satırı lisans gereğidir, kaldırmayın.
+"""
+import base64
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import urllib.request
+from pathlib import Path
+
+KOK = Path(__file__).resolve().parent.parent
+TEMA = KOK / "scripts" / "tema"
+ARABA = KOK / ".tema_modelleri" / "CarConcept.glb"
+ARABA_ADRES = "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb"
+ATIF = "3B araç temsilîdir. Model: Car Concept, Eric Chadwick / DGG, CC BY 4.0"
+KARE = 30
+
+# İlk uyan desen kazanır; desenler sorunun ekrandaki başlığında aranır
+PARCA_DESEN = [("su", r"kabin\w* su|su gir"), ("pompa", r"egr soğutucu"), ("vites", r"volan|üçten dörde|vites"), ("ekran", r"trafik işareti|uyarısı"), ("boya", r"boya|vernik"), ("tavan", r"tavan|sunroof"), ("far", r"\bfar(?!k)"), ("kapi", r"kapı|cam kriko"),
+               ("yag", r"yağ (tüketimi|eksil|yak|kaça|sız)|yağ eks|külbütör|pcv")]
+IKON_PARCA = {"zincir": "zincir", "turbo": "turbo", "vites": "vites", "klima": "klima", "aku": "aku", "sicaklik": "pompa",
+              "titresim": "titresim", "ekran": "ekran", "damla": "su", "uyari": "motor", "anahtar": "motor"}
+
+
+def parca_sec(p):
+    baslik = p["baslik"].replace("I", "ı").replace("İ", "i").lower()
+    return next((ad for ad, desen in PARCA_DESEN if re.search(desen, baslik)), IKON_PARCA.get(p["ikon"], "motor"))
+
+
+def veri_yap(sen, ayar, cagri):
+    parcalar = []
+    for p in sen["parcalar"]:
+        q = {k: p[k] for k in ("tur", "bas", "son", "baslik", "risk", "km", "kaynak") if k in p}
+        q["kelimeler"] = [[k, round(b, 3), round(s, 3)] for k, b, s in p["kelimeler"]]
+        if p["tur"] == "sorun":
+            q["parca"] = parca_sec(p)
+        parcalar.append(q)
+    logo = base64.b64encode((KOK / "data" / "logo" / "icon-512.png").read_bytes()).decode()
+    return {"model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
+            "parcalar": parcalar, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
+            "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
+
+
+def hazirla():
+    if not (TEMA / "node_modules" / "three").exists():
+        sys.exit("Tema bağımlılıkları yok: cd scripts/tema && npm install")
+    if not ARABA.exists():
+        ARABA.parent.mkdir(exist_ok=True)
+        gecici = ARABA.with_suffix(".indir")
+        with urllib.request.urlopen(ARABA_ADRES, timeout=120) as r, open(gecici, "wb") as f:
+            shutil.copyfileobj(r, f)
+        gecici.rename(ARABA)
+
+
+def ciz(veri, klasor, kareler=None):
+    hazirla()
+    ortam = dict(os.environ, KARE=str(KARE))
+    if not ortam.get("NODE_PATH"):
+        ortam["NODE_PATH"] = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+    vf = Path(klasor) / "veri.json"
+    vf.parent.mkdir(parents=True, exist_ok=True)
+    vf.write_text(json.dumps(veri, ensure_ascii=False), encoding="utf-8")
+    ek = ["--kareler", ",".join(map(str, kareler))] if kareler else []
+    subprocess.run(["node", str(TEMA / "uret.js"), str(vf), str(klasor), *ek], check=True, env=ortam)
+
+
+def ciz_ve_kaydet(sen, ayar, cagri, mp4):
+    with tempfile.TemporaryDirectory() as gec:
+        ciz(veri_yap(sen, ayar, cagri), gec)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(KARE), "-i", f"{gec}/%05d.jpg", "-c:v", "libx264", "-preset", "medium",
+                        "-crf", "18", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                        "-vf", "scale=out_color_matrix=bt709:out_range=tv", str(mp4)], check=True)

@@ -1,0 +1,1 @@
+{"name": "caronic-tema", "private": true, "description": "Kısa video 'akış' teması: 3B sahne ve yazı (Chromium içinde kare kare çizilir)", "dependencies": {"three": "0.170.0", "@fontsource-variable/archivo": "5.1.1"}}
