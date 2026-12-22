@@ -1,95 +1,129 @@
-// Arızalı parçalar: arabanın içinde duran, zamanla hareket eden basit 3B nesneler. Her üretici {grup, oynat(lt)} döndürür.
+// Arızalı parçalar. Her üretici {g, oynat(t, f)} döndürür: t = sahne süresi, f = arızanın başlamasından beri geçen süre (öncesinde negatif).
 import * as T from 'three';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 
-const AK = new T.MeshStandardMaterial({color: '#fff6ee', roughness: .38});
-const KOYU = new T.MeshStandardMaterial({color: '#1d120d', roughness: .45});
-const m = (geo, mat = AK, x = 0, y = 0, z = 0) => { const o = new T.Mesh(geo, mat); o.position.set(x, y, z); o.castShadow = true; return o; };
-const silindir = (r, b, mat, x, y, z, eksen = 'z', n = 40) => { const o = m(new T.CylinderGeometry(r, r, b, n), mat, x, y, z); if (eksen === 'z') o.rotation.x = Math.PI / 2; if (eksen === 'x') o.rotation.z = Math.PI / 2; return o; };
-const kutu = (a, b, c, mat, x, y, z, r = .03) => {
-  const s = new T.Shape(), w = a / 2 - r, h = b / 2 - r;
-  s.moveTo(-w, -h - r); s.lineTo(w, -h - r); s.absarc(w, -h, r, -Math.PI / 2, 0); s.lineTo(w + r, h); s.absarc(w, h, r, 0, Math.PI / 2);
-  s.lineTo(-w, h + r); s.absarc(-w, h, r, Math.PI / 2, Math.PI); s.lineTo(-w - r, -h); s.absarc(-w, -h, r, Math.PI, Math.PI * 1.5);
-  const g = new T.ExtrudeGeometry(s, {depth: c - 2 * r * .5, bevelSize: r * .5, bevelThickness: r * .5, bevelSegments: 3}); g.translate(0, 0, -c / 2 + r * .5);
-  return m(g, mat, x, y, z);
+const S = o => new T.MeshStandardMaterial(o);
+export const VURGU = S({color: '#ff3a14', roughness: .35, emissive: '#ff2a08', emissiveIntensity: .35});   // arızalı yer; rengi sahnenin zeminine göre seçilir
+export const KIVILCIM = new T.MeshBasicMaterial({color: '#ff3a14'});
+const M = {
+  celik: S({color: '#cfd0d0', roughness: .26, metalness: .95}), alu: S({color: '#dcdad6', roughness: .42, metalness: .85}), dokum: S({color: '#5b5a59', roughness: .55, metalness: .75}), koyu: S({color: '#23211f', roughness: .4, metalness: .3}),
+  bronz: S({color: '#d9a04a', roughness: .3, metalness: .95}), kaucuk: S({color: '#191716', roughness: .85}), krem: S({color: '#f3e8d8', roughness: .5}), kirmizi: S({color: '#e2331a', roughness: .38, metalness: .1}),
+  yag: S({color: '#120b06', roughness: .06, metalness: .2, envMapIntensity: 1.6}), su: new T.MeshPhysicalMaterial({color: '#1c9be0', roughness: .04, clearcoat: 1, transparent: true, opacity: .68, envMapIntensity: 1.9, side: 2}), damla: S({color: '#4db9f2', roughness: .04, metalness: .15, envMapIntensity: 1.8}),
 };
+const sin = Math.sin, cos = Math.cos, PI = Math.PI, sik = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), yum = x => { x = sik(x); return x * x * (3 - 2 * x); }, rnd = i => { const x = sin(i * 127.1 + 3.7) * 43758.5453; return x - Math.floor(x); };
+const m = (geo, mat, x = 0, y = 0, z = 0) => { const o = new T.Mesh(geo, mat); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; };
+const sil = (r, b, mat, x, y, z, e = 'z', n = 40, r2 = r) => { const k = Math.min(r, r2, b) * .12, g = new T.LatheGeometry([[0, -b / 2], [r - k, -b / 2], [r, -b / 2 + k], [r2, b / 2 - k], [r2 - k, b / 2], [0, b / 2]].map(p => new T.Vector2(...p)), n).toNonIndexed(); g.computeVertexNormals(); const o = m(yumusat(g), mat, x, y, z); if (e === 'z') o.rotation.x = PI / 2; if (e === 'x') o.rotation.z = -PI / 2; return o; };
+/** Kenarı keskin, yüzeyi yumuşak normal: komşu yüzler arası açı küçükse ortalar. */
+function yumusat(g, esik = .82) { const p = g.attributes.position, n = g.attributes.normal, h = {}, v = new T.Vector3(), u = new T.Vector3(); for (let i = 0; i < p.count; i++) (h[[p.getX(i), p.getY(i), p.getZ(i)].map(q => Math.round(q * 4e3)).join()] ??= []).push(i); const c = n.clone(); for (const l of Object.values(h)) for (const i of l) { v.set(0, 0, 0); const a = u.fromBufferAttribute(c, i).clone(); for (const j of l) { u.fromBufferAttribute(c, j); if (u.dot(a) > esik) v.add(u); } v.normalize(); n.setXYZ(i, v.x, v.y, v.z); } return g; }
+const kutu = (a, b, c, mat, x = 0, y = 0, z = 0, r = .03) => { const s = new T.Shape(), w = a / 2 - r, h = b / 2 - r; s.absarc(w, h, r * .6, 0, PI / 2); s.absarc(-w, h, r * .6, PI / 2, PI); s.absarc(-w, -h, r * .6, PI, PI * 1.5); s.absarc(w, -h, r * .6, PI * 1.5, PI * 2); const g = new T.ExtrudeGeometry(s, {depth: c - r * .8, bevelSize: r * .4, bevelThickness: r * .4, bevelSegments: 3, curveSegments: 5}); g.translate(0, 0, -c / 2 + r * .4); return m(yumusat(g), mat, x, y, z); };
+const boru = (n, r, mat, seg = 40, kapali = false) => m(new T.TubeGeometry(new T.CatmullRomCurve3(n.map(p => new T.Vector3(...p)), kapali), seg, r, 14, kapali), mat);
+const civata = (r, x, y, z, e = 'z') => { const g = new T.Group(); g.add(sil(r * 1.35, r * .35, M.celik, 0, 0, 0, e, 20)); const b = sil(r, r * 1.1, M.celik, 0, 0, 0, e, 6); b.position[e] = r * .5; g.add(b); g.position.set(x, y, z); return g; };
+const grup = (...o) => { const g = new T.Group(); g.add(...o.flat()); return g; };
 
-function disli(r, dis, kalinlik, mat) {
-  const s = new T.Shape(), h = r * .17, a = Math.PI * 2 / dis;
-  for (let i = 0; i < dis; i++) for (const [k, rr] of [[-.27, r - h], [-.15, r + h * .35], [.15, r + h * .35], [.27, r - h]]) {
-    const t = (i + k) * a, p = [rr * Math.cos(t), rr * Math.sin(t)]; i + k < 0 && k === -.27 ? s.moveTo(...p) : s.lineTo(...p);
-  }
-  s.closePath();
-  for (let i = 0; i < 5; i++) { const t = i * Math.PI * 2 / 5, d = new T.Path(); d.absarc(r * .5 * Math.cos(t), r * .5 * Math.sin(t), r * .15, 0, Math.PI * 2); s.holes.push(d); }
-  const g = new T.ExtrudeGeometry(s, {depth: kalinlik, bevelSize: r * .02, bevelThickness: r * .02, bevelSegments: 2, curveSegments: 20}); g.translate(0, 0, -kalinlik / 2);
-  const o = new T.Group(); o.add(m(g, mat)); o.add(silindir(r * .2, kalinlik * 2.2, mat === AK ? KOYU : AK, 0, 0, 0)); return o;
+/** Evolvent benzeri dişli; pah kırılmış, göbekli, hafifletme delikli. eksik = kopan dişin sırası. */
+function disli(r, dis, kal, mat, {delik = 5, eksik = -1} = {}) {
+  const s = new T.Shape(), mod = r / dis, u = r + mod * 1.75, d = r - mod * 2.1, a = PI * 2 / dis; let ilk = true;
+  for (let i = 0; i < dis; i++) for (const [k, rr] of i === eksik ? [[-.31, d], [-.12, d + mod * .9], [.02, d + mod * .3], [.14, d + mod * 1.1], [.31, d]] : [[-.31, d], [-.255, r - mod * .6], [-.2, r + mod * .5], [-.1, u], [.1, u], [.2, r + mod * .5], [.255, r - mod * .6], [.31, d]]) { const t = (i + k) * a; s[ilk ? 'moveTo' : 'lineTo'](rr * cos(t), rr * sin(t)); ilk = false; }
+  s.closePath(); const ic = r * .3, dr = r * .155; for (let i = 0; i < delik; i++) { const t = i * PI * 2 / delik, p = new T.Path(); p.absarc(r * .56 * cos(t), r * .56 * sin(t), dr, 0, PI * 2, true); s.holes.push(p); }
+  const b = r * .022, g = new T.ExtrudeGeometry(s, {depth: kal - 2 * b, bevelSize: b, bevelThickness: b, bevelSegments: 1, curveSegments: 18}); g.translate(0, 0, -kal / 2 + b);
+  const halka = new T.Mesh(new T.TorusGeometry(r * .79, r * .018, 8, 60), mat), o = grup(m(yumusat(g, .9), mat), sil(ic, kal * 1.5, mat, 0, 0, 0)); halka.position.z = kal / 2; o.add(halka); return o;
+}
+const damlaGeo = (() => { const p = []; for (let i = 0; i <= 26; i++) { const t = i / 26 * PI; p.push(new T.Vector2(.42 * sin(t) * Math.pow(sin(t / 2), 1.5), .62 * cos(t))); } return new T.LatheGeometry(p.reverse(), 20); })();
+/** Damlalar: ağızda şişer, kopar, hızlanarak düşer, y=alt'ta kaybolur. nokta(i) -> [x, ust, z] */
+function damlalar(n, mat, {nokta, alt, boy = .07, aralik = 1.1, sis = .45}) {
+  const o = [...Array(n)].map(() => m(damlaGeo, mat)), g = grup(o); g.userData.sayma = 1;
+  const dus = i => Math.sqrt(2 * (nokta(i)[1] - alt) / 5.2), don = i => sis + dus(i) + aralik * (.4 + .6 * rnd(i + 9));
+  return {g, oynat(f, hizla = 1) { o.forEach((k, i) => { const D = don(i) / hizla, bas = i * .173, x = f - bas; if (x < 0) { k.visible = false; return; } const u = x % D, [px, py, pz] = nokta(i), b = boy * (.7 + .6 * rnd(i)); k.visible = u < sis + dus(i); if (u < sis) { const a = yum(u / sis); k.scale.set(b * a, b * (.6 * a + .5 * a * a), b * a); k.position.set(px, py - b * .55 * a, pz); } else { const v = u - sis, es = 1 + Math.min(.6, v * 1.3); k.scale.set(b / Math.sqrt(es), b * es * 1.05, b / Math.sqrt(es)); k.position.set(px, py - b * .55 - 2.6 * v * v, pz); } }); },
+    dusus(f) { const l = []; for (let i = 0; i < n; i++) { const D = don(i), x = f - i * .173; if (x < 0) continue; const s = (x % D) - sis - dus(i), [px, , pz] = nokta(i), b = boy * (.7 + .6 * rnd(i)); l.push([px, pz, s > 0 ? s : x > D ? s + D : -1, b]); } return l; }};
+}
+/** Yüzen su ya da yağ birikintisi; düşen damlaların halkaları yüzeyde yayılır. */
+function birikinti(mat, {rx, rz, kose = .3, n = 54, dalga = .02}) {
+  const g = new T.PlaneGeometry(2, 2, n, n), p = g.attributes.position, xy = []; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), a = Math.atan2(y, x), q = Math.max(Math.abs(x), Math.abs(y)), k = 1 / Math.pow(Math.pow(Math.abs(cos(a)), 2 + kose * 6) + Math.pow(Math.abs(sin(a)), 2 + kose * 6), 1 / (2 + kose * 6)); xy.push([q * k * cos(a), q * k * sin(a), a, q]); }
+  const o = m(g, mat); o.rotation.x = -PI / 2; o.castShadow = false;
+  return {o, oynat(t, buyu, halka = []) { for (let i = 0; i < p.count; i++) { const [x, y, a, q] = xy[i], k = buyu * (1 + (1 - kose) * .1 * (sin(a * 3 + 1) + .6 * sin(a * 5 + 2.2))), X = x * rx * k, Z = y * rz * k; let h = .34 * dalga * sin(X * 9 + t * 2.3) * cos(Z * 7 - t * 1.9); for (const [hx, hz, s, b] of halka) if (s > 0 && s < 1.3) { const d = Math.hypot(X - hx, -Z - hz), w = d - s * .62; h += dalga * (b / .07) * Math.exp(-s * 3.2) * Math.exp(-w * w * 160) * cos(w * 46); } p.setXYZ(i, X, Z, h - .02 * Math.pow(q, 8)); } g.computeVertexNormals(); p.needsUpdate = true; }};
+}
+/** Kıvılcımlar: sürtünme noktasından savrulan, sönerken düşen ince çizgiler. */
+function kivilcim(n, yer, {yon = [0, 1, 0], hiz = 2.4, omur = .55} = {}) {
+  const mat = KIVILCIM, o = [...Array(n)].map(() => new T.Mesh(new T.BoxGeometry(.008, 1, .008), mat)), g = grup(o), v = new T.Vector3(), up = new T.Vector3(0, 1, 0); g.userData.sayma = 1; g.position.set(...yer);
+  return {g, oynat(f, siddet = 1) { o.forEach((k, i) => { const P = omur * (.7 + .9 * rnd(i + 3)), x = f - rnd(i) * P, c = Math.floor(x / P), u = x - c * P, s = i + c * 57; k.visible = x > 0 && rnd(s + 11) < siddet && u < P * .8; if (!k.visible) return; const a = rnd(s) * PI * 2, e = .25 + .75 * rnd(s + 5), h = hiz * (.45 + .8 * rnd(s + 7)), vx = (yon[0] + e * cos(a) * .8) * h, vy = (yon[1] * .8 + e * sin(a) * .7) * h, vz = (yon[2] + .7 * (rnd(s + 2) - .3)) * h; v.set(vx, vy - 5 * u, vz); k.position.set(vx * u, vy * u - 2.5 * u * u, vz * u); k.scale.set(1, Math.max(.012, v.length() * .034 * (1 - u / P)), 1); k.quaternion.setFromUnitVectors(up, v.normalize()); }); }};
 }
 
-function motor() {
-  const g = new T.Group();
-  g.add(kutu(.62, .34, .44, AK, 0, 0, 0)); g.add(kutu(.56, .12, .36, AK, 0, .25, 0)); g.add(kutu(.5, .07, .28, KOYU, 0, .345, 0)); g.add(kutu(.52, .12, .34, KOYU, 0, -.23, 0));
-  for (let i = 0; i < 4; i++) { const x = -.195 + i * .13; g.add(silindir(.03, .1, AK, x, .4, 0, 'y', 20)); const b = m(new T.TorusGeometry(.12, .026, 12, 24, Math.PI * .75), AK, x, .1, .2); b.rotation.y = -Math.PI / 2; b.rotation.x = 0; g.add(b); }
-  return g;
+/** Dört silindirli motor. kasnak: ön kayış düzeni; kapak: üst kapak rengi */
+export function motorKur() {
+  const g = new T.Group(), don = []; g.add(kutu(.6, .3, .36, M.dokum, 0, 0, 0), kutu(.55, .11, .32, M.koyu, 0, -.2, 0, .025), kutu(.62, .1, .4, M.alu, 0, .2, 0, .02), kutu(.57, .1, .3, M.kirmizi, 0, .3, 0, .035));
+  for (let i = 0; i < 7; i++) g.add(kutu(.018, .24, .02, M.dokum, -.24 + i * .08, 0, .185, .006)); for (let i = 0; i < 5; i++) g.add(kutu(.5, .012, .016, M.kirmizi, 0, .352, -.1 + i * .05, .004));
+  for (let i = 0; i < 4; i++) { const x = -.21 + i * .14; g.add(kutu(.06, .05, .08, M.koyu, x, .375, 0, .012), sil(.02, .04, M.koyu, x, .41, 0, 'y', 16), boru([[x, .2, .19], [x, .25, .27], [x, .2, .35], [x, .08, .34]], .032, M.alu, 18), boru([[x, .19, -.19], [x, .15, -.27], [x * .6, .02, -.3], [x * .3, -.08, -.29]], .026, M.bronz, 18)); }
+  const pl = sil(.062, .56, M.alu, 0, .06, .345, 'x', 28); g.add(pl, sil(.05, .06, M.koyu, -.31, .06, .345, 'x', 24), sil(.035, .03, M.koyu, .2, .365, .1, 'y', 24)); for (const x of [-.27, .27]) for (const z of [-.17, .17]) g.add(civata(.014, x, .25, z, 'y'));
+  const K = [[-.12, .02, .1], [.13, .14, .05], [.16, -.09, .065], [-.02, .15, .055]]; for (const [y, z, r] of K) { const p = grup(sil(r, .05, M.celik, 0, 0, 0, 'x', 36), sil(r * .82, .056, M.koyu, 0, 0, 0, 'x', 30), sil(r * .3, .07, M.celik, 0, 0, 0, 'x', 6)); for (let i = 0; i < 3; i++) p.add(sil(r * .13, .062, M.celik, 0, r * .56 * cos(i * 2.1), r * .56 * sin(i * 2.1), 'x', 10)); p.position.set(.345, y, z); p.userData.h = .1 / r; don.push(p); g.add(p); }
+  g.add(boru([[.345, -.225, .02], [.345, -.19, -.06], [.345, .12, -.146], [.345, .205, -.09], [.345, .16, 0], [.345, .185, .12], [.345, .14, .19], [.345, -.1, .115], [.345, -.2, .09]].map(p => [p[0], p[1], p[2]]), .011, M.kaucuk, 120, true));
+  return {g, don: a => don.forEach(p => { p.rotation.x = a * p.userData.h; })};
 }
 
-const damlaGeo = (() => { const p = []; for (let i = 0; i <= 24; i++) { const t = i / 24 * Math.PI; p.push(new T.Vector2(.5 * Math.sin(t) * Math.pow(Math.sin(t / 2), 1.6), .72 * Math.cos(t))); } return new T.LatheGeometry(p.reverse(), 24); })();
-function damlalar(n, mat, {x = .3, z = .3, ust = .5, alt = -.4, boy = .09, hiz = 1}) {
-  const g = new T.Group(); g.userData.damla = 1; const d = [...Array(n)].map((_, i) => { const o = m(damlaGeo, mat); const f = (i * .618) % 1; o.userData = {f, x: ((i * .37) % 1 - .5) * 2 * x, z: ((i * .73) % 1 - .5) * 2 * z, b: boy * (.7 + .5 * ((i * .41) % 1))}; g.add(o); return o; });
-  const oynat = t => d.forEach(o => { const u = (t * hiz * .7 + o.userData.f) % 1, b = o.userData.b * Math.min(1, u * 6) * Math.min(1, (1 - u) * 9); o.position.set(o.userData.x, ust + (alt - ust) * u * u, o.userData.z); o.scale.setScalar(Math.max(.001, b)); });
-  return {grup: g, oynat};
-}
-
+const ariza = f => yum(f / .5);
 export const PARCALAR = {
   vites() {
-    const g = new T.Group(), a = disli(.3, 20, .1, AK), b = disli(.18, 12, .1, KOYU), c = disli(.225, 15, .1, AK);
-    b.position.set(.455, .12, 0); c.position.set(-.35, .36, 0); g.add(a, b, c); g.rotation.y = .15;
-    return {grup: g, oynat: t => { const tak = Math.sin(t * 9) * .05 * (Math.sin(t * 2.1) > .3 ? 1 : 0), w = t * 1.1 + tak; a.rotation.z = w; b.rotation.z = -w * 20 / 12 + .14; c.rotation.z = -w * 20 / 15 + .1; }};
+    const R = .3, N = [20, 12, 15], r = N.map(n => .015 * n), a = disli(r[0], N[0], .1, M.celik), b = disli(r[1], N[1], .1, M.bronz, {delik: 0}), b2 = disli(r[1], N[1], .1, M.bronz, {delik: 0, eksik: 7}), c = disli(r[2], N[2], .1, M.alu);
+    const tB = .3, tC = 2.45, yer = (t, d) => [d * cos(t), d * sin(t), 0]; b.position.set(...yer(tB, r[0] + r[1])); b2.position.copy(b.position); c.position.set(...yer(tC, r[0] + r[2]));
+    const sync = disli(.2, 32, .035, M.bronz, {delik: 0}); sync.position.z = .1; a.add(sync); for (const [o, k] of [[a, .3], [b, .34], [b2, .34], [c, .22]]) { o.add(sil(.052, .62, M.celik, 0, 0, -.12), sil(.036, .66, M.koyu, 0, 0, -.12)); for (let i = 0; i < 6; i++) { const q = kutu(.012, .02, .5, M.celik, .055 * cos(i * PI / 3), .055 * sin(i * PI / 3), -.12, .004); q.rotation.z = i * PI / 3 + PI / 2; o.add(q); } }
+    const dis = kutu(.036, .034, .1, VURGU, 0, 0, 0, .006), nokta = [r[0] * cos(tB), r[0] * sin(tB), .04], ates = kivilcim(46, nokta, {yon: [-.35, .9, .5]}), g = grup(a, b, b2, c, dis, ates.g); dis.userData.sayma = 1;
+    const es = (fi, t, n1, n2) => t + PI - (.5 - (t - fi) * n1 / (2 * PI)) * 2 * PI / n2;
+    return {g, odak: [.2, .06, 0], oynat(t, f) { const k = ariza(f), w = t * 1.5 + (f > 0 ? .16 * k * (sin(f * 15) * .5 + .5 * Math.sign(sin(f * 7.3)) * Math.pow(Math.abs(sin(f * 7.3)), .4)) : 0); a.rotation.z = w; const wb = es(w, tB, N[0], N[1]); b.rotation.z = b2.rotation.z = wb + k * .05 * sin(f * 41); b.visible = f < .12; b2.visible = !b.visible; c.rotation.z = es(w, tC, N[0], N[2]);
+      const s = .011 * k * (.5 + .5 * sin(f * 3.1)); b2.position.x = (r[0] + r[1]) * cos(tB) + s * sin(f * 47); b2.position.y = (r[0] + r[1]) * sin(tB) + s * cos(f * 53); g.position.set(s * .5 * sin(f * 39), s * .5 * sin(f * 44), 0);
+      const u = f - .12; dis.visible = u > 0 && u < 1.1; dis.position.set(nokta[0] + .55 * u, nokta[1] + 1.5 * u - 2.4 * u * u, .1 + .9 * u); dis.rotation.set(u * 9, u * 7, u * 12); ates.oynat(f, k * (.35 + .65 * Math.pow(Math.abs(sin(f * 3.6)), 2))); }};
   },
-  motor() { const g = motor(); return {grup: g, oynat: t => { g.position.y = Math.sin(t * 5) * .006; }}; },
-  titresim() { const g = motor(), s = new T.Group(); s.add(g); return {grup: s, oynat: t => { const k = .5 + .5 * Math.sin(t * 1.9); g.position.set(Math.sin(t * 47) * .018 * k, Math.sin(t * 39) * .014 * k, 0); g.rotation.z = Math.sin(t * 43) * .022 * k; }}; },
+  motor() { const q = motorKur(), isi = new T.PointLight('#ff5a1e', 0, 1.4); isi.position.set(0, .1, .5); q.g.add(isi); return {g: grup(q.g), odak: [0, .1, .1], oynat(t, f) { const k = ariza(f), d = k * (.5 + .5 * sin(f * 2.4)); q.don(t * 5 - .5 * k * sin(f * 9)); q.g.position.y = sin(t * 26) * .0022; q.g.rotation.z = d * .012 * sin(f * 33); isi.intensity = 2.2 * k * (.6 + .4 * sin(f * 6)); }}; },
+  titresim() { const q = motorKur(), tk = [-1, 1].map(i => { const o = grup(sil(.075, .05, M.celik, 0, -.05, 0, 'y'), sil(.065, .1, M.kaucuk, 0, .02, 0, 'y'), sil(.07, .03, M.celik, 0, .085, 0, 'y'), sil(.018, .16, M.celik, 0, .13, 0, 'y')); o.position.set(i * .37, -.3, 0); return o; }), g = grup(q.g, tk);
+    return {g, odak: [.2, 0, .1], oynat(t, f) { const k = .12 + .88 * ariza(f), z = k * (.6 + .4 * sin(f * 2.2)), x = sin(t * 61) * .013 * z, y = sin(t * 53 + 1) * .011 * z; q.don(t * 6); q.g.position.set(x, y, 0); q.g.rotation.z = sin(t * 57) * .024 * z; tk.forEach((o, i) => { o.children[1].scale.set(1 + 5 * y, 1 - 7 * y, 1 + 5 * y); o.children[1].position.x = x * .5; o.children[2].position.set(x, .085 + y, 0); o.children[3].position.set(x, .13 + y, 0); }); }}; },
   zincir() {
-    const g = new T.Group(), a = disli(.2, 22, .08, AK), b = disli(.13, 14, .08, AK), n = 46, L = [];
-    a.position.y = .26; b.position.y = -.26; g.add(a, b);
-    const r1 = .235, r2 = .165, D = .52, f = Math.asin((r1 - r2) / D), yol = new T.CurvePath();
-    const P = (r, c, t) => new T.Vector3(r * Math.cos(t), c + r * Math.sin(t), 0), yay = (r, c, t0, t1) => { const p = []; for (let i = 0; i <= 24; i++) p.push(P(r, c, t0 + (t1 - t0) * i / 24)); return new T.CatmullRomCurve3(p); };
-    yol.add(yay(r1, .26, -f, Math.PI + f)); yol.add(new T.LineCurve3(P(r1, .26, Math.PI + f), P(r2, -.26, Math.PI + f))); yol.add(yay(r2, -.26, Math.PI + f, Math.PI * 2 - f)); yol.add(new T.LineCurve3(P(r2, -.26, -f), P(r1, .26, -f)));
-    for (let i = 0; i < n; i++) { const k = m(new T.BoxGeometry(.028, .034, .085), KOYU); L.push(k); g.add(k); }
-    return {grup: g, oynat: t => { a.rotation.z = t * 1.4; b.rotation.z = t * 1.4 * 22 / 14; L.forEach((k, i) => { const u = (i / n + t * .19) % 1, p = yol.getPointAt(u), q = yol.getTangentAt(u); k.position.copy(p); k.rotation.z = Math.atan2(q.y, q.x) + Math.PI / 2; }); }};
+    const a = disli(.2, 24, .05, M.celik), b = disli(.115, 14, .05, M.bronz, {delik: 0}), a2 = disli(.2, 24, .05, M.celik), g = new T.Group(), n = 52, U = .3, V = .3, r1 = .2, r2 = .115; a.position.set(-.225, U, 0); a2.position.set(.225, U, 0); b.position.set(0, -V, 0); g.add(a, a2, b);
+    const plaka = (z, kal) => { const s = new T.Shape(); s.absarc(.0165, 0, .0155, -PI / 2, PI / 2); s.absarc(-.0165, 0, .0155, PI / 2, PI * 1.5); const q = new T.ExtrudeGeometry(s, {depth: kal, bevelEnabled: false, curveSegments: 8}); q.translate(0, 0, z - kal / 2); return q.toNonIndexed(); }, mak = z => { const l = [plaka(z, .008), plaka(-z, .008)]; for (const x of [-.0165, .0165]) { const q = new T.CylinderGeometry(.0085, .0085, z * 2 + .016, 12).toNonIndexed(); q.rotateX(PI / 2); q.translate(x, 0, 0); l.push(q); } return mergeGeometries(l.map(q => { q.deleteAttribute('uv'); return q; })); };
+    const L = [...Array(n)].map((_, i) => { const k = m(mak(i % 2 ? .034 : .024), i % 2 ? M.koyu : M.celik); g.add(k); return k; }), ray = boru([[-.315, .12, 0], [-.27, -.02, 0], [-.19, -.16, 0], [-.13, -.24, 0]], .02, M.koyu, 24), gergi = boru([[.325, .14, 0], [.285, 0, 0], [.21, -.13, 0], [.15, -.22, 0]], .02, VURGU, 24), piston = grup(sil(.035, .12, M.alu, .09, 0, 0, 'x'), sil(.018, .1, M.celik, 0, 0, 0, 'x')); piston.position.set(.29, -.02, 0); piston.rotation.z = .5; g.add(ray, gergi, piston); [ray, gergi].forEach(o => o.scale.set(1, 1, 2.2));
+    const yolKur = (gev, t) => { const N = [], yay = (cx, cy, r, t0, t1, k) => { for (let i = 0; i <= k; i++) { const q = t0 + (t1 - t0) * i / k; N.push([cx + r * cos(q), cy + r * sin(q)]); } }, duz = (p, q, bol, f) => { for (let i = 1; i < bol; i++) { const u = i / bol, dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy), h = sin(PI * u) * f(u); N.push([p[0] + dx * u - dy / l * h, p[1] + dy * u + dx / l * h]); } }, R1 = r1 + .012, R2 = r2 + .012, al = Math.asin((R1 - R2) / Math.hypot(.225, U + V)); const te = Math.atan2(.225, U + V) + al;
+      yay(.225, U, R1, -te, PI / 2, 14); duz([.225, U + R1], [-.225, U + R1], 8, u => gev * .25 * sin(t * 19 + u * 4)); yay(-.225, U, R1, PI / 2, PI + te, 14); duz([-.225 - R1 * cos(te), U - R1 * sin(te)], [-R2 * cos(te), -V - R2 * sin(te)], 14, u => .012); yay(0, -V, R2, PI + te, PI * 2 - te, 12); duz([R2 * cos(te), -V - R2 * sin(te)], [.225 + R1 * cos(te), U - R1 * sin(te)], 14, u => -.012 - gev * (.55 + .45 * sin(t * 17 + u * 5))); return N; };
+    return {g, odak: [.2, .02, 0], oynat(t, f) { const k = ariza(f), gev = k * .062, y = yolKur(gev, t), s = [0]; for (let i = 1; i <= y.length; i++) { const p = y[i % y.length], q = y[i - 1]; s.push(s[i - 1] + Math.hypot(p[0] - q[0], p[1] - q[1])); } const T0 = s[y.length], al = u => { let d = ((u % 1) + 1) % 1 * T0, i = 1; while (s[i] < d) i++; const v = (d - s[i - 1]) / (s[i] - s[i - 1] || 1), p = y[i - 1], q = y[i % y.length]; return [p[0] + (q[0] - p[0]) * v, p[1] + (q[1] - p[1]) * v]; }, w = t * .16 + k * .004 * sin(f * 29); L.forEach((o, i) => { const p = al(i / n + w), q = al((i + .5) / n + w), z = al((i - .5) / n + w); o.position.set(p[0], p[1], 0); o.rotation.z = Math.atan2(q[1] - z[1], q[0] - z[0]); o.scale.x = T0 / n / .033 * .98; }); const h = w * T0; a.rotation.z = a2.rotation.z = h / .212; b.rotation.z = h / .127; gergi.position.x = gev * .9 * (.5 + .5 * sin(t * 17)); piston.position.x = .29 + gergi.position.x; }};
   },
-  pompa() {
-    const g = new T.Group(), c = new T.Group(); g.add(silindir(.27, .12, AK, 0, 0, 0)); g.add(silindir(.21, .13, KOYU, 0, 0, .01)); g.add(silindir(.085, .34, AK, .24, .2, -.02, 'x'));
-    for (let i = 0; i < 6; i++) { const k = kutu(.045, .15, .06, AK, 0, .105, 0, .012), h = new T.Group(); h.rotation.z = i * Math.PI / 3; h.add(k); c.add(h); } c.add(silindir(.05, .12, AK, 0, 0, 0)); c.position.z = .07; g.add(c);
-    const d = damlalar(7, AK, {x: .16, z: .02, ust: -.22, alt: -.75, boy: .1}); g.add(d.grup); return {grup: g, oynat: t => { c.rotation.z = -t * 3; d.oynat(t); }};
+  pompa({alt = -.62} = {}) {
+    const g = new T.Group(), sp = []; for (let i = 0; i <= 50; i++) { const t = i / 50 * PI * 1.85 - 1.2, r = .2 + .06 * i / 50; sp.push([r * cos(t), r * sin(t), 0]); } g.add(boru(sp, .075, M.alu, 80), sil(.25, .1, M.alu, 0, 0, -.02), boru([[.17, .19, 0], [.26, .27, 0], [.4, .3, 0], [.52, .3, 0]], .062, M.alu, 26), sil(.09, .035, M.alu, .52, .3, 0, 'x'), sil(.052, .05, M.koyu, .53, .3, 0, 'x')); for (const [y, z] of [[.075, 0], [-.075, 0], [0, .075], [0, -.075]]) g.add(civata(.011, .54, .3 + y, z, 'x'));
+    for (let i = 0; i < 6; i++) { const t = i * PI / 3 + .3; g.add(sil(.034, .13, M.alu, .285 * cos(t), .285 * sin(t), 0), civata(.017, .285 * cos(t), .285 * sin(t), .068)); } g.add(sil(.29, .016, VURGU, 0, 0, .035, 'z', 60));
+    const kas = new T.Group(); for (let i = 0; i < 6; i++) kas.add(m(new T.TorusGeometry(.178, .0085, 8, 60), M.celik, 0, 0, -.04 + i * .016)); kas.add(sil(.17, .1, M.celik, 0, 0, 0, 'z', 60), sil(.135, .108, M.koyu, 0, 0, 0), sil(.055, .15, M.celik, 0, 0, 0)); for (let i = 0; i < 4; i++) { const t = i * PI / 2, k = kutu(.036, .1, .03, M.celik, .09 * -sin(t), .09 * cos(t), .05, .008); k.rotation.z = t; kas.add(k, civata(.013, .085 * cos(t + .78), .085 * sin(t + .78), .056)); } kas.position.z = .12; g.add(kas);
+    const d = damlalar(13, M.damla, {nokta: i => [-.17 + .34 * rnd(i + 1), -.285 - .02 * rnd(i), .05 + .03 * rnd(i + 4)], alt, boy: .075, aralik: .35, sis: .3}), go = birikinti(M.su, {rx: .42, rz: .3, kose: 0, dalga: .016}); go.o.position.y = alt; go.o.userData.sayma = 1; g.add(d.g, go.o);
+    return {g, boy: .58, kay: .1, odak: [0, -.22, .05], oynat(t, f) { const k = ariza(f); kas.rotation.z = -t * 4.2; kas.position.x = k * .006 * sin(f * 37); kas.position.y = k * .006 * cos(f * 31); d.oynat(f); go.o.visible = f > .55; if (f > .55) go.oynat(t, .12 + .88 * (1 - Math.exp(-(f - .55) * .42)), d.dusus(f)); }};
   },
   su() {
-    const g = new T.Group(), y = m(new T.CircleGeometry(.62, 64, 0, Math.PI * 2), new T.MeshStandardMaterial({color: '#fff6ee', roughness: .12, transparent: true, opacity: .82, side: 2})); y.rotation.x = -Math.PI / 2; g.add(y);
-    const d = damlalar(16, AK, {x: .42, z: .42, ust: .72, alt: 0, boy: .085, hiz: 1.2}); g.add(d.grup); const p = y.geometry.attributes.position;
-    return {grup: g, oynat: t => { for (let i = 0; i < p.count; i++) p.setZ(i, .012 * Math.sin(p.getX(i) * 9 + t * 4) + .012 * Math.cos(p.getY(i) * 7 - t * 3)); y.geometry.computeVertexNormals(); y.position.y = -.08 + .1 * Math.min(1, t / 4); y.scale.setScalar(.45 + .55 * Math.min(1, t / 5)); d.oynat(t); }};
+    const alt = 0, yerler = [[.62, .95], [.55, .82], [.7, .7], [-.72, -.5], [-.66, -.62], [.74, -.5], [.68, -.66], [.6, .88], [-.7, -.42], [.72, -.4], [.5, .98], [.66, .76]], d = damlalar(24, M.damla, {nokta: i => [yerler[i % 12][0] + .05 * (rnd(i) - .5), .52 + .1 * rnd(i + 8), yerler[i % 12][1] + .06 * (rnd(i + 2) - .5)], alt, boy: .062, aralik: .25, sis: .25}), go = birikinti(M.su, {rx: .7, rz: .92, kose: .9, n: 64, dalga: .032}); go.o.position.z = .1; const g = grup(d.g, go.o);
+    return {g, sabit: 1, odak: [.45, .05, .5], oynat(t, f) { const x = f + 1.6; d.oynat(x); go.oynat(t, 1, d.dusus(x)); go.o.position.y = -.06 + .12 * yum(x / 5); }};
   },
-  yag() { const g = motor(), s = new T.Group(); s.add(g); const d = damlalar(6, KOYU, {x: .2, z: .1, ust: -.3, alt: -.72, boy: .13, hiz: .8}); s.add(d.grup); return {grup: s, oynat: d.oynat}; },
+  yag({alt = -.66} = {}) { const q = motorKur(), d = damlalar(9, M.yag, {nokta: i => [-.2 + .4 * rnd(i + 1), -.252, -.1 + .24 * rnd(i + 5)], alt, boy: .085, aralik: .7, sis: .55}), go = birikinti(M.yag, {rx: .46, rz: .34, kose: 0, dalga: .01}), iz = [...Array(5)].map((_, i) => { const x = -.22 + i * .11; return boru([[x, -.135, .186], [x + .008, -.2, .172], [x - .004, -.25, .15]], .011, M.yag, 12); }); go.o.position.y = alt; go.o.userData.sayma = 1; const g = grup(q.g, d.g, go.o, iz);
+    return {g, boy: .56, kay: .1, odak: [0, -.24, .1], oynat(t, f) { q.don(t * 5); q.g.position.y = sin(t * 26) * .002; iz.forEach((o, i) => { const k = yum((f + .2 - i * .12) / .8); o.visible = k > .01; o.scale.y = 1; o.geometry.setDrawRange(0, Math.floor(k * 12) * 14 * 6); }); d.oynat(f); go.o.visible = f > .9; if (f > .9) go.oynat(t, .1 + .9 * (1 - Math.exp(-(f - .9) * .35)), d.dusus(f)); }}; },
   ekran() {
-    const g = new T.Group(); g.add(kutu(.62, .4, .04, KOYU, 0, 0, 0, .035)); const s = [0, 1, 2, 3].map(i => m(new T.PlaneGeometry(.5, .05), new T.MeshBasicMaterial({color: '#fff6ee'}), 0, .12 - i * .08, .024)); g.add(...s);
-    return {grup: g, oynat: t => { const f = (t * .8) % 1; s.forEach((k, i) => { k.visible = f < .72 || (Math.floor(t * 14) + i) % 3 === 0; k.scale.x = [.9, .6, .75, .4][i]; k.position.x = -.25 * (1 - k.scale.x) + (f > .6 ? .05 * Math.sin(t * 60 + i * 2) : 0); }); }};
+    const cv = Object.assign(document.createElement('canvas'), {width: 960, height: 560}), x = cv.getContext('2d'), tx = new T.CanvasTexture(cv); tx.colorSpace = T.SRGBColorSpace; const cam = new T.MeshBasicMaterial({map: tx}), g = grup(kutu(.84, .52, .05, M.koyu, 0, 0, 0, .04), m(new T.PlaneGeometry(.78, .455), cam, 0, 0, .0265), kutu(.3, .12, .1, M.koyu, 0, -.28, -.05, .03), sil(.03, .02, M.celik, .3, -.262, 0, 'y'));
+    const ciz = (t, f) => { const W = 960, H = 560, kap = f > .9 && f % 3.4 > .9 && f % 3.4 < 2.5, dt = f > 0 ? 0 : t; x.fillStyle = '#0c1a2b'; x.fillRect(0, 0, W, H); if (kap) { const a = (f % 3.4 - .9) * 5; x.lineWidth = 12; x.lineCap = 'round'; x.strokeStyle = '#fff'; if (f % 3.4 > 1.4) { x.beginPath(); x.arc(W / 2, H / 2, 46, a, a + 4.2); x.stroke(); } else { x.fillStyle = '#000'; x.fillRect(0, 0, W, H); } tx.needsUpdate = true; return; }
+      x.save(); x.beginPath(); x.roundRect(24, 24, 590, 512, 26); x.clip(); x.fillStyle = '#16304a'; x.fillRect(0, 0, 640, H); x.strokeStyle = '#2b567d'; for (let i = -2; i < 9; i++) { x.lineWidth = i % 3 ? 12 : 26; x.beginPath(); x.moveTo(-40, i * 90 + (dt * 26) % 90); x.lineTo(680, i * 90 - 160 + (dt * 26) % 90); x.stroke(); x.beginPath(); x.moveTo(i * 110, -20); x.lineTo(i * 110 + 90, H + 20); x.stroke(); } x.strokeStyle = '#3fd0ff'; x.lineWidth = 20; x.lineJoin = 'round'; x.beginPath(); x.moveTo(310, 560); x.lineTo(322, 380); x.lineTo(300, 250); x.lineTo(430, 120); x.lineTo(420, -10); x.stroke(); x.fillStyle = '#fff'; x.beginPath(); x.moveTo(322, 336); x.lineTo(354, 412); x.lineTo(322, 394); x.lineTo(290, 412); x.fill(); x.restore();
+      for (let i = 0; i < 3; i++) { x.fillStyle = ['#ff5a36', '#f4b821', '#5cc48d'][i]; x.beginPath(); x.roundRect(640, 24 + i * 176, 296, 160, 26); x.fill(); x.fillStyle = 'rgba(20,12,8,.8)'; x.beginPath(); x.roundRect(668, 60 + i * 176, 90, 88, 18); x.fill(); x.fillRect(782, 74 + i * 176, 124, 18); x.fillRect(782, 110 + i * 176, 84, 14); }
+      if (f > 0) { const s = Math.floor(f * 11); for (let i = 0; i < 9; i++) if (rnd(s * 9 + i) < .55 * ariza(f)) { const y = rnd(s + i * 3) * H, h = 10 + 46 * rnd(s + i * 7), k = (rnd(s * 2 + i) - .5) * 170; x.drawImage(cv, 0, y, W, h, k, y, W, h); } } tx.needsUpdate = true; };
+    return {g, odak: [0, 0, 0], oynat(t, f) { ciz(t, f); g.rotation.z = f > 0 ? .004 * sin(f * 30) * Math.exp(-f * 2) : 0; }};
   },
   aku() {
-    const g = new T.Group(); g.add(kutu(.56, .36, .34, AK, 0, 0, 0)); g.add(kutu(.58, .06, .36, KOYU, 0, .2, 0, .015)); g.add(silindir(.045, .09, AK, -.17, .27, 0, 'y')); g.add(silindir(.045, .09, AK, .17, .27, 0, 'y'));
-    const s = new T.Shape([[.04, .13], [-.09, -.02], [-.01, -.02], [-.04, -.13], [.09, .02], [.01, .02]].map(p => new T.Vector2(...p))), y = m(new T.ExtrudeGeometry(s, {depth: .02, bevelEnabled: false}), KOYU, 0, -.02, .175); g.add(y);
-    return {grup: g, oynat: t => { y.visible = (t * 1.3) % 1 < .7; }};
+    const g = grup(kutu(.6, .36, .34, M.koyu, 0, 0, 0, .025), kutu(.62, .07, .36, M.krem, 0, .2, 0, .02), sil(.04, .08, M.celik, -.2, .27, .06, 'y', 30, .034), sil(.04, .08, M.celik, .2, .27, .06, 'y', 30, .034), sil(.062, .03, M.kirmizi, -.2, .248, .06, 'y'), sil(.062, .03, M.koyu, .2, .248, .06, 'y'), kutu(.1, .05, .1, M.kirmizi, -.2, .3, .06, .015), kutu(.1, .05, .1, M.celik, .2, .3, .06, .015), boru([[-.2, .3, .06], [-.3, .38, .02], [-.42, .3, -.05], [-.5, .05, -.1]], .024, M.kirmizi, 30), boru([[.2, .3, .06], [.3, .4, .02], [.42, .3, -.05], [.5, .05, -.1]], .024, M.kaucuk, 30)); for (let i = 0; i < 6; i++) g.add(sil(.026, .02, M.koyu, -.22 + i * .088, .238, -.09, 'y', 20));
+    const cb = [...Array(5)].map((_, i) => { const o = kutu(.07, .13, .02, new T.MeshStandardMaterial({color: '#5cff9a', emissive: '#35e07c', emissiveIntensity: .7}), -.18 + i * .09, -.01, .172, .012); g.add(o); return o; }), ates = kivilcim(40, [.2, .33, .08], {yon: [.2, 1, .4], hiz: 2, omur: .5}); g.add(ates.g);
+    return {g, odak: [.12, .15, .1], oynat(t, f) { const k = ariza(f), sev = f < 0 ? 5 : Math.max(1, 5 - f * 1.5) + (rnd(Math.floor(f * 9)) < .3 ? 1 : 0); cb.forEach((o, i) => { const y = i < sev && !(f > 0 && sev < 2.2 && f * 3 % 1 > .5); o.material.emissiveIntensity = y ? 1 : 0; o.material.color.set(!y ? '#3a3733' : f > 1.2 ? '#ff4a26' : '#5cff9a'); o.material.emissive.set(f > 1.2 ? '#ff3210' : '#35e07c'); }); ates.oynat(f, k * (Math.sin(f * 4.1) > .1 ? .9 : .08)); }};
   },
-  klima() { const g = new T.Group(), c = new T.Group(); g.add(m(new T.TorusGeometry(.3, .045, 20, 60), AK)); for (let i = 0; i < 7; i++) { const h = new T.Group(), k = kutu(.1, .22, .015, AK, 0, .15, 0, .006); k.rotation.y = .6; h.rotation.z = i * Math.PI * 2 / 7; h.add(k); c.add(h); } c.add(silindir(.07, .08, KOYU, 0, 0, 0)); g.add(c); return {grup: g, oynat: t => { c.rotation.z = -t * 2.2 - Math.sin(t * 2) * .6; }}; },
+  klima() {
+    const c = new T.Group(), g = grup(m(new T.TorusGeometry(.36, .03, 18, 80), M.koyu), sil(.075, .09, M.koyu, 0, 0, .01), c), izgara = []; for (let i = 0; i < 17; i++) izgara.push(kutu(.012, .84, .05, M.alu, -.4 + i * .05, 0, -.12, .004)); for (let i = 0; i < 6; i++) izgara.push(sil(.014, .86, M.bronz, 0, -.36 + i * .144, -.12, 'x', 12)); g.add(...izgara, kutu(.9, .05, .1, M.alu, 0, .44, -.12, .015), kutu(.9, .05, .1, M.alu, 0, -.44, -.12, .015)); for (let i = 0; i < 4; i++) { const k = kutu(.26, .02, .03, M.koyu, .22 * cos(i * PI / 2 + .78), .22 * sin(i * PI / 2 + .78), -.04, .006); k.rotation.z = i * PI / 2 + .78; g.add(k); }
+    for (let i = 0; i < 9; i++) { const s = new T.Shape(); s.moveTo(-.03, .06); s.quadraticCurveTo(-.11, .2, -.085, .33); s.quadraticCurveTo(0, .35, .06, .32); s.quadraticCurveTo(.05, .18, .035, .06); const k = m(new T.ExtrudeGeometry(s, {depth: .008, bevelSize: .004, bevelThickness: .004, bevelSegments: 2}), i === 0 ? VURGU : M.krem), h = grup(k); k.rotation.y = .42; h.rotation.z = i * PI * 2 / 9; c.add(h); } c.add(sil(.085, .07, M.celik, 0, 0, .02));
+    return {g, odak: [.05, .1, 0], oynat(t, f) { const x = Math.max(0, f), a = f < 0 ? t * 6 : (t - f) * 6 + 6 * (1 - Math.exp(-x * .9)) / .9 + .12 * ariza(f) * sin(f * 8) * Math.exp(-(f % 2.2)); c.rotation.z = -a; g.position.x = .004 * ariza(f) * sin(f * 34); }};
+  },
   turbo() {
-    const g = new T.Group(), p = []; for (let i = 0; i <= 60; i++) { const t = i / 60 * Math.PI * 1.9, r = .2 + .05 * i / 60; p.push(new T.Vector3(r * Math.cos(t), r * Math.sin(t), 0)); } p.push(new T.Vector3(.27, -.32, 0).add(new T.Vector3(0, .1, 0)), new T.Vector3(.27, -.4, 0));
-    g.add(m(new T.TubeGeometry(new T.CatmullRomCurve3(p), 90, .085, 20), AK)); g.add(silindir(.15, .12, KOYU, 0, 0, .02)); const c = new T.Group(); for (let i = 0; i < 9; i++) { const h = new T.Group(), k = kutu(.02, .11, .05, AK, 0, .08, 0, .005); k.rotation.y = .5; h.rotation.z = i * Math.PI * 2 / 9; h.add(k); c.add(h); } c.position.z = .09; g.add(c);
-    return {grup: g, oynat: t => { c.rotation.z = -t * 6; }};
+    const salyangoz = (mat, z, ters) => { const p = []; for (let i = 0; i <= 60; i++) { const t = (i / 60 * PI * 1.9 - .5) * ters, r = .19 + .055 * i / 60; p.push([r * cos(t), r * sin(t), z]); } return p; }, g = new T.Group(), on = salyangoz(M.alu, 0, 1), ar = salyangoz(M.dokum, -.36, -1); on.push([on[60][0] - .06, on[60][1] - .2, 0], [on[60][0] - .1, on[60][1] - .34, 0]); g.add(boru(on, .088, M.alu, 120), boru(ar, .085, M.dokum, 90), sil(.17, .1, M.alu, 0, 0, .02), sil(.11, .3, M.dokum, 0, 0, -.18), sil(.2, .02, M.celik, 0, 0, -.09), sil(.2, .02, M.celik, 0, 0, -.27), sil(.16, .1, M.dokum, 0, 0, -.38));
+    const halka = m(new T.TorusGeometry(.135, .022, 14, 60), M.celik, 0, 0, .085), c = new T.Group(); for (let i = 0; i < 11; i++) { const k = m(new T.BoxGeometry(.006, .095, .07), M.celik, 0, .07, 0), h = grup(k); k.rotation.set(.0, .75, .16); h.rotation.z = i * PI * 2 / 11; c.add(h); } c.add(sil(.03, .1, M.bronz, 0, 0, .01, 'z', 24, .016)); c.position.z = .1; const kol = grup(kutu(.03, .3, .02, VURGU, 0, .1, 0, .008), sil(.03, .05, M.celik, 0, -.05, 0), sil(.022, .05, M.celik, 0, .24, 0)), kap = grup(sil(.09, .1, M.bronz, 0, 0, 0, 'y'), sil(.095, .02, M.celik, 0, 0, 0, 'y')); kol.position.set(-.27, -.05, -.24); kap.position.set(-.27, .25, -.2); g.add(halka, c, kol, kap); const ates = kivilcim(26, [.02, .12, .12], {yon: [.1, .6, .9], hiz: 1.8}); g.add(ates.g);
+    return {g, odak: [-.05, .05, 0], oynat(t, f) { const k = ariza(f); c.rotation.z = -t * 17; c.position.x = k * .008 * sin(f * 61); c.position.y = k * .008 * cos(f * 57); kol.rotation.z = .12 * k * sin(f * 26) * (.5 + .5 * sin(f * 3)); g.position.x = .004 * k * sin(f * 45); ates.oynat(f, k * .45 * Math.pow(Math.abs(sin(f * 3)), 3)); }};
   },
 };
 
-// Parçanın arabadaki yeri, büyüklüğü ve kameranın bakışı: az = yatay açı, el = yükseklik, d = uzaklık
+// Parçanın arabadaki yeri ve ana kamera açısı: az = yatay açı, el = yükseklik, d = uzaklık. katman: arabanın kendi katmanı katı gösterilir.
 export const YER = {
-  vites: {k: [0, .52, 1.0], s: .95, ry: .95, az: .95, el: .2, d: 5.9}, motor: {k: [0, .52, 1.75], s: 1.15, az: .55, el: .34, d: 5.8},
-  titresim: {k: [0, .52, 1.75], s: 1.15, az: -.6, el: .3, d: 5.8}, zincir: {k: [0, .62, 1.95], s: 1.15, ry: .15, az: .35, el: .16, d: 5.4},
-  pompa: {k: [0, .72, 1.9], s: 1.15, ry: -.35, az: -.5, el: .2, d: 5.5, boy: .56, kay: .1}, su: {sabit: 1, kay: -.28, k: [0, .28, -.1], s: 1, az: .95, el: .42, d: 6.8},
-  yag: {k: [0, .62, 1.75], s: 1.1, az: .7, el: .14, d: 5.8, boy: .56, kay: .1}, ekran: {k: [0, .85, .95], s: 1.15, ry: Math.PI, az: 2.65, el: .3, d: 5.6},
-  aku: {k: [.25, .6, 1.8], s: 1.1, ry: .3, az: .5, el: .3, d: 5.6}, klima: {k: [0, .55, 2.05], s: 1.15, az: -.4, el: .16, d: 5.5}, turbo: {k: [.1, .62, 1.85], s: 1.15, ry: .3, az: .6, el: .22, d: 5.4},
-  kapi: {ag: 'kapi', k: [.95, .6, .15], az: 1.25, el: .16, d: 8.4}, boya: {ag: 'boya', k: [.6, .6, .6], az: 1.0, el: .24, d: 9},
-  far: {ag: 'far', k: [0, .72, 2.1], az: .25, el: .16, d: 8.2}, tavan: {ag: 'tavan', k: [0, 1.1, -.05], az: .7, el: .62, d: 6.6},
+  vites: {k: [0, .52, 1.0], en: 1.2, ry: .5, az: .82, el: .2, d: 5.6}, motor: {k: [0, .5, 1.7], az: .6, el: .32, d: 5.8}, titresim: {k: [0, .5, 1.7], az: -.55, el: .26, d: 5.8}, zincir: {k: [0, .6, 1.9], ry: .1, az: .42, el: .14, d: 5.4},
+  pompa: {k: [0, .68, 1.85], ry: -.3, az: -.55, el: .16, d: 5.6}, su: {k: [0, .26, .1], az: .72, el: .7, d: 11.6, yakin: .72, katman: ['taban', 'koltuk'], kay: -.1}, yag: {k: [0, .62, 1.7], az: .66, el: .12, d: 5.8}, ekran: {k: [0, .85, .95], ry: PI, az: 2.72, el: .16, d: 5.4},
+  aku: {k: [.25, .6, 1.8], ry: .3, az: .6, el: .3, d: 5.6}, klima: {k: [0, .55, 2.05], az: -.45, el: .12, d: 5.5}, turbo: {k: [.1, .62, 1.85], ry: .45, az: .85, el: .2, d: 5.4},
+  kapi: {ag: 'kapiL', az: 1.2, el: .16, d: 7.6, katman: ['kapiL']}, boya: {ag: 'kapiL', az: 1.05, el: .2, d: 9, katman: ['kapiL', 'kaput', 'arka']}, far: {ag: 'kaput', az: .3, el: .14, d: 7.4, katman: ['kaput']}, tavan: {ag: 'tavan', az: .75, el: .6, d: 6.4, katman: ['tavan']},
 };

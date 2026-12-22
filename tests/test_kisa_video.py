@@ -61,6 +61,26 @@ class AkisTemaTest(unittest.TestCase):
                                     ("Vites sesi ve silkeleme", "titresim", "vites"), ("Sıfırda boya farkı", "anahtar", "boya"), ("Kapı kilidi ve sensör arızası", "uyari", "kapi")]:
             self.assertEqual(at.parca_sec({"baslik": baslik, "ikon": ikon}), parca, baslik)
 
+    def test_sesler_goruntuyle_ayni_zamanda(self):
+        import akis_tema as at
+        k = lambda *c: [(w, b, b + 0.3) for w, b in c]  # noqa: E731
+        sen = {"toplam": 20.0, "parcalar": [
+            {"tur": "kanca", "bas": 0, "son": 5, "kelimeler": k(("Duster", 0.1), ("alacaksan,", 1), ("üç", 3), ("soruna", 3.4), ("bak.", 3.8))},
+            {"tur": "sorun", "bas": 5, "son": 13, "baslik": "Su pompası kaçağı", "ikon": "sicaklik", "kelimeler": k(("Birincisi,", 5.3), ("kaçak.", 6), ("Su", 8), ("azalır.", 9))},
+            {"tur": "son", "bas": 13, "son": 20, "kelimeler": k(("Yaz.", 13.3), ("Caronic'te.", 16))}]}
+        self.assertEqual(at.cumle_baslari(sen["parcalar"][1]), [5.3, 8])
+        e = at.efektler(sen)
+        self.assertTrue(all(0 <= t < sen["toplam"] for t, _ in e))
+        self.assertTrue(any(abs(t - at.oturma("tavan")) < 1e-6 for t, _ in e))
+        self.assertAlmostEqual(at.oturma("tavan"), at.MONTAJ["bas"] + at.MONTAJ["yay"] + at.MONTAJ["sure"])
+
+    def test_katmanlar_iki_tarafta_ayni(self):
+        import akis_tema as at
+        import re
+        js = (at.TEMA / "araba.js").read_text(encoding="utf-8")
+        blok = js[js.index("const KATMAN = {"):js.index("const katmani")]
+        self.assertEqual(set(re.findall(r"(\w+): \[\[", blok)) | {"teker"}, set(at.MONTAJ["sira"]))
+
     def test_her_parca_temada_var(self):
         import akis_tema as at
         kaynak = (at.TEMA / "parcalar.js").read_text(encoding="utf-8")

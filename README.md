@@ -466,9 +466,13 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 
 #### Akış teması (3B, tek çekim)
 
-`--tema akis` aynı veri ve sesle, kesmesiz tek kamera hareketinden oluşan 3B bir video üretir: araba gelir, gövdesi saydamlaşır, kamera sorundan
-soruna kayar, zemin rengi sorunun risk seviyesini gösterir (kırmızı yüksek, sarı orta, yeşil düşük), arızalı parça arabanın içinde hareket eder.
+`--tema akis` aynı veri ve sesle, kesmesiz tek kamera hareketinden oluşan 3B bir video üretir. Araba katmanlarına ayrılmış halde açılır, parçalar sırayla
+yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan soruna dalar. Zemin rengi sorunun risk seviyesidir (kırmızı yüksek, sarı orta,
+yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
 
+- Dosyalar: `isleme.js` (her kare 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
+  `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; görüntü ve sesler aynı değerleri kullanır.
+- Süre: 4 çekirdekte video saniyesi başına yaklaşık yarım dakika. `ISCI=4` ortam değişkeni aynı anda çalışan sayfa sayısını belirler.
 - Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
 - Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
 - Araba temsilîdir, videodaki modelin kendisi değildir. Model "Car Concept" (Eric Chadwick / DGG) CC BY 4.0 lisanslıdır; kapanıştaki atıf satırı bu yüzden kalmalıdır.

@@ -158,6 +158,23 @@ def pop():
     return (np.sin(2 * np.pi * np.cumsum(f) / HZ) * np.exp(-t * 30) * 0.8).astype(np.float32)
 
 
+def metal(i=0):
+    """Parçanın yerine oturması: kısa, tok metal tıkırtısı. i sırayla sesi tizleştirir."""
+    n = int(0.22 * HZ)
+    t = np.arange(n) / HZ
+    k = 1 + 0.045 * i
+    ton = sum(g * np.sin(2 * np.pi * f * k * t) * np.exp(-t * s) for f, g, s in ((190, 1.0, 38), (610, 0.5, 48), (1430, 0.35, 70), (2650, 0.22, 95), (4300, 0.12, 130)))
+    return ((ton + _gurultu(n, 20 + i) * np.exp(-t * 190) * 0.5) * 0.7).astype(np.float32)
+
+
+def damla(i=0):
+    """Suya düşen damla: hızla tizleşen kısa ton."""
+    n = int(0.13 * HZ)
+    t = np.arange(n) / HZ
+    f = (620 + 90 * (i % 4)) * (1 + 7 * t)
+    return (np.sin(2 * np.pi * np.cumsum(f) / HZ) * np.exp(-t * 34) * np.minimum(1, t * 400) * 0.55).astype(np.float32)
+
+
 def tik():
     n = int(0.02 * HZ)
     t = np.arange(n) / HZ

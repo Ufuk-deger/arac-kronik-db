@@ -836,11 +836,11 @@ def ciz_ve_kaydet(sen, ayar, sessiz_mp4):
         raise SystemExit("ffmpeg başarısız")
 
 
-def ses_dosyasi(sen, hz, yol, muzik=True):
+def ses_dosyasi(sen, hz, yol, muzik=True, efekt=None):
     """Konuşma + sentezle üretilmiş arka plan müziği (konuşmada kısılır) + geçiş efektleri."""
     import yerel_ses as ys
     sesler = [(p["ses_bas"], p["dalga"], hz) for p in sen["parcalar"]]
-    efekt = []
+    hazir, efekt = efekt, []
     for p in sen["parcalar"][1:]:
         efekt.append((max(0, p["bas"] - 0.22), vm.whoosh(0.4)))
     for p in sen["parcalar"]:
@@ -849,7 +849,7 @@ def ses_dosyasi(sen, hz, yol, muzik=True):
             if p["km"]:
                 efekt.append((p["bas"] + 1.5, vm.tik()))
     efekt.append((sen.get("damga_t", 1.5) + 0.15, vm.pop()))
-    karisim = vm.karistir(sen["toplam"], sesler, efekt, muzik_duzeyi=0.16 if muzik else 0.0)
+    karisim = vm.karistir(sen["toplam"], sesler, efekt if hazir is None else hazir, muzik_duzeyi=0.16 if muzik else 0.0)
     karisim = karisim / max(1.0, float(np.max(np.abs(karisim))) / 0.95)
     ys.yaz(karisim, vm.HZ, yol)
 
@@ -971,7 +971,7 @@ def main():
                 ciz_ve_kaydet(sen, ayar, hedef)
             if hz:
                 wav = Path(gec) / "s.wav"
-                ses_dosyasi(sen, hz, wav, muzik=not a.muziksiz)
+                ses_dosyasi(sen, hz, wav, muzik=not a.muziksiz, efekt=akis_tema.efektler(sen) if a.tema == "akis" else None)
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sessiz_mp4), "-i", str(wav),
                                 "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7",
                                 "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
