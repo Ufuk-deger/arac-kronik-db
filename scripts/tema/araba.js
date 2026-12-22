@@ -5,7 +5,7 @@ import {mergeGeometries, mergeVertices} from 'three/addons/utils/BufferGeometryU
 import {MeshoptSimplifier} from './node_modules/meshoptimizer/meshopt_simplifier.module.js';
 import {motorKur} from './parcalar.js';
 
-export const kesit = new T.Plane(new T.Vector3(0, 0, -1), 99);
+export const kesit = new T.Plane(new T.Vector3(0, 0, -1), 99), kesit2 = new T.Plane(new T.Vector3(0, 0, 1), 99);   // kesit: bütün araba · kesit2: arıza sahnesinde katı kalan katman
 const S = (o) => new T.MeshStandardMaterial(o);
 export const MAT = {
   boya: new T.MeshPhysicalMaterial({color: '#ff4a1c', roughness: .42, metalness: .08, clearcoat: 1, clearcoatRoughness: .04}),
@@ -14,7 +14,7 @@ export const MAT = {
   far: S({color: '#fff', roughness: .2, emissive: '#fff4dc', emissiveIntensity: 1}), stop: S({color: '#c40d08', roughness: .25, emissive: '#ff1a08', emissiveIntensity: .6}),
 };
 for (const m of Object.values(MAT)) { m.clippingPlanes = [kesit]; m.side = T.DoubleSide; }
-const SERBEST = Object.fromEntries(Object.entries(MAT).map(([k, m]) => { const c = m.clone(); c.clippingPlanes = null; return [k, c]; }));
+const SERBEST = Object.fromEntries(Object.entries(MAT).map(([k, m]) => { const c = m.clone(); c.clippingPlanes = [kesit2]; c.clipShadows = true; return [k, c]; }));
 export const isin = new T.ShaderMaterial({transparent: true, depthWrite: false, uniforms: {renk: {value: new T.Color('#fff')}, sinir: {value: 99}, guc: {value: 1}},
   vertexShader: 'varying vec3 n,v;varying float z;void main(){vec4 w=modelMatrix*vec4(position,1.);z=w.z;vec4 p=viewMatrix*w;n=normalMatrix*normal;v=-p.xyz;gl_Position=projectionMatrix*p;}',
   fragmentShader: 'uniform vec3 renk;uniform float sinir,guc;varying vec3 n,v;varying float z;void main(){if(z<sinir)discard;float f=pow(1.-abs(dot(normalize(n),normalize(v))),2.6);float k=smoothstep(.2,0.,z-sinir);gl_FragColor=vec4(renk*(1.+k*1.5),clamp(.022+f*.5+k*.75,0.,1.)*guc);}'});
