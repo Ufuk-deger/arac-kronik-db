@@ -81,6 +81,33 @@ class AkisTemaTest(unittest.TestCase):
         blok = js[js.index("const KATMAN = {"):js.index("const katmani")]
         self.assertEqual(set(re.findall(r"(\w+): \[\[", blok)) | {"teker"}, set(at.MONTAJ["sira"]))
 
+    def test_arac_govdesi_olculeri_ve_parcalari(self):
+        """Çizimden üretilen gövde gerçek ölçülerde ve kapalı olmalı; boya haritasının parçaları animasyonun katmanlarıyla aynı adı taşımalı."""
+        import json
+        import re
+        import akis_tema as at
+        import govde_uret as gu
+        js = (at.TEMA / "govde.js").read_text(encoding="utf-8")
+        kabuk = set(re.findall(r"'(\w+)'", re.search(r"const KABUK = \[(.*?)\]", js)[1]))
+        self.assertLessEqual(kabuk, set(at.MONTAJ["sira"]))
+        cizimler = (at.TEMA / "cizimler.js").read_text(encoding="utf-8")
+        eski, gu.ADIM = gu.ADIM, 0.05   # kaba ızgara: ölçü denetimine yeter, hızlıdır
+        try:
+            for t in at.GOVDE.glob("*/*.json"):
+                g = json.loads(t.read_text(encoding="utf-8"))
+                self.assertIn(f"  {g['cizim']}(h, t)", cizimler)
+                p, n, u = gu.yuzey(*gu.alan(g))
+                en, boy, uzun = p.max(0) - p.min(0)
+                self.assertTrue(1.6 < en < 1.95 and 1.2 < boy < 1.7 and 3.5 < uzun < 5, (t.name, en, boy, uzun))
+                kenar = {}
+                for a, b in ((0, 1), (1, 2), (2, 0)):
+                    for x, y in u[:, [a, b]]:
+                        k = (min(x, y), max(x, y))
+                        kenar[k] = kenar.get(k, 0) + 1
+                self.assertTrue(all(s % 2 == 0 for s in kenar.values()), t.name)
+        finally:
+            gu.ADIM = eski
+
     def test_her_parca_temada_var(self):
         import akis_tema as at
         kaynak = (at.TEMA / "parcalar.js").read_text(encoding="utf-8")

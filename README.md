@@ -476,6 +476,12 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
 - Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
 - Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
 - Araba temsilîdir, videodaki modelin kendisi değildir. Model "Car Concept" (Eric Chadwick / DGG) CC BY 4.0 lisanslıdır; kapanıştaki atıf satırı bu yüzden kalmalıdır.
+- **Araca benzeyen gövde:** `data/video_govde/<marka>/<model>.json` varsa genel araba yerine o aracın hatlarında, kendi çizdiğimiz gövde kullanılır (ilk örnek: Duster).
+  Dosyada metre cinsinden yan profil, üst görünüş, kesit ve dingil ölçüleri durur; `govde_uret.py` bunlardan yüzeyi üretir (birkaç saniye, sonuç `.tema_modelleri/` altında saklanır).
+  Cam, far, ızgara, kaplama ve kapı çizgileri `scripts/tema/cizimler.js` içinde yan/ön/arka/üst görünüşe çizilir, `govde.js` bunları gövdeye giydirir. Marka amblemi çizilmez.
+  Hatlar temsilîdir. Koltuk, taban ve motor yine Car Concept'ten geldiği için atıf satırı bu araçlarda da kalır.
+- **Fotoğraflı açılış (deneme):** `data/video_foto/<marka>/<model>/` varsa açılışta 3B gövde yerine fotoğraf kullanılır; `foto_hazirla.py` fotoğrafın zeminini siler, derinliğini çıkarır, plakasını örter.
+  Yalnız açık lisanslı fotoğraf kullanılır (`data/gorseller/BENIOKU.md`).
 - `--veri dosya.json` çizmeden zamanlı veriyi yazar; `node scripts/tema/uret.js dosya.json klasor --kareler 2,8,20` yalnız o saniyelerin karelerini çizer.
 
 #### Vurucu Reels şablonu

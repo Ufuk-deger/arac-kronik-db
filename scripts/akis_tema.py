@@ -5,6 +5,7 @@ Kurulum: cd scripts/tema && npm install. Araba modeli ilk çalıştırmada .tema
 Model: "Car Concept", Eric Chadwick / Darmstadt Graphics Group, CC BY 4.0. Kapanış ekranındaki atıf satırı lisans gereğidir, kaldırmayın.
 """
 import base64
+import hashlib
 import json
 import os
 import re
@@ -21,6 +22,7 @@ ARABA = KOK / ".tema_modelleri" / "CarConcept.glb"
 ARABA_ADRES = "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb"
 ATIF = "3B araç temsilîdir. Model: Car Concept, Eric Chadwick / DGG, CC BY 4.0"
 FOTO = KOK / "data" / "video_foto"
+GOVDE = KOK / "data" / "video_govde"
 KARE = 30
 # Girişte katmanların yerine oturma sırası (0..1); görüntü (akis.js) ve sesler aynı zamanları kullanır
 MONTAJ = {"bas": 0.6, "yay": 0.7, "sure": 0.44,
@@ -84,6 +86,20 @@ def foto_yukle(yol):
     return {**json.loads((d / "ayar.json").read_text(encoding="utf-8")), "resim": gom("arac.webp", "webp"), "derinlik": gom("derinlik.png", "png")}
 
 
+def govde_yukle(yol):
+    """data/video_govde/<marka>/<model>.json varsa aracın kendi gövdesini üretir (bir kez; çizim değişirse yeniden)."""
+    t = GOVDE / f"{yol}.json"
+    if not yol or not t.exists():
+        return None, None
+    import govde_uret
+    ozet = hashlib.sha1(t.read_bytes() + Path(govde_uret.__file__).read_bytes()).hexdigest()[:10]
+    hedef = ARABA.parent / f"govde-{t.stem}-{ozet}.bin"
+    if not hedef.exists():
+        hedef.parent.mkdir(exist_ok=True)
+        govde_uret.uret(t, hedef)
+    return json.loads(t.read_text(encoding="utf-8")), str(hedef)
+
+
 def veri_yap(sen, ayar, cagri, renk="mavi"):
     parcalar = []
     for p in sen["parcalar"]:
@@ -95,7 +111,8 @@ def veri_yap(sen, ayar, cagri, renk="mavi"):
         parcalar.append(q)
     logo = base64.b64encode((KOK / "data" / "logo" / "icon-512.png").read_bytes()).decode()
     foto = foto_yukle(sen.get("yol", ""))
-    return {"renk": renk, "foto": foto, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
+    govde, govde_dosya = govde_yukle(sen.get("yol", ""))
+    return {"renk": renk, "foto": foto, "govde": govde, "govde_dosya": govde_dosya, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
             "parcalar": parcalar, "montaj": MONTAJ, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
             "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": foto["atif"] if foto else ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
 

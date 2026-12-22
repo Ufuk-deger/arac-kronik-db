@@ -2,7 +2,7 @@
 const {chromium} = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const [, , vf, cikti, , tek] = process.argv, veri = JSON.parse(fs.readFileSync(vf)), K = +process.env.KARE || 30, ISCI = +process.env.ISCI || 3;
 const tip = {'.js': 'text/javascript', '.html': 'text/html', '.woff2': 'font/woff2'};
-const srv = http.createServer((q, s) => { const u = decodeURIComponent(q.url.split('?')[0]), f = u === '/araba.glb' ? veri.araba : path.join(__dirname, path.normalize(u)); fs.readFile(f, (e, b) => { if (e) { s.writeHead(404); return s.end(); } s.writeHead(200, {'content-type': tip[path.extname(f)] || 'application/octet-stream'}); s.end(b); }); }).listen(0, '127.0.0.1', async () => {
+const srv = http.createServer((q, s) => { const u = decodeURIComponent(q.url.split('?')[0]), f = u === '/araba.glb' ? veri.araba : u === '/govde.bin' ? veri.govde_dosya : path.join(__dirname, path.normalize(u)); fs.readFile(f, (e, b) => { if (e) { s.writeHead(404); return s.end(); } s.writeHead(200, {'content-type': tip[path.extname(f)] || 'application/octet-stream'}); s.end(b); }); }).listen(0, '127.0.0.1', async () => {
   fs.mkdirSync(cikti, {recursive: true}); const N = tek ? tek.split(',').map(Number) : [...Array(Math.round(veri.toplam * K))].map((_, i) => i / K); let sira = 0, hata = 0;
   await Promise.all([...Array(Math.min(ISCI, N.length))].map(async () => {
     const b = await chromium.launch({args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}), p = await b.newPage({viewport: {width: 1080, height: 1920}});
