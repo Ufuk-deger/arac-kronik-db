@@ -599,6 +599,7 @@ def main():
     ap.add_argument("--hashtag", default="", help="başa eklenecek virgüllü etiketler, ör. 'bmw,bmwf30,316i,n13'")
     ap.add_argument("--ses", default="tr_TR-fettah-medium", help="Piper modeli ya da Google sesi (tr-TR-Chirp3-HD-Charon)")
     ap.add_argument("--konusma-hizi", type=float, default=1.1, help="Google sesinde konuşma hızı")
+    ap.add_argument("--kontrolsuz", action="store_true", help="sesi otomatik dinleme kontrolünden geçirme")
     ap.add_argument("--hiz", type=float, default=0.84, help="Piper konuşma süresi çarpanı; küçük = hızlı")
     ap.add_argument("--foto", default="", help="çizim yerine gösterilecek araç fotoğrafı (yalnız kullanım hakkı olan, ör. CC lisanslı)")
     ap.add_argument("--foto-atif", default="", help="paylaşım metnine eklenecek tam lisans atfı")
@@ -628,7 +629,7 @@ def main():
         sorunlar = coklu_secim(g, mis, motor_adlari, adlar, a.min_kaynak)
     sen = senaryo(g, g["motorlar"][mis[0]], sorunlar, metinler, ayar, a)
     if not a.sessiz:
-        hz = kv.seslendir(sen, a.ses, a.konusma_hizi, hiz=a.hiz, canli=0.8, ritim=1.0)
+        hz = kv.seslendir(sen, a.ses, a.konusma_hizi, not a.kontrolsuz, hiz=a.hiz, canli=0.8, ritim=1.0)
     else:
         hz = None
     zaman_cizelgesi(sen)

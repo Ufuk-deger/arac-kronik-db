@@ -1,0 +1,21 @@
+{
+  "_aciklama": "Videoda seslendirilen marka ve model adlarının okunuşu. Burada olmayan ad seslendirilmez (kısa video 'okunuşu doğrulanmamış' diye durur); emin olunmayan ad eklenmez, kullanıcıya sorulur. Türkçe yazıldığı gibi okunanlar kendisiyle eşlenir.",
+  "Alfa": "Alfa", "Romeo": "Romeo", "Audi": "Audi", "BMW": "Bemve", "Chery": "Çeri", "Tiggo": "Tigo", "Citroen": "Sitroen", "Citroën": "Sitroen",
+  "Cupra": "Kupra", "Dacia": "Daçya", "Fiat": "Fiat", "Ford": "Ford", "Honda": "Honda", "Hyundai": "Hündai", "Jeep": "Cip", "Kia": "Kia",
+  "Mazda": "Mazda", "Mercedes": "Mersedes", "Nissan": "Nissan", "Opel": "Opel", "Peugeot": "Pejo", "Renault": "Reno", "Seat": "Seat",
+  "Skoda": "Şkoda", "Škoda": "Şkoda", "Subaru": "Subaru", "Suzuki": "Suzuki", "Tesla": "Tesla", "Togg": "Tog", "Toyota": "Toyota",
+  "Volkswagen": "Folksvagen", "Volvo": "Volvo", "Caronic": "Karonik", "Serisi": "Serisi",
+  "Duster": "Dastır", "Jogger": "Cogır", "Lodgy": "Loci", "Logan": "Logan", "Sandero": "Sandero",
+  "Arkana": "Arkana", "Austral": "Austral", "Captur": "Kaptur", "Clio": "Klio", "Kadjar": "Kacar", "Kangoo": "Kangu", "Laguna": "Laguna",
+  "Megane": "Megân", "Scenic": "Senik", "Taliant": "Taliant", "Talisman": "Talisman", "Twingo": "Tvingo",
+  "Albea": "Albea", "Bravo": "Bravo", "Doblo": "Doblo", "Egea": "Egea", "Fiorino": "Fiorino", "Linea": "Linea", "Palio": "Palio", "Panda": "Panda", "Punto": "Punto",
+  "Fiesta": "Fiesta", "Focus": "Fokus", "Kuga": "Kuga", "Mondeo": "Mondeo", "Puma": "Puma", "Transit": "Tranzit",
+  "Civic": "Sivik", "Accent": "Aksent", "Bayon": "Bayon", "Elantra": "Elantra", "Kona": "Kona", "i20": "ay yirmi", "i30": "ay otuz",
+  "Picanto": "Pikanto", "Rio": "Rio", "Stonic": "Stonik", "Qashqai": "Kaşkay", "Juke": "Cuk", "Micra": "Mikra",
+  "Astra": "Astra", "Corsa": "Korsa", "Meriva": "Meriva", "Mokka": "Moka", "Vectra": "Vektra", "Zafira": "Zafira",
+  "Partner": "Partner", "Rifter": "Rifter", "Berlingo": "Berlingo", "Nemo": "Nemo",
+  "Altea": "Altea", "Arona": "Arona", "Ateca": "Ateka", "Ibiza": "İbiza", "Leon": "Leon", "Toledo": "Toledo",
+  "Fabia": "Fabia", "Kamiq": "Kamik", "Karoq": "Karok", "Kodiaq": "Kodiyak", "Octavia": "Oktavya", "Superb": "Süperb", "Yeti": "Yeti",
+  "Auris": "Auris", "Avensis": "Avensis", "Corolla": "Korolla", "Yaris": "Yaris",
+  "Amarok": "Amarok", "Golf": "Golf", "Jetta": "Jetta", "Passat": "Passat", "Polo": "Polo", "Tiguan": "Tiguan", "Touareg": "Tuareg", "Touran": "Turan"
+}

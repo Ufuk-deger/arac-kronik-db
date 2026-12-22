@@ -46,7 +46,7 @@ class KisaVideo(unittest.TestCase):
                 self.assertIn(k.split("@")[0], adlar, k)
 
     def test_okunus(self):
-        self.assertEqual(ys.okunur("Clio 5 1.0 TCe X-Tronic"), "Klio 5 bir nokta sıfır te ce e eks tronik")
+        self.assertEqual(ys.okunur("Clio 5 1.0 TCe X-Tronic"), "Klio beş bir nokta sıfır tecee ekstronik")
         self.assertIn("Karonikte", ys.okunur("Caronic'te"))
 
 
@@ -59,7 +59,27 @@ class ZenginSablonTest(unittest.TestCase):
         """Kullanıcının dinleyip seçtiği okunuşlar: kodlar harf harf değil, tek sözcük okunur."""
         self.assertEqual(ys.okunur("BMW F30"), "Bemve efotuz")
         self.assertEqual(ys.okunur("N13 motor"), "enonüç motor")
-        self.assertEqual(ys.okunur("1.0 TCe"), "bir nokta sıfır te ce e")
+        self.assertEqual(ys.okunur("1.0 TCe"), "bir nokta sıfır tecee")
+
+    def test_model_adi_okunusu(self):
+        self.assertEqual(ys.okunur("Dacia Duster'da"), "Daçya Dastırda")
+        self.assertEqual(ys.bilinmeyen_adlar("Dacia Duster"), [])
+        self.assertEqual(ys.bilinmeyen_adlar("Hyundai Tucson"), ["Tucson"])
+
+    def test_kancada_kisaltma_okunmaz(self):
+        self.assertEqual(kv.kanca_sozu("Dacia", "Duster", "1.3 TCe EDC", "üç"), "1.3 turbo benzinli otomatik Duster alacaksan, önce şu üç soruna bak.")
+        self.assertEqual(kv.kanca_sozu("Peugeot", "2008", "1.2 PureTech", "dört"), "1.2 PureTech motorlu Peugeot 2008 alacaksan, önce şu dört soruna bak.")
+        self.assertEqual(kv.motor_sozlu("1.6 Multijet II"), "1.6 dizel")
+        self.assertEqual(kv.motor_sozlu("1.4 TSI"), "1.4 turbo benzinli")
+        self.assertEqual(kv.motor_sozlu("1.5 Dynamic Force"), "1.5 benzinli")
+
+    def test_ses_kontrolu_yanlis_okunusu_yakalar(self):
+        import ses_kontrol as sk
+        okunus, ad = "otomatik Dastır alacaksan, bak", ["Dastır"]
+        self.assertEqual(sk.kusurlar(okunus, "otomatik dastır alacaksan bak", [0.3], ad), [])
+        self.assertEqual(sk.kusurlar(okunus, "otomatik daster alacaksan bak", [], ad), ["'dastır' yanlış okunmuş"])
+        self.assertTrue(sk.kusurlar(okunus, "otomatik dastır alacaksan bak", [0.3, 0.5], ad))
+        self.assertEqual(sk.sozcukler("2008, 40 bin"), ["iki", "bin", "sekiz", "kırk", "bin"])
 
     def test_ikon_turu(self):
         import video_ogeler as vo

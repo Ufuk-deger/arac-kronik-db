@@ -187,6 +187,28 @@ def motor_kisa(motor):
     return (m + (" " + sanz[0] if sanz else "")).strip()
 
 
+# Seste motor kısaltması okunmaz (takılıyor, dinleyene de bir şey söylemiyor); ekranda tam adı yazar.
+DIZEL = r"BlueHDi|e-HDi|HDi|TDCi|CDTI|CRDi|dCi|TDI|CDI|D-4D|Multijet|EcoBlue|i-DTEC|JTDm|BlueTEC|dizel"
+TURBO = r"T-GDI|TFSI|eTSI|TSI|TCe|THP|EcoBoost|DIG-T|turbo benzinli|turbo benzin"
+BENZIN = r"MPI|FSI|GDI|i-VTEC|VTEC|Ti-VCT|VVT-i|VTi|Dynamic Force|benzinli|benzin"
+OTOMATIK = r"EDC|DSG|EAT\d|CVT|X-?Tronic|\d?DCT|Powershift|Otomatik|AT"
+
+
+def motor_sozlu(mk):
+    """'1.3 TCe EDC' -> '1.3 turbo benzinli otomatik'; '1.5 dCi' -> '1.5 dizel'; '1.2 PureTech Hybrid' -> '1.2 PureTech hibrit'."""
+    m = re.sub(r"\bII\b", "", mk)
+    for desen, yerine in ((DIZEL, "dizel"), (TURBO, "turbo benzinli"), (BENZIN, "benzinli"), (OTOMATIK, "otomatik"), ("Hybrid", "hibrit")):
+        m = re.sub(rf"(?<![\w-])(?:{desen})(?![\w-])", yerine, m, flags=re.IGNORECASE) if yerine != "benzinli" or "benzinli" not in m else m
+    return re.sub(r"\b(\w+)( \1\b)+", r"\1", " ".join(m.split()))
+
+
+def kanca_sozu(marka, model, motor, sayi):
+    """'1.3 turbo benzinli otomatik Duster alacaksan, önce şu üç soruna bak.' Yalnız sayı olan model markayla söylenir."""
+    m, ad = motor_sozlu(motor), f"{marka} {model}" if re.fullmatch(r"[\d ]+", model) else model
+    bag = "" if m.split()[-1] in ("dizel", "benzinli", "otomatik", "hibrit") else " motorlu"
+    return f"{m}{bag} {ad} alacaksan, önce şu {sayi} soruna bak."
+
+
 DURAK = {"ve", "ya", "da", "de", "ile", "ya da", "arızası", "sorunu", "sesi", "olması", "yüksek", "düşük"}
 
 
@@ -270,24 +292,24 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
     # motor adında zaten geçen şanzıman (ör. '1.3 TCe EDC') ikinci kez yazılmaz
     sanz = vurgu[0] if vurgu and vurgu[0].lower() not in mk.lower().split() else ""
     sayi_sozu = ["", "bir", "iki", "üç", "dört", "beş"][len(sorunlar)]
-    parcalar = [{"tur": "kanca", "ses": f"{model} {mk} alacaksan, önce şu {sayi_sozu} soruna bak."}]
+    parcalar = [{"tur": "kanca", "ses": kanca_sozu(g["marka"], model, f"{mk} {sanz}".strip(), sayi_sozu)}]
     for i, c in enumerate(sorunlar):
         baslik, satir, ses = kisa_metin(c, g, metinler)
         km = su.km_araligi(c.get("km") or c["s"].get("tahmini_km_araligi"))
         parcalar.append({"tur": "sorun", "no": i + 1, "baslik": baslik, "satir": satir, "risk": c["s"]["risk_seviyesi"],
                          "km": km, "ikon": ikon_sec(c, g, metinler), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
-    parcalar.append({"tur": "son", "ses": f"{ayar.get('_cagri') or CAGRI}. {model} için bilinen tüm kronik sorunlar "
+    parcalar.append({"tur": "son", "ses": f"{ayar.get('_cagri') or CAGRI}. Bu aracın tüm kronik sorunları "
                                           f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
     return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": motor_yili(motor, g), "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
 
 
-def google_sentezle(metin, ses_adi, konusma_hizi=1.0):
+def google_sentezle(metin, ses_adi, konusma_hizi=1.0, deneme=0):
     """Google Cloud TTS (ör. tr-TR-Chirp3-HD-Charon); anahtarı ağ vekili ekler. Yerel sesle aynı biçimde
     (örnekler float32 -1..1, örnekleme hızı) döndürür, baştaki ve sondaki sessizlik kırpılır."""
     import seslendirme as gses
     import yerel_ses as ys
-    wav = gses.sentezle(ys.okunur(metin), {"dil": "tr-TR", "ad": ses_adi, "hiz": konusma_hizi})
+    wav = gses.sentezle(ys.okunur(metin), {"dil": "tr-TR", "ad": ses_adi, "hiz": konusma_hizi}, deneme)
     veri, hz = gses.pcm(wav)
     x = np.frombuffer(veri, dtype=np.int16).astype(np.float32) / 32768
     dolu = np.nonzero(np.abs(x) > 0.01)[0]
@@ -296,13 +318,38 @@ def google_sentezle(metin, ses_adi, konusma_hizi=1.0):
     return x, hz
 
 
-def seslendir(sen, ses_adi, konusma_hizi=1.0, **ayar):
+KATI_KISALTMALAR = ["PureTech", "DSG", "EDC", "TCe", "TSI", "EGR", "PCV"]   # tek harfi bile yanlış okunmamalı
+DENEME = 5   # kusurlu cümle en çok bu kadar kez yeniden okutulur
+
+
+def kontrollu_sentezle(metin, ses_adi, konusma_hizi=1.0):
+    """Google sesini üretir ve dinletir (ses_kontrol); yanlış okunan ya da takılan cümle yeniden okutulur, düzelmezse durulur."""
+    import ses_kontrol as sk
+    import yerel_ses as ys
+    okunus = ys.okunur(metin)
+    adlar = [ys.okunur(k) for k in [*ys.ADLAR, *KATI_KISALTMALAR] if re.search(rf"\b{re.escape(k)}\b", metin)]
+    for d in range(DENEME):
+        x, hz = google_sentezle(metin, ses_adi, konusma_hizi, d)
+        duyulan = sk.dinle(x, hz)
+        kusur = sk.kusurlar(okunus, duyulan, sk.duraklamalar(x, hz), adlar)
+        if not kusur:
+            print(f"  ses tamam ({d + 1}. okuma): {duyulan}")
+            return x, hz
+        print(f"  ses kusurlu ({d + 1}. okuma): {'; '.join(kusur)} | duyulan: {duyulan}")
+    sys.exit(f"Ses {DENEME} okumada düzelmedi, metni ya da okunuşu değiştirin: {metin}")
+
+
+def seslendir(sen, ses_adi, konusma_hizi=1.0, kontrol=True, **ayar):
     """ses_adi 'tr-TR-' ile başlıyorsa Google Cloud TTS, değilse yerel Piper modeli kullanılır."""
     import yerel_ses as ys
     hz = None
+    bilinmeyen = ys.bilinmeyen_adlar(f"{sen['marka']} {sen['model']}")
+    if kontrol and bilinmeyen:
+        sys.exit(f"Okunuşu doğrulanmamış ad: {', '.join(bilinmeyen)} (data/video/okunus.json)")
+    uret = kontrollu_sentezle if kontrol else google_sentezle
     for p in sen["parcalar"]:
         if ses_adi.startswith("tr-TR-"):
-            p["dalga"], hz = google_sentezle(p["ses"], ses_adi, konusma_hizi)
+            p["dalga"], hz = uret(p["ses"], ses_adi, konusma_hizi)
         else:
             p["dalga"], hz = ys.sentezle(p["ses"], ses_adi, **ayar)
         p["sure"] = len(p["dalga"]) / hz
@@ -875,6 +922,7 @@ def main():
     ap.add_argument("--canli", type=float, default=0.8, help="tonlama değişkenliği (Piper noise_scale)")
     ap.add_argument("--ritim", type=float, default=1.1, help="hece süresi değişkenliği (Piper noise_w)")
     ap.add_argument("--sessiz", action="store_true", help="seslendirmeden üret (zamanlar tahmini)")
+    ap.add_argument("--kontrolsuz", action="store_true", help="sesi otomatik dinleme kontrolünden geçirme")
     ap.add_argument("--cikti", help="çıktı klasörü (varsayılan videolar/kisa/<model yolu>)")
     ap.add_argument("--model-ad", default="", help="ortak sayfadaki modellerden birini adlandır, ör. '208 / 2008' sayfası için '2008'")
     a = ap.parse_args()
@@ -906,7 +954,7 @@ def main():
             print("Sorun yok, atlandı:", motor["arac"]["motor"]); continue
         sen = senaryo(g, motor, sorunlar, metinler, ayar, vurgu)
         ad = su.kisalt(f"{g['marka']} {sen['model']} {sen['motor']} {sen['sanz']}") + "-sorunlari"
-        hz = None if a.sessiz else seslendir(sen, a.ses, a.konusma_hizi, hiz=a.hiz, canli=a.canli, ritim=a.ritim)
+        hz = None if a.sessiz else seslendir(sen, a.ses, a.konusma_hizi, not a.kontrolsuz, hiz=a.hiz, canli=a.canli, ritim=a.ritim)
         zaman_cizelgesi(sen)
         with tempfile.TemporaryDirectory() as gec:
             sessiz_mp4 = Path(gec) / "v.mp4"

@@ -22,8 +22,8 @@
   },
   "motor-bolmesinde-ark-asiri-isinma-ve-yangin-riski@peugeot/3008": {
     "baslik": "Motor bölmesinde yangın riski",
-    "satir": "Islak havada kıvılcım, motor bölmesi ısınır",
-    "ses": "motor bölmesinde yangın riski. Partikül filtresi borusu marş jeneratörüne çok yakın, ıslak havada kıvılcım çıkabiliyor. 2023 ile 2026 arası üretilenler için geri çağırma yapıldı."
+    "satir": "2023-2026 üretimi için geri çağırma yapıldı",
+    "ses": "motor bölmesinde yangın riski. Partikül filtresi borusu marş jeneratörüne çok yakın, ıslak havada kıvılcım çıkabiliyor. Bazı araçlar için geri çağırma yapıldı."
   },
   "birkac-bin-km-de-komple-sanziman-degisimi@peugeot/3008": {
     "baslik": "Erken şanzıman değişimi",
@@ -38,7 +38,7 @@
   "edc-sanziman-beyni-arizasi": {
     "baslik": "EDC şanzıman beyni arızası",
     "satir": "“Vites kutusunu kontrol ettirin” uyarısı",
-    "ses": "EDC şanzıman beyni arızası. Göstergede vites kutusunu kontrol ettirin uyarısı çıkar, araç yolda kalabilir."
+    "ses": "otomatik şanzımanın beyni arızalanıyor. Göstergede vites kutusunu kontrol ettirin uyarısı çıkar, araç yolda kalabilir."
   },
   "edc-sanzimanda-kalkista-silkeleme-ve-vites-sesi@renault/clio-5": {
     "baslik": "Kalkışta silkeleme ve vites sesi",
@@ -53,7 +53,7 @@
   "ucten-dorde-gecerken-surtunme-sesi": {
     "baslik": "Üçten dörde geçerken ses",
     "satir": "70.000 km'den sonra “vuup” diye ses",
-    "ses": "üçten dörde geçerken sürtünme sesi. 70.000 km civarından sonra vuup gibi bir ses gelir, sebebi kavrama ve volan aşınması."
+    "ses": "üçten dörde geçerken sürtünme sesi. Yetmiş bin kilometreden sonra görülür, sebebi kavrama ve volan aşınması."
   },
   "far-bugulanmasi-ve-c-seklindeki-led-in-sararmasi@renault/megane-4": {
     "baslik": "Far buğulanıyor, LED sararıyor",
@@ -196,8 +196,8 @@
   },
   "motor-bolmesinde-ark-asiri-isinma-ve-yangin-riski@peugeot/408": {
     "baslik": "Motor bölmesinde yangın riski",
-    "satir": "Geri çağırma yapıldı",
-    "ses": "motor bölmesinde yangın riski. Bu yüzden 2023 ile 2026 arası üretilen bazı araçlar için geri çağırma yapıldı."
+    "satir": "2023-2026 üretimi için geri çağırma yapıldı",
+    "ses": "motor bölmesinde yangın riski. Bu yüzden bazı araçlar için geri çağırma yapıldı."
   },
   "birkac-bin-km-de-komple-sanziman-degisimi@peugeot/408": {
     "baslik": "Erken şanzıman değişimi",

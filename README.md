@@ -446,7 +446,13 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 - Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
 - **Okunuş kuralları** (Charon sesinde kulakla dinlenip seçildi; `tests/test_kisa_video.py` korur):
-  - Motor ve şanzıman kısaltmaları Türkçe harf adlarıyla okunur: TCe = "te ce e", dCi = "de ce i", CVT = "ce ve te".
+  - Motor ve şanzıman kısaltması kancada okunmaz: ekranda "1.3 TCe EDC" yazar, ses "1.3 turbo benzinli otomatik" der (`kisa_video.motor_sozlu`).
+    Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
+  - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
+  - Rakamlar sese yazıyla gönderilir; 1.5 "bir buçuk" okunur.
+- **Otomatik ses kontrolü** (`scripts/ses_kontrol.py`): Google sesiyle üretilen her cümle bir konuşma tanıma modeline dinletilir. Yanlış okunan
+  ad ya da noktalama olmayan yerde duraklama varsa cümle yeniden okutulur; 5 okumada düzelmezse video üretilmez. Model kurulumu dosyanın başında
+  yazar (1 GB, git dışı); `--kontrolsuz` kontrolü atlar. Tonlamanın doğallığını ölçmez.
   - BMW tek sözcük okunur: "Bemve".
   - Kasa kodları bitişik tek sözcük okunur: F30 = "efotuz", F10 = "efon".
   - BMW motor kodları bitişik tek sözcük okunur: N13 = "enonüç", N47 = "enkırkyedi".

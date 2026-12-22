@@ -36,10 +36,10 @@ def okunur(metin):
     return re.sub(r"\s+", " ", m).strip()
 
 
-def sentezle(metin, ses=SES):
-    """Metni WAV (16 bit, mono, 24 kHz) olarak döndürür; önbellekte varsa oradan okur."""
+def sentezle(metin, ses=SES, deneme=0):
+    """Metni WAV (16 bit, mono, 24 kHz) olarak döndürür; önbellekte varsa oradan okur. deneme > 0: aynı metnin yeni okuması."""
     ONBELLEK.mkdir(exist_ok=True)
-    anahtar = hashlib.sha1(json.dumps([metin, ses], ensure_ascii=False).encode()).hexdigest()
+    anahtar = hashlib.sha1(json.dumps([metin, ses] + ([deneme] if deneme else []), ensure_ascii=False).encode()).hexdigest()
     dosya = ONBELLEK / f"{anahtar}.wav"
     if not dosya.exists():
         govde = json.dumps({"input": {"text": metin}, "voice": {"languageCode": ses["dil"], "name": ses["ad"]},
