@@ -4,6 +4,7 @@ import {MeshoptSimplifier} from './node_modules/meshoptimizer/meshopt_simplifier
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {CIZIM} from './cizimler.js';
+import {evKur} from './parcalar.js';
 
 const S = 560, ZB = 4.7, YB = 2.15, XB = 2.4, W = Math.round((ZB + XB) * S), H = Math.round((YB + XB) * S);
 // Atlas: sol üst yan, sol alt üstten; sağ üst ön, sağ alt arka. Her görünüşün metre -> piksel dönüşümü:
@@ -54,8 +55,8 @@ function tekerKur(tn, MAT, isin) {
   const e = .15;   // oyuncak teker: geniş, yuvarlak omuzlu lastik; beş kalın kollu jant
   g.lastik.push(dondur([[j - .01, -e + .02], [j + .04, -e], [r - .07, -e], [r - .02, -e + .025], [r, -e + .075], [r, -.02], [r - .02, -.012], [r - .02, .012], [r, .02], [r, e - .075], [r - .02, e - .025], [r - .07, e], [j + .04, e], [j - .01, e - .02]], 64).toNonIndexed());
   g.jant.push(dondur([[j + .012, e - .03], [j + .02, e - .005], [j - .005, e + .004], [j - .035, e - .02], [j - .04, -e + .03], [j, -e + .02]], 64).toNonIndexed());
-  const kol = new T.Shape(); kol.moveTo(-.05, .03); kol.lineTo(-.036, j - .02); kol.lineTo(.036, j - .02); kol.lineTo(.05, .03); kol.closePath();
-  for (let i = 0; i < 5; i++) { const x = new T.ExtrudeGeometry(kol, {depth: .03, bevelEnabled: true, bevelSize: .012, bevelThickness: .014, bevelSegments: 3}); x.rotateZ(i * Math.PI * .4).rotateY(Math.PI / 2).translate(e - .065, 0, 0); g.jant.push(x.index ? x.toNonIndexed() : x); }
+  const [ks, kw] = tn.jant_kol ?? [5, .036], kol = new T.Shape(); kol.moveTo(-kw * 1.4, .03); kol.lineTo(-kw, j - .02); kol.lineTo(kw, j - .02); kol.lineTo(kw * 1.4, .03); kol.closePath();
+  for (let i = 0; i < ks; i++) { const x = new T.ExtrudeGeometry(kol, {depth: .03, bevelEnabled: true, bevelSize: .012, bevelThickness: .014, bevelSegments: 3}); x.rotateZ(i * Math.PI * 2 / ks).rotateY(Math.PI / 2).translate(e - .065, 0, 0); g.jant.push(x.index ? x.toNonIndexed() : x); }
   g.jant.push(dondur([[0, e + .002], [.05, e], [.08, e - .02], [.085, e - .06]]).toNonIndexed()); g.lastik.push(dondur([[0, .034], [j - .03, .03], [j - .03, .02]]).toNonIndexed()); g.disk.push(dondur([[.05, .02], [.2, .02], [.2, -.002], [.05, -.002]]).toNonIndexed()); const kp = new T.BoxGeometry(.05, .13, .08).toNonIndexed(); kp.translate(.012, .15, -.1); g.kaliper.push(kp);
   return Object.fromEntries(Object.entries(g).map(([k, l]) => [k, mergeGeometries(l.map(q => { for (const a of Object.keys(q.attributes)) if (a !== 'position' && a !== 'normal') q.deleteAttribute(a); return q; }))]));
 }
@@ -69,7 +70,7 @@ export async function govdeKur(A, tn, url, {MAT, SERBEST, isin, kesit, kesit2}) 
   const geo = (id, yan = 0) => { const s = []; for (let i = 0; i < ix.length; i += 3) { const a = ix[i], b = ix[i + 1], c = ix[i + 2]; if (id && bol[a] !== id && bol[b] !== id && bol[c] !== id) continue; if (yan && p[a * 3] * yan < 0) continue; s.push(a, b, c); } const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(p, 3)); g.setAttribute('normal', new T.BufferAttribute(q, 3)); g.setIndex(s); return g; };
   A.isikli = []; for (const kt of Object.values(A.katman)) if (KABUK.includes(kt.ad)) { kt.ic.clear(); kt.kati = []; kt.isin = null; } else if (kt.ad === 'kafes') { kt.ic.clear(); kt.kati = []; }
   const kati = (kt, g, m, ata = kt.ic) => { const a = new T.Mesh(g, MAT[m]); a.castShadow = a.receiveShadow = true; a.userData.m = m; ata.add(a); kt.kati.push(a); return a; };
-  const MERKEZ = {sasi: [0, .6, 0], etek: [0, .7, 1.95], kapiL: [.95, 1, 0], kapiR: [-.95, 1, 0], kaput: [0, 1.3, 1.5], arka: [0, 1, -1.5], oncam: [0, 1.65, .7], tavan: [0, 1.93, -.5], direk: [0, 1.65, -.2]};
+  const MERKEZ = {sasi: [0, .6, 0], etek: [0, .7, 1.95], kapiL: [.95, 1, 0], kapiR: [-.95, 1, 0], kaput: [0, 1.3, 1.5], arka: [0, 1, -1.5], oncam: [0, 1.65, .7], tavan: [0, 1.93, -.5], direk: [0, 1.65, -.2]}; for (const [ad, v] of Object.entries(tn.merkez ?? {})) if (ad === 'kapi') { MERKEZ.kapiL[1] = MERKEZ.kapiR[1] = v; } else MERKEZ[ad] = v;
   for (const ad of KABUK) {
     const kt = A.katman[ad], bl = ad.startsWith('kapi') ? 'kapi' : ad, id = BOLGE[bl], g = geo(id, ad === 'kapiL' ? 1 : ad === 'kapiR' ? -1 : 0), m = 'govde_' + bl; if (!MAT[m]) { MAT[m] = govdeMalzeme(dk, id, kesit); SERBEST[m] = govdeMalzeme(dk, id, kesit2); A.isikli.push(MAT[m].isik, SERBEST[m].isik); }
     kt.merkez.set(...MERKEZ[ad]); kt.ic.position.copy(kt.merkez).negate(); kati(kt, g, m); const x = new T.Mesh(g, isinMalzeme(dk, id, isin)); x.renderOrder = 5; kt.ic.add(x); kt.isin = x; g.computeBoundingBox(); kt.kutu = new T.Box3().setFromObject(new T.Mesh(g));
@@ -80,11 +81,13 @@ export async function govdeKur(A, tn, url, {MAT, SERBEST, isin, kesit, kesit2}) 
   const ekle = (ad, g, m) => { const kt = A.katman[ad]; kati(kt, g, m); const x = new T.Mesh(g, isin); x.renderOrder = 5; kt.ic.add(x); };
   // aynalar, kapı kolları, tavan rayları
   for (const y of [1, -1]) { const k = y > 0 ? 'kapiL' : 'kapiR', ayna = (w, h2, d, r2, x, yy, z, m, ry = 0) => { const g = new RoundedBoxGeometry(w, h2, d, 4, r2); g.rotateY(ry * y); g.translate(x * y, yy, z); ekle(k, g, m); };
-    ayna(.27, .21, .16, .075, 1.17, 1.46, .8, 'boya', .15); ayna(.16, .07, .09, .03, 1.02, 1.36, .82, 'siyah'); for (const z of tn.kol) ayna(.05, .055, .24, .024, 1.055, 1.17, z, 'siyah');
-    const L = tn.ray.map(([z, yy, x]) => new T.Vector3(x * y, yy, z)); ekle('tavan', new T.TubeGeometry(new T.CatmullRomCurve3(L, false, 'centripetal'), 40, .032, 12), 'ray'); }
+    const [ax, ay, az] = tn.ayna ?? [1.17, 1.46, .8], [kx, ky] = tn.kol_yer ?? [1.055, 1.17], ab = tn.ayna_boy ?? 1; ayna(.27 * ab, .21 * ab, .16 * ab, .075 * ab, ax, ay, az, tn.ayna_renk ?? 'boya', .15); ayna(.16, .07, .09, .03, ax - .15, ay - .1, az + .02, 'siyah'); for (const z of tn.kol) ayna(.05, .055, .24, .024, kx, ky, z, tn.kol_renk ?? 'siyah');
+    if (tn.ray) { const L = tn.ray.map(([z, yy, x]) => new T.Vector3(x * y, yy, z)); ekle('tavan', new T.TubeGeometry(new T.CatmullRomCurve3(L, false, 'centripetal'), 40, .032, 12), 'ray'); } }
   MAT.ray ??= null; for (const kt of [A.katman.tavan]) kt.kati.forEach(a => { if (a.userData.m === 'ray') { a.userData.m = 'jant'; a.material = MAT.jant; } }); delete MAT.ray;
   // iç mekân dar gövdeye sığsın
-  for (const [ad, s] of Object.entries({koltuk: [.98, 1.12, .8], gosterge: [.86, 1.2, .66], taban: [.94, .85, .86]})) { const kt = A.katman[ad]; kt.pivot.scale.set(...s); kt.merkez.y *= s[1]; kt.merkez.z *= s[2]; kt.merkez.y += {koltuk: .22, gosterge: .38, taban: .24}[ad]; if (kt.isin) kt.isin.visible = false; } A.katman.motor.merkez.set(0, .72, 1.45); A.katman.motor.motor.g.scale.setScalar(1);
+  for (const [ad, s] of Object.entries(tn.ic ?? {koltuk: [.98, 1.12, .8, .22], gosterge: [.86, 1.2, .66, .38], taban: [.94, .85, .86, .24]})) { const kt = A.katman[ad]; kt.pivot.scale.set(s[0], s[1], s[2]); kt.merkez.y *= s[1]; kt.merkez.z *= s[2]; kt.merkez.y += s[3]; if (kt.isin) kt.isin.visible = false; } A.katman.motor.merkez.set(0, .72, 1.45); A.katman.motor.motor.g.scale.setScalar(1);
+  if (tn.motor_yer) { const [x, y, z, s] = tn.motor_yer; A.katman.motor.merkez.set(x, y, z); A.katman.motor.motor.g.scale.setScalar(s); }
+  if (tn.elektrikli) { const kt = A.katman.motor, e = evKur(), ic = kt.motor.g.parent; e.g.position.copy(kt.motor.g.position); ic.remove(kt.motor.g); ic.add(e.g); e.g.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); o.material.clippingPlanes = [kesit]; } }); kt.motor = e; kt.merkez.set(0, .56, 1.12); }
   // tekerler
   const tg = tekerKur(tn, MAT, isin), {on, arka, y, iz, r} = tn.aks; for (const w of A.teker) { w.don.clear(); w.eksen.children.filter(c => c !== w.don).forEach(c => c.clear()); const sabit = w.eksen.children.find(c => c !== w.don); w.m.set(w.sol ? iz : -iz, y, w.on ? on : arka); w.r = r; w.bolum = {}; w.dg.scale.x = w.sol ? 1 : -1;
     for (const [tur, g] of Object.entries(tg)) { const m = {jant: 'jant', disk: 'celik', kaliper: 'mat', lastik: 'lastik'}[tur], a = new T.Mesh(g, MAT[m]); a.castShadow = a.receiveShadow = true; a.userData.m = m; (tur === 'kaliper' ? sabit : w.don).add(a); w.bolum[tur] = [a]; if (tur === 'lastik' || tur === 'jant') { const x = new T.Mesh(g, isin); x.renderOrder = 5; w.don.add(x); w.bolum[tur].push(x); } } }

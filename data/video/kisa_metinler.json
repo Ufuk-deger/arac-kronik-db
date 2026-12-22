@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Kısa videolarda sorunun ekranda ve seste nasıl söyleneceği. Anahtar: sorun adının kisalt() hali. 'baslik' ekrandaki büyük yazı, 'satir' altındaki tek satır, 'ses' seslendirilen cümleler ('Birincisi' gibi sıra sözü kod tarafından eklenir). Kayıt yoksa sorun adı ve belirtilerin ilk cümlesi kullanılır. Metinler veri setindeki belirtilerden çıkmalı, yeni iddia eklenmemeli. Anahtarın sonuna '@marka/model' eklenirse kayıt yalnız o modelin videolarında kullanılır (ör. @renault/clio-5). İsteğe bağlı 'ikon' alanı sorunun ikonunu seçer (zincir, turbo, vites, klima, aku, sicaklik, titresim, ekran, damla, uyari, anahtar).",
+  "_aciklama": "Kısa videolarda sorunun ekranda ve seste nasıl söyleneceği. Anahtar: sorun adının kisalt() hali. 'baslik' ekrandaki büyük yazı, 'satir' altındaki tek satır, 'ses' seslendirilen cümleler ('Birincisi' gibi sıra sözü kod tarafından eklenir). Kayıt yoksa sorun adı ve belirtilerin ilk cümlesi kullanılır. Metinler veri setindeki belirtilerden çıkmalı, yeni iddia eklenmemeli. Anahtarın sonuna '@marka/model' eklenirse kayıt yalnız o modelin videolarında kullanılır (ör. @renault/clio-5). İsteğe bağlı 'ikon' alanı sorunun ikonunu seçer (zincir, turbo, vites, klima, aku, sicaklik, titresim, ekran, damla, uyari, anahtar). 'parca' alanı 3B temada gösterilecek parçayı elle seçer (scripts/tema/parcalar.js: termostat, valf, zincir, yagzincir, kapak, pompa, yag, emotor, sarj, secici, aku ...).",
   "turbodan-cizirti-sesi-wastegate": {
     "baslik": "Turbodan cızırtı sesi",
     "satir": "Gazı bırakınca cızırtı gelir, çekiş dalgalanır",
@@ -48,7 +48,8 @@
   "plastik-termostat-govdesi-catlar-su-kacirir": {
     "baslik": "Termostat gövdesi çatlıyor",
     "satir": "Su sızar, su eksildikçe hararet yapar",
-    "ses": "plastik termostat gövdesi. Gövde çatlar ya da birleşim yerinden su sızdırır, su eksildikçe motor hararet yapar."
+    "ses": "plastik termostat gövdesi. Gövde çatlar ya da birleşim yerinden su sızdırır, su eksildikçe motor hararet yapar.",
+    "parca": "termostat"
   },
   "ucten-dorde-gecerken-surtunme-sesi": {
     "baslik": "Üçten dörde geçerken ses",
@@ -253,5 +254,75 @@
     "baslik": "Sıfırda boya farkı",
     "satir": "Ekspertizde boya farkı çıkabiliyor",
     "ses": "boya farkı. Bazı araçlarda fabrikadan gelen boya kalınlığı farkı var, ekspertizde boyalı sanılabiliyor."
+  },
+  "eksantrik-faz-ayarlayici-valfi-arizasi-guc-kaybi": {
+    "baslik": "Faz ayarlayıcı valfi",
+    "satir": "Enjeksiyon lambası yanar, güç düşer",
+    "ses": "eksantrik faz ayarlayıcı valfi. Enjeksiyon uyarı lambası yanar, motor güçten düşer. Daha çok ilk yıllarda üretilen araçlarda görülüyor.",
+    "ikon": "uyari",
+    "parca": "valf"
+  },
+  "triger-zinciri-ve-plastik-kizak-arizasi@bmw/5-serisi": {
+    "baslik": "Triger zinciri ve kızak",
+    "satir": "Plastik kızak kırılırsa zincir atlar",
+    "ses": "triger zinciri. Zinciri tutan plastik kızak zamanla kırılıyor. Motorun önünden ıslık ya da vınlama geliyorsa dikkat, zincir atlarsa motor zarar görür.",
+    "ikon": "zincir",
+    "parca": "zincir"
+  },
+  "yag-pompasi-zinciri-asiniyor-kopunca-motor-yagsiz-kaliyor": {
+    "baslik": "Yağ pompası zinciri",
+    "satir": "Koparsa motor yağsız kalır",
+    "ses": "yağ pompası zinciri. Bu zincir aşınınca devir çıkarken ve düşerken ıslık sesi gelir. Koparsa motor yağsız kalır ve sarabilir.",
+    "ikon": "zincir",
+    "parca": "yagzincir"
+  },
+  "elektrikli-devirdaim-pompasi-arizasi@bmw/5-serisi": {
+    "baslik": "Elektrikli devirdaim pompası",
+    "satir": "Hararet uyarısı yanar, güç kısılır",
+    "ses": "elektrikli devirdaim pompası. Çok az belirti verip arızalanabiliyor. Hararet uyarısı yanar, fanlar sürekli çalışır, motor gücü kısılır.",
+    "ikon": "sicaklik",
+    "parca": "pompa"
+  },
+  "yag-filtresi-yuvasi-contasi-kacagi@bmw/5-serisi": {
+    "baslik": "Yağ filtresi contası kaçağı",
+    "satir": "Yağ kayışa bulaşabilir",
+    "ses": "yağ filtresi yuvasının contası. Conta ısıdan kuruyup yağ sızdırır. İlerlerse yağ, motorun önündeki kayışa bulaşır.",
+    "ikon": "damla",
+    "parca": "yag"
+  },
+  "kulbutor-kapagi-contasi-yag-kaciriyor@bmw/5-serisi": {
+    "baslik": "Külbütör kapağı kaçağı",
+    "satir": "Yanık yağ kokusu gelir",
+    "ses": "külbütör kapağı. Plastik kapak ve contası zamanla sertleşip çatlar. Motorun üstünde yağ izi görülür, yanık yağ kokusu gelir.",
+    "ikon": "damla",
+    "parca": "kapak"
+  },
+  "tahrik-arizasi-gaz-kesiyor-direksiyon-agirlasiyor@citroen/e-c3": {
+    "baslik": "Elektrikli tahrik arızası",
+    "satir": "Yolda çekiş kesilir, araç güçten düşer",
+    "ses": "elektrikli tahrik arızası. Seyir halinde çekiş aniden kesilebiliyor, gaz pedalı tepki vermiyor. Bir kısmı yazılım güncellemesiyle düzeliyor.",
+    "ikon": "uyari",
+    "parca": "emotor"
+  },
+  "sarj-almiyor-ya-da-kablo-sokette-kilitli-kaliyor": {
+    "baslik": "Şarj almıyor",
+    "satir": "Kablo sokette kilitli kalabilir",
+    "ses": "şarj sorunu. Araç evde ya da hızlı şarjda şarja başlamıyor. Bazen de kablo sokette kilitli kalıyor.",
+    "ikon": "aku",
+    "parca": "sarj"
+  },
+  "arac-kendini-kilitliyor-vitese-gecmiyor@citroen/e-c3": {
+    "baslik": "Vitese geçmiyor",
+    "satir": "Gösterge yanıp söner, araç kalkmaz",
+    "ses": "vitese geçmeme. Vites göstergesi yanıp söner, araç olduğu yerde kalır. Bu şikâyet yeni teslim araçlarda da var.",
+    "ikon": "vites",
+    "parca": "secici"
+  },
+  "kazada-12v-aku-baglantisi-kopabiliyor-geri-cagirma": {
+    "baslik": "12 volt akü geri çağırması",
+    "satir": "Şasi numarasıyla sorgulayın",
+    "ses": "on iki volt akü için geri çağırma. Önden çarpmada akünün bağlantısı kopabiliyor. Aracın kapsamda olup olmadığını şasi numarasıyla sorgulayın.",
+    "ikon": "aku",
+    "parca": "aku"
   }
 }

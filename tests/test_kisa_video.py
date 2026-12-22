@@ -21,6 +21,26 @@ class KisaVideo(unittest.TestCase):
         self.assertEqual(kv.motor_kisa("1.3 TCe 130 (H5Ht, EDC)"), "1.3 TCe EDC")
         self.assertEqual(kv.motor_kisa("2.0 Turbo 200 / 280 (ZF 8HP)"), "2.0 Turbo")
 
+    def test_kadro_kayitlari_eksiksiz(self):
+        """Kadrodaki her video: sayfa, motorlar ve sorunlar bulunur, model adlarının okunuşu bilinir, açılış kuralları tutar."""
+        kadrolar = json.loads(kv.KADRO_DOSYASI.read_text(encoding="utf-8"))
+        ayar = json.loads(kv.su.AYAR_DOSYASI.read_text(encoding="utf-8"))
+        for ad, k in kadrolar.items():
+            if ad.startswith("_"):
+                continue
+            with self.subTest(ad):
+                g = self.gs[k["yol"]]
+                mi = [i for i, m in enumerate(g["motorlar"]) if any(x.lower() in m["arac"]["motor"].lower() for x in k["motorlar"])]
+                self.assertEqual(len(mi), len(k["motorlar"]))
+                sec = kv.secim(g, mi, 3, [], 2, k["sorunlar"])                 # kaynağı yetmeyen sorunda durur
+                self.assertEqual(ys.bilinmeyen_adlar(k["model"]), [])
+                sen = kv.senaryo(g, g["motorlar"][mi[0]], sec, self.metinler, ayar, [], k)
+                self.assertNotRegex(sen["parcalar"][0]["ses"].lower(), r"\bdur\b")
+                self.assertEqual([p["no"] for p in sen["parcalar"] if p["tur"] == "sorun"], list(range(1, len(sec) + 1)))
+                metin = kv.paylasim_metni(g, sen, sec, self.metinler, ayar, k["hashtag"], k.get("ek"))
+                self.assertTrue(all(s.count("#") <= 5 for s in metin.splitlines()))
+                self.assertIn(k.get("ek", ""), metin)
+
     def test_secim_tekrarsiz_ve_vurgulu(self):
         g = self.gs["renault/clio-5-2019-gunumuz"]
         mi = next(i for i, m in enumerate(g["motorlar"]) if m["arac"]["motor"].startswith("1.0 TCe"))
@@ -148,6 +168,8 @@ class ZenginSablonTest(unittest.TestCase):
         self.assertEqual(sk.kusurlar(okunus, "otomatik dastır alacaksan bak", [0.3], ad), [])
         self.assertEqual(sk.kusurlar(okunus, "otomatik daster alacaksan bak", [], ad), ["'dastır' yanlış okunmuş"])
         self.assertTrue(sk.kusurlar(okunus, "otomatik dastır alacaksan bak", [0.3, 0.5], ad))
+        self.assertEqual(sk.kusurlar("Bemve efon alacaksan", "ben ve efon alacaksan", [], ["Bemve"]), [])
+        self.assertTrue(sk.kusurlar("Bemve efon alacaksan", "be em ve efon alacaksan", [], ["Bemve"]))
         self.assertEqual(sk.sozcukler("2008, 40 bin"), ["iki", "bin", "sekiz", "kırk", "bin"])
 
     def test_ikon_turu(self):

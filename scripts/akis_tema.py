@@ -73,17 +73,19 @@ def govde_yukle(yol):
 def veri_yap(sen, ayar, cagri, renk="mavi"):
     parcalar = []
     for p in sen["parcalar"]:
-        q = {k: p[k] for k in ("tur", "bas", "son", "baslik", "risk", "km", "kaynak") if k in p}
+        q = {k: p[k] for k in ("tur", "no", "bas", "son", "baslik", "risk", "km", "kaynak", "kartlar") if k in p}
         q["kelimeler"] = [[k, round(b, 3), round(s, 3)] for k, b, s in p["kelimeler"]]
         q["cumle"] = [round(x, 3) for x in cumle_baslari(p)]
         if p["tur"] == "sorun":
-            q["parca"] = parca_sec(p)
+            q["parca"] = p.get("parca") or parca_sec(p)
+        elif p["tur"] == "bilgi":
+            q["parca"] = "motorlar"
         parcalar.append(q)
     logo = base64.b64encode((KOK / "data" / "logo" / "icon-512.png").read_bytes()).decode()
     foto = foto_yukle(sen.get("yol", ""))
     govde, govde_dosya = govde_yukle(sen.get("yol", ""))
     return {"renk": renk, "foto": foto, "govde": govde, "govde_dosya": govde_dosya, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
-            "parcalar": parcalar, "montaj": MONTAJ, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
+            "sorunAdi": sen.get("sorun_adi", "kronik sorun"), "parcalar": parcalar, "montaj": MONTAJ, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
             "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": foto["atif"] if foto else ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
 
 

@@ -36,6 +36,7 @@ import video_ogeler as vo  # noqa: E402
 KOK = su.KOK
 W, H, FPS = 1080, 1920, 30
 METIN_DOSYASI = KOK / "data" / "video" / "kisa_metinler.json"
+KADRO_DOSYASI = KOK / "data" / "video" / "kadro.json"   # birkaç motoru kapsayan ya da adı, kancası elle yazılan videolar
 FONT = KOK / "data" / "fontlar"
 CAGRI = "Kaydet, araba bakarken lazım olur"                       # klasik şablonun kapanış çağrısı (varsayılan)
 CAGRI_PAYLAS = "Kaydet, bu aracı almayı düşünen arkadaşına gönder"   # paylaşım isteyen çağrı (--cagri ile seçilir)
@@ -237,9 +238,10 @@ def sorun_turu(c):
 
 
 def secim(g, mi, adet, vurgu, min_kaynak=2, adlar=None):
-    """Videoya girecek sorunlar. Yalnız en az min_kaynak bağımsız kaynağı olanlar seçilir; motor sorunları önce gelir.
+    """Videoya girecek sorunlar. mi: motorun sırası ya da (birkaç motorlu videoda) sıraların listesi. Yalnız en az min_kaynak bağımsız kaynağı olanlar seçilir; motor sorunları önce gelir.
     adlar verilirse (sorun adından parçalar) seçim o sırayla elle yapılır; kaynak kuralı yine geçerlidir."""
-    adaylar = [c for c in g["kartlar"] if ("genel" in c["etiketler"] or f"m{mi}" in c["etiketler"]) and kaynak_say(c) >= min_kaynak]
+    motor_et = {f"m{i}" for i in ([mi] if isinstance(mi, int) else mi)}
+    adaylar = [c for c in g["kartlar"] if ("genel" in c["etiketler"] or motor_et & set(c["etiketler"])) and kaynak_say(c) >= min_kaynak]
     if adlar:
         secilen = []
         for a in adlar:
@@ -310,21 +312,25 @@ def motor_yili(motor, g):
     return su.yil_etiketi(u["baslangic"], u.get("bitis")) if u.get("baslangic") else g["yil"]
 
 
-def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
-    model = su.ilk_parca(g["taban"])
-    mk = motor_kisa(motor["arac"]["motor"])
+def senaryo(g, motor, sorunlar, metinler, ayar, vurgu, kadro=None):
+    """kadro: kadro.json kaydı; adı, motor yazısını, yılı ve kancayı belirler, isterse sorunlardan önce motorları tanıtan bölüm ekler."""
+    kadro = kadro or {}
+    model = kadro.get("model") or su.ilk_parca(g["taban"])
+    mk = kadro.get("motor") or motor_kisa(motor["arac"]["motor"])
     # motor adında zaten geçen şanzıman (ör. '1.3 TCe EDC') ikinci kez yazılmaz
     sanz = vurgu[0] if vurgu and vurgu[0].lower() not in mk.lower().split() else ""
     sayi_sozu = ["", "bir", "iki", "üç", "dört", "beş"][len(sorunlar)]
-    parcalar = [{"tur": "kanca", "ses": kanca_sozu(g["marka"], model, f"{mk} {sanz}".strip(), sayi_sozu)}]
+    parcalar = [{"tur": "kanca", "ses": kadro["kanca"].format(sayi=sayi_sozu) if kadro.get("kanca") else kanca_sozu(g["marka"], model, f"{mk} {sanz}".strip(), sayi_sozu)}]
+    if kadro.get("bilgi"):
+        parcalar.append({"tur": "bilgi", **kadro["bilgi"]})
     for i, c in enumerate(sorunlar):
         baslik, satir, ses = kisa_metin(c, g, metinler)
         km = su.km_araligi(c.get("km") or c["s"].get("tahmini_km_araligi"))
         parcalar.append({"tur": "sorun", "no": i + 1, "baslik": baslik, "satir": satir, "risk": c["s"]["risk_seviyesi"],
-                         "km": km, "ikon": ikon_sec(c, g, metinler), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
+                         "km": km, "ikon": ikon_sec(c, g, metinler), "kaynak": kaynak_say(c), "parca": (kisa_kayit(c, g, metinler) or {}).get("parca"), "ses": f"{SIRA_SOZU[i]}, {ses}"})
     parcalar.append({"tur": "son", "ses": f"{ayar.get('_cagri') or CAGRI}. Bu aracın tüm kronik sorunları "
                                           f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
-    return {"yol": g["yol"], "model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": motor_yili(motor, g), "kasa": su.kasa_tipi(g),
+    return {"yol": g["yol"], "model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": kadro.get("yil") or motor_yili(motor, g), "sorun_adi": kadro.get("sorun_adi", "kronik sorun"), "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
 
 
@@ -414,7 +420,7 @@ def zaman_cizelgesi(sen):
     t = 0.0
     for p in sen["parcalar"]:
         on = 0.1 if p["tur"] == "kanca" else 0.3
-        ard = {"kanca": 0.25, "sorun": 0.3, "son": 1.4}[p["tur"]]
+        ard = {"kanca": 0.25, "bilgi": 0.3, "sorun": 0.3, "son": 1.4}[p["tur"]]
         p["bas"], p["ses_bas"] = t, t + on
         t = p["ses_bas"] + p.get("sure", 2.5) + ard
         p["son"] = t
@@ -868,7 +874,8 @@ def ses_dosyasi(sen, hz, yol, muzik=True):
     ys.yaz(karisim, vm.HZ, yol)
 
 
-def paylasim_metni(g, sen, sorunlar, metinler, ayar):
+def paylasim_metni(g, sen, sorunlar, metinler, ayar, hashtag=None, ek=None):
+    """ek: madde listesinin altına yazılan not (ör. geri çağırmanın üretim tarihleri; yıl sayıları seste güvenilir okunmadığı için burada durur)."""
     model, motor, sanz, marka = sen["model"], sen["motor"], sen["sanz"], g["marka"]
     ad = f"{model} {motor}" + (f" {sanz}" if sanz else "")
     etiket = lambda x: "#" + re.sub(r"[^0-9a-zçğıöşü]", "", x.lower().replace("İ", "i"))  # noqa: E731
@@ -876,7 +883,11 @@ def paylasim_metni(g, sen, sorunlar, metinler, ayar):
     etiketler = list(dict.fromkeys([etiket(marka + model), etiket(model), etiket(marka)] + (["#" + motor_et] if len(motor_et) >= 3 else []) + ([etiket(sanz)] if sanz else [])
                                    + ["#kroniksorun", "#ikinciel", "#arabaalırken", "#ekspertiz", "#otomobil"]
                                    + (["#" + ayar["ad"].lower()] if ayar.get("ad") else [])))
+    if hashtag:
+        etiketler = [etiket(x) for x in hashtag] + [x for x in etiketler if x not in {etiket(y) for y in hashtag}]
     maddeler = "\n".join(f"{i + 1}. {kisa_metin(c, g, metinler)[0]}" for i, c in enumerate(sorunlar))
+    if ek:
+        maddeler += "\n\n" + ek
     adres = (ayar.get("adres") or "").replace("https://", "").rstrip("/")
     uyari = "Bilgiler sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."
     hesap = {ad: gorunen for ad, gorunen, _ in su.sosyal_baglantilar(ayar)}
@@ -920,7 +931,8 @@ Açıklama:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("model", help="model sayfasının yolu, ör. renault/clio-5-2019-gunumuz")
+    ap.add_argument("model", nargs="?", help="model sayfasının yolu, ör. renault/clio-5-2019-gunumuz (--kadro verilirse gerekmez)")
+    ap.add_argument("--kadro", help="data/video/kadro.json kaydı: birkaç motoru kapsayan ya da adı elle yazılan video, ör. bmw-520i-f10")
     ap.add_argument("--motor", help="motor adından bir parça, ör. '1.0 TCe'")
     ap.add_argument("--hepsi", action="store_true", help="modelin her motoru için bir video")
     ap.add_argument("--adet", type=int, default=3, help="videodaki sorun sayısı")
@@ -946,6 +958,9 @@ def main():
     ayar = json.loads(su.AYAR_DOSYASI.read_text(encoding="utf-8"))
     ayar["_cagri"] = a.cagri
     metinler = json.loads(METIN_DOSYASI.read_text(encoding="utf-8"))
+    kadro = json.loads(KADRO_DOSYASI.read_text(encoding="utf-8"))[a.kadro] if a.kadro else None
+    if kadro:
+        a.model, a.sorunlar = kadro["yol"], a.sorunlar or "|".join(kadro.get("sorunlar", []))
     gs = gruplar()
     if a.model not in gs:
         sys.exit("Model bulunamadı. Benzerler: " + ", ".join([y for y in gs if a.model.split("/")[-1][:6] in y][:10]))
@@ -954,7 +969,12 @@ def main():
         if a.model_ad not in g["taban"].split(" / "):
             sys.exit(f"--model-ad sayfanın modellerinden biri olmalı: {g['taban']}")
         g = dict(g, taban=a.model_ad)
-    if a.hepsi:
+    if kadro:
+        kapsam = [i for i, m in enumerate(g["motorlar"]) if any(x.lower() in m["arac"]["motor"].lower() for x in kadro["motorlar"])]
+        if len(kapsam) != len(kadro["motorlar"]):
+            sys.exit("Kadrodaki motorlar sayfada bulunamadı: " + " | ".join(m["arac"]["motor"] for m in g["motorlar"]))
+        secilenler = kapsam[:1]
+    elif a.hepsi:
         secilenler = list(range(len(g["motorlar"])))
     else:
         uyan = [i for i, m in enumerate(g["motorlar"]) if not a.motor or a.motor.lower() in m["arac"]["motor"].lower()]
@@ -966,10 +986,10 @@ def main():
     klasor.mkdir(parents=True, exist_ok=True)
     for mi in secilenler:
         motor = g["motorlar"][mi]
-        sorunlar = secim(g, mi, a.adet, vurgu, a.min_kaynak, [x.strip() for x in a.sorunlar.split("|") if x.strip()])
+        sorunlar = secim(g, kapsam if kadro else mi, a.adet, vurgu, a.min_kaynak, [x.strip() for x in a.sorunlar.split("|") if x.strip()])
         if not sorunlar:
             print("Sorun yok, atlandı:", motor["arac"]["motor"]); continue
-        sen = senaryo(g, motor, sorunlar, metinler, ayar, vurgu)
+        sen = senaryo(g, motor, sorunlar, metinler, ayar, vurgu, kadro)
         ad = su.kisalt(f"{g['marka']} {sen['model']} {sen['motor']} {sen['sanz']}") + "-sorunlari"
         hz = None if a.sessiz else seslendir(sen, a.ses, a.konusma_hizi, not a.kontrolsuz, hiz=a.hiz, canli=a.canli, ritim=a.ritim)
         zaman_cizelgesi(sen)
@@ -991,7 +1011,7 @@ def main():
                                 "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7",
                                 "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
                                 str(klasor / f"{ad}.mp4")], check=True)
-        (klasor / f"{ad}.txt").write_text(paylasim_metni(g, sen, sorunlar, metinler, ayar), encoding="utf-8")
+        (klasor / f"{ad}.txt").write_text(paylasim_metni(g, sen, sorunlar, metinler, ayar, (kadro or {}).get("hashtag"), (kadro or {}).get("ek")), encoding="utf-8")
         print(klasor / f"{ad}.mp4", f"{sen['toplam']} sn")
 
 

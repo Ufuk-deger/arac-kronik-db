@@ -18,6 +18,8 @@ KOK = Path(__file__).resolve().parent.parent
 MODEL = "sherpa-onnx-omnilingual-asr-1600-languages-1B-ctc-int8-2025-11-12"
 KLASOR = KOK / ".ses_modelleri" / MODEL
 ESDEGER = {"egea": ("ege", "egeye", "egeya")}   # tanıyıcının doğru okunuşu yazma biçimi (sondaki -ea'yı -ee duyuyor)
+# 'v' önündeki m ile n aynı duyulur; tanıyıcı sözlükte olmayan 'Bemve'yi böyle yazıyor. 'be em ve' gibi harf harf okuma buna uymaz, yine yakalanır.
+IKILI_ESDEGER = {"bemve": r"\b[bd]e[nm] ?ve\b"}
 DURAK_SN = 0.22       # noktalama olmayan yerde bundan uzun sessizlik takılma sayılır
 
 BIRLER = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
@@ -97,6 +99,9 @@ def dinle(x, hz):
 def kusurlar(okunus, duyulan, duraklar, adlar=()):
     """okunus: sese gönderilen metin. adlar: hatasız okunması gereken sözcükler (marka, model, kısaltma)."""
     bek, kati = sozcukler(okunus), {s for a in adlar for s in sozcukler(a)}
+    for k, desen in IKILI_ESDEGER.items():
+        if k in bek:
+            duyulan = re.sub(desen, k, duyulan)
     duy = [next((k for k, v in ESDEGER.items() if s in v and k in bek), s) for s in sozcukler(duyulan)]
     out = [f"'{s}' yanlış okunmuş" for s, h in zip(bek, sozcuk_hatalari(bek, duy))
            if h and (s in kati or (h >= 2 and h / len(s) > 0.34))]

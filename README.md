@@ -448,7 +448,11 @@ Tarayıcı gerektirmez (kareler Pillow ile çizilir, ffmpeg'e akıtılır), sesl
 pip install piper-tts        # bir kez
 python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --motor "1.0 TCe" --vurgu X-Tronic,CVT
 python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # modelin her motoru
+python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # birkaç motoru kapsayan ya da kancası elle yazılan video
 ```
+
+- **Kadro:** birkaç motor nesli tek videoda anlatılacaksa ya da ad, kanca ve sorun sırası elle yazılacaksa kayıt `data/video/kadro.json`'a eklenir. `bilgi` bölümü sorunlardan önce motorları
+  tanıtır (iki motor ve altlarında hacim, güç, kod, yıl kartları). `ek` paylaşım metnine not ekler. En az 2 bağımsız kaynak şartı burada da geçerlidir.
 
 - Ses modelleri `.ses_modelleri/<ad>/<ad>.onnx` ve `.onnx.json` olarak durur (git dışı, ~60 MB). Varsayılan `tr_TR-fettah-medium` (daha canlı tonlama:
   `--canli 0.8 --ritim 1.1 --hiz 0.9`), diğeri `--ses tr_TR-fahrettin-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
@@ -456,6 +460,8 @@ python3 scripts/kisa_video.py renault/clio-5-2019-gunumuz --hepsi          # mod
 - Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
 - **Okunuş kuralları** (Charon sesinde kulakla dinlenip seçildi; `tests/test_kisa_video.py` korur):
+  - Yıl sayıları ("2020", "Mart 2026") Charon'da sık sık yutuluyor: anlatıma yazılmaz, ekranda ya da paylaşım metninde durur.
+  - "520i" seste "beş yüz yirmi", "ë-C3" seste "ece üç" okunur ("i" eki ve "e ceüç" beş denemede de bozuk çıktı).
   - Motor ve şanzıman kısaltması kancada okunmaz: ekranda "1.3 TCe EDC" yazar, ses "1.3 turbo benzinli otomatik" der (`kisa_video.motor_sozlu`).
     Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
@@ -484,12 +490,13 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
   `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; `akis.js` bu değerleri kullanır.
 - Süre: 4 çekirdekte video saniyesi başına yaklaşık yarım dakika. `ISCI=4` ortam değişkeni aynı anda çalışan sayfa sayısını belirler.
 - Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
-- Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
+- Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`; `kisa_metinler.json` kaydındaki `parca` alanı ikisinden önce gelir); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
 - Araba temsilîdir, videodaki modelin kendisi değildir. Model "Car Concept" (Eric Chadwick / DGG) CC BY 4.0 lisanslıdır; kapanıştaki atıf satırı bu yüzden kalmalıdır.
-- **Araca benzeyen gövde:** `data/video_govde/<marka>/<model>.json` varsa genel araba yerine o aracın ayırt edici hatlarını taşıyan, sade ve tombul bir çizgi film gövdesi kullanılır (ilk örnek: Duster).
+- **Araca benzeyen gövde:** `data/video_govde/<marka>/<model>.json` varsa genel araba yerine o aracın ayırt edici hatlarını taşıyan, sade ve tombul bir çizgi film gövdesi kullanılır (Duster, BMW F10, ë-C3).
   Kullanıcı kararı: gerçekçi ayrıntı aranmaz, bakan hangi araç olduğunu anlasın yeter; ızgara, far, stop ve direk biçimi gibi 3-4 belirgin hat yeterlidir.
   Dosyada metre cinsinden yan profil, üst görünüş, kesit ve dingil ölçüleri durur; `govde_uret.py` bunlardan yüzeyi üretir (birkaç saniye, sonuç `.tema_modelleri/` altında saklanır).
   Cam, far, ızgara, kaplama ve kapı çizgileri `scripts/tema/cizimler.js` içinde yan/ön/arka/üst görünüşe çizilir, `govde.js` bunları gövdeye giydirir. Marka amblemi çizilmez.
+  Ayna, kapı kolu, jant kolu, tavan rayı ve iç mekân ölçüleri de bu dosyadan gelir; `"elektrikli": 1` yazılırsa kaput altında motor yerine batarya ve elektrik motoru görünür.
   Koltuk, taban ve motor yine Car Concept'ten geldiği için atıf satırı bu araçlarda da kalır.
 - **Fotoğraflı açılış (deneme):** `data/video_foto/<marka>/<model>/` varsa açılışta 3B gövde yerine fotoğraf kullanılır; `foto_hazirla.py` fotoğrafın zeminini siler, derinliğini çıkarır, plakasını örter.
   Yalnız açık lisanslı fotoğraf kullanılır (`data/gorseller/BENIOKU.md`).

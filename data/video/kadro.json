@@ -1,0 +1,75 @@
+{
+  "_aciklama": "Birkaç motoru kapsayan ya da adı, kancası elle yazılan kısa videolar (kisa_video.py --kadro ANAHTAR). yol: model sayfası; motorlar: sayfadaki motor adlarından birer parça; sorunlar: sorun adından parçalar, gösterim sırasıyla (en az 2 bağımsız kaynak şartı geçerli); bilgi: sorunlardan önce motorları tanıtan bölüm, kartlar birinci ve ikinci cümlede sırayla gelir. Ekrandaki ve sesteki her bilgi veri setine ya da kaynağa dayanmalı.",
+  "bmw-520i-f10": {
+    "yol": "bmw/5-serisi-2010-2016",
+    "motorlar": [
+      "N20B20",
+      "N20B16"
+    ],
+    "model": "520i F10",
+    "motor": "2.0 ve 1.6 turbo benzin",
+    "yil": "2011–2016",
+    "sorun_adi": "motor sorunu",
+    "kanca": "Benzinli BMW F10 520i alacaksan, önce şu {sayi} motor sorununa bak.",
+    "bilgi": {
+      "baslik": "İki motor, aynı N20 ailesi",
+      "ses": "Bu modelde iki motor var. İlk motor 2.0 turbo, 184 beygir. Makyajla gelen ise 1.6 turbo, 170 beygir. İkisi de N20 ailesinden.",
+      "kartlar": [
+        {
+          "hacim": "2.0",
+          "guc": "184 hp",
+          "kod": "N20B20",
+          "yil": "2011'den itibaren"
+        },
+        {
+          "hacim": "1.6",
+          "guc": "170 hp",
+          "kod": "N20B16",
+          "yil": "2013–2016"
+        }
+      ]
+    },
+    "sorunlar": [
+      "Triger zinciri",
+      "Yağ pompası zinciri",
+      "devirdaim pompası",
+      "Yağ filtresi yuvası",
+      "Külbütör kapağı"
+    ],
+    "hashtag": [
+      "bmw",
+      "f10",
+      "520i",
+      "n20"
+    ],
+    "kaynaklar": [
+      "https://en.wikipedia.org/wiki/BMW_N20",
+      "https://www.auto-data.net/en/bmw-5-series-sedan-f10-520i-184hp-17260",
+      "https://www.auto-data.net/en/bmw-5-series-sedan-f10-lci-facelift-2013-520i-170hp-steptronic-51797",
+      "https://forum.donanimhaber.com/bmw-520i-f10--117140797"
+    ]
+  },
+  "citroen-e-c3": {
+    "ek": "Geri çağırma Haziran 2025 - Mart 2026 arasında üretilen araçları kapsıyor (Avrupa duyurusu). Türkiye'deki aracın kapsamda olup olmadığını şasi numarasıyla sorgula.",
+    "yol": "citroen/e-c3-2024-gunumuz",
+    "motorlar": [
+      "Elektrik"
+    ],
+    "model": "ë-C3",
+    "motor": "Elektrikli, 44 kWh",
+    "yil": "2024–günümüz",
+    "kanca": "Elektrikli Citroën ë-C3 alacaksan, önce şu {sayi} soruna bak.",
+    "sorunlar": [
+      "Tahrik arızası",
+      "Şarj almıyor",
+      "vitese geçmiyor",
+      "12V akü"
+    ],
+    "hashtag": [
+      "citroen",
+      "ec3",
+      "elektrikliaraç",
+      "kroniksorun"
+    ]
+  }
+}
