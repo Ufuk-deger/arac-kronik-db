@@ -20,6 +20,7 @@ TEMA = KOK / "scripts" / "tema"
 ARABA = KOK / ".tema_modelleri" / "CarConcept.glb"
 ARABA_ADRES = "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb"
 ATIF = "3B araç temsilîdir. Model: Car Concept, Eric Chadwick / DGG, CC BY 4.0"
+FOTO = KOK / "data" / "video_foto"
 KARE = 30
 # Girişte katmanların yerine oturma sırası (0..1); görüntü (akis.js) ve sesler aynı zamanları kullanır
 MONTAJ = {"bas": 0.6, "yay": 0.7, "sure": 0.44,
@@ -74,6 +75,15 @@ def efektler(sen):
     return out + [(son["bas"] + 1.0, vm.darbe() * 0.7), (son["bas"] + 1.5, vm.tik()), (son["bas"] + 1.74, vm.tik()), (sen["toplam"] - 1.55, vm.whoosh(1.4) * 1.2)]
 
 
+def foto_yukle(yol):
+    """data/video_foto/<marka>/<model>/ varsa gerçek fotoğrafı (arac.webp, derinlik.png, ayar.json) gömülü olarak döndürür."""
+    d = FOTO / yol
+    if not yol or not (d / "ayar.json").exists():
+        return None
+    gom = lambda f, tur: f"data:image/{tur};base64," + base64.b64encode((d / f).read_bytes()).decode()  # noqa: E731
+    return {**json.loads((d / "ayar.json").read_text(encoding="utf-8")), "resim": gom("arac.webp", "webp"), "derinlik": gom("derinlik.png", "png")}
+
+
 def veri_yap(sen, ayar, cagri, renk="mavi"):
     parcalar = []
     for p in sen["parcalar"]:
@@ -84,9 +94,10 @@ def veri_yap(sen, ayar, cagri, renk="mavi"):
             q["parca"] = parca_sec(p)
         parcalar.append(q)
     logo = base64.b64encode((KOK / "data" / "logo" / "icon-512.png").read_bytes()).decode()
-    return {"renk": renk, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
+    foto = foto_yukle(sen.get("yol", ""))
+    return {"renk": renk, "foto": foto, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
             "parcalar": parcalar, "montaj": MONTAJ, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
-            "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
+            "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": foto["atif"] if foto else ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
 
 
 def hazirla():

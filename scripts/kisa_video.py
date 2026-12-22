@@ -300,7 +300,7 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu):
                          "km": km, "ikon": ikon_sec(c, g, metinler), "kaynak": kaynak_say(c), "ses": f"{SIRA_SOZU[i]}, {ses}"})
     parcalar.append({"tur": "son", "ses": f"{ayar.get('_cagri') or CAGRI}. Bu aracın tüm kronik sorunları "
                                           f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
-    return {"model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": motor_yili(motor, g), "kasa": su.kasa_tipi(g),
+    return {"yol": g["yol"], "model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": motor_yili(motor, g), "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
 
 
