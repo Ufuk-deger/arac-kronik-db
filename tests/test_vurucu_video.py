@@ -1,6 +1,7 @@
 """Vurucu Reels şablonu: Türkçe büyük harf, BMW F30 N13 seçimi, ikon ve okunuş kuralları."""
 import json
 import sys
+import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -25,8 +26,13 @@ def test_f30_n13_secimi_ve_ikonlar():
 
 
 def test_bmw_kod_okunusu():
-    assert ys.okunur("F30 kasa, N13 motor") == "ef 30 kasa, en 13 motor"
+    assert ys.okunur("F30 kasa, N13 motor") == "efotuz kasa, enonüç motor"
 
 
 def test_cagri_sabitleri():
     assert kv.CAGRI_PAYLAS.startswith("Kaydet,") and "arkadaşına gönder" in kv.CAGRI_PAYLAS
+
+
+def load_tests(loader, tests, pattern):
+    """Buradaki testler düz işlev; unittest'in de görmesi için sarılır."""
+    return unittest.TestSuite(unittest.FunctionTestCase(f) for ad, f in list(globals().items()) if ad.startswith("test_"))
