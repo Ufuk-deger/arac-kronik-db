@@ -486,9 +486,11 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
 yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan soruna dalar. `--renk mavi` (varsayılan) zemini mavi tutar, risk rengi etikette, km cetvelinde
 ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (kırmızı yüksek, sarı orta, yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
 
-- Dosyalar: `isleme.js` (her kare 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
+- Dosyalar: `isleme.js` (her kare 2-6, yüksek kalitede 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
   `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; `akis.js` bu değerleri kullanır.
-- Süre: 4 çekirdekte video saniyesi başına yaklaşık yarım dakika. `ISCI=4` ortam değişkeni aynı anda çalışan sayfa sayısını belirler.
+- Süre: 4 çekirdekte video saniyesi başına yaklaşık 10 saniye (50 saniyelik video 8-9 dakika). `KALITE=yuksek` eski, yaklaşık 3 kat yavaş ayardır; fark gözle zor seçilir.
+- Yarıda kesilen çizim aynı komutla kaldığı yerden sürer: kareler `.tema_modelleri/kare/`, kontrolden geçen cümleler `.seslendirme/onayli/` altında bekler. Çizim kodu ya da metin değişirse baştan başlar.
+- `ISCI=4` ortam değişkeni aynı anda çalışan sayfa sayısını belirler.
 - Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
 - Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`; `kisa_metinler.json` kaydındaki `parca` alanı ikisinden önce gelir); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
 - Araba temsilîdir, videodaki modelin kendisi değildir. Model "Car Concept" (Eric Chadwick / DGG) CC BY 4.0 lisanslıdır; kapanıştaki atıf satırı bu yüzden kalmalıdır.

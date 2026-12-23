@@ -1,6 +1,6 @@
 // Caronic 'akış' teması: tek kesintisiz çekim. Her kare yalnız zamanın fonksiyonudur (ciz(t)); veri window.kur(veri) ile gelir.
 import * as T from 'three';
-import {W, H, sahne, kam, cek, studyo} from './isleme.js';
+import {W, H, INCE, sahne, kam, cek, studyo} from './isleme.js';
 import {arabaKur, kesit, kesit2, isin, MAT, SERBEST} from './araba.js';
 import {govdeKur} from './govde.js';
 import {fotoKur} from './foto.js';
@@ -81,7 +81,7 @@ function ekran(t, v) { const o = durum(t); kam.setViewOffset(W, H, 0, o.oy, W, H
 /** Perde süresinde ekranda en çok kayan nokta kaç piksel gidiyor: alt kare sayısı buna göre seçilir. */
 function ornek(t, perde) {
   const nok = () => { const l = []; A.kok.updateMatrixWorld(true); for (const k of Object.values(A.katman)) l.push(k.pivot.getWorldPosition(new T.Vector3())); for (const w of A.teker) l.push(w.dg.getWorldPosition(new T.Vector3())); if (F && F.g.visible) for (const k of F.parca) l.push(k.pv.getWorldPosition(new T.Vector3())); parca.forEach((k, j) => { if (k?.dis?.visible) l.push(new T.Vector3(...k.k), new T.Vector3(k.k[0], k.k[1] + .4, k.k[2])); }); return l; };
-  const al = u => { const o = durum(u); kam.setViewOffset(W, H, 0, o.oy, W, H); kam.updateMatrixWorld(); return nok().map(v => iz(v)); }, a = al(t - perde / 2), b = al(t + perde / 2); let m = 0; a.forEach((p, i) => { const q = b[i]; if (q && p[0] > -300 && p[0] < W + 300 && p[1] > -300 && p[1] < H + 300) m = Math.max(m, Math.hypot(p[0] - q[0], p[1] - q[1])); }); return Math.round(sik(5 + m / 6, 5, 22));
+  const al = u => { const o = durum(u); kam.setViewOffset(W, H, 0, o.oy, W, H); kam.updateMatrixWorld(); return nok().map(v => iz(v)); }, a = al(t - perde / 2), b = al(t + perde / 2); let m = 0; a.forEach((p, i) => { const q = b[i]; if (q && p[0] > -300 && p[0] < W + 300 && p[1] > -300 && p[1] < H + 300) m = Math.max(m, Math.hypot(p[0] - q[0], p[1] - q[1])); }); return Math.round(INCE ? sik(5 + m / 6, 5, 22) : sik(2 + m / 26, 2, 6));
 }
 
 // ---------------------------------------------------------------- yazı

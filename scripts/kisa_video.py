@@ -15,6 +15,7 @@ Seslendirmeyle eşzamanlı karaoke altyazı, yatay kaymalı sahne geçişleri, s
 Sorunların ekranda ve seste kısa hali data/video/kisa_metinler.json'dan gelir; kayıt yoksa veriden otomatik kısaltılır.
 """
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -357,6 +358,11 @@ def kontrollu_sentezle(metin, ses_adi, konusma_hizi=1.0):
     import ses_kontrol as sk
     import yerel_ses as ys
     okunus = ys.okunur(metin)
+    onayli = KOK / ".seslendirme" / "onayli" / (hashlib.sha1(f"{ses_adi}|{konusma_hizi}|{okunus}".encode()).hexdigest()[:20] + ".npz")
+    if onayli.exists():   # kontrolden geçmiş cümle yeniden okutulmaz; zamanlar aynı kaldığı için yarım çizim de sürebilir
+        v = np.load(onayli)
+        print(f"  ses hazır (önceden onaylı): {metin}")
+        return v["x"], int(v["hz"])
     adlar = [ys.okunur(k) for k in [*ys.ADLAR, *KATI_KISALTMALAR] if re.search(rf"\b{re.escape(k)}\b", metin)]
     for d in range(DENEME):
         x, hz = google_sentezle(metin, ses_adi, konusma_hizi, d)
@@ -364,6 +370,8 @@ def kontrollu_sentezle(metin, ses_adi, konusma_hizi=1.0):
         kusur = sk.kusurlar(okunus, duyulan, sk.duraklamalar(x, hz), adlar)
         if not kusur:
             print(f"  ses tamam ({d + 1}. okuma): {duyulan}")
+            onayli.parent.mkdir(parents=True, exist_ok=True)
+            np.savez(onayli, x=x, hz=hz)
             return x, hz
         print(f"  ses kusurlu ({d + 1}. okuma): {'; '.join(kusur)} | duyulan: {duyulan}")
     sys.exit(f"Ses {DENEME} okumada düzelmedi, metni ya da okunuşu değiştirin: {metin}")

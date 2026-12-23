@@ -1,13 +1,15 @@
 // Kare biriktirme: her video karesi, çekim süresine yayılmış N alt kareden oluşur. Hareket bulanıklığı, yumuşak gölge ve kenar yumuşatma buradan gelir.
 import * as T from 'three';
 
-export const W = 1080, H = 1920, K = .75;
+// Çizim neredeyse tümüyle piksel boyamaya gider (ekran kartı yok). 'hizli' daha az alt kare ve daha küçük ara görüntü kullanır, kenarları MSAA yumuşatır; 'yuksek' yaklaşık 3 kat yavaştır.
+export const INCE = new URLSearchParams(location.search).get('kalite') === 'yuksek';
+export const W = 1080, H = 1920, K = INCE ? .75 : .55;
 export const r = new T.WebGLRenderer({antialias: false, alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: true});
-r.setSize(W, H, false); r.setClearColor(0, 0); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; r.localClippingEnabled = true;
+r.setSize(W, H, false); r.setClearColor(0, 0); r.shadowMap.enabled = true; r.shadowMap.type = INCE ? T.PCFSoftShadowMap : T.PCFShadowMap; r.localClippingEnabled = true;
 export const sahne = new T.Scene(), kam = new T.PerspectiveCamera(27, W / H, .2, 70);
 
 const HDR = {type: T.HalfFloatType, minFilter: T.LinearFilter, magFilter: T.LinearFilter};
-const alt = new T.WebGLRenderTarget(W * K, H * K, HDR), top = new T.WebGLRenderTarget(W, H, {...HDR, depthBuffer: false});
+const alt = new T.WebGLRenderTarget(Math.round(W * K), Math.round(H * K), {...HDR, samples: INCE ? 0 : 4}), top = new T.WebGLRenderTarget(W, H, {...HDR, depthBuffer: false});
 const kameraKare = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1), dortgen = new T.PlaneGeometry(2, 2), vs = 'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
 const ekle = new T.ShaderMaterial({depthTest: false, depthWrite: false, transparent: true, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor, blendSrcAlpha: T.OneFactor, blendDstAlpha: T.OneFactor,
   uniforms: {d: {value: alt.texture}, k: {value: new T.Vector2()}, g: {value: 1}}, vertexShader: vs, fragmentShader: 'uniform sampler2D d;uniform vec2 k;uniform float g;varying vec2 u;void main(){gl_FragColor=min(texture2D(d,u+k),vec4(12.))*g;}'});

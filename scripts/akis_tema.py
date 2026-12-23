@@ -12,7 +12,6 @@ import re
 import shutil
 import subprocess
 import sys
-import tempfile
 import urllib.request
 from pathlib import Path
 
@@ -112,9 +111,20 @@ def ciz(veri, klasor, kareler=None):
     subprocess.run(["node", str(TEMA / "uret.js"), str(vf), str(klasor), *ek], check=True, env=ortam)
 
 
+def kare_klasoru(veri):
+    """Aynı ses, metin ve çizim koduyla yarıda kesilen iş kaldığı yerden sürsün diye kareler içeriğe bağlı bir klasörde birikir."""
+    h = hashlib.sha1(json.dumps(veri, ensure_ascii=False, sort_keys=True).encode())
+    h.update(os.environ.get("KALITE", "hizli").encode())
+    for f in sorted([*TEMA.glob("*.js"), *TEMA.glob("*.html")]):
+        h.update(f.read_bytes())
+    return KOK / ".tema_modelleri" / "kare" / h.hexdigest()[:16]
+
+
 def ciz_ve_kaydet(sen, ayar, cagri, mp4, renk="mavi"):
-    with tempfile.TemporaryDirectory() as gec:
-        ciz(veri_yap(sen, ayar, cagri, renk), gec)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(KARE), "-i", f"{gec}/%05d.jpg", "-c:v", "libx264", "-preset", "medium",
-                        "-crf", "18", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-                        "-vf", "scale=out_color_matrix=bt709:out_range=tv", str(mp4)], check=True)
+    veri = veri_yap(sen, ayar, cagri, renk)
+    klasor = kare_klasoru(veri)
+    ciz(veri, klasor)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(KARE), "-i", f"{klasor}/%05d.jpg", "-c:v", "libx264", "-preset", "medium",
+                    "-crf", "18", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                    "-vf", "scale=out_color_matrix=bt709:out_range=tv", str(mp4)], check=True)
+    shutil.rmtree(klasor)
