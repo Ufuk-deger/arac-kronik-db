@@ -1,0 +1,19 @@
+# Videolardaki araç görünüşü: karar ve kalınan yer (23.12.2026)
+
+Kullanıcı şimdiki araç gövdelerini beğenmedi ("hiç benzemiyor"). Örnek olarak bir Dacia Duster 3B model görüntüsü gönderdi ve kullanım hakkı sıfırlanınca o örnekteki gibi ilerlenmesini istedi.
+
+**Hedef görünüş (örnekten):**
+- Gerçek oranlı, panel panel modellenmiş gövde. Yuvarlak oyuncak kalıbı olmayacak.
+- Camlar saydam; içeride koltuk, direksiyon ve gösterge paneli görünecek.
+- Far, ızgara, tavan rayı, ayna, jant ve tampon koruması boyanmış değil, gerçek parça olacak.
+- Temiz mat-parlak boya, yumuşak stüdyo ışığı, yerde yumuşak gölge.
+
+**Yol:**
+- Önce açık lisanslı hazır 3B model (glb/blend) aranacak ya da kullanıcı dosya yükleyecek. Her modelin lisansı tek tek kontrol edilecek. Gönderilen örnek görüntüdeki modelin lisansı kontrol edilmedi.
+- Hazır modeli olmayan araç aynı düzeyde, parça parça modellenecek.
+- 8 araç: Togg T10X, Qashqai J11, Focus 3, Corsa D, Tiguan 2, Duster 2, ë-C3, BMW F10.
+- Kalan 7 video, yeni araç görünüşü onaylanmadan çizilmeyecek.
+
+**Hazır olanlar:** sorun metinleri, onaylı sesler ve motor/elektrik sahneleri. Bunlar değişmiyor.
+
+**Yarım deneme:** `govde-deneme.patch` gerçek ölçülü gövde, yeni jantlar ve kabartmalı far/ızgara denemesidir; yalnız Qashqai'yi çizer, ana koda alınmadı. Kullanıcı bu yolu onaylamadı; jantlar işe yarayabilir.
