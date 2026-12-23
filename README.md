@@ -479,7 +479,7 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
   - Kodları ayrı harflerle ("be em ve", "ef 30") yazmak sesi hece hece okutur; yeni bir kod eklerken önce birkaç yazımı seslendirip dinleyin.
 - Videoya yalnız en az 2 bağımsız kaynağı (farklı alan adı) olan sorunlar girer (`--min-kaynak`). `--sorunlar "wastegate|Enjeksiyonu"` ile sorunlar elle seçilir.
 - `--vurgu` verilen sözcükleri içeren sorun öne alınır ve ilk sözcük ekranda "dahil" diye yazılır. Ses -14 LUFS'a ayarlanır.
-- Çıktı `videolar/kisa/<model yolu>/` altına `.mp4` ve paylaşım metni `.txt` (YouTube başlığı, açıklama, etiketler; Instagram açıklaması).
+- Çıktı `videolar/kisa/<model yolu>/` altına `.mp4` ve paylaşım metni `.txt` (YouTube başlığı, açıklama, etiketler; Instagram açıklaması). Kullanıcıya video her zaman bu metinle birlikte verilir.
 - `--cagri "Kaydet, bu aracı almayı düşünen arkadaşına gönder"` kapanış çağrısını (ses, ekran, paylaşım metni) değiştirir; varsayılan "Kaydet, araba bakarken lazım olur".
 - piper-tts yerine `pip install 'sherpa-onnx<2'` de olur (2.x'te espeak ön yüzü yok); o zaman sherpa-onnx sürümündeki tar.bz2 `.ses_modelleri/` altına olduğu gibi açılır.
 
