@@ -45,8 +45,8 @@ function govdeMalzeme(dk, id, duzlem) {   // duzlem yoksa kapalı gövde: ne kes
   m.customProgramCacheKey = () => duzlem ? 'govde' : 'govde-kapali'; return m;
 }
 const isinMalzeme = (dk, id, isin) => new T.ShaderMaterial({transparent: true, depthWrite: false, uniforms: {...isin.uniforms, ...dk, bolge: {value: id}},
-  vertexShader: VS + 'varying vec3 n,v;varying float z;void main(){oP=position;oN=normal;vec4 w=modelMatrix*vec4(position,1.);z=w.z;vec4 p=viewMatrix*w;n=normalMatrix*normal;v=-p.xyz;gl_Position=projectionMatrix*p;}',
-  fragmentShader: sec() + `uniform vec3 renk;uniform float sinir,guc;varying vec3 n,v;varying float z;void main(){if(z<sinir)discard;${AT} vec4 hc=textureGrad(hC,hu,hx,hy);if(ha)hc=vec4(0.);float d=dot(normalize(n),normalize(v)),f=pow(1.-abs(d),2.4),k=smoothstep(.2,0.,z-sinir),c=hc.r*(d>0.?.5:.13)+(hc.g+hc.b)*.3;gl_FragColor=vec4(renk*(1.+k*1.5),clamp(.03+f*.5+c+k*.75,0.,1.)*guc);}`, side: T.DoubleSide});
+  vertexShader: VS + 'varying vec3 n,v,wq;varying float z;void main(){oP=position;oN=normal;vec4 w=modelMatrix*vec4(position,1.);z=w.z;wq=w.xyz;vec4 p=viewMatrix*w;n=normalMatrix*normal;v=-p.xyz;gl_Position=projectionMatrix*p;}',
+  fragmentShader: sec() + `uniform vec3 renk,odY;uniform vec4 odK;uniform float sinir,guc;varying vec3 n,v,wq;varying float z;void main(){if(z<sinir)discard;${AT} vec4 hc=textureGrad(hC,hu,hx,hy);if(ha)hc=vec4(0.);float d=dot(normalize(n),normalize(v)),f=pow(1.-abs(d),2.4),k=smoothstep(.2,0.,z-sinir),c=hc.r*(d>0.?.5:.13)+(hc.g+hc.b)*.3;gl_FragColor=vec4(renk*(1.+k*1.5),clamp(.03+f*.5+c+k*.75,0.,1.)*guc*mix(1.,smoothstep(odK.x,odK.y,distance(wq,odY))*smoothstep(.62,1.06,v.z/odK.z),odK.w));}`, side: T.DoubleSide});
 
 const KABUK = ['sasi', 'etek', 'kapiL', 'kapiR', 'kaput', 'arka', 'oncam', 'tavan', 'direk'];
 

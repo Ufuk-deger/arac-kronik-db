@@ -1,6 +1,7 @@
 """Kısa video (araç + motor): motor adı kısaltma, sorun seçimi, kısa metinler ve okunuş kuralları. Ses ve görüntü üretmez."""
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -171,6 +172,23 @@ class ZenginSablonTest(unittest.TestCase):
         self.assertEqual(sk.kusurlar("Bemve efon alacaksan", "ben ve efon alacaksan", [], ["Bemve"]), [])
         self.assertTrue(sk.kusurlar("Bemve efon alacaksan", "be em ve efon alacaksan", [], ["Bemve"]))
         self.assertEqual(sk.sozcukler("2008, 40 bin"), ["iki", "bin", "sekiz", "kırk", "bin"])
+
+    def test_ses_kontrolu_turkce_yazim_farklarini_kabul_eder(self):
+        import ses_kontrol as sk
+        self.assertEqual(sk.kusurlar("Ford Fokus alacaksan", "fort focus alacaksan", [], ["Ford", "Fokus"]), [])
+        self.assertEqual(sk.kusurlar("Togun te on iks modelini", "togun t on iks modelini", [], ["te on iks"]), [])
+        self.assertTrue(sk.kusurlar("Togun te on iks modelini", "togun ti ten eks modelini", [], ["te on iks"]))
+
+    def test_seslendirme_siniri_asilinca_istek_gonderilmez(self):
+        import seslendirme as gses
+        with tempfile.TemporaryDirectory() as k:
+            sayac = Path(k) / "kullanim.json"
+            self.assertEqual(gses.kullanim_ekle(100, sayac, "2026-01"), 100)
+            self.assertEqual(gses.kullanim_ekle(50, sayac, "2026-01"), 150)
+            self.assertEqual(gses.kullanim_ekle(10, sayac, "2026-02"), 10)   # yeni ay sıfırdan başlar
+            with self.assertRaises(SystemExit):
+                gses.kullanim_ekle(gses.SINIR, sayac, "2026-01")
+            self.assertEqual(json.loads(sayac.read_text(encoding="utf-8"))["2026-01"], 150)
 
     def test_ikon_turu(self):
         import video_ogeler as vo

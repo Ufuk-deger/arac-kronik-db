@@ -17,7 +17,9 @@ import numpy as np
 KOK = Path(__file__).resolve().parent.parent
 MODEL = "sherpa-onnx-omnilingual-asr-1600-languages-1B-ctc-int8-2025-11-12"
 KLASOR = KOK / ".ses_modelleri" / MODEL
-ESDEGER = {"egea": ("ege", "egeye", "egeya")}   # tanıyıcının doğru okunuşu yazma biçimi (sondaki -ea'yı -ee duyuyor)
+ESDEGER = {"egea": ("ege", "egeye", "egeya"),   # tanıyıcının doğru okunuşu yazma biçimi (sondaki -ea'yı -ee duyuyor)
+           "ford": ("fort",), "fokus": ("focus",),   # sondaki d, f'den önce Türkçede t'ye kayar; 'focus' yalnız İngilizce yazım
+           "te": ("t",), "iks": ("x",)}   # harf adını tanıyıcı bazen tek harfle yazıyor
 # 'v' önündeki m ile n aynı duyulur; tanıyıcı sözlükte olmayan 'Bemve'yi böyle yazıyor. 'be em ve' gibi harf harf okuma buna uymaz, yine yakalanır.
 IKILI_ESDEGER = {"bemve": r"\b[bd]e[nm] ?ve\b"}
 DURAK_SN = 0.22       # noktalama olmayan yerde bundan uzun sessizlik takılma sayılır

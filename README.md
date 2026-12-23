@@ -466,6 +466,9 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
     Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
   - Rakamlar sese yazıyla gönderilir; 1.5 "bir buçuk" okunur.
+  - Kancada iki kod ya da ad yan yana gelip yapışmamalı: "Togg T10X" yerine "Togg'un T10X modelini" ("togun te on iks"), "Volkswagen Tiguan" yerine yalnız "Tiguan" (beş okumada da bozuk çıktı).
+- **Google kullanım sınırı:** Chirp 3 HD her ay ilk 1 milyon karaktere kadar ücretsizdir. `seslendirme.py` gönderdiği her karakteri `.seslendirme/kullanim.json` içinde
+  aya göre sayar (yeniden okutmalar dahil) ve `SINIR` (500.000) aşılacaksa isteği göndermeden durur. Sayaç yalnız bu kopyayı bilir; kesin rakam Google Cloud panelindedir. Bir video yaklaşık 700-1.500 karakterdir.
 - **Otomatik ses kontrolü** (`scripts/ses_kontrol.py`): Google sesiyle üretilen her cümle bir konuşma tanıma modeline dinletilir. Yanlış okunan
   ad ya da noktalama olmayan yerde duraklama varsa cümle yeniden okutulur; 5 okumada düzelmezse video üretilmez. Model kurulumu dosyanın başında
   yazar (1 GB, git dışı); `--kontrolsuz` kontrolü atlar. Tonlamanın doğallığını ölçmez.
@@ -486,6 +489,12 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
 yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan soruna dalar. `--renk mavi` (varsayılan) zemini mavi tutar, risk rengi etikette, km cetvelinde
 ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (kırmızı yüksek, sarı orta, yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
 
+- **Arıza gerçek yerinde gösterilir (kullanıcı kuralı):** parça tek başına havada durmaz. Gövde dosyasında `takim` varsa arabanın içine çalışan bir motor (ya da elektrikli aktarma) kurulur;
+  kamera motora yaklaşır, önündeki parçalar silinir, arızalı yer kesitle açılır ve arıza orada canlanır. Halka ve çizgi parçanın adını yazar.
+  - `motor.js` motor, turbo, şanzıman ve soğutma parçaları (her biri kendi kesit düzlemi olan bir modül) · `ariza.js` motor arıza sahneleri · `elektrik.js` elektrikli araç ve sahneleri · `etki.js` damla, akış, duman, çatlak.
+  - `takim`: `yakit` ("dizel"/"benzin"), `zincir`, `egzoz: "on"` (turbo öne bakan motor), `yon: "boyuna"` (arkadan itişli), `elektrikliPompa`, `filtre`; elektriklide `elektrik` ("on"/"arka" motor) ve `soket` (şarj girişinin yeri).
+  - Sahne `kisa_metinler.json` kaydındaki `parca` ile seçilir: termostat, pompa, valf, zincir, zinciruzama, yagzincir, yag, kapak, yageksiltme, yatak, enjektor, pul, egr, hortum, turboyag, turbo, dpf, act, kanguru, vites, vitesisi; elektriklide enerji, obc, aku12, aku, sarj, emotor, secici.
+  - Yerleşim tipiktir, motorun birebir ölçüsü değildir. Kapanıştaki "temsilî" satırı kalır.
 - Dosyalar: `isleme.js` (her kare 2-14, yüksek kalitede 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
   `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; `akis.js` bu değerleri kullanır.
 - Süre: 4 çekirdekte video saniyesi başına yaklaşık 10 saniye (50 saniyelik video 8-9 dakika). `KALITE=yuksek` eski, yaklaşık 3 kat yavaş ayardır; fark gözle zor seçilir.
@@ -494,7 +503,7 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
 - Kurulum: `cd scripts/tema && npm install` (three.js ve Archivo yazı tipi). Chromium ve Playwright gerekir. Araba modeli ilk çalıştırmada `.tema_modelleri/` altına iner.
 - Sorunun parçası başlığından seçilir (`akis_tema.py`: `PARCA_DESEN`, sonra `IKON_PARCA`; `kisa_metinler.json` kaydındaki `parca` alanı ikisinden önce gelir); parçaların 3B hali `scripts/tema/parcalar.js` içindedir.
 - Araba temsilîdir, videodaki modelin kendisi değildir. Model "Car Concept" (Eric Chadwick / DGG) CC BY 4.0 lisanslıdır; kapanıştaki atıf satırı bu yüzden kalmalıdır.
-- **Araca benzeyen gövde:** `data/video_govde/<marka>/<model>.json` varsa genel araba yerine o aracın ayırt edici hatlarını taşıyan, sade ve tombul bir çizgi film gövdesi kullanılır (Duster, BMW F10, ë-C3).
+- **Araca benzeyen gövde:** `data/video_govde/<marka>/<model>.json` varsa genel araba yerine o aracın ayırt edici hatlarını taşıyan, sade ve tombul bir çizgi film gövdesi kullanılır (Duster, BMW F10, ë-C3, Togg T10X, Qashqai, Focus 3, Corsa D, Tiguan). Beş kapılı araçların ortak yanı `cizimler.js` içindeki `ortak` ile, ölçüleri gövde dosyasındaki `hat` alanıyla çizilir.
   Kullanıcı kararı: gerçekçi ayrıntı aranmaz, bakan hangi araç olduğunu anlasın yeter; ızgara, far, stop ve direk biçimi gibi 3-4 belirgin hat yeterlidir.
   Dosyada metre cinsinden yan profil, üst görünüş, kesit ve dingil ölçüleri durur; `govde_uret.py` bunlardan yüzeyi üretir (birkaç saniye, sonuç `.tema_modelleri/` altında saklanır).
   Cam, far, ızgara, kaplama ve kapı çizgileri `scripts/tema/cizimler.js` içinde yan/ön/arka/üst görünüşe çizilir, `govde.js` bunları gövdeye giydirir. Marka amblemi çizilmez.

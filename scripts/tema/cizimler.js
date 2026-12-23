@@ -6,6 +6,23 @@ const dik = (x0, y0, x1, y1) => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], yuvar 
 /** Köşeleri yuvarlatılmış çokgen */
 const yumus = (p, tur = 3) => { for (; tur--;) p = p.flatMap((a, i) => { const b = p[(i + 1) % p.length]; return [[a[0] * .8 + b[0] * .2, a[1] * .8 + b[1] * .2], [a[0] * .2 + b[0] * .8, a[1] * .2 + b[1] * .8]]; }); return p; };
 
+const PLAKA = (h, g, y) => { h.boya(g, yuvar(-.33, y, .33, y + .125, .02), {...BEYAZ, v: 0, iz: .014}); h.yazi(g, 0, y + .026, .103, 'CARONIC', '#10131c'); }, KRM = {r: '#e2231a', p: .3, v: .6, stop: 1, iz: 0}, ISK = {...BEYAZ, far: 1, iz: 0};
+/** Beş kapılı araçların ortak yanı: parça sınırları, camlar, kapı çizgileri, alt kaplama. Ölçüler gövde dosyasındaki 'hat' alanından gelir; burun ve arka her araca özeldir. */
+function ortak(h, t) {
+  const {on, arka, y: ay, yuva} = t.aks, k = t.kemer, tp = t.tepe, o = t.hat, C = .014, b = o.burun, zf = on + .5, us = tp - .11, alt = o.kaplama;
+  h.parca('yan', dik(-2.3, 0, -.9, tp - .07), 'arka'); h.parca('yan', dik(zf, 0, 2.4, b), 'etek'); h.parca('yan', [[2.4, b - .02], [zf, b - .02], [1.03, k - .02], [1.03, k + .28], [2.4, k + .28]], 'kaput');
+  h.parca('yan', [[1.06, k + .06], [.85, k + .06], [.85, 2.2], [-2.3, 2.2], [-2.3, us], [-1.2, us - .02], [-1.1, k + .06]], 'direk'); h.parca('yan', [[1.4, k + .06], [.8, k + .06], [.3, us], [.3, 2.2], [1.4, 2.2]], 'oncam'); h.parca('yan', dik(-2.3, tp - .06, .5, 2.2), 'tavan');
+  h.parca('yan', [[.7, .38], [.74, k * .62], [.85, k * .85], [.87, k + .08], [.34, us], [-.93, us], [-1.08, us - .16], [-1.03, k], [-.72, k * .78], [-.58, k * .62], [-.55, .38]], 'kapi');
+  h.parca('on', dik(0, 0, 1.2, b), 'etek'); h.parca('on', dik(0, b, 1.2, 2.2), 'kaput'); h.parca('arka', dik(0, 0, 1.2, 2.2), 'arka'); h.parca('arka', dik(0, tp - .06, 1.2, 2.2), 'tavan');
+  h.parca('ust', dik(-2.3, 0, .32, 1.2), 'tavan'); h.parca('ust', dik(-2.3, 0, arka - .42, 1.2), 'arka'); h.parca('ust', dik(on + .72, 0, 2.5, 1.2), 'etek'); h.parca('ust', dik(1.05, 0, on + .72, 1.2), 'kaput'); h.parca('ust', [[1.14, 0], [1.1, .5], [1.03, .9], [1.0, 1.2], [.32, 1.2], [.32, 0]], 'oncam');
+  h.boya('yan', [[2.4, 0], [2.4, alt], [-2.3, alt + .03], [-2.3, 0]], {...SIYAH, iz: C}); for (const z of [on, arka]) h.boya('yan', cember(z, ay, yuva + o.yay), {...SIYAH, iz: C});
+  h.hat('yan', [[.73, alt], [.76, k * .64], [.85, k * .86], [.87, k + .06]], C, o.hat); h.hat('yan', [[-.16, alt], [-.16, k + .06]], C, o.hat); h.hat('yan', [[-1.06, k + .05], [-.9, k * .86], [-.64, k * .7]], C, o.hat); h.hat('yan', [[zf - .05, k * .8], [.9, k * .79], [-.9, k * .82], [arka - .4, k * .85]], C, o.hat, .5);
+  h.boya('yan', yumus(o.cam, 2), {...PARLAK, iz: C}); for (const q of [o.c1, o.c2, o.c3]) if (q) h.boya('yan', yumus(q, 2), {...CAM, iz: 0});
+  h.boya('on', dik(0, k + .07, 1.2, 2.2), {...PARLAK, iz: 0}); for (const g of ['on', 'arka']) h.boya(g, [[0, 0], [1.2, 0], [1.2, alt], [0, alt]], {...SIYAH, iz: C});
+  const [a0, a1] = o.acam; h.boya('arka', yumus([[-.76, a0], [.76, a0], [.64, a1], [-.64, a1]]), {...PARLAK, iz: C}); h.boya('arka', yumus([[-.69, a0 + .035], [.69, a0 + .035], [.58, a1 - .035], [-.58, a1 - .035]]), {...CAM, iz: 0});
+  h.boya('ust', [[1.12, -1], [1.08, -.5], [1.11, 0], [1.08, .5], [1.0, .88], [.4, .72], [.36, 0], [.4, -.72], [1.0, -.88]], {...PARLAK, iz: C}); h.boya('ust', yumus([[1.03, 0], [1.0, .5], [.93, .74], [.46, .62], [.43, 0], [.46, -.62], [.93, -.74], [1.0, -.5]], 2), {...CAM, iz: 0}); h.hat('ust', [[on + .68, .5], [1.55, .56], [1.18, .62]], C, o.hat, .6);
+}
+
 export const CIZIM = {
   duster(h, t) {
     const {on, arka, y: ay, yuva} = t.aks, C = .014;
@@ -85,5 +102,40 @@ export const CIZIM = {
     h.boya('arka', yuvar(.54, .96, 1.3, 1.28, .04), {...PARLAK, iz: C}); h.boya('arka', yuvar(.58, 1.0, .64, 1.24, .02), STOP); for (const y of [1.0, 1.185]) h.boya('arka', yuvar(.68, y, 1.3, y + .055, .015), STOP); h.boya('arka', yuvar(-.33, .7, .33, .83, .02), {...BEYAZ, v: 0, iz: C}); h.yazi('arka', 0, .727, .105, 'CARONIC', '#10131c'); h.yazi('arka', 0, 1.06, .15, 'ë-C3', '#ffffff');
     // ---- üst
     h.boya('ust', dik(-1.62, -1.2, .4, 1.2), {...TAVAN, iz: C}); h.boya('ust', [[1.14, -1], [1.1, -.5], [1.13, 0], [1.1, .5], [1.02, .9], [.42, .74], [.38, 0], [.42, -.74], [1.02, -.9]], {...PARLAK, iz: C}); h.boya('ust', yumus([[1.05, 0], [1.02, .5], [.95, .76], [.48, .64], [.45, 0], [.48, -.64], [.95, -.76], [1.02, -.5]], 2), {...CAM, iz: 0}); h.hat('ust', [[1.9, .52], [1.5, .56], [1.2, .6]], C, HAT, .6);
+  },
+  /** Elektrikli SUV: boydan boya ince ışık çizgisi, lale desenli kapalı ızgara, arkada tek parça stop. */
+  t10x(h, t) {
+    ortak(h, t); const C = .014; h.boya('yan', yuvar(1.72, .93, 2.5, 1.1, .04), {...PARLAK, iz: C}); h.boya('yan', yuvar(1.74, 1.065, 2.5, 1.095, .012), ISK); h.boya('yan', yuvar(-2.5, 1.0, -1.66, 1.13, .04), {...PARLAK, iz: C}); h.boya('yan', yuvar(-2.5, 1.045, -1.7, 1.085, .014), KRM);
+    h.boya('on', yumus([[-.52, .6], [.52, .6], [.6, .82], [.5, 1.03], [-.5, 1.03], [-.6, .82]], 2), {...PARLAK, iz: C}); for (let j = 0; j < 4; j++) for (let i = 0; i < 6; i++) { const x = .045 + i * .088 + (j % 2 ? .044 : 0), y = .67 + j * .09; if (x > .5) continue; h.boya('on', [[x, y - .032], [x + .016, y], [x, y + .036], [x - .016, y]], {...GUMUS, iz: 0}); }
+    h.boya('on', yuvar(.56, .9, 1.3, 1.06, .04), {...PARLAK, iz: C}); for (const x of [.64, .79, .94]) h.boya('on', yuvar(x, .935, x + .11, 1.02, .02), {...BEYAZ, far: .8, iz: 0}); h.boya('on', yuvar(-1.3, 1.075, 1.3, 1.105, .012), ISK); h.boya('on', yuvar(.74, .52, .8, .76, .02), {...BEYAZ, far: .5, iz: 0}); PLAKA(h, 'on', .37);
+    h.boya('arka', yuvar(-1.3, 1.0, 1.3, 1.14, .04), {...PARLAK, iz: C}); h.boya('arka', yuvar(-1.3, 1.05, 1.3, 1.09, .014), KRM); for (const x of [.68, .8]) h.boya('arka', yuvar(x, 1.02, x + .08, 1.12, .015), KRM); PLAKA(h, 'arka', .62); h.yazi('arka', 0, .86, .14, 'T10X', '#ffffff');
+  },
+  /** V biçimli krom ızgara, bumerang far ve stop */
+  qashqai(h, t) {
+    ortak(h, t); const C = .014; h.boya('yan', yumus([[2.5, .86], [2.5, 1.06], [1.8, 1.09], [1.56, 1.1], [1.78, .92]], 2), {...PARLAK, iz: C}); h.boya('yan', [[2.5, 1.015], [1.72, 1.06], [1.72, 1.085], [2.5, 1.045]], ISK); h.boya('yan', yumus([[-2.5, .96], [-2.5, 1.2], [-1.66, 1.18], [-1.42, 1.14], [-1.64, 1.0]], 2), {...KRM, iz: C});
+    h.boya('on', yumus([[-.44, 1.0], [.44, 1.0], [.26, .6], [-.26, .6]], 2), {...SIYAH, iz: C}); for (const y of [.7, .78, .86]) h.boya('on', dik(0, y, .3, y + .016), {r: '#3a3f4c', p: .5, iz: 0}); h.boya('on', [[.47, 1.02], [.33, 1.02], [.15, .66], [0, .66], [0, .575], [.25, .575]], {...GUMUS, iz: C}); h.boya('on', [[-.47, 1.02], [-.33, 1.02], [-.15, .66], [0, .66], [0, .575], [-.25, .575]], {...GUMUS, iz: C}); h.boya('on', cember(0, .87, .075), {...GUMUS, iz: C});
+    h.boya('on', yumus([[.5, .84], [.5, .97], [.8, 1.04], [1.3, 1.07], [1.3, .9], [.8, .82]], 2), {...PARLAK, iz: C}); h.boya('on', [[.53, .87], [.56, .955], [.8, 1.015], [1.3, 1.045], [1.3, 1.015], [.82, .985], [.62, .935], [.6, .87]], ISK); h.boya('on', cember(.8, .905, .052), {...BEYAZ, far: .9, iz: 0}); h.boya('on', cember(.95, .925, .04), {...BEYAZ, far: .7, iz: 0}); h.boya('on', cember(.8, .56, .05), {...BEYAZ, far: .5, iz: C}); PLAKA(h, 'on', .4);
+    h.boya('arka', yumus([[.5, 1.0], [.48, 1.12], [.8, 1.2], [1.3, 1.2], [1.3, .96], [.86, .96]], 2), {...KRM, iz: C}); h.boya('arka', [[.54, 1.05], [.8, 1.1], [1.3, 1.11], [1.3, 1.08], [.82, 1.065], [.6, 1.03]], {r: '#ffd6cf', p: .3, stop: .6, iz: 0}); PLAKA(h, 'arka', .74); h.yazi('arka', 0, 1.02, .1, 'QASHQAI', '#4b5468');
+  },
+  /** Altıgen krom ızgara, ince farlar, yana uzanan sivri stop */
+  focus(h, t) {
+    ortak(h, t); const C = .013; h.boya('yan', yumus([[2.5, .78], [2.5, .95], [1.8, .97], [1.45, .99], [1.7, .85]], 2), {...PARLAK, iz: C}); h.boya('yan', yuvar(1.72, .8, 2.5, .825, .01), ISK); h.boya('yan', yumus([[-2.5, .8], [-2.5, 1.14], [-1.62, 1.12], [-1.2, 1.06], [-1.5, .88]], 2), {...KRM, iz: C});
+    const alt = k => yumus([[-.47, .97], [.47, .97], [.53, .84], [.36, .5], [-.36, .5], [-.53, .84]].map(([x, y]) => [x * k, .74 + (y - .74) * k]), 1); h.boya('on', alt(1.07), {...GUMUS, iz: C}); h.boya('on', alt(.95), {r: '#0c0e14', p: .5, iz: 0}); for (let i = 0; i < 5; i++) { const y = .56 + i * .078, w = .33 + i * .036; h.boya('on', yuvar(-w, y, w, y + .026, .01), {...GUMUS, iz: 0}); }
+    h.boya('on', yumus([[.54, .8], [.55, .9], [.85, .96], [1.3, .98], [1.3, .82], [.8, .76]], 2), {...PARLAK, iz: C}); h.boya('on', cember(.72, .855, .048), {...BEYAZ, far: 1, iz: 0}); h.boya('on', cember(.86, .875, .042), {...BEYAZ, far: .8, iz: 0}); h.boya('on', [[.58, .8], [.8, .775], [1.3, .835], [1.3, .855], [.8, .797], [.6, .82]], ISK); h.boya('on', yumus([[.66, .4], [.98, .46], [.96, .6], [.74, .54]], 2), {...SIYAH, iz: C}); h.boya('on', cember(.82, .5, .04), {...BEYAZ, far: .5, iz: 0}); PLAKA(h, 'on', .35);
+    h.boya('arka', yumus([[.66, .84], [.58, 1.04], [.9, 1.13], [1.3, 1.16], [1.3, .82], [.9, .8]], 2), {...KRM, iz: C}); h.boya('arka', yumus([[.8, .93], [.76, 1.02], [1.0, 1.06], [1.02, .95]], 2), {r: '#ffe1dc', p: .3, iz: 0}); PLAKA(h, 'arka', .64); h.yazi('arka', 0, .93, .12, 'FOCUS', '#4b5468');
+  },
+  /** Yuvarlak hatlı küçük hatchback: iri badem farlar, krom çubuklu dar ızgara, köşede dikey stop */
+  corsa(h, t) {
+    ortak(h, t); const C = .013; h.boya('yan', yumus([[2.4, .74], [2.4, 1.0], [1.62, 1.03], [1.3, 1.05], [1.5, .86]], 2), {...PARLAK, iz: C}); h.boya('yan', cember(1.66, .92, .06), {...BEYAZ, far: .7, iz: 0}); h.boya('yan', yumus([[-2.4, .9], [-2.4, 1.36], [-1.4, 1.34], [-1.3, 1.18], [-1.46, .94]], 2), {...KRM, iz: C});
+    h.boya('on', yumus([[-.4, .77], [.4, .77], [.36, .91], [-.36, .91]], 2), {...SIYAH, iz: C}); h.boya('on', yuvar(-.42, .825, .42, .865, .018), {...GUMUS, iz: C}); h.boya('on', yumus([[-.56, .36], [.56, .36], [.46, .6], [-.46, .6]], 2), {...SIYAH, iz: C}); for (const y of [.44, .52]) h.boya('on', dik(0, y, .47, y + .014), {r: '#3a3f4c', p: .5, iz: 0});
+    h.boya('on', yumus([[.46, .7], [.48, .86], [.72, 1.0], [1.3, 1.05], [1.3, .78], [.76, .66]], 2), {...PARLAK, iz: C}); h.boya('on', cember(.66, .82, .085), {...BEYAZ, far: 1, iz: 0}); h.boya('on', cember(.66, .82, .045), {r: '#cfe0ff', p: .2, v: .6, far: .6, iz: 0}); h.boya('on', cember(.86, .87, .065), {...BEYAZ, far: .8, iz: 0}); h.boya('on', cember(.79, .46, .062), {...SIYAH, iz: C}); h.boya('on', cember(.79, .46, .045), {...BEYAZ, far: .5, iz: 0}); PLAKA(h, 'on', .63 - .0);
+    h.boya('arka', yumus([[.78, .92], [.72, 1.12], [.8, 1.36], [1.3, 1.36], [1.3, .9]], 2), {...KRM, iz: C}); h.boya('arka', cember(.92, 1.06, .06), {r: '#ffe1dc', p: .3, iz: 0}); PLAKA(h, 'arka', .72); h.yazi('arka', 0, .98, .12, 'CORSA', '#4a3a08');
+  },
+  /** Köşeli SUV: farlarla birleşen yatay krom ızgara, dikdörtgen stop */
+  tiguan(h, t) {
+    ortak(h, t); const C = .014; h.boya('yan', yuvar(1.78, .89, 2.5, 1.09, .03), {...PARLAK, iz: C}); h.boya('yan', yuvar(1.82, .91, 2.5, .94, .012), ISK); h.boya('yan', yuvar(-2.5, .98, -1.64, 1.2, .03), {...KRM, iz: C}); h.boya('yan', yuvar(-2.5, 1.07, -1.68, 1.1, .01), {r: '#ffb0a4', p: .3, stop: 1, iz: 0}); h.boya('yan', yuvar(-.52, .5, .66, .53, .012), {...GUMUS, iz: 0});
+    h.boya('on', yuvar(-1.3, .885, 1.3, 1.095, .03), {...PARLAK, iz: C}); for (const y of [.915, .985, 1.055]) h.boya('on', yuvar(-.54, y, .54, y + .024, .008), {...GUMUS, iz: 0}); h.boya('on', cember(0, .99, .085), {...GUMUS, iz: C}); h.boya('on', cember(0, .99, .066), {...PARLAK, iz: 0}); h.boya('on', yuvar(.6, .905, 1.3, .932, .01), ISK); for (const x of [.63, .81]) h.boya('on', yuvar(x, .955, x + .14, 1.065, .02), {...BEYAZ, far: .9, iz: 0}); h.boya('on', yuvar(.6, .905, .626, 1.07, .01), ISK);
+    h.boya('on', yumus([[-.62, .5], [.62, .5], [.5, .74], [-.5, .74]], 2), {...SIYAH, iz: C}); h.boya('on', yuvar(-.6, .52, .6, .545, .01), {...GUMUS, iz: 0}); h.boya('on', yumus([[.72, .52], [1.0, .56], [.98, .74], [.78, .72]], 2), {...SIYAH, iz: C}); h.boya('on', cember(.87, .64, .042), {...BEYAZ, far: .5, iz: 0}); PLAKA(h, 'on', .58);
+    h.boya('arka', yuvar(.54, .97, 1.3, 1.2, .03), {...KRM, iz: C}); h.boya('arka', [[.58, 1.0], [.58, 1.17], [.61, 1.17], [.61, 1.03], [1.3, 1.03], [1.3, 1.0]], {r: '#ffb0a4', p: .3, stop: 1, iz: 0}); h.boya('arka', yuvar(-.62, .5, .62, .53, .012), {...GUMUS, iz: 0}); PLAKA(h, 'arka', .72); h.yazi('arka', 0, 1.02, .11, 'TIGUAN', '#ffffff');
   },
 };

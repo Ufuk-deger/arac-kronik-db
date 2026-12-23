@@ -324,5 +324,131 @@
     "ses": "on iki volt akü için geri çağırma. Önden çarpmada akünün bağlantısı kopabiliyor. Aracın kapsamda olup olmadığını şasi numarasıyla sorgulayın.",
     "ikon": "aku",
     "parca": "aku"
+  },
+  "enerji-sistemi-arizasi-uyarisi-yolda-kalma@togg/t10x": {
+    "baslik": "Enerji sistemi arızası",
+    "satir": "Uyarı yanar, araç yolda kalabilir",
+    "ses": "enerji sistemi arızası. Uyarı şarjda ya da sürüşte çıkıyor, ekranlar kapanıp açılıyor. Bazı araçlar bu yüzden yolda kalıyor.",
+    "ikon": "uyari",
+    "parca": "enerji"
+  },
+  "ac-sarj-kesiliyor-ya-da-baslamiyor-obc-arizasi@togg/t10x": {
+    "baslik": "Araç üstü şarj cihazı",
+    "satir": "Yavaş şarj birkaç saniyede kesilir",
+    "ses": "araç üstü şarj cihazı. Evde ya da yavaş istasyonda şarj birkaç saniye sonra kesiliyor. Bu durumda araç yalnızca hızlı şarj alıyor.",
+    "ikon": "aku",
+    "parca": "obc"
+  },
+  "arac-calismiyor-guc-kesiliyor-12v-aku-ve-sarj-arizalari@togg/t10x": {
+    "baslik": "12 volt akü",
+    "satir": "Akü erken biter, araç çalışmaz",
+    "ses": "on iki volt akü. Bu küçük akü erken bitince araç çalışmıyor ya da kilitli kalıyor. Sürüşte güç kesilmesi yaşayanlar da var.",
+    "ikon": "aku",
+    "parca": "aku12"
+  },
+  "sarj-baslamiyor-soket-kilitli-kaliyor-ekran-donuyor@togg/t10x": {
+    "baslik": "Şarj başlamıyor",
+    "satir": "Soket kilitli kalabiliyor",
+    "ses": "şarjın başlamaması. Kablo takılı olduğu halde şarj başlamıyor. Bazen de soket kilitli kalıyor.",
+    "ikon": "aku",
+    "parca": "sarj"
+  },
+  "enjektor-arizasi@nissan/qashqai-2014": {
+    "baslik": "Enjektör arızası",
+    "satir": "Rölantide titreme, siyah duman",
+    "ses": "enjektör arızası. Rölantide titreme, siyah duman ve güç kaybı yapıyor. Kalitesiz yakıt arızayı hızlandırıyor.",
+    "ikon": "damla",
+    "parca": "enjektor"
+  },
+  "egr-valfi-tikanmasi@nissan/qashqai-2014": {
+    "baslik": "EGR valfi tıkanması",
+    "satir": "Çekiş düşer, arıza lambası yanar",
+    "ses": "EGR valfi tıkanması. Valf kurumla tıkanınca araç çekişten düşüyor, arıza lambası yanıyor. Rölanti düzensizleşiyor, motor stop edebiliyor.",
+    "ikon": "uyari",
+    "parca": "egr"
+  },
+  "turbo-basinc-hortumu-patlamasi-ve-turbo-arizasi@nissan/qashqai-2014": {
+    "baslik": "Turbo basınç hortumu",
+    "satir": "Hortum yarılır, araç güçten düşer",
+    "ses": "turbo basınç hortumu. Hortum yarılınca ıslık sesi geliyor ve araç güçten düşüyor. Turbodan yağ da sızabiliyor.",
+    "ikon": "uyari",
+    "parca": "hortum"
+  },
+  "turbo-yag-besleme-suzgecinin-tikanmasi@ford/focus-3": {
+    "baslik": "Turbonun yağ süzgeci",
+    "satir": "Tıkanırsa turbo yağsız kalır",
+    "ses": "turbonun yağ süzgeci. Süzgeç tıkanınca turbo yağsız kalıyor ve yatağı dağılıyor. Islık sesi ya da mavi duman varsa dikkat.",
+    "ikon": "damla",
+    "parca": "turboyag"
+  },
+  "enjektor-pulu-kacagi-ve-karbonlasma@ford/focus-3": {
+    "baslik": "Enjektör pulu kaçağı",
+    "satir": "Enjektör çevresinde kurum birikir",
+    "ses": "enjektör pulu kaçağı. Pul kaçırınca enjektörün çevresinde siyah kurum birikiyor. Motordan is kokusu ya da tıkırtı geliyorsa dikkat.",
+    "ikon": "damla",
+    "parca": "pul"
+  },
+  "partikul-filtresi-dpf-tikanmasi@ford/focus-3": {
+    "baslik": "Partikül filtresi tıkanması",
+    "satir": "Uyarı yanar, motor gücü kısar",
+    "ses": "partikül filtresi tıkanması. Uyarı yanıyor ve motor gücü kısıyor. Filtre sık sık kendini temizlemeye çalışıyor, yakıt tüketimi artıyor.",
+    "ikon": "uyari",
+    "parca": "dpf"
+  },
+  "turbo-arizasi@opel/corsa-d": {
+    "baslik": "Turbo arızası",
+    "satir": "Güç düşer, ıslık sesi gelir",
+    "ses": "turbo arızası. Motorun gücü düşüyor, turbodan ıslık sesi geliyor. Değişimden sonra tekrarlayabiliyor, parçası da pahalı.",
+    "ikon": "uyari",
+    "parca": "turbo"
+  },
+  "egr-valfi-tikanmasi@opel/corsa-d": {
+    "baslik": "EGR valfi tıkanması",
+    "satir": "Çekiş düşer, rölantide stop edebilir",
+    "ses": "EGR valfi tıkanması. Valf kurum tutunca araç çekişten düşüyor, arıza lambası yanıyor. Motor rölantide stop edebiliyor.",
+    "ikon": "uyari",
+    "parca": "egr"
+  },
+  "partikul-filtresi-dpf-tikanmasi-yaga-yakit-karismasi@opel/corsa-d": {
+    "baslik": "Partikül filtresi tıkanması",
+    "satir": "Yakıt motor yağına karışabilir",
+    "ses": "partikül filtresi tıkanması. Filtre kendini temizleyemeyince yakıt motor yağına karışıyor. Yağ seviyesi yükseliyorsa dikkat.",
+    "ikon": "damla",
+    "parca": "dpf"
+  },
+  "triger-zinciri-uzamasi@opel/corsa-d": {
+    "baslik": "Triger zinciri uzaması",
+    "satir": "Soğuk çalıştırmada metalik ses gelir",
+    "ses": "triger zinciri uzaması. Soğuk çalıştırmada metalik bir zincir sesi geliyor. Yağ bakımı geciken araçlarda daha sık görülüyor.",
+    "ikon": "zincir",
+    "parca": "zinciruzama"
+  },
+  "yag-eksiltme-ve-dusuk-yag-uyarisi@volkswagen/tiguan-2016": {
+    "baslik": "Yağ eksiltme",
+    "satir": "Bakım gelmeden yağ uyarısı yanar",
+    "ses": "yağ eksiltme. Bakım zamanı gelmeden düşük yağ uyarısı yanıyor. İki bin kilometrede bir yağ ekleyenler var.",
+    "ikon": "damla",
+    "parca": "yageksiltme"
+  },
+  "dusuk-devirde-sarsinti-kanguru-etkisi@volkswagen/tiguan-2016": {
+    "baslik": "Düşük devirde sarsıntı",
+    "satir": "Manuel vitesli, 2020 öncesi araçlarda",
+    "ses": "düşük devirde sarsıntı. Manuel vitesli araç düşük devirde ileri geri sarsılıyor. Daha çok ilk yıllarda üretilen araçlarda görülüyor.",
+    "ikon": "uyari",
+    "parca": "kanguru"
+  },
+  "dusuk-devirde-titresim-act-silindir-kapatma@volkswagen/tiguan-2016": {
+    "baslik": "Silindir kapatma titreşimi",
+    "satir": "Düşük devirde hırıltılı titreme",
+    "ses": "silindir kapatma sistemi. Motor iki silindire geçince düşük devirde hırıltılı bir titreme oluyor. Sistem devreden çıkınca titreme kesilebiliyor.",
+    "ikon": "uyari",
+    "parca": "act"
+  },
+  "kalkista-tekleme-sanziman-isinmasi-ve-yag-eksiltme@volkswagen/tiguan-2016": {
+    "baslik": "Kalkışta tekleme",
+    "satir": "Şanzıman ısınabiliyor",
+    "ses": "kalkışta tekleme. Araç kalkarken tekliyor ve gaz kesiyor. Şanzımanın ısındığı araçlar da var.",
+    "ikon": "sicaklik",
+    "parca": "vitesisi"
   }
 }

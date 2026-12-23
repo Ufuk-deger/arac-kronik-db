@@ -71,5 +71,115 @@
       "elektrikliaraç",
       "kroniksorun"
     ]
+  },
+  "togg-t10x": {
+    "yol": "togg/t10x-2023-gunumuz",
+    "motorlar": [
+      "Elektrik"
+    ],
+    "model": "T10X",
+    "motor": "Elektrikli, 52 ve 88 kWh",
+    "yil": "2023–günümüz",
+    "kanca": "Togg'un T10X modelini alacaksan, önce şu {sayi} soruna bak.",
+    "sorunlar": [
+      "Enerji Sistemi",
+      "OBC",
+      "12V akü",
+      "Şarj başlamıyor"
+    ],
+    "hashtag": [
+      "togg",
+      "t10x",
+      "elektrikliaraç",
+      "kroniksorun"
+    ]
+  },
+  "nissan-qashqai-15-dizel": {
+    "yol": "nissan/qashqai-2014-2021",
+    "motorlar": [
+      "K9K"
+    ],
+    "model": "Qashqai",
+    "motor": "1.5 dCi dizel",
+    "yil": "2014–2021",
+    "sorun_adi": "motor sorunu",
+    "kanca": "1.5 dizel Nissan Qashqai alacaksan, önce şu {sayi} motor sorununa bak.",
+    "sorunlar": [
+      "Enjektör",
+      "EGR",
+      "basınç hortumu"
+    ],
+    "hashtag": [
+      "nissan",
+      "qashqai",
+      "dizel",
+      "kroniksorun"
+    ]
+  },
+  "ford-focus-3-16-dizel": {
+    "yol": "ford/focus-3-2011-2018",
+    "motorlar": [
+      "1.6 TDCi"
+    ],
+    "model": "Focus 3",
+    "motor": "1.6 TDCi dizel",
+    "yil": "2011–2018",
+    "sorun_adi": "motor sorunu",
+    "kanca": "1.6 dizel Ford Focus alacaksan, önce şu {sayi} motor sorununa bak.",
+    "sorunlar": [
+      "Turbo yağ",
+      "Enjektör pulu",
+      "DPF"
+    ],
+    "hashtag": [
+      "ford",
+      "fordfocus",
+      "dizel",
+      "kroniksorun"
+    ]
+  },
+  "opel-corsa-d-13-dizel": {
+    "yol": "opel/corsa-d-2006-2014",
+    "motorlar": [
+      "Multijet"
+    ],
+    "model": "Corsa D",
+    "motor": "1.3 CDTI dizel",
+    "yil": "2006–2014",
+    "sorun_adi": "motor sorunu",
+    "kanca": "1.3 dizel Opel Corsa alacaksan, önce şu {sayi} motor sorununa bak.",
+    "sorunlar": [
+      "Turbo",
+      "EGR",
+      "DPF",
+      "Triger zinciri"
+    ],
+    "hashtag": [
+      "opel",
+      "opelcorsa",
+      "dizel",
+      "kroniksorun"
+    ]
+  },
+  "vw-tiguan-15-tsi": {
+    "yol": "volkswagen/tiguan-2016-2024",
+    "motorlar": [
+      "1.5 TSI"
+    ],
+    "model": "Tiguan",
+    "motor": "1.5 TSI benzin",
+    "kanca": "1.5 benzinli Tiguan alacaksan, önce şu {sayi} soruna bak.",
+    "sorunlar": [
+      "Yağ eksiltme ve düşük",
+      "kanguru",
+      "ACT",
+      "Kalkışta tekleme"
+    ],
+    "hashtag": [
+      "volkswagen",
+      "tiguan",
+      "tsi",
+      "kroniksorun"
+    ]
   }
 }

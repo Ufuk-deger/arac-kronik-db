@@ -10,6 +10,7 @@ import json
 import re
 import urllib.request
 import wave
+from datetime import datetime, timezone
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
@@ -17,6 +18,10 @@ ONBELLEK = KOK / ".seslendirme"
 ADRES = "https://texttospeech.googleapis.com/v1/text:synthesize"
 ORNEKLEME = 24000
 SES = {"dil": "tr-TR", "ad": "tr-TR-Chirp3-HD-Charon", "hiz": 0.95}   # sakin erkek sesi; seçim seslendirme denemesiyle kesinleşir
+
+# Chirp 3 HD her ay ilk 1 milyon karaktere kadar ücretsizdir. Sayaç yalnız bu kopyadan gönderileni bilir; başka oturumların payı için arada boşluk bırakılır.
+SINIR = 500_000
+SAYAC = ONBELLEK / "kullanim.json"
 
 BIRLER = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
 
@@ -36,12 +41,25 @@ def okunur(metin):
     return re.sub(r"\s+", " ", m).strip()
 
 
+def kullanim_ekle(karakter, sayac=None, ay=None):
+    """Bu ay gönderilen karakteri sayaca ekler ve toplamı döndürür; sınır aşılacaksa istek gönderilmeden durulur."""
+    sayac, ay = Path(sayac or SAYAC), ay or datetime.now(timezone.utc).strftime("%Y-%m")
+    kayit = json.loads(sayac.read_text(encoding="utf-8")) if sayac.exists() else {}
+    toplam = kayit.get(ay, 0) + karakter
+    if toplam > SINIR:
+        raise SystemExit(f"Bu ay {kayit.get(ay, 0)} karakter seslendirildi; {karakter} karakter daha {SINIR} sınırını aşar. İstek gönderilmedi.")
+    kayit[ay] = toplam
+    sayac.write_text(json.dumps(kayit, indent=1), encoding="utf-8")
+    return toplam
+
+
 def sentezle(metin, ses=SES, deneme=0):
     """Metni WAV (16 bit, mono, 24 kHz) olarak döndürür; önbellekte varsa oradan okur. deneme > 0: aynı metnin yeni okuması."""
     ONBELLEK.mkdir(exist_ok=True)
     anahtar = hashlib.sha1(json.dumps([metin, ses] + ([deneme] if deneme else []), ensure_ascii=False).encode()).hexdigest()
     dosya = ONBELLEK / f"{anahtar}.wav"
     if not dosya.exists():
+        kullanim_ekle(len(metin))   # reddedilen istek de sayılır: sayaç gerçek kullanımın altında kalmasın
         govde = json.dumps({"input": {"text": metin}, "voice": {"languageCode": ses["dil"], "name": ses["ad"]},
                             "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": ORNEKLEME, "speakingRate": ses["hiz"]}}).encode()
         istek = urllib.request.Request(ADRES, data=govde, method="POST",

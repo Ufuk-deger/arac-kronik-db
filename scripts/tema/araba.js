@@ -15,9 +15,9 @@ export const MAT = {
 };
 for (const m of Object.values(MAT)) { m.clippingPlanes = [kesit]; m.side = T.DoubleSide; }
 export const SERBEST = Object.fromEntries(Object.entries(MAT).map(([k, m]) => { const c = m.clone(); c.clippingPlanes = [kesit2]; c.clipShadows = true; return [k, c]; }));
-export const isin = new T.ShaderMaterial({transparent: true, depthWrite: false, uniforms: {renk: {value: new T.Color('#fff')}, sinir: {value: 99}, guc: {value: 1}},
-  vertexShader: 'varying vec3 n,v;varying float z;void main(){vec4 w=modelMatrix*vec4(position,1.);z=w.z;vec4 p=viewMatrix*w;n=normalMatrix*normal;v=-p.xyz;gl_Position=projectionMatrix*p;}',
-  fragmentShader: 'uniform vec3 renk;uniform float sinir,guc;varying vec3 n,v;varying float z;void main(){if(z<sinir)discard;float f=pow(1.-abs(dot(normalize(n),normalize(v))),2.6);float k=smoothstep(.2,0.,z-sinir);gl_FragColor=vec4(renk*(1.+k*1.5),clamp(.022+f*.5+k*.75,0.,1.)*guc);}'});
+export const isin = new T.ShaderMaterial({transparent: true, depthWrite: false, uniforms: {renk: {value: new T.Color('#fff')}, sinir: {value: 99}, guc: {value: 1}, odY: {value: new T.Vector3()}, odK: {value: new T.Vector4(.3, .9, 3, 0)}},
+  vertexShader: 'varying vec3 n,v,wq;varying float z;void main(){vec4 w=modelMatrix*vec4(position,1.);z=w.z;wq=w.xyz;vec4 p=viewMatrix*w;n=normalMatrix*normal;v=-p.xyz;gl_Position=projectionMatrix*p;}',
+  fragmentShader: 'uniform vec3 renk,odY;uniform vec4 odK;uniform float sinir,guc;varying vec3 n,v,wq;varying float z;void main(){if(z<sinir)discard;float f=pow(1.-abs(dot(normalize(n),normalize(v))),2.6);float k=smoothstep(.2,0.,z-sinir);gl_FragColor=vec4(renk*(1.+k*1.5),clamp(.022+f*.5+k*.75,0.,1.)*guc*mix(1.,smoothstep(odK.x,odK.y,distance(wq,odY))*smoothstep(.62,1.06,v.z/odK.z),odK.w));}'});
 
 // ad: [kalkış yönü, dönüş]. Dikey kadraja uysun diye araba yukarı doğru açılır.
 const KATMAN = {
