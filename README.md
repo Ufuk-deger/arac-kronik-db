@@ -532,7 +532,8 @@ cd scripts
 python3 kisa_video.py --kadro citroen-e-c3 ... --tema akis --veri /tmp/veri.json   # sesin zamanları
 ~/blender/bin/python -m arac pisir ec3 /tmp/ec3.blend /tmp/veri.json /tmp/film.blend
 F=../.tema_modelleri/film/e-c3-2024-gunumuz; mkdir -p $F; cp /tmp/film.json $F/film.json
-~/blender/bin/python -m arac cek /tmp/film.blend $F --ornek 5                # yarıda kesilirse kaldığı yerden sürer
+~/blender/bin/python -m arac cek /tmp/film.blend $F --ornek 14 --kareler 0:126     # uzak planlarda kenarlar çok örnek ister
+~/blender/bin/python -m arac cek /tmp/film.blend $F --ornek 6                # kalan kareler; yarıda kesilirse kaldığı yerden sürer
 ```
 
 `film.json` klasördeyse `kisa_video.py --tema akis` o filmi kendiliğinden kullanır. Seslendirme değişmişse ya da kare eksikse durur ve söyler. Zaman ya da kamera değişince klasördeki eski kareler elle silinmelidir.

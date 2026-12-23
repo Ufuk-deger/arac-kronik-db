@@ -189,6 +189,24 @@ def pisir(k, veri, cikti):
     return n
 
 
+def temiz_saydamlik(sc):
+    """Çizicinin gürültü temizleyicisi saydamlığa dokunmaz; az örnekte camlar ve kenarlar kumlu kalır. Saydamlık burada ayrıca temizlenir."""
+    g = bpy.data.node_groups.new("saydamlik", "CompositorNodeTree")
+    g.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+    n = {a: g.nodes.new(t) for a, t in (("k", "CompositorNodeRLayers"), ("b", "CompositorNodeCombineColor"), ("t", "CompositorNodeDenoise"), ("a", "CompositorNodeSeparateColor"), ("s", "CompositorNodeSetAlpha"), ("o", "NodeGroupOutput"))}
+    n["k"].scene = sc
+    for i in range(3):
+        g.links.new(n["k"].outputs["Alpha"], n["b"].inputs[i])
+    n["t"].inputs["HDR"].default_value = False
+    n["s"].inputs["Type"].default_value = "Replace Alpha"
+    g.links.new(n["b"].outputs[0], n["t"].inputs["Image"])
+    g.links.new(n["t"].outputs[0], n["a"].inputs[0])
+    g.links.new(n["k"].outputs["Image"], n["s"].inputs["Image"])
+    g.links.new(n["a"].outputs[0], n["s"].inputs["Alpha"])
+    g.links.new(n["s"].outputs[0], n["o"].inputs[0])
+    sc.compositing_node_group, sc.render.use_compositing, sc.render.compositor_device, sc.render.compositor_denoise_device = g, True, "CPU", "CPU"
+
+
 def cek(klasor, kareler, en=720, boy=1280, ornek=12, bulanik=.5):
     """Klasörde olmayan kareleri çizer; yarıda kesilirse kaldığı yerden sürer"""
     klasor = Path(klasor)
@@ -203,6 +221,7 @@ def cek(klasor, kareler, en=720, boy=1280, ornek=12, bulanik=.5):
     r.use_motion_blur, r.motion_blur_shutter = bulanik > 0, bulanik
     sc.view_settings.view_transform = "Khronos PBR Neutral"
     r.image_settings.file_format, r.image_settings.color_mode, r.image_settings.compression = "PNG", "RGBA", 30
+    temiz_saydamlik(sc)
     for f in kareler:
         y = klasor / f"{f:05d}.png"
         if y.exists():

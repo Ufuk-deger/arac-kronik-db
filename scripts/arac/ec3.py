@@ -198,6 +198,7 @@ def kur():
     m = m.kes(np.maximum(m.P[:, 2] - .93, -1.72 - m.P[:, 2]))
     m = m.kay(-.028)
     L("ic kaplama", "tavan", "ictavan", m.kes(1.02 - m.P[:, 1]))
+    L("direk dis", "tavan", "piyano", m.kay(.005).kes(1.02 - m.P[:, 1]))   # cam direklerinin dıştan görünen siyahı
     alt_k = m.kes(m.P[:, 1] - 1.015)
     for ad, z0, z1 in (("onkapi", -.195, .87), ("arkakapi", -1.08, -.215)):   # kapıların iç kaplaması kapıyla gider
         L("ic kaplama " + ad, ad, "ictrim", alt_k.kes(np.maximum(alt_k.P[:, 2] - z1, z0 - alt_k.P[:, 2])).etek(.004, .012))
