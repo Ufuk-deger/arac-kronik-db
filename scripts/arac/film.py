@@ -52,6 +52,8 @@ class Kurgu:
     """poz(kat, yan, t) -> 4x4 (araç ekseni) · gor(kat, yan, t) -> bool · deger(t) -> {ad: sayı} · cekim: kamera listesi · nokta(t) -> {ad: araç ekseninde nokta}"""
     poz = gor = deger = nokta = None
     bilgi = {}   # yazı katmanına: inis (açılışın bitişi), etiket (parça adları), ariza (arıza anları)
+    agir = {}   # katman ya da malzeme değeri -> kare başına sayılacak en çok kayma (px): kendi ekseninde dönen, akan ama yeri değişmeyen şeyler
+    sicrama = ()   # bir karede birden değişen değerler: iki yanı da çizilir, arası hesaplanmaz
     cekim = isik = ()   # isik: [(ad, yer, hedef, boy, güç(t))], Blender ekseninde
     sarsinti = staticmethod(lambda t: (0, 0, 0))
 
@@ -96,6 +98,38 @@ def egri(kim, yol, no, v, tur="LINEAR"):
     fc.update()
 
 
+def kayma(hareket, yer, Q, tg, kay):
+    """Ardışık iki kare arasında ekranda görünen noktaların en büyük kayması (720 genişlikte piksel)"""
+    n = len(yer)
+    R = np.array([np.array(mathutils.Quaternion(q).to_matrix()) for q in Q])
+    son = np.zeros(n - 1)
+    for M, g, nok, tavan in hareket:
+        w = np.einsum("nij,pj->npi", M[:, :3, :3], nok) + M[:, None, :3, 3] - yer[:, None]
+        w = np.einsum("nji,npj->npi", R, w)
+        z = np.maximum(-w[..., 2], .05)
+        x, y = w[..., 0] / z / (2 * tg) * 1280, (w[..., 1] / z / (2 * tg) - kay[:, None]) * 1280
+        ic = (w[..., 2] < -.05) & (np.abs(x) < 380) & (np.abs(y) < 670) & (g[:, None] < .5)
+        f = np.where(ic[1:] | ic[:-1], np.hypot(np.diff(x, axis=0), np.diff(y, axis=0)), 0).max(1)
+        gorun = (g[1:] != g[:-1]) & (ic[1:] | ic[:-1]).any(1)
+        son = np.maximum(son, np.where(gorun, 1e3, f if tavan is None else np.minimum(f, tavan)))
+    return son
+
+
+def anahtar_sec(kay, px=14.0, en_cok=6):
+    """Çizilecek kareler: aralarındaki kayma px'i geçmeyecek kadar seyrek. Kalanları ara.py komşularından hesaplar."""
+    a = [0]
+    while a[-1] < len(kay):
+        k, t = a[-1], 0.0
+        i = k
+        while i < len(kay) and i - k < en_cok and (i == k or t + kay[i] <= px):
+            t += kay[i]
+            i += 1
+            if t > px:
+                break
+        a.append(i)
+    return a
+
+
 DUGUM = {"isik": "Emission Strength", "irenk": "Emission Color", "renk": "Base Color"}
 
 
@@ -109,6 +143,7 @@ def pisir(k, veri, cikti):
     for o in bpy.data.objects:
         if o.get("katman") is not None:
             grup.setdefault((o["katman"], o.get("yan", 0)), []).append(o)
+    hareket = []
     for (kat, yan), l in grup.items():
         M = np.array([C @ k.poz(kat, yan, t) @ C.T for t in T])
         if np.abs(M - np.eye(4)).max() > 1e-7:
@@ -134,6 +169,9 @@ def pisir(k, veri, cikti):
             for o in l[1:]:
                 o.animation_data_create().action = a.action
                 o.animation_data.action_slot = a.action_slot
+        nok = np.array([o.matrix_basis @ mathutils.Vector(q) for o in l for q in o.bound_box])
+        nok = nok[np.linspace(0, len(nok) - 1, min(len(nok), 160)).astype(int)]
+        hareket.append((M, g, nok, k.agir.get(kat)))
     D = [k.deger(t) for t in T]
     for ad in D[0]:
         m, ne = ad.rsplit(".", 1)
@@ -184,7 +222,19 @@ def pisir(k, veri, cikti):
     egri(kd, "shift_y", 0, K[:, 6])
     egri(kd, "dof.focus_distance", 0, K[:, 2])
     egri(kd, "dof.aperture_fstop", 0, K[:, 7])
-    Path(cikti).with_suffix(".json").write_text(json.dumps({"ozet": ozet(veri), "kare": n, "iz": iz, **k.bilgi}, ensure_ascii=False), encoding="utf-8")
+    kay = kayma(hareket, yer, Q, tg, K[:, 6])
+    for ad, px in k.agir.items():
+        if ad in D[0]:
+            v = np.array([q[ad] for q in D], float)
+            kay = np.maximum(kay, np.where(v[:-1] > .05 * v.max(), px, 0))
+    for ad in k.sicrama:
+        v = np.array([q[ad] for q in D], float).reshape(n, -1)
+        kay = np.where(np.abs(np.diff(v, axis=0)).max(1) > .2 * np.ptp(v, axis=0).max(), 1e3, kay)
+    anahtar = anahtar_sec(kay)
+    hiz = np.r_[kay, 0]   # hızlı akan karede örnek azaltılır (bulanık), uzak planda artırılır (kenarlar ince)
+    ornek = [4 if 15 < hiz[f] < 1e3 else 10 if K[f, 2] > 9 else 6 for f in anahtar]
+    olcek = [50 if 45 < hiz[f] < 1e3 else 65 if 22 < hiz[f] < 1e3 else 100 for f in anahtar]   # hareket bulanıklığı zaten 11 pikselden geniş: küçük çizilip büyütülür
+    Path(cikti).with_suffix(".json").write_text(json.dumps({"ozet": ozet(veri), "kare": n, "anahtar": anahtar, "ornek": ornek, "olcek": olcek, "iz": iz, **k.bilgi}, ensure_ascii=False), encoding="utf-8")
     bpy.ops.wm.save_as_mainfile(filepath=str(cikti))
     return n
 
@@ -207,6 +257,15 @@ def temiz_saydamlik(sc):
     sc.compositing_node_group, sc.render.use_compositing, sc.render.compositor_device, sc.render.compositor_denoise_device = g, True, "CPU", "CPU"
 
 
+def buyut(y, en, boy):
+    import cv2
+    a = cv2.imread(str(y), cv2.IMREAD_UNCHANGED).astype(np.float32)
+    a[..., :3] *= a[..., 3:] / 255
+    a = np.clip(cv2.resize(a, (en, boy), interpolation=cv2.INTER_CUBIC), 0, 255)
+    a[..., :3] *= 255 / np.maximum(a[..., 3:], .5)
+    cv2.imwrite(str(y), np.clip(a + .5, 0, 255).astype(np.uint8), [cv2.IMWRITE_PNG_COMPRESSION, 1])
+
+
 def cek(klasor, kareler, en=720, boy=1280, ornek=12, bulanik=.5):
     """Klasörde olmayan kareleri çizer; yarıda kesilirse kaldığı yerden sürer"""
     klasor = Path(klasor)
@@ -215,14 +274,17 @@ def cek(klasor, kareler, en=720, boy=1280, ornek=12, bulanik=.5):
     r, c = sc.render, sc.cycles
     r.engine, r.resolution_x, r.resolution_y, r.film_transparent, r.use_persistent_data = "CYCLES", en, boy, True, True
     c.device, c.samples, c.use_denoising, c.denoiser = "CPU", ornek, True, "OPENIMAGEDENOISE"
-    c.use_adaptive_sampling, c.max_bounces, c.diffuse_bounces, c.glossy_bounces, c.transmission_bounces, c.transparent_max_bounces = False, 6, 2, 3, 2, 12
+    c.use_adaptive_sampling, c.max_bounces, c.diffuse_bounces, c.glossy_bounces, c.transmission_bounces, c.transparent_max_bounces = False, 4, 1, 2, 2, 12
     c.caustics_reflective = c.caustics_refractive = False
     c.sample_clamp_indirect, c.sample_clamp_direct = 4, 12
     r.use_motion_blur, r.motion_blur_shutter = bulanik > 0, bulanik
     sc.view_settings.view_transform = "Khronos PBR Neutral"
     r.image_settings.file_format, r.image_settings.color_mode, r.image_settings.compression = "PNG", "RGBA", 30
     temiz_saydamlik(sc)
+    c.use_light_tree = False
     for f in kareler:
+        if isinstance(f, tuple):
+            f, c.samples, r.resolution_percentage = f
         y = klasor / f"{f:05d}.png"
         if y.exists():
             continue
@@ -230,4 +292,6 @@ def cek(klasor, kareler, en=720, boy=1280, ornek=12, bulanik=.5):
         r.filepath = str(g)
         sc.frame_set(f)
         bpy.ops.render.render(write_still=True)
+        if r.resolution_percentage < 100:
+            buyut(g, en, boy)
         g.rename(y)

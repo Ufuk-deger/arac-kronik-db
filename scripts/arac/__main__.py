@@ -35,7 +35,7 @@ def main():
     c.add_argument("cikti")
     c.add_argument("--boy", default="720x1280")
     c.add_argument("--ornek", type=int, default=8)
-    c.add_argument("--kareler", default="", help="bas:son:adım ya da 12,40,95")
+    c.add_argument("--kareler", default="", help="bas:son:adım, 12,40,95 ya da anahtar (yalnız gerekli kareler; kalanını ara.py doldurur)")
     c.add_argument("--cekirdek", type=int, default=0)
     o = p.parse_args()
     import bpy
@@ -55,7 +55,11 @@ def main():
         sc = bpy.context.scene
         if o.cekirdek:
             sc.render.threads_mode, sc.render.threads = "FIXED", o.cekirdek
-        q = [int(x) for x in o.kareler.split(",")] if "," in o.kareler or o.kareler.isdigit() else range(sc.frame_end + 1)[slice(*(int(x) if x else None for x in o.kareler.split(":")))] if o.kareler else range(sc.frame_end + 1)
+        q = [int(x) for x in o.kareler.split(",")] if "," in o.kareler or o.kareler.isdigit() else range(sc.frame_end + 1)[slice(*(int(x) if x else None for x in o.kareler.split(":")))] if ":" in o.kareler else range(sc.frame_end + 1)
+        if o.kareler == "anahtar":
+            with open(f"{o.cikti}/film.json", encoding="utf-8") as f:
+                j = json.load(f)
+            q = list(zip(j["anahtar"], j["ornek"], j["olcek"]))
         film.cek(o.cikti, q, *map(int, o.boy.split("x")), o.ornek)
         return
     if o.is_ == "bak":

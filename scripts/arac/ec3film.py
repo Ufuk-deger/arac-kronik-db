@@ -201,6 +201,7 @@ def kur(veri, bilgi):
     Z = lambda x, y, z: (z, x, y)  # noqa: E731
     K = Kurgu()
     K.poz, K.gor, K.deger = poz, gor, deger
+    K.agir, K.sicrama = {"rotor": 4.0, "hvkablo.guc": 4.0}, ("vitesP.isik", "led.isik")
     K.bilgi = {"inis": .12 + .92 * .95 + SURE, "etiket": ["Elektrik motoru", "Şarj girişi", "Vites seçici", "12 volt akü"], "ariza": [keser, olmaz, yanip, kopma]}
     K.cekim = [
         dict(t=0, az=52, el=17, d=17.6, h=Z(0, 1.42, .10), kay=.030, daz=-2.0, f=16),
