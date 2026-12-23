@@ -513,6 +513,22 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
   Yalnız açık lisanslı fotoğraf kullanılır (`data/gorseller/BENIOKU.md`).
 - `--veri dosya.json` çizmeden zamanlı veriyi yazar; `node scripts/tema/uret.js dosya.json klasor --kareler 2,8,20` yalnız o saniyelerin karelerini çizer.
 
+#### Gerçek 3B araç modeli (Blender)
+
+Çizgi film gövdesinin yerini alacak, gerçek oranlı ve parça parça modeller. Şu an yalnız Citroën ë-C3 var ve videoya henüz bağlanmadı.
+
+- `scripts/arac/ec3.py`: aracın ölçüleri (metre), panel hatları, far, ızgara, jant, iç mekân ve malzemeleri. Yeni araç için bu dosyanın bir eşi yazılır.
+- `yuzey.py` ölçülerden pürüzsüz ana yüzeyi, `kur.py` bu yüzeyden aralıklı ve kenarı yuvarlatılmış panelleri, `detay.py` küçük parçaları, `sahne.py` Blender malzemelerini, ışığı ve kamerayı kurar.
+- Kaput, kapılar, camlar, tavan, tamponlar ve tekerler ayrı katmandır; `--ac 1` hepsini açılmış gösterir.
+- Ölçüler fotoğraflardan okunur, fotoğrafın kendisi hiçbir yerde kullanılmaz. Marka amblemi çizilmez.
+
+```bash
+python3.13 -m venv ~/blender && ~/blender/bin/pip install bpy==5.2.6 scipy   # yaklaşık 1 GB
+cd scripts
+~/blender/bin/python -m arac kur ec3 /tmp/ec3.blend                          # yaklaşık 25 sn
+~/blender/bin/python -m arac bak /tmp/ec3.blend /tmp/on.png --bakis -40,11,9.2,27
+```
+
 #### Vurucu Reels şablonu
 
 `scripts/vurucu_video.py` aynı veri, seçim ve sesle daha sert kurgulu bir Reels üretir: 0. karede iki satırlık kanca (üst satır beyaz,

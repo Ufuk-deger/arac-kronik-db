@@ -16,4 +16,12 @@ Kullanıcı şimdiki araç gövdelerini beğenmedi ("hiç benzemiyor"). Örnek o
 
 **Hazır olanlar:** sorun metinleri, onaylı sesler ve motor/elektrik sahneleri. Bunlar değişmiyor.
 
-**Yarım deneme:** `govde-deneme.patch` gerçek ölçülü gövde, yeni jantlar ve kabartmalı far/ızgara denemesidir; yalnız Qashqai'yi çizer, ana koda alınmadı. Kullanıcı bu yolu onaylamadı; jantlar işe yarayabilir.
+**Yarım deneme (silindi, e467b4d içinde):** `govde-deneme.patch` gerçek ölçülü gövde, yeni jantlar ve kabartmalı far/ızgara denemesidir; yalnız Qashqai'yi çizer, ana koda alınmadı. Kullanıcı bu yolu onaylamadı; jantlar işe yarayabilir.
+
+## Güncelleme: ë-C3 gerçek model olarak kuruldu
+
+Kullanıcı "Duster'la değil ë-C3'ü yap" dedi. Blender (`bpy` paketi) kurulabildiği için araç orada, 139 ayrı parça halinde modellendi: `scripts/arac/`, kullanım README'de "Gerçek 3B araç modeli".
+Yandan çizim gerçek fotoğrafın üstüne bindirilip oranlar ölçüldü. Kullanıcıya görüntü gönderildi, onayı bekleniyor.
+Eski deneme (`govde-deneme.patch`) silindi; yüzey üreticisi `scripts/arac/yuzey.py` içinde yaşıyor. Gerekirse git geçmişinde e467b4d commit'indedir.
+
+Onaydan sonra: modelin videoya bağlanması (açılış ve kapanış sahnesi), sonra öbür 7 araç.
