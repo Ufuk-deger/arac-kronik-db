@@ -34,7 +34,10 @@ def kur():
     import numpy as np
 
     from . import detay as d
+    from . import ec3ic
+    from .ec3ic import SARJ
     from .kur import A, HEP, O, U, Y, Ag, Arac, Bolge, birlestir, cizgi, daire
+    from .mek import yuvarlak
 
     a = Arac(G)
     ak = G["aks"]
@@ -179,7 +182,13 @@ def kur():
     a.panel("arka kapi", "arkakapi", "boya", ar_k)
     bagaj = A([[-.4, 1.6, 1], [.49, 1.6, 1], [.545, 1.40], [.625, 1.18], [.625, 1.11], [.56, 1.10, 1], [.552, .94], [.535, .86], [.47, .765], [.405, .70, 1], [-.4, .70, 1]], z=-1.5)
     a.panel("bagaj", "bagaj", "boya", bagaj)
-    a.panel("arka camurluk", "arkacamurluk", "boya", cizgi(2, -1.0) & cizgi(1, .3, -1))
+    # şarj kapağı yalnız sol arka çamurlukta: sağ çamurluk deliksiz kesilir
+    acm = cizgi(2, -1.0) & cizgi(1, .3, -1)
+    a.panel("arka camurluk sag", "arkacamurluk", "boya", acm, al=False, tek="R")
+    sk = Y([[*q, 1] for q in yuvarlak(*SARJ[2:], .030, m=SARJ[:2])])
+    a.yuva("sarj yuvasi", "arkacamurluk", "plastik", sk, .052, tek="L")
+    a.panel("sarj kapagi", "sarjkapak", "boya", sk & acm, .0016, tek="L")
+    a.panel("arka camurluk", "arkacamurluk", "boya", acm, tek="L")
     a.panel("kalan", "govde", "plastik", HEP, 0)
 
     # ---- iç kaplama: cam boşlukları dışında gövdenin içe kaydırılmış eşi
@@ -187,30 +196,21 @@ def kur():
     m = a.ag.kes(-acik.f(a.ag))
     m = m.kes(.62 - m.P[:, 1])
     m = m.kes(np.maximum(m.P[:, 2] - .93, -1.72 - m.P[:, 2]))
-    L("ic kaplama", "govde", "ictavan", m.kay(-.028))
+    m = m.kay(-.028)
+    L("ic kaplama", "tavan", "ictavan", m.kes(1.02 - m.P[:, 1]))
+    alt_k = m.kes(m.P[:, 1] - 1.015)
+    for ad, z0, z1 in (("onkapi", -.195, .87), ("arkakapi", -1.08, -.215)):   # kapıların iç kaplaması kapıyla gider
+        L("ic kaplama " + ad, ad, "ictrim", alt_k.kes(np.maximum(alt_k.P[:, 2] - z1, z0 - alt_k.P[:, 2])).etek(.004, .012))
 
-    # ---- iç mekân
-    taban = d.kutu((0, .30, -.35), (.70, .04, 1.25), 10)
-    L("taban", "ic", "ictrim", taban, 1)
-    for x in (-.35, .35):
-        for i, (mal, g) in enumerate(d.koltuk(x, .06, .555)):
-            L(f"koltuk {i} {x}", "ic", mal, g, 1)
-    L("arka sira", "ic", "kumas", birlestir([d.kutu((0, .53, -.86), (.60, .085, .25), 6), d.tasi(d.kutu((0, .30, 0), (.60, .32, .07), 6), (0, .60, -1.08), d.donme(0, -20))]), 1)
-    L("arka baslik", "ic", "kumas", birlestir([d.kutu((x, 1.245, -1.315), (.12, .075, .045), 3.4) for x in (-.38, 0, .38)]), 1)
-    gog = [(-.02, .62), (.10, .62), (.30, .72), (.33, .90), (.24, .965), (.10, 1.005), (-.10, 1.025), (-.20, 1.03), (-.22, .7)]   # gösterge paneli kesiti: (geri, yukarı)
-    yol = [(x, 0, .78 - .10 * (x / .70) ** 2) for x in np.linspace(-.69, .69, 25)]
-    K = np.array(gog)
-    P = np.concatenate([np.c_[np.full(len(K), x), K[:, 1], z - K[:, 0]] for x, _, z in yol])
-    n, k = len(K), len(yol)
-    T = [[i * n + j, i * n + (j + 1) % n, (i + 1) * n + (j + 1) % n] for i in range(k - 1) for j in range(n)] + [[i * n + j, (i + 1) * n + (j + 1) % n, (i + 1) * n + j] for i in range(k - 1) for j in range(n)]
-    L("gogus", "ic", "ictrim", d.normal(P, np.array(T), 50), 1)
-    L("gogus serit", "ic", "kumas", d.kutu((0, .945, .515), (.66, .022, .02), 6), 1)
-    L("orta ekran", "ic", "ekran", d.kutu((0, 1.005, .500), (.135, .065, .010), 10), 1)
-    L("ust gosterge", "ic", "ekran", d.kutu((.36, 1.035, .70), (.20, .018, .02), 8), 1)
-    for i, (mal, g) in enumerate(d.direksiyon(.35, .985, .39, .172, 26)):
-        L(f"direksiyon {i}", "ic", mal, g, 1)
-    L("orta konsol", "ic", "ictrim", d.kutu((0, .50, .10), (.10, .14, .42), 6), 1)
-    L("ic ayna", "ic", "piyano", birlestir([d.kutu((0, 1.395, .30), (.115, .034, .014), 5), d.kutu((0, 1.44, .30), (.016, .04, .016), 3)]), 1)
+    # ---- kaputun iç yüzü
+    kb = kaput & cizgi(1, .90, -1)
+    L("kaput ic", "kaput", "govdeic", a.bolge(kb, .004).kay(-.016).ters())
+    L("kaput yalitim", "kaput", "kece", a.bolge(kb, .085).kay(-.017).etek(.001, .004).kay(0).ters())
+
+    ec3ic.on_bolme(a)
+    ec3ic.sarj(a)
+    ec3ic.kabin(a)
+    ec3ic.ekler(a)
 
     # ---- dış ayna
     R = d.donme(1, 8)
@@ -341,7 +341,10 @@ def a_f(b, pay):
     return lambda m: b.f(m) + pay
 
 
+from .ec3ic import GEREC  # noqa: E402
+
 BOYA = {
+    **GEREC,
     "boya": ("#9a0410", dict(metal=.1, puruz=.42, parlak=.12, kaplama=1, kpuruz=.02)), "tavan": ("#0b0c0e", dict(puruz=.3, kaplama=.6, kpuruz=.03)), "piyano": ("#08090a", dict(puruz=.25, kaplama=.6, kpuruz=.03)),
     "plastik": ("#1b1d20", dict(puruz=.55)), "siyah": ("#050506", dict(puruz=.7)), "gumus": ("#b4b8bd", dict(metal=.6, puruz=.34)), "krom": ("#e6e8ea", dict(metal=1, puruz=.09)), "gri": ("#6d7178", dict(metal=.8, puruz=.3)),
     "farkoyu": ("#121417", dict(puruz=.28, metal=.3)), "led": ("#ffffff", dict(isik=5.0, irenk="#eaf3ff")), "mercek": ("#9fb4c8", dict(metal=.55, puruz=.05, kaplama=1)), "sari": ("#d9e400", dict(puruz=.35, isik=.25)),

@@ -22,6 +22,8 @@ ARABA_ADRES = "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets
 ATIF = "3B araç temsilîdir. Model: Car Concept, Eric Chadwick / DGG, CC BY 4.0"
 FOTO = KOK / "data" / "video_foto"
 GOVDE = KOK / "data" / "video_govde"
+FILM = KOK / ".tema_modelleri" / "film"
+FILM_ATIF = "3B araç temsilîdir, marka ve üretici ile ilişkisi yoktur."
 KARE = 30
 # Girişte katmanların yerine oturma sırası (0..1); akis.js kullanır
 MONTAJ = {"bas": 0.6, "yay": 0.7, "sure": 0.44,
@@ -69,6 +71,21 @@ def govde_yukle(yol):
     return json.loads(t.read_text(encoding="utf-8")), str(hedef)
 
 
+def film_bul(veri, yol):
+    """Aracın Blender filmi (.tema_modelleri/film/<model>/) bu seslendirmeyle çizilmişse ve bütün kareleri tamamsa klasörünü döndürür."""
+    d = FILM / Path(yol).name
+    if not yol or not (d / "film.json").exists():
+        return None
+    from arac.film_bilgi import ozet
+    f = json.loads((d / "film.json").read_text(encoding="utf-8"))
+    if f["ozet"] != ozet(veri):
+        sys.exit(f"{d}: film başka bir seslendirmeyle çizilmiş, sahne yeniden pişirilip çizilmeli")
+    eksik = [i for i in range(f["kare"]) if not (d / f"{i:05d}.png").exists()]
+    if eksik and not os.environ.get("FILM_EKSIK"):
+        sys.exit(f"{d}: {len(eksik)} kare eksik (ilk: {eksik[0]})")
+    return str(d)
+
+
 def veri_yap(sen, ayar, cagri, renk="mavi"):
     parcalar = []
     for p in sen["parcalar"]:
@@ -83,9 +100,13 @@ def veri_yap(sen, ayar, cagri, renk="mavi"):
     logo = base64.b64encode((KOK / "data" / "logo" / "icon-512.png").read_bytes()).decode()
     foto = foto_yukle(sen.get("yol", ""))
     govde, govde_dosya = govde_yukle(sen.get("yol", ""))
-    return {"renk": renk, "foto": foto, "govde": govde, "govde_dosya": govde_dosya, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
+    veri = {"renk": renk, "foto": foto, "govde": govde, "govde_dosya": govde_dosya, "model": sen["model"], "motor": f"{sen['motor']} {sen['sanz']}".strip(), "yil": sen["yil"], "kasa": sen["kasa"], "toplam": sen["toplam"],
             "sorunAdi": sen.get("sorun_adi", "kronik sorun"), "parcalar": parcalar, "montaj": MONTAJ, "cagri": cagri, "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"),
             "hesaplar": f"@{ayar['instagram'].lstrip('@')}", "atif": foto["atif"] if foto else ATIF, "logo": "data:image/png;base64," + logo, "araba": str(ARABA)}
+    veri["film"] = film_bul(veri, sen.get("yol", ""))
+    if veri["film"]:
+        veri["atif"] = FILM_ATIF
+    return veri
 
 
 def hazirla():

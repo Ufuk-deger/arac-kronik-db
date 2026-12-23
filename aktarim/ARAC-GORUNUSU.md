@@ -24,4 +24,9 @@ Kullanıcı "Duster'la değil ë-C3'ü yap" dedi. Blender (`bpy` paketi) kurulab
 Yandan çizim gerçek fotoğrafın üstüne bindirilip oranlar ölçüldü. Kullanıcıya görüntü gönderildi, onayı bekleniyor.
 Eski deneme (`govde-deneme.patch`) silindi; yüzey üreticisi `scripts/arac/yuzey.py` içinde yaşıyor. Gerekirse git geçmişinde e467b4d commit'indedir.
 
-Onaydan sonra: modelin videoya bağlanması (açılış ve kapanış sahnesi), sonra öbür 7 araç.
+## Güncelleme: ë-C3 onaylandı, iç parçalar ve film
+
+Kullanıcı "Evet, ec3 videosunu bu modelle çiz" dedi. Eski iç parça animasyonlarını da amatör buldu ("Ic parca animasyonlari cok amator yine").
+Bu yüzden motor, şarj, vites seçici ve akü sahneleri de Blender'da baştan modellendi; videonun bütün 3B görüntüsü artık oradan geliyor (`ec3ic.py`, `ec3film.py`, `film.py`).
+
+Sıradaki: ë-C3 filminin tam boy çizimi, sonra öbür 7 araç aynı yolla (gövde ve iç parçalar; her birinin kareleri önce kullanıcıya gösterilir).

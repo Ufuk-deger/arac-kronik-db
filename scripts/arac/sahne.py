@@ -1,5 +1,6 @@
 """Blender sahnesi: ağ aktarma, malzemeler, stüdyo ışığı, kamera, çizim. Araç eksenleri (x dış, y yukarı, z ileri) burada (z, x, y) olur."""
 import math
+from pathlib import Path
 
 import bpy
 import numpy as np
@@ -33,13 +34,17 @@ def ag(ad, P, T, N=None, mal=None, ust=None):
 
 
 def cift(ad, a, mal, tek=0, ust=None, kat="govde"):
-    """Sağ yarı ağı ve aynasını kurar"""
-    l = [ag(ad + ".L", a.P, a.T, a.N, mal, ust)]
-    if not tek:
-        l.append(ag(ad + ".R", a.P * [-1, 1, 1], a.T[:, ::-1], a.N * [-1, 1, 1], mal, ust))
-    for i, o in enumerate(l):   # açılma animasyonu için
-        o["katman"], o["yan"] = kat, (0 if tek else (1, -1)[i])
-    return l
+    """Sağ yarı ağı ve aynasını kurar. tek: 0 iki yan, 1 olduğu gibi, "L"/"R" yalnız o yan"""
+    l = []
+    if tek != "R":
+        l.append((ag(ad + ".L", a.P, a.T, a.N, mal, ust), 0 if tek == 1 else 1))
+    if tek in (0, "R"):
+        l.append((ag(ad + ".R", a.P * [-1, 1, 1], a.T[:, ::-1], a.N * [-1, 1, 1], mal, ust), -1))
+    for o, y in l:   # açılma animasyonu için
+        o["katman"], o["yan"] = kat, y
+        if hasattr(a, "u"):   # kablo boyunca uzaklık: akım ışığı bunun üstünde yürür
+            o.data.attributes.new("u", "FLOAT", "POINT").data.foreach_set("value", np.asarray(a.u, np.float32))
+    return [o for o, _ in l]
 
 
 def renk(h):
@@ -60,6 +65,13 @@ def malzeme(ad, r, metal=0, puruz=.4, kaplama=0, gecis=0, isik=0, kirma=1.45, sa
         b.inputs[a].default_value = v
     if isik:
         b.inputs["Emission Color"].default_value = renk(k.get("irenk", r))
+    if "doku" in k:   # ince yüzey pürüzü: (sıklık, güç)
+        t = m.node_tree
+        n, u, c = (t.nodes.new(q) for q in ("ShaderNodeTexNoise", "ShaderNodeBump", "ShaderNodeTexCoord"))
+        n.inputs["Scale"].default_value, u.inputs["Strength"].default_value, u.inputs["Distance"].default_value = k["doku"][0], k["doku"][1], .001
+        t.links.new(c.outputs["Object"], n.inputs["Vector"])
+        t.links.new(n.outputs[0], u.inputs["Height"])
+        t.links.new(u.outputs[0], b.inputs["Normal"])
     return m
 
 
@@ -99,7 +111,7 @@ def bak(o, h):
     o.rotation_euler = (mathutils.Vector(h) - o.location).to_track_quat("-Z", "Y").to_euler()
 
 
-def studyo(zemin="#f4f5f7", dunya=.9):
+def studyo(zemin="#f4f5f7", dunya=.9, alt=((.16, .17, .19), (.30, .33, .37))):
     s = bpy.context.scene
     w = bpy.data.worlds.new("dunya")
     s.world = w
@@ -111,10 +123,10 @@ def studyo(zemin="#f4f5f7", dunya=.9):
     t.links.new(tc.outputs["Generated"], ay.inputs[0])
     t.links.new(ay.outputs[2], ra.inputs[0])
     e = ra.color_ramp.elements
-    e[0].position, e[0].color = .0, (.16, .17, .19, 1)
+    e[0].position, e[0].color = .0, (*alt[0], 1)
     e[1].position, e[1].color = .75, (1, 1, 1, 1)
     k = e.new(.12)
-    k.color = (.30, .33, .37, 1)
+    k.color = (*alt[1], 1)
     t.links.new(ra.outputs[0], bg.inputs[0])
     bg.inputs[1].default_value = dunya
     b2.inputs[0].default_value = renk(zemin)
@@ -151,6 +163,33 @@ def kamera(az, el, uzak, fov=22, hedef=(0, 0, .72)):
     return c
 
 
+def akim(ad, r, isik):
+    """Kablo: turuncu kılıfın altında, 'u' boyunca yürüyen ışık bantları. 'faz' ve 'guc' düğümleri her karede değişir"""
+    m = malzeme(ad, r, puruz=.42, parlak=.4)
+    t = m.node_tree
+    if t.nodes.get("faz"):
+        return m
+    b = t.nodes["Principled BSDF"]
+    a, k, f, g = (t.nodes.new(q) for q in ("ShaderNodeAttribute", "ShaderNodeMath", "ShaderNodeValue", "ShaderNodeValue"))
+    a.attribute_name, f.name, g.name = "u", "faz", "guc"
+    g.outputs[0].default_value = 0
+    k.operation, k.inputs[1].default_value = "MULTIPLY", 7.0
+    son = k
+    t.links.new(a.outputs["Fac"], k.inputs[0])
+    for islem, v in (("SUBTRACT", f), ("FRACT", None), ("POWER", 5.0), ("MULTIPLY", g)):
+        q = t.nodes.new("ShaderNodeMath")
+        q.operation = islem
+        t.links.new(son.outputs[0], q.inputs[0])
+        if isinstance(v, float):
+            q.inputs[1].default_value = v
+        elif v is not None:
+            t.links.new(v.outputs[0], q.inputs[1])
+        son = q
+    t.links.new(son.outputs[0], b.inputs["Emission Strength"])
+    b.inputs["Emission Color"].default_value = renk(isik)
+    return m
+
+
 def ciz(yol, en=1280, boy=720, ornek=48, saydam=False):
     s = bpy.context.scene
     s.render.engine = "CYCLES"
@@ -172,7 +211,9 @@ def yazi(ad, metin, boy, mal, yer, R, kalin=.0008):
     """Yazı eğrisi; R araç eksenindeki dönme (metin düzlemi x-y, yüzü +z)"""
     import mathutils
     c = bpy.data.curves.new(ad, "FONT")
-    c.body, c.size, c.align_x, c.align_y, c.extrude, c.offset = metin, boy, "CENTER", "CENTER", kalin, boy * .012
+    c.font = bpy.data.fonts.get("archivo-700") or bpy.data.fonts.load(str(Path(__file__).parent / "yazi" / "archivo-700.ttf"))
+    c.font.name = "archivo-700"
+    c.body, c.size, c.align_x, c.align_y, c.extrude, c.offset = metin, boy, "CENTER", "CENTER", kalin, 0
     c.materials.append(mal)
     o = bpy.data.objects.new(ad, c)
     bpy.context.scene.collection.objects.link(o)

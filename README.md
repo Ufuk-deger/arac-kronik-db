@@ -515,19 +515,28 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
 
 #### Gerçek 3B araç modeli (Blender)
 
-Çizgi film gövdesinin yerini alacak, gerçek oranlı ve parça parça modeller. Şu an yalnız Citroën ë-C3 var ve videoya henüz bağlanmadı.
+Çizgi film gövdesinin yerini alan, gerçek oranlı ve parça parça modeller. Videonun bütün 3B görüntüsü (açılış, arıza sahneleri, kapanış) Blender'da çizilir; `akis.js` yalnız zemini, yazıyı ve işaretleri üstüne koyar. Şu an yalnız Citroën ë-C3 var.
 
-- `scripts/arac/ec3.py`: aracın ölçüleri (metre), panel hatları, far, ızgara, jant, iç mekân ve malzemeleri. Yeni araç için bu dosyanın bir eşi yazılır.
-- `yuzey.py` ölçülerden pürüzsüz ana yüzeyi, `kur.py` bu yüzeyden aralıklı ve kenarı yuvarlatılmış panelleri, `detay.py` küçük parçaları, `sahne.py` Blender malzemelerini, ışığı ve kamerayı kurar.
-- Kaput, kapılar, camlar, tavan, tamponlar ve tekerler ayrı katmandır; `--ac 1` hepsini açılmış gösterir.
+- `scripts/arac/ec3.py`: aracın ölçüleri (metre), panel hatları, far, ızgara, jant ve malzemeleri. Yeni araç için bu dosyanın bir eşi yazılır.
+- `ec3ic.py`: iç parçalar (elektrik motoru, evirici, 12 V akü, şarj girişi ve fişi, kabin, vites seçici). Her parça araçtaki kendi yerinde durur.
+- `ec3film.py`: sahne düzeni. Kapak, fiş, kamera, ışık gibi her şeyin zamanı seslendirmedeki cümlelerden hesaplanır.
+- `yuzey.py` ölçülerden pürüzsüz ana yüzeyi, `kur.py` bu yüzeyden aralıklı ve kenarı yuvarlatılmış panelleri, `detay.py` ve `mek.py` küçük ve mekanik parçaları, `sahne.py` malzemeleri, ışığı ve kamerayı, `film.py` hareketi ve kareleri kurar.
+- Kaput, kapılar, camlar, tavan, tamponlar, tekerler ve arızada kıpırdayan her parça ayrı katmandır; `--ac 1` gövdeyi açılmış gösterir.
 - Ölçüler fotoğraflardan okunur, fotoğrafın kendisi hiçbir yerde kullanılmaz. Marka amblemi çizilmez.
 
 ```bash
 python3.13 -m venv ~/blender && ~/blender/bin/pip install bpy==5.2.6 scipy   # yaklaşık 1 GB
 cd scripts
-~/blender/bin/python -m arac kur ec3 /tmp/ec3.blend                          # yaklaşık 25 sn
+~/blender/bin/python -m arac kur ec3 /tmp/ec3.blend                          # 1-2 dk
 ~/blender/bin/python -m arac bak /tmp/ec3.blend /tmp/on.png --bakis -40,11,9.2,27
+python3 kisa_video.py --kadro citroen-e-c3 ... --tema akis --veri /tmp/veri.json   # sesin zamanları
+~/blender/bin/python -m arac pisir ec3 /tmp/ec3.blend /tmp/veri.json /tmp/film.blend
+F=../.tema_modelleri/film/e-c3-2024-gunumuz; mkdir -p $F; cp /tmp/film.json $F/film.json
+~/blender/bin/python -m arac cek /tmp/film.blend $F --ornek 5                # yarıda kesilirse kaldığı yerden sürer
 ```
+
+`film.json` klasördeyse `kisa_video.py --tema akis` o filmi kendiliğinden kullanır. Seslendirme değişmişse ya da kare eksikse durur ve söyler. Zaman ya da kamera değişince klasördeki eski kareler elle silinmelidir.
+Kare 720×1280 çizilir ve 1080×1920'ye büyütülür. Uzun çizimden önce küçük boyla (`--boy 360x640 --kareler 0:9999:2`) taslak alınıp hareketler izlenir.
 
 #### Vurucu Reels şablonu
 

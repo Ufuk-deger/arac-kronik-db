@@ -222,7 +222,7 @@ class Arac:
         orta = self.ag.P[:, 0] < 2e-6
         self.ag.P[orta, 0] = self.ag.N[orta, 0] = 0
         self.ag.N /= np.linalg.norm(self.ag.N, axis=1, keepdims=True)
-        self.parca, self.alinan = [], None
+        self.parca, self.alinan, self.yazilar, self.bilgi = [], None, [], {}
         # görünüş haritaları: öne, arkaya, yana bakan yüzeyin konumu (küçük parçaları oturtmak için)
         ic = f < 0
         self.harita = {"O": self._son(f, ic, 0, 1), "A": self._son(f, ic, 0, -1), "Y": self._son(f, ic, 2, 1), "U": self._son(f, ic, 1, 1)}
@@ -275,18 +275,18 @@ class Arac:
     def ekle(self, ad, katman, mal, ag, tek=0):
         self.parca.append((ad, katman, mal, ag, tek))
 
-    def panel(self, ad, katman, mal, b, bosluk=.0022, r=.0025, yuk=0, derin=.016, al=True):
+    def panel(self, ad, katman, mal, b, bosluk=.0022, r=.0025, yuk=0, derin=.016, al=True, tek=0):
         """b bölgesinden daha önce alınanlar çıkarılır, boşluk bırakılıp kenarı kıvrılır."""
         d = b.f(self.ag)
         asil = d if self.alinan is None else np.maximum(d, -self.alinan)
         m = self.ag.kes(asil + bosluk + r)
         if len(m.T):
-            self.ekle(ad, katman, mal, m.kay(yuk).etek(r, derin + max(yuk, 0)))
+            self.ekle(ad, katman, mal, m.kay(yuk).etek(r, derin + max(yuk, 0)), tek)
         if al:
             self.alinan = d if self.alinan is None else np.minimum(self.alinan, d)
         return m
 
-    def yuva(self, ad, katman, mal, b, derin, dip=None):
+    def yuva(self, ad, katman, mal, b, derin, dip=None, tek=0):
         m = self.bolge(b)
-        self.ekle(ad, katman, mal, m.duvar(.001, derin))
-        self.ekle(ad + " dip", katman, dip or mal, m.kay(-derin))
+        self.ekle(ad, katman, mal, m.duvar(.001, derin), tek)
+        self.ekle(ad + " dip", katman, dip or mal, m.kay(-derin), tek)
