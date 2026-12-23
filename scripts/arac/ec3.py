@@ -29,6 +29,133 @@ G = {
 }
 
 
+class Esle:
+    """Ölçü eşlemesi: x çarpanı, öndeki ve arkadaki yükseklikler, z kaymaları. Varsayılan: olduğu gibi"""
+
+    def __init__(self, a, sx=1.0, on=((0, 0), (2, 2)), arka=((0, 0), (2, 2)), zon=0.0, zarka=0.0, petek=True):
+        import numpy as np
+
+        from .kur import cizgi
+        self.a, self.sx, self.zk, self.petek = a, sx, (zon, zarka), petek
+        self.f = {k: (lambda y, t=np.array(t, float).T: float(np.interp(y, *t))) for k, t in (("O", on), ("A", arka))}
+        self.ON = cizgi(2, 1.72 + zon, -1)
+
+    def _p(self, gor, p):
+        if gor == "Y":
+            return [[q[0] + self.zk[q[0] < 0], self.f["O" if q[0] > 0 else "A"](q[1]), *q[2:]] for q in p]
+        return [[q[0] * self.sx, self.f[gor](q[1]), *q[2:]] for q in p]
+
+    def O(self, p, *k, **kw):  # noqa: E743
+        from .kur import O
+        return O(self._p("O", p), *k, **kw)
+
+    def A(self, p, *k, **kw):
+        from .kur import A
+        return A(self._p("A", p), *k, **kw)
+
+    def Y(self, p, *k, **kw):
+        from .kur import Y
+        return Y(self._p("Y", p), *k, **kw)
+
+    def lev(self, ad, kt, mal, gor, p, h0, h1, tek=0, delik=None, **k):
+        from . import detay as d
+        self.a.ekle(ad, kt, mal, d.sar(self.a, gor, d.levha(self._p(gor, p), h0, h1, delik=[self._p(gor, q) for q in delik] if delik else None, **k)), tek)
+
+    def cub(self, gor, seg, *k):
+        from . import detay as d
+        return d.cubuklar(self.a, gor, [tuple(tuple(q) for q in self._p(gor, u)) for u in seg], *k)
+
+
+def yuz(a, E):
+    """Ön ve arka yüzün parçaları; E görünüş çizgilerini başka ölçüye taşır (aircross.py de kullanır). Dönen: gövde plastiklerinin bölgeleri"""
+    import numpy as np
+
+    from . import detay as d
+    L, lev, cub, O, A, Y, ON = a.ekle, E.lev, E.cub, E.O, E.A, E.Y, E.ON
+
+    # ---- far
+    far = O([[.475, .888], [.475, .765, 1], [.505, .732, 1], [.57, .727], [.80, .750, 1], [.803, .782, 1], [.61, .772], [.582, .795], [.61, .812], [.70, .832], [.80, .860], [.848, .895], [.835, .934, 1], [.76, .922], [.62, .899]]) & Y([[1.548, .99, 1], [1.532, .925], [1.60, .866], [1.672, .820], [1.672, .70, 1], [2.3, .6, 1], [2.3, .99, 1]])
+    a.yuva("far yuva", "on", "farkoyu", far, .062, "farkoyu")
+    L("far cam", "on", "farcam", a.bolge(far, .0025).kay(-.0005).etek(.003, .012))
+    lev("far led dik", "on", "led", "O", [[.497, .876], [.545, .876], [.545, .768], [.508, .745]], -.022, -.007, pah=.003)
+    lev("far led ust", "on", "led", "O", [[.605, .8835], [.775, .9155], [.775, .906], [.605, .874]], -.022, -.010, pah=.002)
+    lev("far led alt", "on", "led", "O", [[.585, .7565], [.768, .7735], [.768, .7625], [.585, .7445]], -.022, -.008, pah=.002)
+    for i in range(3):   # üç mercekli modül
+        x, y = .612 + i * .068, .838 + i * .0135
+        q = [[x, y - .018], [x + .058, y - .0065], [x + .058, y + .034], [x, y + .0225]]
+        lev(f"far modul {i}", "on", "krom", "O", q, -.058, -.034, pah=.004, delik=[[[x + .007, y - .0095], [x + .051, y], [x + .051, y + .0265], [x + .007, y + .0155]]])
+        lev(f"far mercek {i}", "on", "mercek", "O", [[x + .006, y - .011], [x + .052, y - .001], [x + .052, y + .0275], [x + .006, y + .0165]], -.056, -.036, pah=.008, adim=5)
+    L("far kanat", "on", "gri", cub("O", [((.60 + i * .0115, .824 + i * .0022), (.60 + i * .0115, .869 + i * .0021)) for i in range(18)], .003, -.06, -.046))
+
+    if E.petek:   # üst ızgara bandı (altıgen petek) ve altındaki ince hava kanalı
+        iz = O([[-.3, .886, 1], [.468, .888, 1], [.468, .800, 1], [.3, .803], [-.3, .806, 1]])
+        a.yuva("izgara", "on", "piyano", iz, .016)
+        seg = [((p[0] + (p[1] - .845) * .55, p[1]), (q[0] + (q[1] - .845) * .55, q[1])) for p, q in d.petek(-.05, .50, .795, .895, .0165, 1.5)]
+        L("izgara petek", "on", "piyano", cub("O", seg, .0055, -.016, -.003).kes(a_f(iz, .001)).kes(lambda m: -m.P[:, 0]))
+        ka = O([[-.3, .681, 1], [.412, .679, 1], [.385, .640], [.36, .621, 1], [-.3, .620, 1]])
+        a.yuva("kanal", "on", "plastik", ka, .045)
+        L("kanal cita", "on", "piyano", cub("O", [((-.02, .651), (.42, .651))], .006, -.03, -.008).kes(a_f(ka, 0)))
+        L("kanal dikme", "on", "plastik", cub("O", [((x, .612), (x, .690)) for x in (.0, .115, .23, .345)], .005, -.04, -.013).kes(a_f(ka, 0)))
+
+    # ---- alt ızgara, sis farı, gümüş koruma, siyah dudak
+    alt = O([[-.3, .490, 1], [.495, .487, 1], [.532, .470], [.578, .386, 1], [.462, .380, 1], [.408, .325, 1], [-.3, .322, 1]])
+    pet = O([[-.3, .481, 1], [.425, .479, 1], [.435, .44], [.425, .372], [.392, .333, 1], [-.3, .331, 1]])
+    a.yuva("alt izgara cerceve", "on", "plastik", alt - pet, .012)
+    a.yuva("alt izgara", "on", "siyah", pet, .06)
+    seg = []
+    for i in range(-14, 44):   # balıksırtı çubuklar
+        x = i * .0165
+        seg.append(((x, .325), (x + .165, .490)))
+    seg = [((max(p[0], 0), p[1] + max(-p[0], 0)), q) for p, q in seg if q[0] > .01]
+    L("alt izgara cubuk", "on", "plastik", cub("O", seg, .0065, -.05, -.017).kes(a_f(pet, 0)))
+    sx, sy, sr = .492, .437, .027
+    cem = lambda r, n=28: [[sx + r * np.cos(t), sy + r * np.sin(t)] for t in np.linspace(0, 2 * np.pi, n + 1)[:-1]]  # noqa: E731
+    lev("sis cerceve", "on", "piyano", "O", cem(.034), -.012, .001, pah=.004, delik=[cem(.0265)])
+    lev("sis yansitici", "on", "krom", "O", cem(.0265), -.012, -.009)
+    lev("sis cam", "on", "farcam", "O", cem(.0265), -.010, .002, pah=.007, adim=5)
+    lev("sis cita", "on", "led", "O", [[sx - .005, sy - .02], [sx + .005, sy - .02], [sx + .005, sy + .02], [sx - .005, sy + .02]], -.0095, -.006, pah=.001)
+    gumus = O([[-.3, .3215, 1], [.4085, .3245, 1], [.4625, .3795, 1], [.5785, .3855, 1], [.632, .299, 1], [-.3, .299, 1]])
+    a.panel("koruma", "on", "gumus", (gumus - alt), .0012, .003, .006)
+    a.panel("alt izgara yer", "on", "plastik", alt, 9, al=True)
+    a.panel("far yer", "on", "plastik", far, 9)
+    if E.petek:
+        a.panel("izgara yer", "on", "plastik", iz, 9)
+    if E.petek:
+        a.panel("kanal yer", "on", "plastik", ka, 9)
+    dudak = (O([[-.3, .3, 1], [2, .3, 1], [2, -1, 1], [-.3, -1, 1]]) & ON) | Y([[1.42, -.2, 1], [1.42, .33, 1], [1.62, .333], [1.72, .318], [2.3, .295, 1], [2.3, -.2, 1]])
+
+    # ---- tampon yanındaki kepçeler
+    kep = O([[.668, .666], [.785, .652, 1], [.828, .615], [.84, .52], [.828, .455], [.80, .424, 1], [.71, .436], [.675, .52], [.648, .625]]) & Y([[1.745, .8, 1], [1.725, .55], [1.75, .3, 1], [2.3, .3, 1], [2.3, .8, 1]])
+    a.yuva("kepce", "on", "plastik", kep, .042)
+    a.panel("kepce yer", "on", "plastik", kep, 9)
+    lev("kepce cizgi", "on", "sari", "O", [[.695, .546], [.785, .546], [.785, .538], [.695, .538]], -.042, -.020, pah=.0015)
+
+    # ---- arka: stop, siyah bant, koruma, plaka yeri
+    stop = A([[.535, 1.096, 1], [.70, 1.106], [1.2, 1.108, 1], [1.2, .935, 1], [.70, .938], [.555, .955, 1]]) & Y([[-1.478, 1.108, 1], [-2.2, 1.118, 1], [-2.2, .92, 1], [-1.70, .925], [-1.63, .945, 1], [-1.505, 1.01, 1]])
+    a.yuva("stop yuva", "arka", "farkoyu", stop, .05)
+    L("stop cam", "arka", "stopcam", a.bolge(stop, .0025).kay(.001).etek(.0035, .012))
+    if E.petek:
+        lev("stop led dis", "arka", "stopled", "A", [[.565, 1.078], [.735, 1.084], [.735, .960], [.580, .968]], -.035, -.012, pah=.003, delik=[[[.585, 1.062], [.717, 1.067], [.717, .976], [.598, .983]]])
+        lev("stop led ic", "arka", "stopkoyu", "A", [[.600, 1.046], [.705, 1.051], [.705, .991], [.610, .997]], -.048, -.025, pah=.004)
+        lev("stop led yan", "arka", "stopled", "Y", [[-1.535, 1.066], [-1.70, 1.072], [-1.70, 1.060], [-1.532, 1.054]], -.03, -.012, pah=.002)
+    a.panel("stop yer", "arka", "plastik", stop, 9)
+    bant = A([[-.3, 1.092, 1], [.528, 1.092, 1], [.540, 1.018, 1], [-.3, 1.018, 1]])
+    a.yuva("arka bant", "bagaj", "piyano", bant, .012)
+    seg = [((x, 1.012), (x + .05, 1.10)) for x in np.arange(-.06, .56, .0125)]
+    L("arka bant cizgi", "bagaj", "piyano", cub("A", seg, .0045, -.012, -.003).kes(a_f(bant, .001)).kes(lambda m: -m.P[:, 0]))
+    a.panel("bant yer", "bagaj", "plastik", bant, 9)
+    ark = A([[-.3, .455, 1], [.455, .455, 1], [.632, .345, 1], [.56, .300, 1], [-.3, .330, 1]])
+    ark_ic = A([[-.3, .434, 1], [.425, .434, 1], [.385, .362, 1], [-.3, .362, 1]])
+    a.yuva("arka koruma ic", "arka", "plastik", ark_ic, .012)
+    L("arka koruma cizgi", "arka", "plastik", cub("A", [((x, .355), (x + .045, .44)) for x in np.arange(-.05, .46, .0135)], .005, -.012, -.003).kes(a_f(ark_ic, .001)).kes(lambda m: -m.P[:, 0]))
+    a.panel("koruma ic yer", "arka", "plastik", ark_ic, 9)
+    a.panel("arka koruma", "arka", "gumus", ark, .0012, .003, .006)
+    yan_p = Y([[-1.40, -.2, 1], [-1.40, .565, 1], [-1.55, .568], [-1.665, .560, 1], [-1.775, .624, 1], [-2.3, .628, 1], [-2.3, -.2, 1]])
+    orta_p = A([[-.4, .702, 1], [.375, .702, 1], [.415, .60, 1], [.415, .4, 1], [-.4, .4, 1]])
+
+    return dudak, yan_p, orta_p
+
+
 def kur():
     """Bütün parçalar: [(ad, katman, malzeme, Ag, tek)]. Katman, açılma animasyonunda birlikte giden parçalardır."""
     import numpy as np
@@ -52,84 +179,7 @@ def kur():
     ic = ic | Bolge(lambda m: np.where((m.N[:, 0] < -.5) & (m.P[:, 0] > .3), -1.0, 1.0))
     a.panel("davlumbaz", "govde", "plastik", ic, 0, .0005, derin=.001)
 
-    # ---- far
-    far = O([[.475, .888], [.475, .765, 1], [.505, .732, 1], [.57, .727], [.80, .750, 1], [.803, .782, 1], [.61, .772], [.582, .795], [.61, .812], [.70, .832], [.80, .860], [.848, .895], [.835, .934, 1], [.76, .922], [.62, .899]]) & Y([[1.548, .99, 1], [1.532, .925], [1.60, .866], [1.672, .820], [1.672, .70, 1], [2.3, .6, 1], [2.3, .99, 1]])
-    a.yuva("far yuva", "on", "farkoyu", far, .062, "farkoyu")
-    L("far cam", "on", "farcam", a.bolge(far, .0025).kay(-.0005).etek(.003, .012))
-    lev("far led dik", "on", "led", "O", [[.497, .876], [.545, .876], [.545, .768], [.508, .745]], -.022, -.007, pah=.003)
-    lev("far led ust", "on", "led", "O", [[.605, .8835], [.775, .9155], [.775, .906], [.605, .874]], -.022, -.010, pah=.002)
-    lev("far led alt", "on", "led", "O", [[.585, .7565], [.768, .7735], [.768, .7625], [.585, .7445]], -.022, -.008, pah=.002)
-    for i in range(3):   # üç mercekli modül
-        x, y = .612 + i * .068, .838 + i * .0135
-        q = [[x, y - .018], [x + .058, y - .0065], [x + .058, y + .034], [x, y + .0225]]
-        lev(f"far modul {i}", "on", "krom", "O", q, -.058, -.034, pah=.004, delik=[[[x + .007, y - .0095], [x + .051, y], [x + .051, y + .0265], [x + .007, y + .0155]]])
-        lev(f"far mercek {i}", "on", "mercek", "O", [[x + .006, y - .011], [x + .052, y - .001], [x + .052, y + .0275], [x + .006, y + .0165]], -.056, -.036, pah=.008, adim=5)
-    L("far kanat", "on", "gri", d.cubuklar(a, "O", [((.60 + i * .0115, .824 + i * .0022), (.60 + i * .0115, .869 + i * .0021)) for i in range(18)], .003, -.06, -.046))
-
-    # ---- üst ızgara bandı: altıgen petek
-    iz = O([[-.3, .886, 1], [.468, .888, 1], [.468, .800, 1], [.3, .803], [-.3, .806, 1]])
-    a.yuva("izgara", "on", "piyano", iz, .016)
-    seg = [((p[0] + (p[1] - .845) * .55, p[1]), (q[0] + (q[1] - .845) * .55, q[1])) for p, q in d.petek(-.05, .50, .795, .895, .0165, 1.5)]
-    L("izgara petek", "on", "piyano", d.cubuklar(a, "O", seg, .0055, -.016, -.003).kes(a_f(iz, .001)).kes(lambda m: -m.P[:, 0]))
-
-    # ---- ince hava kanalı
-    ka = O([[-.3, .681, 1], [.412, .679, 1], [.385, .640], [.36, .621, 1], [-.3, .620, 1]])
-    a.yuva("kanal", "on", "plastik", ka, .045)
-    L("kanal cita", "on", "piyano", d.cubuklar(a, "O", [((-.02, .651), (.42, .651))], .006, -.03, -.008).kes(a_f(ka, 0)))
-    L("kanal dikme", "on", "plastik", d.cubuklar(a, "O", [((x, .612), (x, .690)) for x in (.0, .115, .23, .345)], .005, -.04, -.013).kes(a_f(ka, 0)))
-
-    # ---- alt ızgara, sis farı, gümüş koruma, siyah dudak
-    alt = O([[-.3, .490, 1], [.495, .487, 1], [.532, .470], [.578, .386, 1], [.462, .380, 1], [.408, .325, 1], [-.3, .322, 1]])
-    pet = O([[-.3, .481, 1], [.425, .479, 1], [.435, .44], [.425, .372], [.392, .333, 1], [-.3, .331, 1]])
-    a.yuva("alt izgara cerceve", "on", "plastik", alt - pet, .012)
-    a.yuva("alt izgara", "on", "siyah", pet, .06)
-    seg = []
-    for i in range(-14, 44):   # balıksırtı çubuklar
-        x = i * .0165
-        seg.append(((x, .325), (x + .165, .490)))
-    seg = [((max(p[0], 0), p[1] + max(-p[0], 0)), q) for p, q in seg if q[0] > .01]
-    L("alt izgara cubuk", "on", "plastik", d.cubuklar(a, "O", seg, .0065, -.05, -.017).kes(a_f(pet, 0)))
-    sx, sy, sr = .492, .437, .027
-    cem = lambda r, n=28: [[sx + r * np.cos(t), sy + r * np.sin(t)] for t in np.linspace(0, 2 * np.pi, n + 1)[:-1]]  # noqa: E731
-    lev("sis cerceve", "on", "piyano", "O", cem(.034), -.012, .001, pah=.004, delik=[cem(.0265)])
-    lev("sis yansitici", "on", "krom", "O", cem(.0265), -.012, -.009)
-    lev("sis cam", "on", "farcam", "O", cem(.0265), -.010, .002, pah=.007, adim=5)
-    lev("sis cita", "on", "led", "O", [[sx - .005, sy - .02], [sx + .005, sy - .02], [sx + .005, sy + .02], [sx - .005, sy + .02]], -.0095, -.006, pah=.001)
-    gumus = O([[-.3, .3215, 1], [.4085, .3245, 1], [.4625, .3795, 1], [.5785, .3855, 1], [.632, .299, 1], [-.3, .299, 1]])
-    a.panel("koruma", "on", "gumus", (gumus - alt), .0012, .003, .006)
-    a.panel("alt izgara yer", "on", "plastik", alt, 9, al=True)
-    a.panel("far yer", "on", "plastik", far, 9)
-    a.panel("izgara yer", "on", "plastik", iz, 9)
-    a.panel("kanal yer", "on", "plastik", ka, 9)
-    dudak = (O([[-.3, .3, 1], [2, .3, 1], [2, -1, 1], [-.3, -1, 1]]) & cizgi(2, 1.72, -1)) | Y([[1.42, -.2, 1], [1.42, .33, 1], [1.62, .333], [1.72, .318], [2.3, .295, 1], [2.3, -.2, 1]])
-
-    # ---- tampon yanındaki kepçeler
-    kep = O([[.668, .666], [.785, .652, 1], [.828, .615], [.84, .52], [.828, .455], [.80, .424, 1], [.71, .436], [.675, .52], [.648, .625]]) & Y([[1.745, .8, 1], [1.725, .55], [1.75, .3, 1], [2.3, .3, 1], [2.3, .8, 1]])
-    a.yuva("kepce", "on", "plastik", kep, .042)
-    a.panel("kepce yer", "on", "plastik", kep, 9)
-    lev("kepce cizgi", "on", "sari", "O", [[.695, .546], [.785, .546], [.785, .538], [.695, .538]], -.042, -.020, pah=.0015)
-
-    # ---- arka: stop, siyah bant, koruma, plaka yeri
-    stop = A([[.535, 1.096, 1], [.70, 1.106], [1.2, 1.108, 1], [1.2, .935, 1], [.70, .938], [.555, .955, 1]]) & Y([[-1.478, 1.108, 1], [-2.2, 1.118, 1], [-2.2, .92, 1], [-1.70, .925], [-1.63, .945, 1], [-1.505, 1.01, 1]])
-    a.yuva("stop yuva", "arka", "farkoyu", stop, .05)
-    L("stop cam", "arka", "stopcam", a.bolge(stop, .0025).kay(.001).etek(.0035, .012))
-    lev("stop led dis", "arka", "stopled", "A", [[.565, 1.078], [.735, 1.084], [.735, .960], [.580, .968]], -.035, -.012, pah=.003, delik=[[[.585, 1.062], [.717, 1.067], [.717, .976], [.598, .983]]])
-    lev("stop led ic", "arka", "stopkoyu", "A", [[.600, 1.046], [.705, 1.051], [.705, .991], [.610, .997]], -.048, -.025, pah=.004)
-    lev("stop led yan", "arka", "stopled", "Y", [[-1.535, 1.066], [-1.70, 1.072], [-1.70, 1.060], [-1.532, 1.054]], -.03, -.012, pah=.002)
-    a.panel("stop yer", "arka", "plastik", stop, 9)
-    bant = A([[-.3, 1.092, 1], [.528, 1.092, 1], [.540, 1.018, 1], [-.3, 1.018, 1]])
-    a.yuva("arka bant", "bagaj", "piyano", bant, .012)
-    seg = [((x, 1.012), (x + .05, 1.10)) for x in np.arange(-.06, .56, .0125)]
-    L("arka bant cizgi", "bagaj", "piyano", d.cubuklar(a, "A", seg, .0045, -.012, -.003).kes(a_f(bant, .001)).kes(lambda m: -m.P[:, 0]))
-    a.panel("bant yer", "bagaj", "plastik", bant, 9)
-    ark = A([[-.3, .455, 1], [.455, .455, 1], [.632, .345, 1], [.56, .300, 1], [-.3, .330, 1]])
-    ark_ic = A([[-.3, .434, 1], [.425, .434, 1], [.385, .362, 1], [-.3, .362, 1]])
-    a.yuva("arka koruma ic", "arka", "plastik", ark_ic, .012)
-    L("arka koruma cizgi", "arka", "plastik", d.cubuklar(a, "A", [((x, .355), (x + .045, .44)) for x in np.arange(-.05, .46, .0135)], .005, -.012, -.003).kes(a_f(ark_ic, .001)).kes(lambda m: -m.P[:, 0]))
-    a.panel("koruma ic yer", "arka", "plastik", ark_ic, 9)
-    a.panel("arka koruma", "arka", "gumus", ark, .0012, .003, .006)
-    yan_p = Y([[-1.40, -.2, 1], [-1.40, .565, 1], [-1.55, .568], [-1.665, .560, 1], [-1.775, .624, 1], [-2.3, .628, 1], [-2.3, -.2, 1]])
-    orta_p = A([[-.4, .702, 1], [.375, .702, 1], [.415, .60, 1], [.415, .4, 1], [-.4, .4, 1]])
+    dudak, yan_p, orta_p = yuz(a, Esle(a))
 
     # ---- gövde plastikleri
     a.panel("camurluk plastik on", "govde", "plastik", tk_o & cizgi(1, .2, -1), .0012, .0045, .007, derin=.02)
