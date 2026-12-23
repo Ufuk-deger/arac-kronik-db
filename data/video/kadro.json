@@ -10,7 +10,7 @@
     "motor": "2.0 ve 1.6 turbo benzin",
     "yil": "2011–2016",
     "sorun_adi": "motor sorunu",
-    "kanca": "Benzinli BMW F10 520i alacaksan, önce şu {sayi} motor sorununa bak.",
+    "kanca": "F10 kasa BMW 520i alacaksan, önce şu {sayi} motor sorununa bak.",
     "bilgi": {
       "baslik": "İki motor, aynı N20 ailesi",
       "ses": "Bu modelde iki motor var. İlk motor 2.0 turbo, 184 beygir. Makyajla gelen ise 1.6 turbo, 170 beygir. İkisi de N20 ailesinden.",

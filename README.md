@@ -461,7 +461,7 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
 - **Okunuş kuralları** (Charon sesinde kulakla dinlenip seçildi; `tests/test_kisa_video.py` korur):
   - Yıl sayıları ("2020", "Mart 2026") Charon'da sık sık yutuluyor: anlatıma yazılmaz, ekranda ya da paylaşım metninde durur.
-  - "520i" seste "beş yüz yirmi", "ë-C3" seste "ece üç" okunur ("i" eki ve "e ceüç" beş denemede de bozuk çıktı).
+  - "520i" seste "beş yirmi" okunur ve kasa kodu öne gelir: "F10 kasa BMW 520i" (kullanıcı seçti; "F10 520i" art arda gelince birbirine yapışıyor). "ë-C3" seste "ece üç" okunur ("e ceüç" beş denemede de bozuk çıktı).
   - Motor ve şanzıman kısaltması kancada okunmaz: ekranda "1.3 TCe EDC" yazar, ses "1.3 turbo benzinli otomatik" der (`kisa_video.motor_sozlu`).
     Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
