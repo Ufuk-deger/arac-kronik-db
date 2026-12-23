@@ -486,7 +486,7 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
 yerine oturur, süspansiyon esner; sonra gövde saydamlaşır ve kamera sorundan soruna dalar. `--renk mavi` (varsayılan) zemini mavi tutar, risk rengi etikette, km cetvelinde
 ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (kırmızı yüksek, sarı orta, yeşil düşük). Arıza, anlatımın belirtiyi söylediği cümlede başlar (dişten parça kopar, pompa damlatır, zincir bollaşır).
 
-- Dosyalar: `isleme.js` (her kare 2-6, yüksek kalitede 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
+- Dosyalar: `isleme.js` (her kare 2-14, yüksek kalitede 5-22 alt karenin birleşimidir: hareket bulanıklığı, yumuşak gölge), `araba.js` (katmanlar, malzemeler), `parcalar.js` (arızalı parçalar),
   `akis.js` (zaman çizelgesi, kamera, yazı). Montaj zamanları `akis_tema.MONTAJ` içindedir; `akis.js` bu değerleri kullanır.
 - Süre: 4 çekirdekte video saniyesi başına yaklaşık 10 saniye (50 saniyelik video 8-9 dakika). `KALITE=yuksek` eski, yaklaşık 3 kat yavaş ayardır; fark gözle zor seçilir.
 - Yarıda kesilen çizim aynı komutla kaldığı yerden sürer: kareler `.tema_modelleri/kare/`, kontrolden geçen cümleler `.seslendirme/onayli/` altında bekler. Çizim kodu ya da metin değişirse baştan başlar.
