@@ -452,7 +452,7 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
 ```
 
 - **Kadro:** birkaç motor nesli tek videoda anlatılacaksa ya da ad, kanca ve sorun sırası elle yazılacaksa kayıt `data/video/kadro.json`'a eklenir. `bilgi` bölümü sorunlardan önce motorları
-  tanıtır (iki motor ve altlarında hacim, güç, kod, yıl kartları). `ek` paylaşım metnine not ekler. En az 2 bağımsız kaynak şartı burada da geçerlidir.
+  tanıtır (iki motor ve altlarında hacim, güç, kod, yıl kartları). `ek` paylaşım metnine not ekler, `paylasim_ad` paylaşım metninde geçen adı belirler. En az 2 bağımsız kaynak şartı burada da geçerlidir.
 
 - Ses modelleri `.ses_modelleri/<ad>/<ad>.onnx` ve `.onnx.json` olarak durur (git dışı, ~60 MB). Varsayılan `tr_TR-fettah-medium` (daha canlı tonlama:
   `--canli 0.8 --ritim 1.1 --hiz 0.9`), diğeri `--ses tr_TR-fahrettin-medium`. İkisinin de veri seti CC0; `tr_TR-dfki-medium` ticari olmayan lisanslı olduğu için kullanılmaz.
@@ -515,9 +515,10 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
 
 #### Gerçek 3B araç modeli (Blender)
 
-Çizgi film gövdesinin yerini alan, gerçek oranlı ve parça parça modeller. Videonun bütün 3B görüntüsü (açılış, arıza sahneleri, kapanış) Blender'da çizilir; `akis.js` yalnız zemini, yazıyı ve işaretleri üstüne koyar. Şu an yalnız Citroën ë-C3 var.
+Çizgi film gövdesinin yerini alan, gerçek oranlı ve parça parça modeller. Videonun bütün 3B görüntüsü (açılış, arıza sahneleri, kapanış) Blender'da çizilir; `akis.js` yalnız zemini, yazıyı ve işaretleri üstüne koyar. Şu an Citroën ë-C3 ve ë-C3 Aircross var.
 
-- `scripts/arac/ec3.py`: aracın ölçüleri (metre), panel hatları, far, ızgara, jant ve malzemeleri. Yeni araç için bu dosyanın bir eşi yazılır.
+- `scripts/arac/ec3.py`: ë-C3'ün ölçüleri (metre), panel hatları, far, ızgara, jant ve malzemeleri.
+- `aircross.py`: ë-C3 Aircross'un ölçü dosyası; `ortak.py` bu biçimdeki ölçülerden paneli, camı, kapıyı, tekeri, aynayı ve plakayı kurar. **Yeni araç böyle bir ölçü dosyasıyla yazılır.** `aircrossfilm.py`: `ec3film.py` düzeninin bu gövdeye taşınmışı (`OLCU`).
 - `ec3ic.py`: iç parçalar (elektrik motoru, evirici, 12 V akü, şarj girişi ve fişi, kabin, vites seçici). Her parça araçtaki kendi yerinde durur.
 - `ec3film.py`: sahne düzeni. Kapak, fiş, kamera, ışık gibi her şeyin zamanı seslendirmedeki cümlelerden hesaplanır.
 - `yuzey.py` ölçülerden pürüzsüz ana yüzeyi, `kur.py` bu yüzeyden aralıklı ve kenarı yuvarlatılmış panelleri, `detay.py` ve `mek.py` küçük ve mekanik parçaları, `sahne.py` malzemeleri, ışığı ve kamerayı, `film.py` hareketi ve kareleri kurar.
@@ -532,9 +533,11 @@ cd scripts
 python3 kisa_video.py --kadro citroen-e-c3 ... --tema akis --veri /tmp/veri.json   # sesin zamanları
 ~/blender/bin/python -m arac pisir ec3 /tmp/ec3.blend /tmp/veri.json /tmp/film.blend
 F=../.tema_modelleri/film/e-c3-2024-gunumuz; mkdir -p $F; cp /tmp/film.json $F/film.json
-~/blender/bin/python -m arac cek /tmp/film.blend $F --ornek 14 --kareler 0:126     # uzak planlarda kenarlar çok örnek ister
-~/blender/bin/python -m arac cek /tmp/film.blend $F --ornek 6                # kalan kareler; yarıda kesilirse kaldığı yerden sürer
+for i in 0 1 2 3; do ~/blender/bin/python -m arac cek /tmp/film.blend $F --kareler anahtar --cekirdek 1 --parca $i/4 & done; wait   # yarıda kesilirse kaldığı yerden sürer
+~/blender/bin/python arac/ara.py $F                                          # çizilmeyen ara kareler komşularından hesaplanır (opencv-python-headless ister)
 ```
+
+`anahtar`: yalnız gereken kareler çizilir (hızlı yerde sık, yavaş yerde 6 karede bir); boy ve örnek sayısı da kareye göre seçilir. Ara kareler optik akışla doldurulur.
 
 `film.json` klasördeyse `kisa_video.py --tema akis` o filmi kendiliğinden kullanır. Seslendirme değişmişse ya da kare eksikse durur ve söyler. Zaman ya da kamera değişince klasördeki eski kareler elle silinmelidir.
 Kare 720×1280 çizilir ve 1080×1920'ye büyütülür. Uzun çizimden önce küçük boyla (`--boy 360x640 --kareler 0:9999:2`) taslak alınıp hareketler izlenir.

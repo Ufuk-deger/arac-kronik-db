@@ -283,10 +283,10 @@ def secim(g, mi, adet, vurgu, min_kaynak=2, adlar=None):
 
 
 def kisa_kayit(c, g, metinler):
-    """kisa_metinler.json'daki kayıt (modele özel '@marka/model' kaydı önce), yoksa None."""
+    """kisa_metinler.json'daki kayıt (modele özel '@marka/model' kaydı önce, en uzun eşleşme kazanır), yoksa None."""
     anahtar = su.kisalt(c["s"]["sorun_adi"])
-    return next((v for k, v in metinler.items() if k.startswith(anahtar + "@") and k.split("@", 1)[1] in g["yol"]), None) \
-        or metinler.get(anahtar)
+    ozel = [k for k in metinler if k.startswith(anahtar + "@") and k.split("@", 1)[1] in g["yol"]]
+    return metinler[max(ozel, key=len)] if ozel else metinler.get(anahtar)
 
 
 def ikon_sec(c, g, metinler):
@@ -331,7 +331,7 @@ def senaryo(g, motor, sorunlar, metinler, ayar, vurgu, kadro=None):
                          "km": km, "ikon": ikon_sec(c, g, metinler), "kaynak": kaynak_say(c), "parca": (kisa_kayit(c, g, metinler) or {}).get("parca"), "ses": f"{SIRA_SOZU[i]}, {ses}"})
     parcalar.append({"tur": "son", "ses": f"{ayar.get('_cagri') or CAGRI}. Bu aracın tüm kronik sorunları "
                                           f"{ayar.get('ad_bulunma') or 'sitemizde'}."})
-    return {"yol": g["yol"], "model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": kadro.get("yil") or motor_yili(motor, g), "sorun_adi": kadro.get("sorun_adi", "kronik sorun"), "kasa": su.kasa_tipi(g),
+    return {"yol": g["yol"], "model": model, "marka": g["marka"], "motor": mk, "motor_tam": motor["arac"]["motor"], "sanz": sanz, "yil": kadro.get("yil") or motor_yili(motor, g), "sorun_adi": kadro.get("sorun_adi", "kronik sorun"), "paylasim_ad": kadro.get("paylasim_ad"), "kasa": su.kasa_tipi(g),
             "parcalar": parcalar}
 
 
@@ -886,6 +886,7 @@ def paylasim_metni(g, sen, sorunlar, metinler, ayar, hashtag=None, ek=None):
     """ek: madde listesinin altına yazılan not (ör. geri çağırmanın üretim tarihleri; yıl sayıları seste güvenilir okunmadığı için burada durur)."""
     model, motor, sanz, marka = sen["model"], sen["motor"], sen["sanz"], g["marka"]
     ad = f"{model} {motor}" + (f" {sanz}" if sanz else "")
+    tam = sen.get("paylasim_ad") or f"{marka} {ad}"
     etiket = lambda x: "#" + re.sub(r"[^0-9a-zçğıöşü]", "", x.lower().replace("İ", "i"))  # noqa: E731
     motor_et = re.sub(r"[^a-z]", "", motor.lower().split()[1] if len(motor.split()) > 1 else motor.lower())   # '1.0 TCe' -> 'tce'
     etiketler = list(dict.fromkeys([etiket(marka + model), etiket(model), etiket(marka)] + (["#" + motor_et] if len(motor_et) >= 3 else []) + ([etiket(sanz)] if sanz else [])
@@ -901,8 +902,8 @@ def paylasim_metni(g, sen, sorunlar, metinler, ayar, hashtag=None, ek=None):
     hesap = {ad: gorunen for ad, gorunen, _ in su.sosyal_baglantilar(ayar)}
     yt_ek = f"Instagram: {hesap['Instagram']}" if "Instagram" in hesap else ""
     ig_ek = f"YouTube: {hesap['YouTube']}" if "YouTube" in hesap else ""
-    yt_baslik = f"{marka} {ad} Kronik Sorunları | Almadan Önce İzle #shorts"
-    yt_etiket = ", ".join(dict.fromkeys([f"{model} {motor} sorunları", f"{marka} {model} kronik sorunlar", f"{model} {motor}",
+    yt_baslik = f"{tam} Kronik Sorunları | Almadan Önce İzle #shorts"
+    yt_etiket = ", ".join(dict.fromkeys(([] if sen.get("paylasim_ad") else [f"{model} {motor} sorunları", f"{model} {motor}"]) + [f"{model} sorunları", f"{marka} {model} kronik sorunlar",
                                          f"{model} kronik sorun"] + ([f"{model} {sanz}", f"{model} {motor} {sanz} sorunları"] if sanz else [])
                                         + [f"{marka} {model} alınır mı", "kronik sorunlar", "ikinci el araba", "araba alırken dikkat"]))
     return f"""=== YouTube Shorts ===
@@ -910,7 +911,7 @@ Başlık ({len(yt_baslik)}/100):
 {yt_baslik}
 
 Açıklama:
-{marka} {ad} ({sen['yil']}) bakıyorsan bu {len(sorunlar)} kronik soruna dikkat et:
+{f"{tam} almayı düşünüyorsan" if sen.get("paylasim_ad") else f"{tam} ({sen['yil']}) bakıyorsan"} bu {len(sorunlar)} kronik soruna dikkat et:
 {maddeler}
 
 {f"{model} için bilinen tüm kronik sorunlar: {adres}" if adres else ""}
@@ -924,7 +925,7 @@ Etiketler (YouTube "Etiketler" alanı):
 
 === Instagram Reels ===
 Açıklama:
-{ad} alacaksan önce bunu izle 👇
+{sen.get("paylasim_ad") or ad} alacaksan önce bunu izle 👇
 {maddeler}
 
 {f"Tüm sorunlar: {adres} (profildeki bağlantı)" if adres else ""}

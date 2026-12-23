@@ -72,6 +72,29 @@
       "kroniksorun"
     ]
   },
+  "citroen-e-c3-aircross": {
+    "ek": "Geri çağırma Haziran 2025 - Mart 2026 arasında üretilen araçları kapsıyor (Avrupa duyurusu). Türkiye'deki aracın kapsamda olup olmadığını şasi numarasıyla sorgula.",
+    "yol": "citroen/e-c3-aircross-2024-gunumuz",
+    "motorlar": [
+      "Elektrik"
+    ],
+    "model": "ë-C3 Aircross",
+    "paylasim_ad": "Elektrikli Citroën ë-C3 Aircross (44 kWh)",
+    "motor": "Elektrikli, 44 kWh",
+    "yil": "2024–günümüz",
+    "kanca": "Elektrikli Citroën ë-C3 Aircross alacaksan, önce şu {sayi} soruna bak.",
+    "sorunlar": [
+      "Tahrik arızası",
+      "vitese geçmiyor",
+      "12V akü"
+    ],
+    "hashtag": [
+      "citroen",
+      "ec3aircross",
+      "elektrikliaraç",
+      "kroniksorun"
+    ]
+  },
   "togg-t10x": {
     "yol": "togg/t10x-2023-gunumuz",
     "motorlar": [

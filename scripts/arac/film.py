@@ -232,8 +232,8 @@ def pisir(k, veri, cikti):
         kay = np.where(np.abs(np.diff(v, axis=0)).max(1) > .2 * np.ptp(v, axis=0).max(), 1e3, kay)
     anahtar = anahtar_sec(kay)
     hiz = np.r_[kay, 0]   # hızlı akan karede örnek azaltılır (bulanık), uzak planda artırılır (kenarlar ince)
-    ornek = [4 if 15 < hiz[f] < 1e3 else 10 if K[f, 2] > 9 else 6 for f in anahtar]
-    olcek = [50 if 45 < hiz[f] < 1e3 else 65 if 22 < hiz[f] < 1e3 else 100 for f in anahtar]   # hareket bulanıklığı zaten 11 pikselden geniş: küçük çizilip büyütülür
+    ornek = [4 if 15 < hiz[f] < 1e3 else 8 if K[f, 2] > 9 else 6 for f in anahtar]
+    olcek = [50 if 45 < hiz[f] < 1e3 else 65 if 22 < hiz[f] < 1e3 else 85 if K[f, 2] > 9 else 75 for f in anahtar]   # hareket bulanıklığı zaten 11 pikselden geniş: küçük çizilip büyütülür
     Path(cikti).with_suffix(".json").write_text(json.dumps({"ozet": ozet(veri), "kare": n, "anahtar": anahtar, "ornek": ornek, "olcek": olcek, "iz": iz, **k.bilgi}, ensure_ascii=False), encoding="utf-8")
     bpy.ops.wm.save_as_mainfile(filepath=str(cikti))
     return n

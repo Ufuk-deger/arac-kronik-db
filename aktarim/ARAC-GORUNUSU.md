@@ -30,3 +30,9 @@ Kullanıcı "Evet, ec3 videosunu bu modelle çiz" dedi. Eski iç parça animasyo
 Bu yüzden motor, şarj, vites seçici ve akü sahneleri de Blender'da baştan modellendi; videonun bütün 3B görüntüsü artık oradan geliyor (`ec3ic.py`, `ec3film.py`, `film.py`).
 
 Sıradaki: ë-C3 filminin tam boy çizimi, sonra öbür 7 araç aynı yolla (gövde ve iç parçalar; her birinin kareleri önce kullanıcıya gösterilir).
+
+## Güncelleme: ë-C3 yerine ë-C3 Aircross
+
+Kullanıcı "E c3 u ec3 aircross yap" dedi ve sonra yalnız bu videonun bitirilmesini istedi ("digerlerini durdur"). Öbür 7 aracın Blender'a taşınması durduruldu, kullanıcı istemeden sürdürülmez.
+Video üç sorunlu: şarj soketi arızasını Aircross için yalnız bir kaynak anlatıyor (ikinci kaynak tahrik arızasından söz ediyor, web aramasında da başka kaynak çıkmadı), bu yüzden alınmadı.
+Modeller, onaylı sesler ve film kareleri makineye bağlıdır; makine değişince silinir. Kod yazıldıkça commit edilmeli.

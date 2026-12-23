@@ -37,6 +37,7 @@ def main():
     c.add_argument("--ornek", type=int, default=8)
     c.add_argument("--kareler", default="", help="bas:son:adım, 12,40,95 ya da anahtar (yalnız gerekli kareler; kalanını ara.py doldurur)")
     c.add_argument("--cekirdek", type=int, default=0)
+    c.add_argument("--parca", default="0/1", help="i/n: işi n süreç bölüşür, bu süreç her n kareden i. olanı çizer (4 çekirdekte 4 süreç, --cekirdek 1)")
     o = p.parse_args()
     import bpy
 
@@ -60,6 +61,8 @@ def main():
             with open(f"{o.cikti}/film.json", encoding="utf-8") as f:
                 j = json.load(f)
             q = list(zip(j["anahtar"], j["ornek"], j["olcek"]))
+        i, k = map(int, o.parca.split("/"))
+        q = list(q)[i::k]
         film.cek(o.cikti, q, *map(int, o.boy.split("x")), o.ornek)
         return
     if o.is_ == "bak":

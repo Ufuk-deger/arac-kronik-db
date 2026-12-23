@@ -450,5 +450,12 @@
     "ses": "kalkışta tekleme. Araç kalkarken tekliyor ve gaz kesiyor. Şanzımanın ısındığı araçlar da var.",
     "ikon": "sicaklik",
     "parca": "vitesisi"
+  },
+  "arac-kendini-kilitliyor-vitese-gecmiyor@citroen/e-c3-aircross": {
+    "baslik": "Vitese geçmiyor",
+    "satir": "Araç P konumunda kalır, kalkmaz",
+    "ses": "vitese geçmeme. Araç park konumunda kalıyor, yerinden kalkmıyor. Aynı elektrik altyapısını kullanan diğer modellerde de görülüyor.",
+    "ikon": "vites",
+    "parca": "secici"
   }
 }
