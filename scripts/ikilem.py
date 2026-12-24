@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """İkilem videosu: iki aracı karşılaştırır, izleyiciye '1 mi, 2 mi' diye sorar. Tanım: data/video/ikilem.json
 
-  python3 scripts/ikilem.py corolla-egea --foto a.webp b.webp [--atif "..."] [--cikti KLASOR]     video ve paylaşım metni
-  python3 scripts/ikilem.py corolla-egea --foto a.webp b.webp --kareler 1.2,5                     yalnız deneme kareleri
-Fotoğraflar arka planı silinmiş (saydam) olmalı: scripts/foto_hazirla.py. Yalnız yayın izni açık olanlar kullanılır, atıf kapanışta yazılır.
+  python3 scripts/ikilem.py corolla-egea [--cikti KLASOR]          video ve paylaşım metni
+  python3 scripts/ikilem.py corolla-egea --kareler 1.2,5           yalnız deneme kareleri
+Fotoğraflar data/video_foto altında, arka planı silinmiş durur (scripts/foto_hazirla.py --yalniz-kesim). Yalnız yayın izni açık olanlar
+kullanılır; tanımdaki 'atif' videonun kapanışına ve paylaşım metnine yazılır.
 """
 import argparse
 import difflib
@@ -25,7 +26,7 @@ import yerel_ses as ys  # noqa: E402
 KOK = kv.KOK
 SES = "tr-TR-Chirp3-HD-Charon"
 AYAR = json.loads(kv.su.AYAR_DOSYASI.read_text(encoding="utf-8"))
-ARA = (.28, .30, .30, 2.3)   # bölümlerden sonraki boşluk (sn)
+ARA = (.28, .45, 1.25, 2.3)   # bölümlerden sonraki boşluk (sn); ikinci aracın bilgisi okunacak kadar kalsın
 FPS = 60
 
 
@@ -97,14 +98,14 @@ def hazirla(ad):
     return d, hz
 
 
-def metin(d, atif):
+def metin(d):
     ayar = AYAR
     adres, hesap = ayar["adres"].replace("https://", "").rstrip("/"), "@" + ayar["instagram"].lstrip("@")
     et, (a, b) = " ".join("#" + h for h in d["hashtag"]), d["araclar"]
     soru = " mı, ".join(d["baslik"]) + " mı?"
     liste = "\n\n".join(f"{q['baslik']}:\n" + "\n".join(f"{i}️⃣ {s['etiket']}: " + ", ".join(x for x in (s["km"], f"{s['risk'].lower()} risk", f"{s['kaynak']} bağımsız kaynak") if x) for i, s in enumerate(q["satirlar"], 1)) for q in d["bolumler"])
     uyari = "Bilgiler sürücü deneyimleri ve usta yazılarından derlenmiştir; her araçta görülmez, ekspertiz yerine geçmez."
-    foto = f"\n{atif}" if atif else ""
+    foto = "\n" + " ".join(d["atif"])
     return f"""=== YouTube Shorts ===
 Başlık:
 {soru} #shorts
@@ -143,8 +144,6 @@ Seçiminizi nedeniyle birlikte yazarsanız memnun oluruz. Bu araçlardan birini 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ad")
-    ap.add_argument("--foto", nargs=2, required=True)
-    ap.add_argument("--atif", default="", help="fotoğraf atfı; '|' satır ayırır")
     ap.add_argument("--cikti", default=str(KOK / "videolar" / "ikilem"))
     ap.add_argument("--kareler", help="yalnız bu saniyeler çizilir (deneme), ör. 1.2,5")
     a = ap.parse_args()
@@ -152,9 +151,9 @@ def main():
     klasor, ayar = Path(a.cikti), AYAR
     klasor.mkdir(parents=True, exist_ok=True)
     v = {**d, "parcalar": [{k: x for k, x in p.items() if k != "dalga"} for p in d["parcalar"]], "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"), "logo": str(KOK / "data" / "logo" / "icon-512.png"),
-         "uyari": ["Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."] + [s for s in a.atif.split("|") if s]}
-    for q, f in zip(v["araclar"], a.foto):
-        q["dosya"] = str(Path(f).resolve())
+         "uyari": ["Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."] + d["atif"]}
+    for q, f in zip(v["araclar"], d["foto"]):
+        q["dosya"] = str(KOK / "data" / "video_foto" / f)
     ortam = dict(os.environ)
     ortam.setdefault("NODE_PATH", subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
     with tempfile.TemporaryDirectory() as g:
@@ -169,7 +168,7 @@ def main():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{kare}/%05d.jpg", "-i", str(wav), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
                         "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                         "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
-    (klasor / f"{a.ad}.txt").write_text(metin(d, a.atif.replace("|", " ")), encoding="utf-8")
+    (klasor / f"{a.ad}.txt").write_text(metin(d), encoding="utf-8")
     print(mp4)
 
 

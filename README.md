@@ -432,11 +432,13 @@ okunur, en az 2 bağımsız kaynağı olmayan kayıt reddedilir. Üstte başlık
 rakam; konuşulan araç parlak, diğeri soluk durur. Bir video birkaç dakikada çizilir (60 kare/sn).
 
 ```bash
-python3 scripts/foto_hazirla.py corolla.jpg /tmp/corolla --yalniz-kesim        # saydam arac.webp
-python3 scripts/ikilem.py corolla-egea --foto /tmp/corolla/arac.webp /tmp/egea/arac.webp --atif "Fotoğraflar: ..."
+python3 scripts/foto_hazirla.py corolla.jpg /tmp/corolla --yalniz-kesim --plaka 1717,699,1841,638,1833,717,1716,782 --plaka-yazi caronic
+python3 scripts/ikilem.py corolla-egea --kareler 1.8,13.6,25    # deneme kareleri
+python3 scripts/ikilem.py corolla-egea                          # video ve paylaşım metni
 ```
 
-Yalnız yayın izni açık fotoğraf kullanılır (ör. Wikimedia Commons CC BY / CC BY-SA); atıf videonun kapanışına ve paylaşım metnine yazılır.
+Kesilen araçlar `data/video_foto/ikilem/` altında, yazarı ve lisansıyla durur. Yalnız yayın izni açık fotoğraf kullanılır (ör. Wikimedia
+Commons CC BY / CC BY-SA); atıf videonun kapanışına ve paylaşım metnine yazılır.
 Cümlelerde `{180|yüz seksen}` altyazı ve okunuşu ayırır, `[1]` aracı öne çıkarır, `[1b]` bilgisini açar.
 
 ### Kısa videolar: araç + motor başına (Reels / Shorts)

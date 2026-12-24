@@ -20,7 +20,9 @@
       "Sırada direksiyon sesi. [1]Corolla'da [1b]düşük riskli, [2]Egea'da [2b]orta riskli.",
       "Siz hangisini alırdınız? Yorumlara [1]{1|bir} ya da [2]{2|iki} yazın."
     ],
-    "son": ["Siz hangisini", "alırdınız?"], "son_damga": "Yorumlara 1 ya da 2 yazın",
+    "foto": ["ikilem/corolla.webp", "ikilem/egea.webp"],
+    "atif": ["Fotoğraflar: Petar Milošević, Alexander Migl (Wikimedia Commons), CC BY-SA 4.0.", "Arka plan ve plakalar düzenlendi."],
+    "son": ["Siz hangisini", "alırdınız?"],
     "hashtag": ["corolla", "egea", "ikinciel", "kroniksorun"]
   }
 }

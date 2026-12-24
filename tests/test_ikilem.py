@@ -26,6 +26,11 @@ class Ikilem(unittest.TestCase):
                 continue
             self.assertEqual(len(d["cumleler"]), len(d["bolumler"]) + 2, ad)
             self.assertLessEqual(len(d["hashtag"]) + 1, 5, ad)
+            self.assertTrue(d["atif"], "fotoğraf atfı lisans gereği zorunlu")
+            belge = (KOK / "data" / "video_foto" / "ikilem" / "BENIOKU.md").read_text(encoding="utf-8")
+            for f in d["foto"]:
+                self.assertTrue((KOK / "data" / "video_foto" / f).exists(), f)
+                self.assertIn(f"`{Path(f).name}`", belge)
             for b in d["bolumler"]:
                 for k in b["kayit"]:
                     km, risk, n = ikilem.kayit(k)

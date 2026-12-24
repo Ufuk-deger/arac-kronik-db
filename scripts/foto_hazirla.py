@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 KOK = Path(__file__).resolve().parent.parent
 AG = KOK / ".tema_modelleri"
@@ -62,7 +62,7 @@ def kenar_rengi(rgb, m, tur=6):
     return np.where((ic[..., None] < .5) & (ag[..., None] > .5), top, rgb)
 
 
-def hazirla(foto, cikti, plaka=None, derinlik=True):
+def hazirla(foto, cikti, plaka=None):
     cikti = Path(cikti)
     cikti.mkdir(parents=True, exist_ok=True)
     im = Image.open(foto).convert("RGB")
@@ -88,10 +88,6 @@ def hazirla(foto, cikti, plaka=None, derinlik=True):
     if plaka:
         plaka_kapat(a, plaka)
     a.save(cikti / "arac.png")
-    if not derinlik:
-        kutu = a.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
-        a.crop(kutu).save(cikti / "arac.webp", quality=95, method=6)
-        return a
     d = ag_calistir("derinlik", im, 384)
     dm = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize((384, 384)), np.float64) / 255
     lo, hi = np.percentile(d[dm > .9], [1, 99])
@@ -107,6 +103,84 @@ def hazirla(foto, cikti, plaka=None, derinlik=True):
     Image.fromarray((np.clip(d, 0, 1) * 255).astype(np.uint8)).resize((512, 512), Image.BICUBIC).save(cikti / "derinlik.png")
     (cikti / "arac.json").write_text(json.dumps({"en": a.width, "boy": a.height}))
     return a
+
+
+def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=()):
+    """Aracı fotoğrafın kendi çözünürlüğünde, keskin kenarla keser: saydam arac.webp. Noktalar fotoğrafın pikselidir.
+
+    Maske maske.png olarak saklanır; plaka, sil ve cam denemeleri ağı yeniden çalıştırmaz.
+    """
+    cikti = Path(cikti)
+    cikti.mkdir(parents=True, exist_ok=True)
+    im, mf = Image.open(foto).convert("RGB"), cikti / "maske.png"
+    if not mf.exists():
+        sig = lambda x: 1 / (1 + np.exp(-x)) if x.min() < -.01 or x.max() > 1.01 else x  # noqa: E731
+        kaba = sig(ag_calistir("kesim", im, 1024))
+        ys, xs = np.where(kaba > .5)
+        if len(xs) < 5000:
+            sys.exit("Araç bulunamadı")
+        W, H, p = im.width / 1024, im.height / 1024, 14
+        k = [max(0, int((xs.min() - p) * W)), max(0, int((ys.min() - p) * H)), min(im.width, int((xs.max() + p) * W)), min(im.height, int((ys.max() + p) * H))]
+        par = im.crop(k)
+        m = np.asarray(Image.fromarray((sig(ag_calistir("kesim", par, 1024)) * 255).astype(np.uint8)).resize(par.size, Image.BICUBIC), np.float64) / 255
+        m = np.clip((keskinlestir(np.asarray(par, np.float64).mean(-1) / 255, m) - .12) / .76, 0, 1)
+        tam = Image.new("L", im.size)
+        tam.paste(Image.fromarray((np.where(ana_parca(m > .3), m, 0) * 255).astype(np.uint8)), k[:2])
+        tam.save(mf)
+    mk = Image.open(mf).convert("L").point(lambda v: 255 if v > 127 else 0)
+    for c in sil:
+        ImageDraw.Draw(mk).polygon(c, fill=0)
+    m = np.clip((np.asarray(mk.filter(ImageFilter.GaussianBlur(2.2)), np.float64) / 255 - .5) / .34, 0, 1)   # bir piksel içeriden, basamaksız
+    rgb = np.asarray(im, np.float64) / 255
+    for c in cam:
+        rgb = zar(rgb, c)
+    ic = np.asarray(mk.filter(ImageFilter.MinFilter(7)), np.float64) / 255
+    a = Image.fromarray((np.dstack([np.clip(kenar_rengi(rgb, ic), 0, 1), m]) * 255).astype(np.uint8), "RGBA")
+    if plaka:
+        plaka_tak(a, plaka, yazi)
+    a = a.crop(a.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox())
+    a.save(cikti / "arac.webp", quality=95, method=6)
+    return a
+
+
+def zar(rgb, cokgen):
+    """Çokgenin içini çevresindeki renklerin yumuşak geçişiyle doldurur (camdaki kâğıt, etiket)"""
+    k = Image.new("L", rgb.shape[1::-1])
+    ImageDraw.Draw(k).polygon(cokgen, fill=255)
+    x0, y0, x1, y1 = k.getbbox()
+    d = np.s_[y0 - 4:y1 + 4, x0 - 4:x1 + 4]
+    m, p = np.asarray(k)[d] > 0, rgb[d].copy()
+    p[m] = p[~m].mean(0)
+    for _ in range(4000):
+        o = (np.roll(p, 1, 0) + np.roll(p, -1, 0) + np.roll(p, 1, 1) + np.roll(p, -1, 1)) / 4
+        p[m] = o[m]
+    rgb = rgb.copy()
+    y = np.asarray(k.filter(ImageFilter.GaussianBlur(1.5)), np.float64)[d][..., None] / 255
+    rgb[d] = np.where(m[..., None], p, rgb[d] * (1 - y) + p * y)
+    return rgb
+
+
+def plaka_tak(a, kose, yazi):
+    """Gerçek plakanın yerine (sol üstten saat yönünde dört köşe) çerçeveli, üstünde site adı olan levha koyar"""
+    W, H = 1040, 230
+    p = Image.new("RGBA", (W, H), "#14161b")
+    d = ImageDraw.Draw(p)
+    d.rounded_rectangle((16, 16, W - 17, H - 17), 18, fill="#f3f5f8")
+    f = ImageFont.truetype(str(KOK / "scripts" / "arac" / "yazi" / "archivo-700.ttf"), 150)
+    if yazi:
+        d.text((W / 2, H / 2 - 4), yazi, font=f, fill="#0b2f9c", anchor="mm")
+    A, B = [], []
+    for (x, y), (u, v) in zip(kose, ((0, 0), (W, 0), (W, H), (0, H))):
+        A += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]
+        B += [u, v]
+    k = 3   # kenarlar basamaklanmasın diye büyük çizilip küçültülür
+    x0, y0, x1, y1 = min(q[0] for q in kose) - 2, min(q[1] for q in kose) - 2, max(q[0] for q in kose) + 2, max(q[1] for q in kose) + 2
+    h = np.append(np.linalg.solve(np.array(A, float), np.array(B, float)), 1).reshape(3, 3) @ np.array([[1 / k, 0, x0], [0, 1 / k, y0], [0, 0, 1]])
+    h /= h[2, 2]
+    kat = p.transform(((x1 - x0) * k, (y1 - y0) * k), Image.PERSPECTIVE, h.ravel()[:8], Image.BICUBIC).resize((x1 - x0, y1 - y0), Image.LANCZOS)
+    al = a.getchannel("A")
+    a.alpha_composite(kat, (x0, y0))
+    a.putalpha(al)
 
 
 def ana_parca(b):
@@ -139,7 +213,14 @@ if __name__ == "__main__":
     ap.add_argument("foto")
     ap.add_argument("cikti")
     ap.add_argument("--plaka", help="dört köşe, 0..1")
-    ap.add_argument("--yalniz-kesim", action="store_true", help="derinlik haritası çıkarma; araca kırpılmış saydam arac.webp yaz (scripts/ikilem.py için)")
+    ap.add_argument("--yalniz-kesim", action="store_true", help="derinlik haritası çıkarma; keskin kenarlı saydam arac.webp yaz (scripts/ikilem.py için). Bu kipte noktalar fotoğrafın pikselidir")
+    ap.add_argument("--plaka-yazi", default="", help="--yalniz-kesim: yeni plakanın üstündeki yazı")
+    ap.add_argument("--sil", action="append", default=[], help="--yalniz-kesim: saydam yapılacak çokgen, x1,y1,x2,y2,...")
+    ap.add_argument("--cam", action="append", default=[], help="--yalniz-kesim: çevresindeki renkle doldurulacak çokgen (camdaki kâğıt)")
     a = ap.parse_args()
-    s = hazirla(a.foto, a.cikti, [float(x) for x in a.plaka.split(",")] if a.plaka else None, not a.yalniz_kesim)
+    n = lambda q: [(int(x), int(y)) for x, y in zip(q.split(",")[::2], q.split(",")[1::2])]  # noqa: E731
+    if a.yalniz_kesim:
+        s = kes(a.foto, a.cikti, n(a.plaka) if a.plaka else None, a.plaka_yazi, [n(q) for q in a.sil], [n(q) for q in a.cam])
+    else:
+        s = hazirla(a.foto, a.cikti, [float(x) for x in a.plaka.split(",")] if a.plaka else None)
     print("hazır:", a.cikti, s.size)
