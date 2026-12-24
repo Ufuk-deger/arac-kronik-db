@@ -1,0 +1,26 @@
+{
+  "_aciklama": "İki aracı karşılaştırıp '1 mi, 2 mi' diye soran videolar (scripts/ikilem.py). Cümlelerde {ekranda|seste}: altyazıda soldaki yazılır, seslendirmede sağdaki okunur. [1] 1. aracı öne çıkarır, [1b] o aracın bilgisini açar, [damga] damgayı basar. 'kayit' data/araclar.json'daki kayda bağlıdır: km, risk ve kaynak sayısı oradan okunur, elle yazılmaz.",
+  "corolla-egea": {
+    "ust": "Fiyatları aynı olsa", "baslik": ["180 bin km Corolla", "60 bin km Egea"], "damga": "Hangisi?",
+    "araclar": [
+      {"ad": "Corolla", "tam": "Toyota Corolla", "yil": "2013–2018", "etiket": "Corolla · 1.33 benzin"},
+      {"ad": "Egea", "tam": "Fiat Egea", "yil": "2015 ve sonrası", "etiket": "Egea · 1.4 benzin"}
+    ],
+    "bolumler": [
+      {"ust": "Motor", "baslik": "Yağ tüketimi", "buyuk": "km", "kayit": [
+        ["Toyota", "Corolla (E150 FL / E170, 2009-2018)", "1.33 Dual VVT-i 99", "Aşırı yağ tüketimi"],
+        ["Fiat", "Egea (2015-)", "1.4 Fire 95 HP", "Aşırı yağ tüketimi"]]},
+      {"ust": "Direksiyon", "baslik": "Direksiyon sesi", "buyuk": "risk", "kayit": [
+        ["Toyota", "Corolla (E170, 2013-2018)", "Tüm motorlar (model geneli)", "Direksiyon kolonundan 'lakır lukur' sesi"],
+        ["Fiat", "Egea / Egea Cross (2015-)", "Tüm motorlar (model geneli)", "Direksiyon kutusundan tıkırtı"]], "vurgu": ["Yalnızca ses", ""]}
+    ],
+    "cumleler": [
+      "Fiyatları aynı olsa, [1]{180|yüz seksen} bin kilometrede bir Corolla mı, [2]{60|altmış} bin kilometrede bir Egea [damga]mı?",
+      "Önce yağ tüketimi. [1]Corolla {1.33'te|bir nokta otuz üçte} [1b]{100|yüz} bin kilometreden sonra, [2]Egea {1.4'te|bir nokta dörtte} [2b]{20|yirmi} binden itibaren görülebiliyor.",
+      "Sırada direksiyon sesi. [1]Corolla'da [1b]düşük riskli, [2]Egea'da [2b]orta riskli.",
+      "Siz hangisini alırdınız? Yorumlara [1]{1|bir} ya da [2]{2|iki} yazın."
+    ],
+    "son": ["Siz hangisini", "alırdınız?"], "son_damga": "Yorumlara 1 ya da 2 yazın",
+    "hashtag": ["corolla", "egea", "ikinciel", "kroniksorun"]
+  }
+}

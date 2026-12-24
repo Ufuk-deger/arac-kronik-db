@@ -425,6 +425,20 @@ Ses cümle cümle üretilir ve her yazı, ses o cümleye geldiğinde ekrana geli
 Çıktı `videolar/` klasörüne yazılır (git'e eklenmez). Müzik videoya gömülmez; telif sorunu olmaması için Instagram ve TikTok'un
 uygulama içi müzik kütüphanesinden eklenmelidir. Video şablonu `scripts/video/sablon.html`, kaydedici `scripts/video/kaydet.js`.
 
+### İkilem videoları: iki araç, "1 mi, 2 mi?"
+
+`data/video/ikilem.json` iki aracı ve konuşma metnini tanımlar; km aralığı, risk ve kaynak sayısı `data/araclar.json`'daki kayıttan
+okunur, en az 2 bağımsız kaynağı olmayan kayıt reddedilir. Üstte başlık, solda arka planı silinmiş araç fotoğrafı, sağda sayarak gelen
+rakam; konuşulan araç parlak, diğeri soluk durur. Bir video birkaç dakikada çizilir (60 kare/sn).
+
+```bash
+python3 scripts/foto_hazirla.py corolla.jpg /tmp/corolla --yalniz-kesim        # saydam arac.webp
+python3 scripts/ikilem.py corolla-egea --foto /tmp/corolla/arac.webp /tmp/egea/arac.webp --atif "Fotoğraflar: ..."
+```
+
+Yalnız yayın izni açık fotoğraf kullanılır (ör. Wikimedia Commons CC BY / CC BY-SA); atıf videonun kapanışına ve paylaşım metnine yazılır.
+Cümlelerde `{180|yüz seksen}` altyazı ve okunuşu ayırır, `[1]` aracı öne çıkarır, `[1b]` bilgisini açar.
+
 ### Kısa videolar: araç + motor başına (Reels / Shorts)
 
 `scripts/kisa_video.py` bir model ve motor için 30-40 saniyelik sesli dikey video üretir: ilk karede model ve motor, araç çizimi

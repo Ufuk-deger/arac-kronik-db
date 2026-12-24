@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """İzinli bir araç fotoğrafını 'akış' temasına hazırlar: arka planı siler, derinlik haritası çıkarır, plakayı kapatır.
 
-Kullanım: python3 scripts/foto_hazirla.py foto.jpg cikti_klasoru [--plaka x1,y1,x2,y2,x3,y3,x4,y4]
+Kullanım: python3 scripts/foto_hazirla.py foto.jpg cikti_klasoru [--plaka x1,y1,x2,y2,x3,y3,x4,y4] [--yalniz-kesim]
 Çıktı: arac.png (saydam zemin), derinlik.png (açık = yakın), arac.json (boyut). --plaka köşeleri arac.png üstünde 0..1 arasıdır.
 Modeller ilk çalıştırmada GitHub yayınlarından iner: BiRefNet (MIT), MiDaS 2.1 (MIT).
 """
@@ -62,7 +62,7 @@ def kenar_rengi(rgb, m, tur=6):
     return np.where((ic[..., None] < .5) & (ag[..., None] > .5), top, rgb)
 
 
-def hazirla(foto, cikti, plaka=None):
+def hazirla(foto, cikti, plaka=None, derinlik=True):
     cikti = Path(cikti)
     cikti.mkdir(parents=True, exist_ok=True)
     im = Image.open(foto).convert("RGB")
@@ -88,6 +88,10 @@ def hazirla(foto, cikti, plaka=None):
     if plaka:
         plaka_kapat(a, plaka)
     a.save(cikti / "arac.png")
+    if not derinlik:
+        kutu = a.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
+        a.crop(kutu).save(cikti / "arac.webp", quality=95, method=6)
+        return a
     d = ag_calistir("derinlik", im, 384)
     dm = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize((384, 384)), np.float64) / 255
     lo, hi = np.percentile(d[dm > .9], [1, 99])
@@ -135,6 +139,7 @@ if __name__ == "__main__":
     ap.add_argument("foto")
     ap.add_argument("cikti")
     ap.add_argument("--plaka", help="dört köşe, 0..1")
+    ap.add_argument("--yalniz-kesim", action="store_true", help="derinlik haritası çıkarma; araca kırpılmış saydam arac.webp yaz (scripts/ikilem.py için)")
     a = ap.parse_args()
-    s = hazirla(a.foto, a.cikti, [float(x) for x in a.plaka.split(",")] if a.plaka else None)
+    s = hazirla(a.foto, a.cikti, [float(x) for x in a.plaka.split(",")] if a.plaka else None, not a.yalniz_kesim)
     print("hazır:", a.cikti, s.size)
