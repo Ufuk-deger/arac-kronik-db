@@ -115,7 +115,7 @@ def kayma(hareket, yer, Q, tg, kay):
     return son
 
 
-def anahtar_sec(kay, px=14.0, en_cok=6):
+def anahtar_sec(kay, px=18.0, en_cok=8):
     """Çizilecek kareler: aralarındaki kayma px'i geçmeyecek kadar seyrek. Kalanları ara.py komşularından hesaplar."""
     a = [0]
     while a[-1] < len(kay):
@@ -274,6 +274,7 @@ def cek(klasor, kareler, en=720, boy=1280, ornek=12, bulanik=.5):
     r, c = sc.render, sc.cycles
     r.engine, r.resolution_x, r.resolution_y, r.film_transparent, r.use_persistent_data = "CYCLES", en, boy, True, True
     c.device, c.samples, c.use_denoising, c.denoiser = "CPU", ornek, True, "OPENIMAGEDENOISE"
+    c.denoising_prefilter, c.denoising_quality = "FAST", "BALANCED"   # sürenin yarısından çoğu temizleyicideydi; gözle fark edilmiyor
     c.use_adaptive_sampling, c.max_bounces, c.diffuse_bounces, c.glossy_bounces, c.transmission_bounces, c.transparent_max_bounces = False, 4, 1, 2, 2, 12
     c.caustics_reflective = c.caustics_refractive = False
     c.sample_clamp_indirect, c.sample_clamp_direct = 4, 12
