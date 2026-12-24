@@ -515,10 +515,11 @@ ve arızalı yerde görünür; `--renk risk` zemini sorunun risk rengine boyar (
 
 #### Gerçek 3B araç modeli (Blender)
 
-Çizgi film gövdesinin yerini alan, gerçek oranlı ve parça parça modeller. Videonun bütün 3B görüntüsü (açılış, arıza sahneleri, kapanış) Blender'da çizilir; `akis.js` yalnız zemini, yazıyı ve işaretleri üstüne koyar. Şu an Citroën ë-C3 ve ë-C3 Aircross var.
+Çizgi film gövdesinin yerini alan, gerçek oranlı ve parça parça modeller. Videonun bütün 3B görüntüsü (açılış, arıza sahneleri, kapanış) Blender'da çizilir; `akis.js` yalnız zemini, yazıyı ve işaretleri üstüne koyar. Şu an Citroën ë-C3, ë-C3 Aircross ve Togg T10X var.
 
 - `scripts/arac/ec3.py`: ë-C3'ün ölçüleri (metre), panel hatları, far, ızgara, jant ve malzemeleri.
 - `aircross.py`: ë-C3 Aircross'un ölçü dosyası; `ortak.py` bu biçimdeki ölçülerden paneli, camı, kapıyı, tekeri, aynayı ve plakayı kurar. **Yeni araç böyle bir ölçü dosyasıyla yazılır.** `aircrossfilm.py`: `ec3film.py` düzeninin bu gövdeye taşınmışı (`OLCU`).
+- `t10x.py`: Togg T10X'in ölçü dosyası; bataryası, arka aks motoru ve alt şasisi de içinde. `t10xfilm.py`: kendi sahne düzeni (gövde kalkar ve batarya görünür, ekranlar kapanıp açılır, araç üstü şarj cihazı, 12 V akü, şarj girişi). Başka sorunları olan araç için bu dosya örnek alınır.
 - `ec3ic.py`: iç parçalar (elektrik motoru, evirici, 12 V akü, şarj girişi ve fişi, kabin, vites seçici). Her parça araçtaki kendi yerinde durur.
 - `ec3film.py`: sahne düzeni. Kapak, fiş, kamera, ışık gibi her şeyin zamanı seslendirmedeki cümlelerden hesaplanır.
 - `yuzey.py` ölçülerden pürüzsüz ana yüzeyi, `kur.py` bu yüzeyden aralıklı ve kenarı yuvarlatılmış panelleri, `detay.py` ve `mek.py` küçük ve mekanik parçaları, `sahne.py` malzemeleri, ışığı ve kamerayı, `film.py` hareketi ve kareleri kurar.

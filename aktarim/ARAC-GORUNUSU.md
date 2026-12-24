@@ -36,3 +36,8 @@ Sıradaki: ë-C3 filminin tam boy çizimi, sonra öbür 7 araç aynı yolla (gö
 Kullanıcı "E c3 u ec3 aircross yap" dedi ve sonra yalnız bu videonun bitirilmesini istedi ("digerlerini durdur"). Öbür 7 aracın Blender'a taşınması durduruldu, kullanıcı istemeden sürdürülmez.
 Video üç sorunlu: şarj soketi arızasını Aircross için yalnız bir kaynak anlatıyor (ikinci kaynak tahrik arızasından söz ediyor, web aramasında da başka kaynak çıkmadı), bu yüzden alınmadı.
 Modeller, onaylı sesler ve film kareleri makineye bağlıdır; makine değişince silinir. Kod yazıldıkça commit edilmeli.
+
+## Güncelleme: Togg T10X
+
+Kullanıcı iki görünüşlü bir T10X resmi gönderip "Togg t10x videosunu hazirla bu resimleri kullan" dedi (24 Aralık 2026). Resmin kendisi döndürülemediği ve parçalarına ayrılamadığı için hatları örnek alındı, resim videoda kullanılmadı.
+Metin ve sorunlar kadro.json'daki hazır hâliyle kaldı. Kalan araçlar (Duster, Qashqai, Tiguan, Focus 3, Corsa D, F10) kullanıcı istemeden başlatılmaz.

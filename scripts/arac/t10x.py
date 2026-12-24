@@ -52,7 +52,7 @@ P = {
     "ontampon": [[2.7, -.2, 1], [2.7, 1.2, 1], [2.02, 1.2, 1], [1.96, .97], [1.89, .86], [1.84, .72], [1.80, .60, 1], [1.80, -.2, 1]],
     "camurluk": [[.79, .2, 1], [.795, .6], [.80, .9], [.85, 1.045], [.968, 1.118, 1], [1.2, 1.3, 1], [2.7, 1.3, 1], [2.7, .2, 1]],
     "sarj": SARJ,
-    "kol": [("on", "onkapi", .045, .965, .115), ("arka", "arkakapi", -.955, .995, .115)],
+    "kol": [("on", "onkapi", .045, .965, .115), ("arka", "arkakapi", -.955, .995, .115)], "kolkat": "kapikolu", "kolmal": "kolboya",
     "bagaj": [[-.4, 1.75, 1], [.515, 1.75, 1], [.60, 1.48], [.70, 1.24], [.735, 1.12], [.735, 1.0], [.70, .87], [.63, .775], [.57, .728, 1], [-.4, .728, 1]], "bagajz": -1.72,
     "arkatampon": [[-.4, .728, 1], [.57, .728, 1], [.72, .86, 1], [1.2, .91, 1], [1.2, -1, 1], [-.4, -1, 1]], "tamponz": -1.86, "direkz": -.9,
     "icalt": .72, "icon": 1.10, "icarka": -2.0, "bel": 1.145, "kapiz": (.77, -.17, -1.17), "alty": .385,
@@ -71,6 +71,7 @@ def on_yuz(a):
     L("far cam", "on", "farcam", a.bolge(far, .0025).kay(-.0005).etek(.003, .012))
     lev("far led", "on", "led", "O", [[.690, .945], [.76, .966], [.838, .992], [.838, .981], [.762, .955], [.692, .933]], -.020, -.007, pah=.002)
     lev("far led 2", "on", "led", "O", [[.684, .899], [.80, .891], [.80, .885], [.684, .892]], -.024, -.012, pah=.0015)
+    lev("far dortlu", "on", "sinyal", "O", [[.690, .931], [.76, .951], [.838, .977], [.838, .969], [.762, .942], [.692, .922]], -.022, -.009, pah=.0015)
     for i in range(3):
         x, y = .700 + i * .047, .908 + i * .0085
         q = [[x, y], [x + .040, y + .006], [x + .040, y + .036], [x, y + .026]]
@@ -96,7 +97,7 @@ def on_yuz(a):
     # ---- yan hava girişi ve ışık
     kep = O([[.640, .712, 1], [.80, .728], [.888, .712, 1], [.915, .57], [.900, .455, 1], [.80, .432], [.715, .50], [.655, .60]]) & Y([[1.93, .80, 1], [1.95, .60], [1.97, .40, 1], [2.7, .40, 1], [2.7, .80, 1]])
     a.oyuk("kepce", "on", "piyano", kep, .050)
-    lev("gunduz farı", "on", "led", "O", [[.652, .706], [.79, .717], [.858, .704], [.880, .57], [.872, .468], [.856, .468], [.862, .57], [.842, .686], [.79, .698], [.655, .690]], -.046, -.006, pah=.003)
+    lev("gunduz farı", "on", "led", "O", [[.790, .714], [.860, .703], [.882, .57], [.874, .468], [.864, .468], [.870, .57], [.849, .692], [.790, .704]], -.046, -.006, pah=.003)
     lev("sis yuva", "on", "plastik", "O", o.daire_p(.765, .585, .042), -.050, -.024, pah=.004, delik=[o.daire_p(.765, .585, .034)])
     lev("sis", "on", "mercek", "O", o.daire_p(.765, .585, .033), -.050, -.028, pah=.010, adim=5)
     a.izgara("kepce cizgi", "on", "plastik", "O", [((.66, y), (.86, y - .004)) for y in (.48, .51, .54, .63, .66)], .004, -.050, -.034, kep)
@@ -122,6 +123,7 @@ def arka_yuz(a):
     lev("stop serit", "bagaj", "stopled", "A", [[-.02, 1.045], [.45, 1.045], [.645, 1.056], [.645, 1.042], [.45, 1.031], [-.02, 1.031]], -.024, -.008, 0, pah=.002)
     for i, (y, x1) in enumerate(((1.058, .87), (1.018, .87), (.978, .865))):
         lev(f"stop yan {i}", "arka", "stopled", "A", [[.672, y - .004], [x1, y + .012], [x1, y - .001], [.672, y - .017]], -.026, -.009, pah=.002)
+    lev("dortlu arka", "dortlu", "sinyal", "A", [[.690, .990], [.848, 1.010], [.848, 1.052], [.690, 1.038]], .0012, .0045, pah=.0015)   # yalnız dörtlüler yanarken görünür
     a.yer_ac("stop", "bagaj", stop)
     ark = A([[-.4, .418, 1], [.50, .418, 1], [.625, .500, 1], [.735, .490, 1], [.665, .345, 1], [.55, .300, 1], [-.4, .285, 1]])
     a.panel("arka koruma", "arka", "gumus", ark, .0012, .003, .007)
@@ -146,8 +148,14 @@ BAT = (-1.02, .98, .30)                                # batarya: arka, ön, üs
 
 def ic(a):
     a.donustur(ec3ic.on_bolme, SX, DY, DZ, at=("motor", "stator", "sargi", "faz", "rotor", "mil", "rulman", "reduktor", "aks", "hv ana", "kompresor", "hv komp", "hortum 1", "hortum 2", "kelepce ", "hv kelepce"))
+    a.parca = [(ad, kt, "obc" if ad == "sarj cihazi" else mal, g, t) for ad, kt, mal, g, t in a.parca]
     T = lambda ad, kt, mal, g: a.ekle(ad, kt, mal, g, 1)  # noqa: E731
     b = m.blok
+    ax, ay, az = AKU
+    T("doluluk zemin", "aku", "koyudelik", b((ax, ay + .0905, az + .060), (.062, .0022, .0165), .003))
+    for i in range(5):
+        T(f"doluluk {i}", "aku", f"dolu{i}", b((ax - .046 + i * .023, ay + .0930, az + .060), (.0092, .0016, .0115), .0015))
+    platform(a)
     # dağıtım kutusunun altındaki taşıyıcı
     x, y, z = KUTU
     T("kutu tasiyici", "elektrik", "siyahsac", birlestir([b((0, y - .100, z), (.40, .012, .030), .006), b((0, y - .085, z + .075), (.18, .008, .012), .004), b((0, y - .085, z - .075), (.18, .008, .012), .004), *[b((s * .375, y - .115, z), (.030, .030, .045), .008) for s in (-1, 1)], *[b((s * .12, y - .080, z), (.016, .010, .10), .003) for s in (-1, 1)]]))
@@ -158,6 +166,15 @@ def ic(a):
     ec3ic.SARJ, eski = SARJ, ec3ic.SARJ
     ec3ic.sarj(a)
     ec3ic.SARJ = eski
+    yer, R = np.array(a.bilgi["sarj"]["P"]), np.array(a.bilgi["sarj"]["R"])
+    gx, gy = .026, .018
+    for ad, dis, ic_ in (("ac", m.cember(.0372, 56, (gx, gy)), m.cember(.0350, 56, (gx, gy))), ("dc", m.yuvarlak(.0385, .0205, .0204, 12, (gx, gy - .0475)), m.yuvarlak(.0360, .0185, .0184, 12, (gx, gy - .0475)))):
+        g = m.govde(dis, -.026, -.0085, yon="+z", delik=[ic_], pah=.0006)
+        if ad == "ac":                                 # alt yay DC yuvasının üstüne binmez
+            g = g.kes(lambda q: gy - .029 - q.P[:, 1])
+        else:
+            g = g.kes(lambda q: q.P[:, 1] - (gy - .0305))
+        a.ekle(f"sarj {ad} cerceve", "arkacamurluk", f"{ad}isik", d.tasi(g, yer, R), 1)
     a.parca[n:] = [(ad, "camurluk" if kt == "arkacamurluk" else kt, mal, g, "R") for ad, kt, mal, g, _ in a.parca[n:]]
     for k, v in a.bilgi["sarj"].items():               # sağ yana aynalanır
         v = np.array(v)
@@ -172,11 +189,31 @@ def ic(a):
     HV["ana"] = [(.105, y - .024, z - .10), (.112, y - .030, z - .15), (.13, y - .07, z - .21), (.14, .50, 1.22), (.12, .38, 1.12), (.08, .32, 1.05), (.075, .297, 1.035)]
     HV["ana2"] = [(q[0] - .032, q[1], q[2]) for q in HV["ana"]]
     for k, yol in HV.items():
-        a.ekle("hv " + k, "elektrik", "hvkablo", m.boru(yol, .0105 if k != "giris" else .0085, 20, 16), 1)
+        a.ekle("hv " + k, "tahrik" if k == "arka" else "elektrik", "hvkablo", m.boru(yol, .0105 if k != "giris" else .0085, 20, 16), 1)
     kabin(a)
 
 
 HV = {}
+AKS = (.05, -2.715)                                    # ë-C3 ölçüsündeki motorun arka aksa taşınması (y, z)
+
+
+def platform(a):
+    """Gövde kalkınca tekerlerin üstünde kalan taşıyıcı: arka aksta motor, ön ve arka alt şasi, salıncaklar, amortisörler. T10X'in tek motorlu sürümü arkadan itişlidir."""
+    n = len(a.parca)
+    a.donustur(ec3ic.motor, 1.0, *AKS, at=("motor takoz",))
+    a.parca[n:] = [(ad, "tahrik", mal, g, t) for ad, _, mal, g, t in a.parca[n:]]
+    b, y = m.blok, G["aks"]["y"]
+    T = lambda ad, mal, g, t=1: a.ekle(ad, "tahrik", mal, g, t)  # noqa: E731
+    HV["arka"] = [(.16, .29, -1.02), (.17, .30, -1.08), (.19, .40, -1.12), (.17, .54, -1.17), (.11, .575, -1.215)]
+    for s, z in (("on", G["aks"]["on"]), ("arka", G["aks"]["arka"])):
+        i = 1 if z > 0 else -1
+        T(f"alt sasi {s}", "siyahsac", birlestir([m.boru([(-.40, .27, z - i * .32), (-.36, .25, z - i * .12), (-.34, .25, z + i * .14), (-.37, .27, z + i * .30)], .026), m.boru([(.40, .27, z - i * .32), (.36, .25, z - i * .12), (.34, .25, z + i * .14), (.37, .27, z + i * .30)], .026), m.boru([(-.37, .265, z + i * .24), (.37, .265, z + i * .24)], .024), m.boru([(-.37, .262, z - i * .20), (.37, .262, z - i * .20)], .026)]))
+        a.ekle(f"salincak {s}", "tahrik", "alu", birlestir([m.boru([(.35, .262, z - i * .19), (.50, .258, z - i * .09), (.67, .262, z)], .017), m.boru([(.35, .262, z + i * .15), (.50, .258, z + i * .08), (.67, .262, z)], .017), b((.665, .275, z), (.028, .022, .034), .008)]))
+        a.ekle(f"tekerlek tasiyici {s}", "tahrik", "dokum", birlestir([b((.675, y, z), (.022, .095, .045), .012), m.cevirme([(0, .60), (.050, .60), (.058, .61), (.058, .69), (0, .69)], yer=(0, y, z))[0]]))
+        a.ekle(f"amortisor {s}", "tahrik", "siyahsac", birlestir([m.boru([(.655, y + .06, z), (.615, y + .30, z)], .021, duz=1), m.cevirme([(0, 0), (.066, 0), (.066, .006), (0, .006)], eksen="y", yer=(.640, y + .165, z))[0], m.cevirme([(0, 0), (.060, 0), (.060, .010), (0, .010)], eksen="y", yer=(.600, y + .385, z))[0]]))
+        a.ekle(f"amortisor mil {s}", "tahrik", "krom", m.boru([(.615, y + .30, z), (.600, y + .39, z)], .010, duz=1))
+        q = np.linspace(0, 1, 100)
+        a.ekle(f"yay {s}", "tahrik", "turuncuyay", m.boru([(.640 - .040 * u + .054 * np.cos(u * 11 * np.pi), y + .172 + .212 * u, z + .054 * np.sin(u * 11 * np.pi)) for u in q], .0062, 8, duz=1))
 
 
 def batarya(a):
@@ -218,17 +255,21 @@ def kabin(a):
     """T10X'in kendi göğsü: boydan boya ekran, altında havalandırma ve parlak şerit, orta alt ekran, çevirmeli vites"""
     dy, dz = .075, .175
     a.donustur(ec3ic.kabin, 1.06, dy, dz, at=("ekran", "gosterge", "klima", "izgara", "ambiyans", "dortlu", "gogus", "torpido", "konsol", "telefon", "secici", "p dugme", "park", "bardak", "hiz", "hazir", "taban", "ic ayna"))
+    for i, (ad, kt, mal, g, t) in enumerate(a.parca):  # alçak direksiyon: sürücü ekranı üstünden görünür
+        if ad in DIREKSIYON:
+            g.P = g.P + [0, -.130, -.010]
+    a.yazilar = [(ad, kt, me, bo, mal, (y[0], y[1] - .130, y[2] - .010) if ad in DIREKSIYON else y, R) for ad, kt, me, bo, mal, y, R in a.yazilar]
     T = lambda ad, mal, g, kt="ic": a.ekle(ad, kt, mal, g, 1)  # noqa: E731
     b = m.blok
     kx = lambda p, x0, x1, pah=.004: m.govde([(-z, y) for z, y in p][::-1], x0, x1, yon="+x", pah=pah)  # noqa: E731
     T("taban", "hali", birlestir([b((0, .345, -.25), (.74, .028, 1.33), .02), b((0, .395, -.40), (.13, .05, 1.05), .03)]))
     W = .745
-    T("gogus ust", "ictrim", kx([(1.10, 1.168), (.98, 1.176), (.86, 1.176), (.815, 1.170), (.790, 1.160), (.795, 1.148), (1.10, 1.148)], -W, W, .006))
+    T("gogus ust", "ictrim", birlestir([kx([(z1, 1.168), (z1 - .02, 1.1755), (.86, 1.176), (.815, 1.170), (.790, 1.160), (.795, 1.148), (z1, 1.148)], -w, w, .006) for w, z1 in ((q, 1.075 - .175 * (q / W) ** 2.4) for q in np.linspace(.20, W, 48))]))
     T("gogus dikis", "dikis", b((0, 1.1745, .835), (W - .02, .0008, .0008), .0004, 1))
-    T("gogus orta", "ictrim", kx([(1.10, 1.150), (.832, 1.150), (.818, 1.030), (.780, 1.022), (.752, 1.005), (.750, .985), (.770, .965), (1.10, .955)], -W, W, .008))
+    T("gogus orta", "ictrim", kx([(.90, 1.150), (.832, 1.150), (.818, 1.030), (.780, 1.022), (.752, 1.005), (.750, .985), (.770, .965), (.90, .955)], -W, W, .008))
     T("gogus serit", "gumus", kx([(.790, .966), (.742, .962), (.730, .950), (.732, .932), (.752, .924), (.80, .924)], -W, W, .006))
     T("gogus isik", "ambiyans", b((0, .9225, .744), (W - .03, .0018, .003), .001, 2))
-    T("gogus alt", "ictrim", kx([(1.10, .924), (.765, .924), (.748, .905), (.752, .85), (.79, .76), (.86, .665), (1.10, .665)], -W, W, .008))
+    T("gogus alt", "ictrim", kx([(.94, .924), (.765, .924), (.748, .905), (.752, .85), (.79, .76), (.86, .665), (.94, .665)], -W, W, .008))
     T("torpido", "ictrim", b((-.42, .835, .752), (.24, .055, .008), .006, R=d.donme(0, 5)))
     for x, w in ((-.01, .150), (.64, .085), (-.64, .085)):
         T(f"havalandirma dip {x}", "koyudelik", b((x, .992, .7485), (w, .0185, .002), .001, 1))
@@ -290,18 +331,36 @@ def kabin(a):
     a.ekle("ic ayna cam", "cam", "ayna", b((0, 1.455, .5475), (.112, .027, .001), .0008, 1), 1)
 
 
+def ucgen(a):
+    """Aracın arkasına konan reflektör üçgen"""
+    u = lambda r: [(r * np.sin(t), r * np.cos(t)) for t in np.radians((0, 120, 240))]  # noqa: E731
+    x, y, z = UCGEN
+    T = lambda ad, mal, g: a.ekle(ad, "ucgen", mal, d.tasi(g, (x, y, z)), 1)  # noqa: E731
+    T("ucgen dis", "reflektor", m.govde(u(.250), -.006, .006, yon="-z", delik=[u(.170)], pah=.002))
+    T("ucgen ic", "reflektorturuncu", m.govde(u(.166), -.003, .003, yon="-z", delik=[u(.105)], pah=.001))
+    T("ucgen ayak", "siyahsac", birlestir([m.blok((s * .11, -.135, 0), (.012, .006, .10), .003) for s in (-1, 1)] + [m.blok((0, -.128, 0), (.13, .007, .010), .003)]))
+
+
+DIREKSIYON = ("simit", "simit dikis", "gobek", "gobek halka", "kol", "kol cerceve", "kol tus", "kol simge", "kumanda kollari")
+UCGEN = (-.42, .145, -3.35)
+
+
 def son(a):
     lev = a.lev
     lev("marspiyel cita", "marspiyel", "krom", "Y", [[.80, .402], [-.92, .430], [-.92, .440], [.80, .412]], .001, .008, pah=.002)
     ec3ic.ekler(a)
+    ucgen(a)
 
 
 from .ec3 import BOYA as _B  # noqa: E402
 from .ec3 import CAM as _C  # noqa: E402
 
 BOYA = {
-    **_B, "boya": ("#7d0712", dict(metal=.35, puruz=.38, parlak=.2, kaplama=1, kpuruz=.02)), "govdeic": ("#650611", dict(puruz=.38, parlak=.3)),
+    **_B, "boya": ("#7d0712", dict(metal=.35, puruz=.38, parlak=.2, kaplama=1, kpuruz=.02)), "kolboya": ("#7d0712", dict(metal=.35, puruz=.38, parlak=.2, kaplama=1, kpuruz=.02, isik=.0001, irenk="#ff2a10")), "govdeic": ("#650611", dict(puruz=.38, parlak=.3)),
     "modul": ("#2a3038", dict(puruz=.35, metal=.4)), "uiuyari": ("#ff8a00", dict(isik=3.0, irenk="#ff7a00")), "uiuyarizemin": ("#1a0f06", dict(isik=.5, irenk="#1a0f06")), "uisiyah": ("#0b0c0e", dict(puruz=.5)),
+    "sinyal": ("#6b2c0a", dict(puruz=.2, kaplama=1, isik=.0001, irenk="#ff7a00")), "obc": ("#a9adb2", dict(metal=.92, puruz=.42, doku=(420, .22), isik=.0001, irenk="#ff6a10")), "turuncuyay": ("#1c5cf5", dict(puruz=.35, kaplama=.5)),
+    **{f"dolu{i}": ("#0f1a14", dict(puruz=.3, isik=3.0, irenk="#25ff6a")) for i in range(5)}, **{f"{k}isik": ("#1b1d20", dict(puruz=.4, isik=.0001, irenk="#ffffff")) for k in ("ac", "dc")},
+    "reflektor": ("#e0101a", dict(puruz=.25, kaplama=1, isik=.55, irenk="#ff1018")), "reflektorturuncu": ("#ff6a1a", dict(puruz=.3, isik=.5, irenk="#ff5a10")),
 }
 CAM = {**_C, "tavancam": ("#8d9499", .42)}
 

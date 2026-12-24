@@ -116,7 +116,7 @@ def kur(C):
     for ad, kt, z, y, w in P["kol"]:
         kb = [[z - w, y - .004], [z - w * .8, y - .021], [z + w * .8, y - .017], [z + w, y + .004], [z + w * .8, y + .021], [z - w * .8, y + .017]]
         a.oyuk(f"kol yuva {ad}", kt, "boya", Y(kb), .018)
-        a.lev(f"kol {ad}", kt, P.get("kolmal", "boya"), "Y", [[z - w * .95, y - .002], [z - w * .8, y - .0115], [z + w * .8, y - .0095], [z + w * .95, y + .004], [z + w * .82, y + .012], [z - w * .82, y + .011]], .004, .024, pah=.006, yumusak=1, adim=5)
+        a.lev(f"kol {ad}", f'{P["kolkat"]} {ad}' if P.get("kolkat") else kt, P.get("kolmal", "boya"), "Y", [[z - w * .95, y - .002], [z - w * .8, y - .0115], [z + w * .8, y - .0095], [z + w * .95, y + .004], [z + w * .82, y + .012], [z - w * .82, y + .011]], .004, .024, pah=.006, yumusak=1, adim=5)
     a.panel("on kapi", "onkapi", "boya", onk & yanlik)
     a.panel("arka kapi", "arkakapi", "boya", ark & yanlik)
     a.panel("camurluk", "camurluk", "boya", Y(P["camurluk"]) & cizgi(1, .2, -1) & yanlik, tek="L" if P.get("sarj") else 0, al=not P.get("sarj"))
