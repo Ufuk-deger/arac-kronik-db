@@ -102,6 +102,7 @@
     ],
     "model": "T10X",
     "motor": "Elektrikli, 52 ve 88 kWh",
+    "paylasim_ad": "Elektrikli Togg T10X (52 ve 88 kWh)",
     "yil": "2023–günümüz",
     "kanca": "Togg'un T10X modelini alacaksan, önce şu {sayi} soruna bak.",
     "sorunlar": [
