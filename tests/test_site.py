@@ -103,9 +103,6 @@ class SiteTest(unittest.TestCase):
         self.assertEqual(ince, sum(1 for g in gruplar if not any(f is None for k in g["kayitlar"] for _, f in k["sorunlar"])))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class BaglantiTest(unittest.TestCase):
     """Yayına hazır sitenin iç bağlantıları ve dağıtım dosyaları."""
@@ -203,3 +200,7 @@ class BaglantiTest(unittest.TestCase):
             self.assertNotIn("logo-isaret", ana)
         basliklar = (self.hedef / "_headers").read_text(encoding="utf-8")
         self.assertIn("Content-Security-Policy", basliklar)
+
+
+if __name__ == "__main__":
+    unittest.main()

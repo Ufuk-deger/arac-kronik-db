@@ -4,6 +4,7 @@ API anahtarı ortamın ağ vekili tarafından istek başlığına eklenir; kodda
 .seslendirme/ klasöründe metnin özetiyle saklanır (git dışı), aynı metin ikinci kez faturalanmaz.
 """
 import base64
+import fcntl
 import hashlib
 import io
 import json
@@ -44,12 +45,14 @@ def okunur(metin):
 def kullanim_ekle(karakter, sayac=None, ay=None):
     """Bu ay gönderilen karakteri sayaca ekler ve toplamı döndürür; sınır aşılacaksa istek gönderilmeden durulur."""
     sayac, ay = Path(sayac or SAYAC), ay or datetime.now(timezone.utc).strftime("%Y-%m")
-    kayit = json.loads(sayac.read_text(encoding="utf-8")) if sayac.exists() else {}
-    toplam = kayit.get(ay, 0) + karakter
-    if toplam > SINIR:
-        raise SystemExit(f"Bu ay {kayit.get(ay, 0)} karakter seslendirildi; {karakter} karakter daha {SINIR} sınırını aşar. İstek gönderilmedi.")
-    kayit[ay] = toplam
-    sayac.write_text(json.dumps(kayit, indent=1), encoding="utf-8")
+    with open(sayac.with_suffix(".kilit"), "w") as kilit:   # aynı anda çalışan istekler birbirinin sayısını silmesin
+        fcntl.flock(kilit, fcntl.LOCK_EX)
+        kayit = json.loads(sayac.read_text(encoding="utf-8")) if sayac.exists() else {}
+        toplam = kayit.get(ay, 0) + karakter
+        if toplam > SINIR:
+            raise SystemExit(f"Bu ay {kayit.get(ay, 0)} karakter seslendirildi; {karakter} karakter daha {SINIR} sınırını aşar. İstek gönderilmedi.")
+        kayit[ay] = toplam
+        sayac.write_text(json.dumps(kayit, indent=1), encoding="utf-8")
     return toplam
 
 

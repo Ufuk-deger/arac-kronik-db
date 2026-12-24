@@ -349,7 +349,7 @@
   "sarj-baslamiyor-soket-kilitli-kaliyor-ekran-donuyor@togg/t10x": {
     "baslik": "Şarj başlamıyor",
     "satir": "Soket kilitli kalabiliyor",
-    "ses": "şarjın başlamaması. Kablo takılı olduğu halde şarj başlamıyor. Bazen de soket kilitli kalıyor.",
+    "ses": "şarjın başlamaması. Kablo takılı olduğu halde araç şarja başlamıyor. Bazen de soket kilitli kalıyor.",
     "ikon": "aku",
     "parca": "sarj"
   },

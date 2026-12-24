@@ -34,6 +34,7 @@ OKUNUS = [
     (r"\bPS\b", "beygir"), (r"\bhp\b", "beygir"), (r"\bABS\b", "abese"), (r"\bESP\b", "esepe"),
     (r"\bDPF\b", "partikül filtresi"), (r"\bEGR\b", "egere"), (r"\bAdBlue\b", "adblu"), (r"\bLPG\b", "elpege"),
     (r"\bPCV\b", "peceve"), (r"\bwastegate\b", "veystgeyt"), (r"\bAndroid Auto\b", "Androyd Oto"),
+    (r"\bşarj(?=[aeıioöuü])", "şarjj"),   # tek j ile Charon 'şarzın' diyor; ünlüden önce çift j doğru okunuyor
     (r"\bE(\d{2})\b", r"e \1"), (r"\bG(\d{2})\b", r"ge \1"), (r"\bB(\d\d)\b", r"be \1"),   # BMW kasa/motor kodu
 ]
 # Marka ve model adları: tek yer data/video/okunus.json

@@ -366,8 +366,8 @@ def kontrollu_sentezle(metin, ses_adi, konusma_hizi=1.0):
     adlar = [ys.okunur(k) for k in [*ys.ADLAR, *KATI_KISALTMALAR] if re.search(rf"\b{re.escape(k)}\b", metin)]
     for d in range(DENEME):
         x, hz = google_sentezle(metin, ses_adi, konusma_hizi, d)
-        duyulan = sk.dinle(x, hz)
-        kusur = sk.kusurlar(okunus, duyulan, sk.duraklamalar(x, hz), adlar)
+        duyulan, aralar = sk.dinle(x, hz)
+        kusur = sk.kusurlar(okunus, duyulan, sk.duraklamalar(x, hz), adlar, aralar)
         if not kusur:
             print(f"  ses tamam ({d + 1}. okuma): {duyulan}")
             onayli.parent.mkdir(parents=True, exist_ok=True)

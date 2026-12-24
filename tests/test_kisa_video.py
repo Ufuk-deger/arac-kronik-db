@@ -86,9 +86,6 @@ class KisaVideo(unittest.TestCase):
         self.assertIn("Karonikte", ys.okunur("Caronic'te"))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class AkisTemaTest(unittest.TestCase):
     def test_soruna_uygun_parca(self):
@@ -150,6 +147,15 @@ class ZenginSablonTest(unittest.TestCase):
         self.assertEqual(ys.okunur("BMW F30"), "Bemve efotuz")
         self.assertEqual(ys.okunur("N13 motor"), "enonüç motor")
         self.assertEqual(ys.okunur("1.0 TCe"), "bir nokta sıfır tecee")
+        self.assertEqual(ys.okunur("Togg'un T10X modelini"), "Togun teoniks modelini")
+        self.assertEqual(ys.okunur("şarjın başlamaması, şarj cihazı"), "şarjjın başlamaması, şarj cihazı")
+
+    def test_kodda_ayri_harf_adi_yok(self):
+        """'te on iks' gibi boşluklu harf adı sesi hece hece okutur; kodlar bitişik yazılır. Tek başına harf olan ad (Corsa D) bunun dışında."""
+        harf = set("a be ce çe de e ef ge he ı i je ke le me ne o ö pe ku re se şe te u ü ve ye ze iks dabılyu ti ti".split())
+        for ad, okunus in ys.ADLAR.items():
+            if " " in okunus:
+                self.assertFalse(harf & set(okunus.lower().split()), f"{ad}: {okunus}")
 
     def test_model_adi_okunusu(self):
         self.assertEqual(ys.okunur("Dacia Duster'da"), "Daçya Dastırda")
@@ -176,8 +182,20 @@ class ZenginSablonTest(unittest.TestCase):
     def test_ses_kontrolu_turkce_yazim_farklarini_kabul_eder(self):
         import ses_kontrol as sk
         self.assertEqual(sk.kusurlar("Ford Fokus alacaksan", "fort focus alacaksan", [], ["Ford", "Fokus"]), [])
-        self.assertEqual(sk.kusurlar("Togun te on iks modelini", "togun t on iks modelini", [], ["te on iks"]), [])
-        self.assertTrue(sk.kusurlar("Togun te on iks modelini", "togun ti ten eks modelini", [], ["te on iks"]))
+        self.assertEqual(sk.kusurlar("Togun teoniks modelini", "togun teoniks modelini", [], ["teoniks"]), [])
+        self.assertTrue(sk.kusurlar("Togun teoniks modelini", "togun ti ten eks modelini", [], ["teoniks"]))
+
+    def test_ses_kontrolu_hecelenen_sozcugu_yakalar(self):
+        """Tanıyıcı 'i-ke-se' okunan 'iks'i düzgün yazıyordu; harf araları ölçülünce yakalanıyor."""
+        import ses_kontrol as sk
+        aralar = sk.harf_aralari(list("on iks mo"), [.62, .68, .76, .90, 1.06, 1.32, 1.50, 1.56, 1.60])
+        self.assertEqual(aralar, [("on", .06), ("iks", .26), ("mo", .04)])
+        self.assertEqual(sk.kusurlar("on iks mo", "on iks mo", [], [], aralar), ["'iks' hecelenmiş (harf arası 0.26 sn)"])
+
+    def test_ses_kontrolu_sarj_yerine_sarz_kabul_etmez(self):
+        import ses_kontrol as sk
+        self.assertTrue(sk.kusurlar("Uyarı şarjda çıkıyor", "uyarı şarzda çıkıyor", []))
+        self.assertEqual(sk.kusurlar("Uyarı şarjda çıkıyor", "uyarı şarjda çıkıyor", []), [])
 
     def test_seslendirme_siniri_asilinca_istek_gonderilmez(self):
         import seslendirme as gses
@@ -225,3 +243,7 @@ class ZenginSablonTest(unittest.TestCase):
         self.assertLess(g[f > 2000].sum() / g.sum(), 1e-4)
         for ad in ("whoosh", "pop", "tik", "metal", "damla", "tikirti", "darbe"):
             self.assertFalse(hasattr(vm, ad), ad)
+
+
+if __name__ == "__main__":
+    unittest.main()

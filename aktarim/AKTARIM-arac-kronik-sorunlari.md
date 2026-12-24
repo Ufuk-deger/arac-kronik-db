@@ -93,7 +93,7 @@ ISCI=4 python3 scripts/kisa_video.py dacia/duster-2018-2024 --motor "1.3 TCe" \
 **Ses**
 - Google Chirp3 HD **Charon**. Yalnız anlatım ve sakin fon müziği; **animasyon, çıngırak, geçiş sesi yok**.
 - Kısaltmalar kancada okunmaz; gerekirse Türkçe harf adıyla bitişik okunur.
-- Okunuşlar: BMW "Bemve", F30 "efotuz", F10 "efon", N13 "enonüç", N20 "enyirmi", N47 "enkırkyedi", Duster "Dastır", 520i "beş yirmi", ë-C3 "ece üç" (bunu kullanıcı ayrıca onaylamadı).
+- Okunuşlar: BMW "Bemve", F30 "efotuz", F10 "efon", N13 "enonüç", N20 "enyirmi", N47 "enkırkyedi", Duster "Dastır", 520i "beş yirmi", ë-C3 "ece üç" (bunu kullanıcı ayrıca onaylamadı), T10X "teoniks" (boşluklu "te on iks" heceleniyor), "şarj" ünlüden önce "şarjj".
 - "F10 520i" art arda söylenmez: "F10 kasa BMW 520i alacaksan..." (kullanıcı seçti).
 - Yıl sayıları anlatıma yazılmaz, ses yutuyor; ekranda ya da paylaşım metninde durur.
 - Kullanıcı hata aramak için video izlemek istemiyor: son çizimde otomatik ses kontrolü açık kalır (`--kontrolsuz` yalnız deneme için). Agent sesi kulakla dinleyemez, bunu açıkça söyler.

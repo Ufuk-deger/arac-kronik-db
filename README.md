@@ -465,12 +465,15 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
   - Motor ve şanzıman kısaltması kancada okunmaz: ekranda "1.3 TCe EDC" yazar, ses "1.3 turbo benzinli otomatik" der (`kisa_video.motor_sozlu`).
     Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
+  - Harfli rakamlı model kodu da bitişik tek sözcük yazılır: T10X = "teoniks". Boşluklu "te on iks" yazımını ses "te on i-ke-se" diye okudu (kullanıcı yakaladı).
+  - "Şarj" ünlüden önce sese "şarjj" diye gönderilir, yoksa "şarzın" okunuyor. "Şarj başlamıyor" her denemede "şarz" çıktı: anlatıma "araç şarja başlamıyor" yazılır.
   - Rakamlar sese yazıyla gönderilir; 1.5 "bir buçuk" okunur.
-  - Kancada iki kod ya da ad yan yana gelip yapışmamalı: "Togg T10X" yerine "Togg'un T10X modelini" ("togun te on iks"), "Volkswagen Tiguan" yerine yalnız "Tiguan" (beş okumada da bozuk çıktı).
+  - Kancada iki kod ya da ad yan yana gelip yapışmamalı: "Togg T10X" yerine "Togg'un T10X modelini", "Volkswagen Tiguan" yerine yalnız "Tiguan" (beş okumada da bozuk çıktı).
 - **Google kullanım sınırı:** Chirp 3 HD her ay ilk 1 milyon karaktere kadar ücretsizdir. `seslendirme.py` gönderdiği her karakteri `.seslendirme/kullanim.json` içinde
   aya göre sayar (yeniden okutmalar dahil) ve `SINIR` (500.000) aşılacaksa isteği göndermeden durur. Sayaç yalnız bu kopyayı bilir; kesin rakam Google Cloud panelindedir. Bir video yaklaşık 700-1.500 karakterdir.
 - **Otomatik ses kontrolü** (`scripts/ses_kontrol.py`): Google sesiyle üretilen her cümle bir konuşma tanıma modeline dinletilir. Yanlış okunan
-  ad ya da noktalama olmayan yerde duraklama varsa cümle yeniden okutulur; 5 okumada düzelmezse video üretilmez. Model kurulumu dosyanın başında
+  ad ya da noktalama olmayan yerde duraklama varsa cümle yeniden okutulur; 5 okumada düzelmezse video üretilmez.
+  Tanıyıcı hecelenen kodu düzgün yazabildiği için harf araları da ölçülür (0,18 saniyeden uzunsa hecelenmiş sayılır); "şarj" sözcüğünde tek harf hatası bile kabul edilmez. Model kurulumu dosyanın başında
   yazar (1 GB, git dışı); `--kontrolsuz` kontrolü atlar. Tonlamanın doğallığını ölçmez.
   - BMW tek sözcük okunur: "Bemve".
   - Kasa kodları bitişik tek sözcük okunur: F30 = "efotuz", F10 = "efon".

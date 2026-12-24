@@ -2,7 +2,8 @@
 
 Bir konuşma tanıma modeli (Omnilingual CTC) duyduğunu harfi harfine yazar: 'Dastır' yerine 'Daster' okunduysa çıktıda
 da 'daster' görünür. Beklenen okunuşla karşılaştırılır; ayrıca noktalama olmayan yerdeki duraklama (hece hece okuma)
-aranır. Kusurlu ses yeniden üretilir, düzelmezse video üretimi durur.
+aranır. Tanıyıcı 'i-ke-se' diye hecelenen sözcüğü de 'iks' diye düzgün yazdığı için harflerin arası ayrıca ölçülür.
+Kusurlu ses yeniden üretilir, düzelmezse video üretimi durur.
 
 Kurulum (model 1 GB, git dışı):
   pip install 'sherpa-onnx>=1.12.17,<2'
@@ -18,11 +19,12 @@ KOK = Path(__file__).resolve().parent.parent
 MODEL = "sherpa-onnx-omnilingual-asr-1600-languages-1B-ctc-int8-2025-11-12"
 KLASOR = KOK / ".ses_modelleri" / MODEL
 ESDEGER = {"egea": ("ege", "egeye", "egeya"),   # tanıyıcının doğru okunuşu yazma biçimi (sondaki -ea'yı -ee duyuyor)
-           "ford": ("fort",), "fokus": ("focus",),   # sondaki d, f'den önce Türkçede t'ye kayar; 'focus' yalnız İngilizce yazım
-           "te": ("t",), "iks": ("x",)}   # harf adını tanıyıcı bazen tek harfle yazıyor
+           "ford": ("fort",), "fokus": ("focus",)}   # sondaki d, f'den önce Türkçede t'ye kayar; 'focus' yalnız İngilizce yazım
 # 'v' önündeki m ile n aynı duyulur; tanıyıcı sözlükte olmayan 'Bemve'yi böyle yazıyor. 'be em ve' gibi harf harf okuma buna uymaz, yine yakalanır.
 IKILI_ESDEGER = {"bemve": r"\b[bd]e[nm] ?ve\b"}
 DURAK_SN = 0.22       # noktalama olmayan yerde bundan uzun sessizlik takılma sayılır
+HARF_ARASI_SN = 0.18  # sözcük içinde iki harf arası; doğru okunan cümlelerde en çok 0,12, 'i-ke-se' diye hecelenen 'iks'te 0,26 ölçüldü
+KATI_KOKLER = ("şarj",)   # bu kökle başlayan sözcükte tek harf bile affedilmez ('şarz' okunuyor)
 
 BIRLER = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
 ONLAR = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
@@ -92,21 +94,35 @@ def _tanici():
 
 
 def dinle(x, hz):
+    """(duyulan metin, [(sözcük, içindeki en uzun harf arası sn)])"""
     s = _tanici().create_stream()
     s.accept_waveform(hz, x)
     _tanici().decode_stream(s)
-    return s.result.text
+    return s.result.text, harf_aralari(s.result.tokens, s.result.timestamps)
 
 
-def kusurlar(okunus, duyulan, duraklar, adlar=()):
-    """okunus: sese gönderilen metin. adlar: hatasız okunması gereken sözcükler (marka, model, kısaltma)."""
-    bek, kati = sozcukler(okunus), {s for a in adlar for s in sozcukler(a)}
+def harf_aralari(harfler, zamanlar):
+    out, soz = [], []
+    for h, t in [*zip(harfler, zamanlar), (" ", 0)]:
+        if h.strip():
+            soz.append((h, t))
+        elif soz:
+            out.append(("".join(q for q, _ in soz), round(max([b[1] - a[1] for a, b in zip(soz, soz[1:])], default=0), 2)))
+            soz = []
+    return out
+
+
+def kusurlar(okunus, duyulan, duraklar, adlar=(), aralar=()):
+    """okunus: sese gönderilen metin. adlar: hatasız okunması gereken sözcükler (marka, model, kısaltma). aralar: dinle'nin ölçtüğü harf araları."""
+    bek = sozcukler(okunus)
+    kati = {s for a in adlar for s in sozcukler(a)} | {s for s in bek if s.startswith(KATI_KOKLER)}
     for k, desen in IKILI_ESDEGER.items():
         if k in bek:
             duyulan = re.sub(desen, k, duyulan)
     duy = [next((k for k, v in ESDEGER.items() if s in v and k in bek), s) for s in sozcukler(duyulan)]
     out = [f"'{s}' yanlış okunmuş" for s, h in zip(bek, sozcuk_hatalari(bek, duy))
            if h and (s in kati or (h >= 2 and h / len(s) > 0.34))]
+    out += [f"'{s}' hecelenmiş (harf arası {a} sn)" for s, a in aralar if a >= HARF_ARASI_SN]
     izin = len(re.findall(r"[,.;:!?](?=\s)", okunus))
     if len(duraklar) > izin:
         out.append(f"{len(duraklar)} duraklama var, noktalama {izin}")
