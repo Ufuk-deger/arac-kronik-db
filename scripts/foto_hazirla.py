@@ -105,7 +105,7 @@ def hazirla(foto, cikti, plaka=None):
     return a
 
 
-def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=()):
+def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=(), parla=(), karart=()):
     """Aracı fotoğrafın kendi çözünürlüğünde, keskin kenarla keser: saydam arac.webp. Noktalar fotoğrafın pikselidir.
 
     Maske maske.png olarak saklanır; plaka, sil ve cam denemeleri ağı yeniden çalıştırmaz.
@@ -132,8 +132,13 @@ def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=()):
         ImageDraw.Draw(mk).polygon(c, fill=0)
     m = np.clip((np.asarray(mk.filter(ImageFilter.GaussianBlur(2.2)), np.float64) / 255 - .5) / .34, 0, 1)   # bir piksel içeriden, basamaksız
     rgb = np.asarray(im, np.float64) / 255
+    for c in parla:
+        rgb = parlama_sil(rgb, c)
     for c in cam:
         rgb = zar(rgb, c)
+    for c in karart:   # vitrin içi, camın arkasındaki kişi: koyu cam
+        k = np.asarray(cokgen_maske(rgb, c).filter(ImageFilter.GaussianBlur(1.2)), np.float64)[..., None] / 255
+        rgb = rgb * (1 - k) + k * (rgb * .3 + np.array([.03, .05, .1]))
     ic = np.asarray(mk.filter(ImageFilter.MinFilter(7)), np.float64) / 255
     a = Image.fromarray((np.dstack([np.clip(kenar_rengi(rgb, ic), 0, 1), m]) * 255).astype(np.uint8), "RGBA")
     if plaka:
@@ -143,10 +148,23 @@ def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=()):
     return a
 
 
-def zar(rgb, cokgen):
-    """Çokgenin içini çevresindeki renklerin yumuşak geçişiyle doldurur (camdaki kâğıt, etiket)"""
+def cokgen_maske(rgb, cokgen):
     k = Image.new("L", rgb.shape[1::-1])
     ImageDraw.Draw(k).polygon(cokgen, fill=255)
+    return k
+
+
+def parlama_sil(rgb, cokgen, en=17):
+    """Çokgenin içindeki ince parlak izleri (kaputa yansıyan yazı, vitrin camının ek yeri) siler, alttaki gölgelenme kalır"""
+    k = Image.fromarray((np.clip(rgb, 0, 1) * 255).astype(np.uint8))
+    a = np.asarray(k.filter(ImageFilter.MinFilter(en)).filter(ImageFilter.MaxFilter(en)).filter(ImageFilter.GaussianBlur(5)), np.float64) / 255
+    y = np.asarray(cokgen_maske(rgb, cokgen).filter(ImageFilter.GaussianBlur(4)), np.float64)[..., None] / 255
+    return rgb * (1 - y) + a * y
+
+
+def zar(rgb, cokgen):
+    """Çokgenin içini çevresindeki renklerin yumuşak geçişiyle doldurur (camdaki kâğıt, etiket)"""
+    k = cokgen_maske(rgb, cokgen)
     x0, y0, x1, y1 = k.getbbox()
     d = np.s_[y0 - 4:y1 + 4, x0 - 4:x1 + 4]
     m, p = np.asarray(k)[d] > 0, rgb[d].copy()
@@ -217,10 +235,12 @@ if __name__ == "__main__":
     ap.add_argument("--plaka-yazi", default="", help="--yalniz-kesim: yeni plakanın üstündeki yazı")
     ap.add_argument("--sil", action="append", default=[], help="--yalniz-kesim: saydam yapılacak çokgen, x1,y1,x2,y2,...")
     ap.add_argument("--cam", action="append", default=[], help="--yalniz-kesim: çevresindeki renkle doldurulacak çokgen (camdaki kâğıt)")
+    ap.add_argument("--parlama", action="append", default=[], help="--yalniz-kesim: ince parlak yansımaları silinecek çokgen")
+    ap.add_argument("--karart", action="append", default=[], help="--yalniz-kesim: koyu cama çevrilecek çokgen (arkasında kişi, vitrin görünen cam)")
     a = ap.parse_args()
     n = lambda q: [(int(x), int(y)) for x, y in zip(q.split(",")[::2], q.split(",")[1::2])]  # noqa: E731
     if a.yalniz_kesim:
-        s = kes(a.foto, a.cikti, n(a.plaka) if a.plaka else None, a.plaka_yazi, [n(q) for q in a.sil], [n(q) for q in a.cam])
+        s = kes(a.foto, a.cikti, n(a.plaka) if a.plaka else None, a.plaka_yazi, [n(q) for q in a.sil], [n(q) for q in a.cam], [n(q) for q in a.parlama], [n(q) for q in a.karart])
     else:
         s = hazirla(a.foto, a.cikti, [float(x) for x in a.plaka.split(",")] if a.plaka else None)
     print("hazır:", a.cikti, s.size)

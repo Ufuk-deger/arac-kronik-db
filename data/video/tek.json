@@ -1,0 +1,37 @@
+{
+  "_aciklama": "Tek aracın kronik sorunlarını anlatan videolar (scripts/tek_arac.py). Cümle işaretleri ikilem.json'daki gibidir: [nokta] araçtaki numaraları açar, [p] ve [q] uyarı ekranının durumunu değiştirir. 'kayit' data/araclar.json'a bağlıdır (araç ya da motor ailesi); km, risk ve kaynak sayısı oradan okunur, elle yazılmaz. 'nokta' fotoğraftaki yer (0..1), 'yakin' kameranın yaklaşması.",
+  "golf-8-1-5-etsi": {
+    "marka": "Volkswagen", "arac": "Golf 8 1.5 eTSI", "foto": "tek/golf-8.webp",
+    "ust": "Almadan önce", "baslik": ["Golf 8", "1.5 eTSI"], "damga": "5 soruna bakın",
+    "sorunlar": [
+      {"baslik": "48V hibrit sistemi", "kisa": "48V hibrit sistemi", "simge": "aku", "nokta": [0.82, 0.43], "yakin": 1.42,
+       "kayit": {"aile": "vag-48v-etsi", "sorun": "48V hafif hibrit sistem ve marş jeneratörü arızası"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "48V hibrit sistemi", "alt": "Akü ve marş jeneratörü"}, {"an": "p", "renk": "kotu", "baslik": "Tahrik sistemi arızası", "alt": "48V arıza uyarısı"}, {"an": "q", "renk": "kotu", "baslik": "Tahrik sistemi arızası", "alt": "Araç yolda kalabiliyor"}]},
+      {"baslik": "Vites kolu hatası", "kisa": "Vites kolu hatası", "simge": "vites", "nokta": [0.455, 0.245], "yakin": 1.5,
+       "kayit": {"motor": "1.0 eTSI 110 / 1.5 eTSI 130/150 (48V hafif hibrit, DSG)", "model": "Golf 8 (2020-)", "sorun": "Vites kolu (seçici) modülü arızası"},
+       "durumlar": [{"an": "bas", "renk": "orta", "baslik": "Hata: Vites kolu", "alt": "Lütfen servise gidin"}, {"an": "p", "renk": "iyi", "baslik": "Yeniden çalıştırıldı", "alt": "Uyarı bir süre kaybolabiliyor"}]},
+      {"baslik": "Yağ eksiltme", "kisa": "Yağ eksiltme", "simge": "yag", "nokta": [0.665, 0.385], "yakin": 1.62,
+       "kayit": {"aile": "vag-1-5-tsi-evo", "sorun": "Yağ eksiltme ve düşük yağ uyarısı"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Yağ seviyesi", "alt": "İlk bakımdan önce"}, {"an": "q", "renk": "orta", "baslik": "Yağ seviyesi düşük", "alt": "İlk bakımdan önce"}]},
+      {"baslik": "SOS çağrı hatası", "kisa": "SOS acil çağrı hatası", "simge": "sos", "nokta": [0.50, 0.085], "yakin": 1.5,
+       "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Golf 8 / 8.5 (2020-)", "sorun": "SOS acil çağrı hatası"},
+       "durumlar": [{"an": "bas", "renk": "kotu", "baslik": "SOS arızası", "alt": "Acil çağrı sistemi"}, {"an": "p", "renk": "iyi", "baslik": "Güncelleme yapıldı", "alt": "Uyarı kayboldu"}, {"an": "q", "renk": "kotu", "baslik": "SOS arızası", "alt": "Uyarı geri gelebiliyor"}]},
+      {"baslik": "Multimedya ekranı", "kisa": "Multimedya ekranı", "simge": "ekran", "nokta": [0.59, 0.225], "yakin": 1.5,
+       "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Golf 8 / 8.5 (2020-)", "sorun": "Multimedya ekranı açılmıyor ya da geç açılıyor"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Ekran bekleniyor", "alt": ""}, {"an": "p", "renk": "orta", "baslik": "Ekran geç açılıyor", "alt": ""}, {"an": "h", "renk": "kotu", "baslik": "Ekran açılmıyor", "alt": ""}, {"an": "q", "renk": "kotu", "baslik": "Ekran açılmıyor", "alt": "Klima ayarı da bu ekranda"}]}
+    ],
+    "cumleler": [
+      "Golf 8 1.5 eTSI almayı düşünüyorsanız önce bu [nokta]beş soruna bakın.",
+      "Bir: 48 volt hibrit sistemi. [p]Tahrik sistemi arızası uyarısı çıkıyor, [q]araç yolda kalabiliyor.",
+      "İki: vites kolu hatası. Araç [p]yeniden çalıştırılınca bir süre geçebiliyor.",
+      "Üç: yağ eksiltme. İlk bakım gelmeden [q]yağ uyarısı yanabiliyor.",
+      "Dört: SOS acil çağrı hatası. [p]Güncellemeden sonra [q]geri gelebiliyor.",
+      "Beş: multimedya ekranı. [p]Geç açılabiliyor ya da [h]hiç açılmıyor; [q]klima ayarı da o ekranda.",
+      "Bu araca sahip olan varsa yorumlara yaz, almayı düşünen arkadaşına gönder."
+    ],
+    "sonUst": "Golf 8 1.5 eTSI", "son": ["Kontrol listesi"],
+    "atif": ["Fotoğraf: Tokumeigakarinoaoshima (Wikimedia Commons), CC BY-SA 4.0.", "Arka plan silindi, yansımalar düzenlendi."],
+    "oneri": "Almadan önce göstergede uyarı olup olmadığına, yağ seviyesine, ekranın açılışına ve servis kayıtlarına bakmanızı öneririz.",
+    "hashtag": ["golf8", "etsi", "volkswagen", "kroniksorun"]
+  }
+}

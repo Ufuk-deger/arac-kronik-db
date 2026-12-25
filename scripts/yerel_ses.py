@@ -28,7 +28,7 @@ VARSAYILAN_SES = "tr_TR-fahrettin-medium"
 # Motor ve şanzıman kısaltmaları kancada hiç okunmaz, kisa_video.motor_sozlu bunları 'turbo benzinli', 'otomatik' yapar.
 OKUNUS = [
     (r"\bX-?Tronic\b", "ekstronik"), (r"\bTCe\b", "tecee"), (r"\bdCi\b", "decei"), (r"\bBlueHDi\b", "blu hedei"),
-    (r"\bHDi\b", "hedei"), (r"\bPureTech\b", "pürtek"), (r"\bHybrid\b", "hibrit"), (r"\bEcoBoost\b", "ekobust"), (r"\bTSI\b", "tesei"),
+    (r"\bHDi\b", "hedei"), (r"\bPureTech\b", "pürtek"), (r"\bHybrid\b", "hibrit"), (r"\bEcoBoost\b", "ekobust"), (r"\bTSI\b", "tesei"), (r"\beTSI\b", "etesei"), (r"\bSOS\b", "esoes"),
     (r"\bTFSI\b", "tefesei"), (r"\bTDI\b", "tedei"), (r"\bDSG\b", "desege"), (r"\bEDC\b", "edece"),
     (r"\bCVT\b", "cevete"), (r"\bEAT(\d)\b", r"eate \1"), (r"\bMultijet\b", "multicet"), (r"\bCRDi\b", "ceerdei"),
     (r"\bPS\b", "beygir"), (r"\bhp\b", "beygir"), (r"\bABS\b", "abese"), (r"\bESP\b", "esepe"),

@@ -441,6 +441,20 @@ Kesilen araçlar `data/video_foto/ikilem/` altında, yazarı ve lisansıyla duru
 Commons CC BY / CC BY-SA); atıf videonun kapanışına ve paylaşım metnine yazılır.
 Cümlelerde `{180|yüz seksen}` altyazı ve okunuşu ayırır, `[1]` aracı öne çıkarır, `[1b]` bilgisini açar.
 
+### Tek araç videoları: gerçek fotoğraf ve temsili uyarı ekranı
+
+`data/video/tek.json` aracı, sorunları ve onaylı konuşma metnini tanımlar; km, risk ve kaynak sayısı araç ya da motor ailesi kaydından
+okunur. Araç geniş planda numaralı noktalarla açılır, kamera her sorunda ilgili noktaya yaklaşır, altta sürücünün göreceği uyarı
+("Temsili ekran") belirir, kapanışta liste kalır. İkilem videolarıyla ortak çizim `scripts/tema/duz.js` dosyasındadır.
+
+```bash
+python3 scripts/foto_hazirla.py golf.jpg /tmp/golf --yalniz-kesim --parlama ... --karart ...   # yansıma yazısı silinir, cam koyulaşır
+python3 scripts/tek_arac.py golf-8-1-5-etsi --kareler 0,4.1,9     # deneme kareleri
+python3 scripts/tek_arac.py golf-8-1-5-etsi                       # video ve paylaşım metni
+```
+
+Sorun listesi ve metin çizimden önce kullanıcıya gösterilir, onaydan sonra çizilir. Fotoğraflar `data/video_foto/tek/` altında, yazarı ve lisansıyla durur.
+
 ### Kısa videolar: araç + motor başına (Reels / Shorts)
 
 `scripts/kisa_video.py` bir model ve motor için 30-40 saniyelik sesli dikey video üretir: ilk karede model ve motor, araç çizimi

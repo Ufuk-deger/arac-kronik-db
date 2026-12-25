@@ -30,6 +30,13 @@ ARA = (.28, .45, 1.25, 2.3)   # bölümlerden sonraki boşluk (sn); ikinci arac�
 FPS = 60
 
 
+def ozet(s):
+    n = len({".".join(urlparse(u if isinstance(u, str) else u["url"]).netloc.split(".")[-2:]) for u in s["kaynaklar"]})
+    if n < 2:
+        raise SystemExit(f"En az 2 bağımsız kaynak gerekir: {s['sorun_adi']}")
+    return s.get("tahmini_km_araligi", ""), s["risk_seviyesi"], n
+
+
 def kayit(k):
     """data/araclar.json'daki kayıt: (km aralığı ya da '', risk, bağımsız kaynak sayısı). En az 2 ayrı alan adı gerekir"""
     marka, model, motor, sorun = k
@@ -37,10 +44,7 @@ def kayit(k):
         if (q["marka"], q["model"], q["motor"]) == (marka, model, motor):
             for s in q["kronik_sorunlar"]:
                 if s["sorun_adi"] == sorun:
-                    n = len({".".join(urlparse(u if isinstance(u, str) else u["url"]).netloc.split(".")[-2:]) for u in s["kaynaklar"]})
-                    if n < 2:
-                        raise SystemExit(f"En az 2 bağımsız kaynak gerekir: {k}")
-                    return s.get("tahmini_km_araligi", ""), s["risk_seviyesi"], n
+                    return ozet(s)
     raise SystemExit(f"Kayıt bulunamadı: {k}")
 
 
@@ -86,6 +90,11 @@ def hazirla(ad):
             km, risk, n = kayit(k)
             km, r = kisa_km(km) if km else "", f"{risk} risk"
             b["satirlar"].append({"etiket": a["etiket"] if b["buyuk"] == "km" else a["ad"], "risk": risk, "kaynak": n, "km": km, "buyuk": km if b["buyuk"] == "km" else r, "vurgu": r if b["buyuk"] == "km" else (b.get("vurgu") or ["", ""])[i] or km})
+    return seslendir(d, ARA)
+
+
+def seslendir(d, ara):
+    """Cümleleri okutur, her sözcüğün ve [işaret]in zamanını çıkarır"""
     t, parca = .06, []
     for i, c in enumerate(d["cumleler"]):
         sozler = bol(c)
@@ -93,7 +102,7 @@ def hazirla(ad):
         k = [[g, round(t + b, 3)] for g, b in soz_zamanlari(sozler, x, hz)]
         son = t + len(x) / hz
         parca.append({"bas": round(t, 3), "ses_son": round(son, 3), "kelimeler": k, "isaret": {m: k[j][1] for j, q in enumerate(sozler) for m in q[2]}, "dalga": x})
-        t = son + ARA[i]
+        t = son + ara[i]
     d.update(toplam=round(t, 2), fps=FPS, parcalar=parca)
     return d, hz
 
@@ -141,36 +150,35 @@ Seçiminizi nedeniyle birlikte yazarsanız memnun oluruz. Bu araçlardan birini 
 """
 
 
-def main():
+def uret(d, hz, ad, sayfa, fotolar, vurgulu, yazi, klasor, kareler=None):
+    """scripts/tema/<sayfa>.html'i kare kare çizer, sesi ekler; kareler verilirse yalnız o saniyeleri çizer"""
+    klasor.mkdir(parents=True, exist_ok=True)
+    v = {**d, "parcalar": [{k: x for k, x in p.items() if k != "dalga"} for p in d["parcalar"]], "sayfa": sayfa, "vurgulu": vurgulu, "fotolar": [str(KOK / "data" / "video_foto" / f) for f in fotolar],
+         "site": AYAR["ad"], "adres": AYAR["adres"].replace("https://", "").rstrip("/"), "logo": str(KOK / "data" / "logo" / "icon-512.png"),
+         "uyari": ["Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."] + d["atif"]}
+    ortam = dict(os.environ)
+    ortam.setdefault("NODE_PATH", subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
+    with tempfile.TemporaryDirectory() as g:
+        vf, kare = Path(g) / "veri.json", klasor / "deneme" if kareler else Path(g) / "kare"
+        vf.write_text(json.dumps(v, ensure_ascii=False), encoding="utf-8")
+        subprocess.run(["node", str(KOK / "scripts" / "tema" / "duz_uret.js"), str(vf), str(kare), *([kareler] if kareler else [])], check=True, env=ortam)
+        print([(p["bas"], p["ses_son"], p["isaret"]) for p in v["parcalar"]], d["toplam"])
+        if kareler:
+            return
+        wav, mp4 = Path(g) / "s.wav", klasor / f"{ad}.mp4"
+        kv.ses_dosyasi({"toplam": d["toplam"], "parcalar": [{"ses_bas": p["bas"], "dalga": p["dalga"]} for p in d["parcalar"]]}, hz, wav)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{kare}/%05d.jpg", "-i", str(wav), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
+                        "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                        "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
+    (klasor / f"{ad}.txt").write_text(yazi, encoding="utf-8")
+    print(mp4)
+
+
+if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ad")
     ap.add_argument("--cikti", default=str(KOK / "videolar" / "ikilem"))
     ap.add_argument("--kareler", help="yalnız bu saniyeler çizilir (deneme), ör. 1.2,5")
     a = ap.parse_args()
     d, hz = hazirla(a.ad)
-    klasor, ayar = Path(a.cikti), AYAR
-    klasor.mkdir(parents=True, exist_ok=True)
-    v = {**d, "parcalar": [{k: x for k, x in p.items() if k != "dalga"} for p in d["parcalar"]], "site": ayar["ad"], "adres": ayar["adres"].replace("https://", "").rstrip("/"), "logo": str(KOK / "data" / "logo" / "icon-512.png"),
-         "uyari": ["Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."] + d["atif"]}
-    for q, f in zip(v["araclar"], d["foto"]):
-        q["dosya"] = str(KOK / "data" / "video_foto" / f)
-    ortam = dict(os.environ)
-    ortam.setdefault("NODE_PATH", subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
-    with tempfile.TemporaryDirectory() as g:
-        vf, kare = Path(g) / "veri.json", klasor / "deneme" if a.kareler else Path(g) / "kare"
-        vf.write_text(json.dumps(v, ensure_ascii=False), encoding="utf-8")
-        subprocess.run(["node", str(KOK / "scripts" / "tema" / "ikilem_uret.js"), str(vf), str(kare), *([a.kareler] if a.kareler else [])], check=True, env=ortam)
-        print([(p["bas"], p["ses_son"], p["isaret"]) for p in v["parcalar"]], d["toplam"])
-        if a.kareler:
-            return
-        wav, mp4 = Path(g) / "s.wav", klasor / f"{a.ad}.mp4"
-        kv.ses_dosyasi({"toplam": d["toplam"], "parcalar": [{"ses_bas": p["bas"], "dalga": p["dalga"]} for p in d["parcalar"]]}, hz, wav)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{kare}/%05d.jpg", "-i", str(wav), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
-                        "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-                        "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
-    (klasor / f"{a.ad}.txt").write_text(metin(d), encoding="utf-8")
-    print(mp4)
-
-
-if __name__ == "__main__":
-    main()
+    uret(d, hz, a.ad, "ikilem", d["foto"], [q["ad"] for q in d["araclar"]], metin(d), Path(a.cikti), a.kareler)
