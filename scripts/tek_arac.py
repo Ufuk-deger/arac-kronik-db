@@ -56,6 +56,9 @@ Instagram: {hesap}
 
 {et} #shorts
 
+Etiketler (YouTube "Etiketler" alanı):
+{", ".join(d["youtube_etiket"])}
+
 === Instagram Reels ===
 Açıklama:
 {d['arac']} almadan önce bu {n} soruna bakın 👇

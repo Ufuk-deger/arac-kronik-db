@@ -18,6 +18,7 @@ class TekArac(unittest.TestCase):
                 continue
             self.assertEqual(len(d["cumleler"]), len(d["sorunlar"]) + 2, ad)
             self.assertLessEqual(len(d["hashtag"]) + 1, 5, ad)
+            self.assertTrue(0 < len(", ".join(d["youtube_etiket"])) <= 500, "YouTube etiket alanı en çok 500 karakter")
             self.assertTrue(d["atif"], "fotoğraf atfı lisans gereği zorunlu")
             self.assertTrue((KOK / "data" / "video_foto" / d["foto"]).exists())
             self.assertIn(f"`{Path(d['foto']).name}`", belge)
