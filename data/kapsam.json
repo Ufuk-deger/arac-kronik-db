@@ -257,10 +257,10 @@
         "not": "Ek kademe: Faz 6'da arandı; T03 için tekil şikâyetler var, ikinci bağımsız kaynak çıkmadı. Satış adedi doğrulanamadı."
       },
       {
-        "marka": "Ssangyong",
+        "marka": "KGM SsangYong",
         "adet": null,
         "kapsam": "ek",
-        "not": "Ek kademe: Faz 13'te Korando / Tivoli ve Rexton arandı; 14. aşamada Torres EVX arandı, ikinci bağımsız kaynak çıkmadığı için kayıt açılmadı. Satış adedi doğrulanamadı."
+        "not": "Ek kademe: Faz 13'te Korando / Tivoli ve Rexton arandı. Torres EVX 30. aşamada yeni kaynaklarla kaydedildi. Satış adedi doğrulanamadı."
       },
       {
         "marka": "DS Automobiles",
@@ -8924,7 +8924,7 @@
       "not": "Şikâyetvar'da MG ZS için en çok akü ve yazılım / multimedya şikâyetleri geçiyor (çoğu 2021 sonrası modeller ve ZS EV); tekleme ve geri vitese geçişte takılma tekil. Honest John'da 1.5 VTi-Tech Exclusive'de radyo arızasının aküyü boşalttığı (bayi 'bilinen sorun' demiş) tekil olarak anlatılıyor; Parkers gürültülü şanzımanları sık görülen arıza olarak sayıyor (kilometre vermiyor) ve güvenilirliğe 2.5 / 5 veriyor. Kilometre aralığı verilen tutarlı bir motor ya da şanzıman sorunu çıkmadı. Faz 14'te yeniden arandı: Ekşi Sözlük ve DonanımHaber'de ZS'te hızlanırken, yokuşta ve dönüşte 'su taşınır gibi' ses duyulduğu birçok sahip tarafından yazılıyor, çoğu kişi bunu zararsız buluyor; Şikâyetvar'da sabah akünün boşalması (2023 Kasım'da alınan araçta iki ayda iki kez; 2024 modelde bir yıl dolmadan dört kez, akü değişiminden sonra tekrar) ve multimedya donmaları tekrar ediyor (çoğu kayıtta sürüm belirtilmiyor)."
     },
     {
-      "marka": "Ssangyong",
+      "marka": "KGM SsangYong",
       "model": "Korando / Tivoli",
       "yillar": "2011-",
       "motor": "2.0 e-XDi / 1.6",
@@ -8942,7 +8942,7 @@
       "not": "Şikâyetvar'da Tivoli'de rölanti titremesi, çekiş düşüklüğü ve arıza lambası (tork konvertörü / şanzıman tartışması), Korando 1.6 dizelde DPF ve sensör sorunları, motor kapağı ve conta konuları ile yakıt tüketimi tekil olarak anlatılıyor; DonanımHaber'de 2020 Korando 1.6 dizel için DPF tıkanması konusu var. Honest John ve Parkers 2.0 dizelin rafine olmadığını, 1.6 dizelin düşük devirde tıkırtılı olduğunu yazıyor (arıza değil). 2.0 e-XDi için kilometre veren kaynak çıkmadı; kilometre aralığı verilen ve ikinci kaynakla desteklenen sorun yok."
     },
     {
-      "marka": "Ssangyong",
+      "marka": "KGM SsangYong",
       "model": "Rexton",
       "yillar": "2012-",
       "motor": "2.0 / 2.2 e-XDi",
@@ -13461,21 +13461,20 @@
       "not": "Faz 19: And Çetin'in Fiat DCT yazısına göre 7HDT300 hibrit çift kavramalı şanzımanında vites sarsıntısı, elektrik-benzin geçişinde vuruntu, vites devre dışı kalması ve recovery mode aile kaydından gösterilir (◐). Önceki not: Faz 14'te arandı: Şikâyetvar'da 12V akü boşalması (2022 ve 2023 modeller; servis düşük kilometreyi gerekçe göstererek garanti dışı değişim demiş), 1.5 Hybrid'de şanzıman uyarıları, PHEV'de şarj ünitesi arızası (parça İtalya'dan) ve elektrik arızası nedeniyle altı ay serviste kalma tekil; Ekşi Sözlük'te bir yorumcu Egea Cross ile ortak 1.5 hybrid motor ve şanzımanda 30.000 km dolmadan şanzıman arızası yaşadığını yazıyor (tekil). Kilometre bilgili ve ikinci siteyle doğrulanan bir sorun çıkmadı."
     },
     {
-      "marka": "Ssangyong",
+      "marka": "KGM SsangYong",
       "model": "Torres EVX",
       "yillar": "2023-",
-      "motor": "Elektrik",
+      "motor": "Tüm motorlar (model geneli)",
       "kademe": 3,
       "eslesme": {
         "model": [
-          "Torres"
+          "Torres EVX"
         ],
         "motor": [
-          "Elektrik"
+          "Tüm motorlar (model geneli)"
         ]
       },
-      "not": "Faz 14'te arandı: Şikâyetvar'da fabrika çıkışı Michelin Primacy Tour 245/45 R20 lastiklerde ıslak zeminde kayma ve fren mesafesi uzaması (birden fazla kullanıcı), sağ arka aks / teker olayında garanti reddi, 12V akü sorunu, menzil beklentisinin altında kalması ve ısı pompası beyanı tartışması; Ekşi Sözlük'te bir güvenlik sorunu başlığı var. Batarya ya da tahrik sistemi için tekrar eden ve kilometre bilgili bir sorun çıkmadı.",
-      "sonuc": "yetersiz-kanit"
+      "not": "30. aşamada kaydedildi (5 sorun). AC şarj (OBC) arızası Şikâyetvar'da birkaç sahipte var ama ikinci bağımsız kaynak çıkmadı; lastik iç kenar aşınması ve direksiyon kaplaması da tek kaynaklı. Kore'deki Nisan 2026 geri çağırması (arkadan çarpma uyarı ışığının yanıp sönme aralığı) Türkiye için doğrulanamadı."
     },
     {
       "marka": "Mercedes-Benz",

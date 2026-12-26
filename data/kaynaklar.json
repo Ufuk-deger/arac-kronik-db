@@ -2035,6 +2035,94 @@
       "guven": "orta",
       "ana_sayfa": "https://forums.automobile-propre.com/",
       "not": "Fransızca elektrikli araç kullanıcıları forumu."
+    },
+    "carmagazine.co.uk": {
+      "ad": "CAR Magazine",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.carmagazine.co.uk",
+      "not": "İngiliz otomobil dergisi, yol testleri."
+    },
+    "greencarguide.co.uk": {
+      "ad": "Green Car Guide",
+      "ulke": "UK",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.greencarguide.co.uk",
+      "not": "Elektrikli ve düşük salımlı araç testleri."
+    },
+    "drivencarguide.co.nz": {
+      "ad": "Driven Car Guide",
+      "ulke": "NZ",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.drivencarguide.co.nz",
+      "not": "Yeni Zelanda otomobil test sitesi."
+    },
+    "bobaedream.co.kr": {
+      "ad": "Bobaedream",
+      "ulke": "KR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://bobaedream.co.kr",
+      "not": "Güney Kore otomobil topluluğu, sahip anlatıları."
+    },
+    "newautopost.co.kr": {
+      "ad": "New Auto Post",
+      "ulke": "KR",
+      "tur": "haber",
+      "guven": "düşük",
+      "ana_sayfa": "https://newautopost.co.kr",
+      "not": "Güney Kore otomobil haberleri, sahip anlatılarını derliyor."
+    },
+    "newsis.com": {
+      "ad": "Newsis",
+      "ulke": "KR",
+      "tur": "haber",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.newsis.com",
+      "not": "Güney Kore haber ajansı."
+    },
+    "thedrive.co.kr": {
+      "ad": "The Drive Korea",
+      "ulke": "KR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://thedrive.co.kr",
+      "not": "Güney Kore otomobil haber sitesi."
+    },
+    "clien.net": {
+      "ad": "Clien",
+      "ulke": "KR",
+      "tur": "forum",
+      "guven": "orta",
+      "ana_sayfa": "https://www.clien.net",
+      "not": "Güney Kore teknoloji ve otomobil forumu."
+    },
+    "yenialanya.com": {
+      "ad": "Yeni Alanya",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.yenialanya.com",
+      "not": "Yerel haber sitesi, Reklam Kurulu kararını aktardı."
+    },
+    "milatgazetesi.com": {
+      "ad": "Milat Gazetesi",
+      "ulke": "TR",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.milatgazetesi.com",
+      "not": "Ulusal gazete, köşe yazısı."
+    },
+    "webasto.com": {
+      "ad": "Webasto",
+      "ulke": "DE",
+      "tur": "parca-atolye",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.webasto.com",
+      "not": "Araç ısıtıcısı üreticisinin ürün sayfası."
     }
   }
 }

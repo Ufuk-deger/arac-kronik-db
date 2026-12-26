@@ -28,14 +28,14 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 
 ## İlerleme
 
-- Plan: **845** model/motor grubu (motor ve şanzıman düzeyi)
+- Plan: **844** model/motor grubu (motor ve şanzıman düzeyi)
 - Tamamlanan (✓, modele özgü kaynaklı sorun var): **211**
 - Yalnızca ortak aile kaynağıyla kayıtlı (◐): **389**
-- Araştırılıp eklenmeyen (–): **243**
+- Araştırılıp eklenmeyen (–): **242**
 - Sırada (○): **2**
 - Kademe 1: **144/146** işlendi (✓, ◐ ya da –)
-- Model geneli taraması: **352** model nesli arandı (sorun bulunan ✓ **162**, kanıt yetersiz – **190**); 645 motor kaydından **572**'i taranmış bir modele ait, **73**'i henüz taranmadı
-- Veritabanı: **811** kayıt (**645** motor, **166** model geneli), **711** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**248** ortak sorun)
+- Model geneli taraması: **353** model nesli arandı (sorun bulunan ✓ **163**, kanıt yetersiz – **190**); 645 motor kaydından **572**'i taranmış bir modele ait, **73**'i henüz taranmadı
+- Veritabanı: **812** kayıt (**645** motor, **167** model geneli), **716** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**248** ortak sorun)
 
 | Marka | Plan | ✓ | ◐ | – | ○ | Kademe 1 işlenen | Model geneli (✓ / –) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -80,7 +80,7 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 | Zeekr | 1 | 0 | 0 | 1 | 0 | 0/0 | — |
 | Xpeng | 1 | 0 | 0 | 1 | 0 | 0/0 | — |
 | Leapmotor | 1 | 0 | 0 | 1 | 0 | 0/0 | — |
-| Ssangyong | 3 | 0 | 0 | 3 | 0 | 0/0 | — |
+| KGM SsangYong | 2 | 0 | 0 | 2 | 0 | 0/0 | 1 / 0 |
 | DS Automobiles | 6 | 0 | 5 | 1 | 0 | 0/0 | 2 / 1 |
 | Jaguar | 1 | 1 | 0 | 0 | 0 | 0/0 | — |
 
@@ -131,7 +131,7 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 | 11+ | Zeekr | — | Ek kademe | Ek kademe: Faz 6'da arandı; Şikâyetvar'da kayıt çıkmadı, Ekşi Sözlük'te yalnızca tekil yorumlar var. Satış adedi doğrulanamadı. |
 | 11+ | Xpeng | — | Ek kademe | Ek kademe: Faz 6'da arandı; Türkiye'ye ait şikâyet kaydı çıkmadı. Satış adedi doğrulanamadı. |
 | 11+ | Leapmotor | — | Ek kademe | Ek kademe: Faz 6'da arandı; T03 için tekil şikâyetler var, ikinci bağımsız kaynak çıkmadı. Satış adedi doğrulanamadı. |
-| 11+ | Ssangyong | — | Ek kademe | Ek kademe: Faz 13'te Korando / Tivoli ve Rexton arandı; 14. aşamada Torres EVX arandı, ikinci bağımsız kaynak çıkmadığı için kayıt açılmadı. Satış adedi doğrulanamadı. |
+| 11+ | KGM SsangYong | — | Ek kademe | Ek kademe: Faz 13'te Korando / Tivoli ve Rexton arandı. Torres EVX 30. aşamada yeni kaynaklarla kaydedildi. Satış adedi doğrulanamadı. |
 | 11+ | DS Automobiles | — | Ek kademe | Ek kademe: 14. aşamada Sahibinden listesinde bulunup planda olmadığı için eklendi (DS 7 Crossback ve DS 4, 2021 sonrası). Birinci nesil DS4 Citroën altında kayıtlı. Satış adedi doğrulanamadı. |
 | 11+ | Jaguar | — | Ek kademe | Ek kademe: 19. aşamada And Çetin'in 'Tutulmayan en iyi arabalar' yazısındaki XJ 2.0i (2010-2019) sorunları eklendi (tek başına yeterli kaynak). Satış adedi doğrulanamadı. |
 | 11+ | Daihatsu | — | Ek kademe | Ek kademe: 19. aşamada And Çetin'in 'Tutulmayan en iyi arabalar' ve 'En sorunsuz arabalar' yazılarındaki YRV (2001-2007) ve Terios (1998-2007) sorunları model geneli olarak eklendi (tek başına yeterli kaynak). Satış adedi doğrulanamadı. |
@@ -1537,13 +1537,13 @@ Durum: **✓** veritabanında kayıtlı ve modele özgü kaynaklı sorunu var, *
 | :---: | --- | --- | --- | --- |
 | 3 | T03 / C10 | 2022- | Elektrik | – eklenmedi: Şikâyetvar'da T03 için şarj edilememe, gerçek menzilin 200-250 km'ye gerilemesi, aracın iki kez kendini kilitlemesi ve Çince menü şikâyetleri tekil; Ekşi Sözlük'te yalnızca menzil yorumları var; C10 için kayıt çıkmadı. |
 
-### Ssangyong (ek kademe)
+### KGM SsangYong (ek kademe)
 
 | Kademe | Model | Yıllar | Motor grubu | Durum |
 | :---: | --- | --- | --- | --- |
 | 3 | Korando / Tivoli | 2011- | 2.0 e-XDi / 1.6 | – eklenmedi: Şikâyetvar'da Tivoli'de rölanti titremesi, çekiş düşüklüğü ve arıza lambası (tork konvertörü / şanzıman tartışması), Korando 1.6 dizelde DPF ve sensör sorunları, motor kapağı ve conta konuları ile yakıt tüketimi tekil olarak anlatılıyor; DonanımHaber'de 2020 Korando 1.6 dizel için DPF tıkanması konusu var. Honest John ve Parkers 2.0 dizelin rafine olmadığını, 1.6 dizelin düşük devirde tıkırtılı olduğunu yazıyor (arıza değil). 2.0 e-XDi için kilometre veren kaynak çıkmadı; kilometre aralığı verilen ve ikinci kaynakla desteklenen sorun yok. |
 | 3 | Rexton | 2012- | 2.0 / 2.2 e-XDi | – eklenmedi: Rexton için ayrı sonuç çıkmadı: Honest John'da 2014-2017 Rexton 2.2'de yazılım yönetim sisteminde bayiye birkaç ziyarete rağmen çözülmeyen bir arıza tek anlatı olarak geçiyor; Şikâyetvar'da SsangYong geneli için tekrarlayan motor arıza ışığı ziyaretleri anılıyor. Motor ya da şanzıman için kilometre veren kaynak çıkmadı. |
-| 3 | Torres EVX | 2023- | Elektrik | – eklenmedi: Faz 14'te arandı: Şikâyetvar'da fabrika çıkışı Michelin Primacy Tour 245/45 R20 lastiklerde ıslak zeminde kayma ve fren mesafesi uzaması (birden fazla kullanıcı), sağ arka aks / teker olayında garanti reddi, 12V akü sorunu, menzil beklentisinin altında kalması ve ısı pompası beyanı tartışması; Ekşi Sözlük'te bir güvenlik sorunu başlığı var. Batarya ya da tahrik sistemi için tekrar eden ve kilometre bilgili bir sorun çıkmadı. |
+| 3 | Torres EVX | 2023- | Tüm motorlar (model geneli) | ✓ 5 sorun — 30. aşamada kaydedildi (5 sorun). AC şarj (OBC) arızası Şikâyetvar'da birkaç sahipte var ama ikinci bağımsız kaynak çıkmadı; lastik iç kenar aşınması ve direksiyon kaplaması da tek kaynaklı. Kore'deki Nisan 2026 geri çağırması (arkadan çarpma uyarı ışığının yanıp sönme aralığı) Türkiye için doğrulanamadı. |
 
 ### DS Automobiles (ek kademe)
 

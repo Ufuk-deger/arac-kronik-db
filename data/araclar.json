@@ -15280,6 +15280,110 @@
       ]
     },
     {
+      "marka": "KGM SsangYong",
+      "model": "Torres EVX (2023-)",
+      "motor": "Tüm motorlar (model geneli)",
+      "uretim_yillari": {
+        "baslangic": 2023,
+        "bitis": null
+      },
+      "kronik_sorunlar": [
+        {
+          "sorun_adi": "Elektronik arıza uyarıları, araç hareket etmiyor",
+          "etkilenen_parca": "Araç kontrol ünitesi, tahrik sistemi ve elektronik sistemler",
+          "belirtiler": "Göstergede birden çok arıza lambası aynı anda yanar, güç aktarma sistemini kontrol edin uyarısı çıkar. Araç vitese geçmez ve hareket etmez. Seyir halindeyken gücün kesilip aracın durduğu da görülür.",
+          "risk_seviyesi": "Yüksek",
+          "detay": {
+            "neden": "Kore basını ilk üretim araçlarda çok sayıda yazılım kaynaklı uyarı anlatıyor. Soğukta çalışmayan bir araçta kontrol ünitesi değişiminden sonra da belirti sürmüş. Tek bir kesin neden açıklanmadı.",
+            "teshis": "Hafızadaki arıza kodları temizlenmeden okunmalı, araç soğukken de denenmeli.",
+            "cozum": "Üretici Mart 2024 güncellemesiyle ilk yazılım hatalarını giderdiğini açıkladı. Uyarı sürüyorsa kontrol üniteleri serviste incelenir.",
+            "onlem": "Almadan önce yazılımın güncel olduğunu ve servis geçmişini yazılı isteyin."
+          },
+          "kaynaklar": [
+            "https://newautopost.co.kr/issue-plus/article/154995/",
+            "https://mobile.newsis.com/view.html?ar_id=NISX20231208_0002551803",
+            "https://www.clien.net/service/board/cm_car/18439177",
+            "https://thedrive.co.kr/news/newsview.php?ncode=1065601458732451",
+            "https://www.sikayetvar.com/ssangyong/yeni-ssangyong-torres-evxde-surekli-elektronik-arizalar-ve-ikame-arac-sunulmamasi"
+          ]
+        },
+        {
+          "sorun_adi": "12V akü boşalıyor, araç açılmıyor",
+          "etkilenen_parca": "12V yardımcı akü ve şarj devresi",
+          "belirtiler": "Büyük batarya doluyken küçük 12V akü boşalır, araç açılmaz. Takviyeyle çalışır, bir süre sonra yeniden boşalabilir. Kışın daha sık görülür.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Akü kapasitesinin sınırda kalması ve park halindeki tüketim öne çıkıyor, üreticinin açıkladığı bir neden yok.",
+            "teshis": "Akünün sağlığı ve araç kapalıyken çektiği akım ölçülmeli.",
+            "cozum": "Akü değişimi ve yazılım güncellemesi. Değişimden sonra da boşalan araçlar var.",
+            "onlem": "Almadan önce akünün değişip değişmediğini sorun, aracı birkaç gün bekledikten sonra çalıştırın."
+          },
+          "kaynaklar": [
+            "https://www.sikayetvar.com/ssangyong/garantisi-tek-tarafli-feshedilen-aracta-surekli-aku-problemleri-ve-bilgilendirme-eksikligi",
+            "https://newautopost.co.kr/issue-plus/article/154995/",
+            "https://bobaedream.co.kr/view?No=2275625&code=national"
+          ]
+        },
+        {
+          "sorun_adi": "Kalkışta patinaj, ıslak zeminde zayıf tutuş",
+          "etkilenen_parca": "Ön tekerlekler, fabrika çıkışı 20 inç lastikler ve çekiş kontrolü",
+          "belirtiler": "Kalkışta ve yokuşta ön tekerlekler patinaj yapar. Islak zeminde viraj ve ani frende araç kayabilir. Çekiş kontrolü devreye girince güç kısa süre kesilir.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "339 Nm tork yalnızca ön tekerleklere gidiyor, fabrika lastiklerinin tutuşu buna yetmiyor. Nexen ve Michelin lastikli araçların ikisinde de anlatılıyor.",
+            "teshis": "Deneme sürüşünde ıslak zeminde yumuşak kalkış yapın, ön lastiklerin diş derinliğini ölçün.",
+            "cozum": "Islak tutuşu yüksek lastiğe geçmek. Eco modunda gaz tepkisi yumuşadığı için patinaj azalıyor.",
+            "onlem": "İkinci elde ön lastiklerin iç kenar aşınmasına bakın."
+          },
+          "kaynaklar": [
+            "https://www.carmagazine.co.uk/car-reviews/kgm/torres-evx/",
+            "https://www.autocar.co.uk/car-review/kgm/torres-evx",
+            "https://www.greencarguide.co.uk/car-reviews-and-road-tests/kgm-torres-evx-review/",
+            "https://www.autoexpress.co.uk/kgm/torres/evx",
+            "https://www.drivencarguide.co.nz/reviews/kgm-torres-evx-review-space-face/",
+            "https://www.sikayetvar.com/michelin/kgm-torres-evxde-michelin-primacy-tour-lastiklerin-islak-zeminde-yol-tutma-ve-guvenlik-sorunu"
+          ]
+        },
+        {
+          "sorun_adi": "Isı pompalı diye tanıtıldı, elektrikli ısıtıcı var",
+          "etkilenen_parca": "Kabin ve batarya ısıtma sistemi",
+          "belirtiler": "Türkiye'de ısı pompalı olarak tanıtılan araçta elektrikli yüksek voltaj ısıtıcısı bulunur. Bu ısıtıcı kışın daha çok elektrik harcar, menzil düşer. Ticaret Bakanlığı Reklam Kurulu tanıtımı yanıltıcı bulup 863.580 TL ceza verdi. Distribütör, araçta ısı pompası olduğunu savunuyor.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Araçtaki parça Webasto HVH 70. Üreticisi bu parçayı elektriği doğrudan ısıya çeviren yüksek voltaj ısıtıcısı olarak tanımlıyor. Modelin Kore ve Avrupa'da ısı pompalı sürümleri de var.",
+            "teshis": "Donanım listesi şasi numarasıyla sorgulanabilir. Kaput altındaki ısıtıcının etiketinde JA/HVH 70 yazar.",
+            "onlem": "Isı pompası sizin için önemliyse sözleşmeye yazılmasını isteyin. Menzili kış koşulunda deneyin."
+          },
+          "kaynaklar": [
+            "https://www.yenialanya.com/haber/26764046/ticaret-bakanligindan-yaniltici-isi-pompasi-reklamina-ceza-kgm-torres-evx-gundemde",
+            "https://andcetin.com/kgm-torres-ile-skoda-superbin-ortak-noktas-62/",
+            "https://www.webtekno.com/torres-evx-isi-pompasi-tartismasi-h156644.html",
+            "https://www.milatgazetesi.com/hala-anlamadiniz-mi-mesele-isi-pompasi-degil",
+            "https://www.donanimhaber.com/guncelleme-kgm-temsilcisi-sahsuvaroglu-ndan-aciklama--205789",
+            "https://www.webasto.com/en-int/heating/high-voltage-heater/400v-hvh.html",
+            "https://www.sikayetvar.com/ssangyong/yaniltici-reklam-ve-ayipli-urun-aracta-isi-pompasi-yok"
+          ]
+        },
+        {
+          "sorun_adi": "CarPlay ve Android Auto bağlantısı kopuyor",
+          "etkilenen_parca": "Multimedya sistemi ve telefon bağlantısı",
+          "belirtiler": "CarPlay ya da Android Auto bağlanmaz veya sürüş sırasında kopar. Navigasyon ekranının kapandığı ve çevre görüş kamerasının açılmadığı da olur.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "İlk üretimdeki yazılım hataları. Araç uzaktan güncelleme almadığı için yeni sürüm serviste ya da dosyayla yükleniyor.",
+            "cozum": "Multimedya yazılımını güncelletmek, başka bir kabloyla denemek.",
+            "onlem": "Deneme sürüşünde telefonunuzu bağlayıp en az 15 dakika açık tutun."
+          },
+          "kaynaklar": [
+            "https://mobile.newsis.com/view.html?ar_id=NISX20231208_0002551803",
+            "https://www.clien.net/service/board/cm_car/18439177",
+            "https://thedrive.co.kr/news/newsview.php?ncode=1065601458732451",
+            "https://www.sikayetvar.com/ssangyong/torres-evx"
+          ]
+        }
+      ]
+    },
+    {
       "marka": "Kia",
       "model": "Carens (RP, 2013-2019)",
       "motor": "1.6 GDI 135",
