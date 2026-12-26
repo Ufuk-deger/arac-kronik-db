@@ -15325,9 +15325,9 @@
           ]
         },
         {
-          "sorun_adi": "Kalkışta patinaj, ıslak zeminde zayıf tutuş",
+          "sorun_adi": "Ön tekerlekler fazlaca patinaja düşüyor",
           "etkilenen_parca": "Ön tekerlekler, fabrika çıkışı 20 inç lastikler ve çekiş kontrolü",
-          "belirtiler": "Kalkışta ve yokuşta ön tekerlekler patinaj yapar. Islak zeminde viraj ve ani frende araç kayabilir. Çekiş kontrolü devreye girince güç kısa süre kesilir.",
+          "belirtiler": "Ön tekerlekler kalkışta ve yokuşta fazlaca patinaja düşer, kuru yolda bile orta gazda patinaj yapabilir. Islak zeminde viraj ve ani frende araç kayabilir. Çekiş kontrolü devreye girince güç kısa süre kesilir.",
           "risk_seviyesi": "Orta",
           "detay": {
             "neden": "339 Nm tork yalnızca ön tekerleklere gidiyor, fabrika lastiklerinin tutuşu buna yetmiyor. Nexen ve Michelin lastikli araçların ikisinde de anlatılıyor.",
@@ -15345,12 +15345,12 @@
           ]
         },
         {
-          "sorun_adi": "Isı pompalı diye tanıtıldı, elektrikli ısıtıcı var",
+          "sorun_adi": "Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
           "etkilenen_parca": "Kabin ve batarya ısıtma sistemi",
-          "belirtiler": "Türkiye'de ısı pompalı olarak tanıtılan araçta elektrikli yüksek voltaj ısıtıcısı bulunur. Bu ısıtıcı kışın daha çok elektrik harcar, menzil düşer. Ticaret Bakanlığı Reklam Kurulu tanıtımı yanıltıcı bulup 863.580 TL ceza verdi. Distribütör, araçta ısı pompası olduğunu savunuyor.",
+          "belirtiler": "Araç Türkiye'de ısı pompalı olarak tanıtıldı, ancak Reklam Kurulu kararına göre bu donanım bulunmuyor. Isıtmayı elektrikli yüksek voltaj ısıtıcısı yapar, kışın tüketim artar ve menzil düşer. Distribütör, araçta ısı pompası olduğunu savunuyor.",
           "risk_seviyesi": "Orta",
           "detay": {
-            "neden": "Araçtaki parça Webasto HVH 70. Üreticisi bu parçayı elektriği doğrudan ısıya çeviren yüksek voltaj ısıtıcısı olarak tanımlıyor. Modelin Kore ve Avrupa'da ısı pompalı sürümleri de var.",
+            "neden": "Araçtaki parça Webasto HVH 70. Üreticisi bu parçayı elektriği doğrudan ısıya çeviren yüksek voltaj ısıtıcısı olarak tanımlıyor. Modelin Kore ve Avrupa'da ısı pompalı sürümleri de var. Ticaret Bakanlığı Reklam Kurulu tanıtım için 863.580 TL ceza verdi.",
             "teshis": "Donanım listesi şasi numarasıyla sorgulanabilir. Kaput altındaki ısıtıcının etiketinde JA/HVH 70 yazar.",
             "onlem": "Isı pompası sizin için önemliyse sözleşmeye yazılmasını isteyin. Menzili kış koşulunda deneyin."
           },

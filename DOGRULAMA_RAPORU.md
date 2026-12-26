@@ -2164,14 +2164,15 @@ Site sahibinin isteğiyle açıldı: `Torres EVX (2023-) | Tüm motorlar (model 
 | --- | --- | ---: |
 | Elektronik arıza uyarıları, araç hareket etmiyor | Yüksek | 5 (New Auto Post, Newsis, Clien, The Drive Korea, Şikâyetvar) |
 | 12V akü boşalıyor, araç açılmıyor | Orta | 3 (Şikâyetvar, Bobaedream, New Auto Post) |
-| Kalkışta patinaj, ıslak zeminde zayıf tutuş | Orta | 6 (CAR Magazine, Autocar, Green Car Guide, Auto Express, Driven Car Guide, Şikâyetvar) |
-| Isı pompalı diye tanıtıldı, elektrikli ısıtıcı var | Orta | 7 (Yeni Alanya, And Çetin, Webtekno, Milat, DonanımHaber, Webasto, Şikâyetvar) |
+| Ön tekerlekler fazlaca patinaja düşüyor | Orta | 6 (CAR Magazine, Autocar, Green Car Guide, Auto Express, Driven Car Guide, Şikâyetvar) |
+| Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var | Orta | 7 (Yeni Alanya, And Çetin, Webtekno, Milat, DonanımHaber, Webasto, Şikâyetvar) |
 | CarPlay ve Android Auto bağlantısı kopuyor | Düşük | 4 (Newsis, Clien, The Drive Korea, Şikâyetvar) |
 
 - Hiçbir sorunda kilometre aralığı yazılmadı: kaynaklarda aralık yok.
 - **Sayfası okunanlar:** Yeni Alanya, And Çetin, Webtekno, Milat, DonanımHaber. Diğerleri (Kore ve İngiliz siteleri, Şikâyetvar, Webasto) yalnızca arama özetinden biliniyor.
 - **Isı pompası:** arıza değil, donanım beyanı. Reklam Kurulu cezası haberden alındı, resmî bülten metni bulunamadı. Distribütör araçta ısı pompası olduğunu savunuyor, kayıtta bu da yazıyor. Cezanın kesinleşip kesinleşmediği bilinmiyor.
 - **Eklenmeyenler:** AC şarj (OBC) arızası, lastik iç kenar aşınması ve direksiyon kaplaması tek kaynaklı. Kore'deki Nisan 2026 geri çağırması (arkadan çarpma uyarı ışığı) Türkiye için doğrulanamadı.
+- **Batarya:** 73,4 kWh (ilk sürüm, WLTP 462 km) ve 80,6 kWh (Kasım 2025'ten itibaren, WLTP 503 km). SsangYong Türkiye sayfası güncel araç için 80,6 kWh yazıyor. Sorunların hangi bataryada görüldüğü kaynaklarda ayrılmadığı için kayıt model geneli tutuldu.
 - Seyir halinde güç kesilmesi yalnızca Şikâyetvar'daki birkaç sahipte var, ilk sorunun belirtisi olarak yazıldı.
 
 ## Sonraki adımlar
