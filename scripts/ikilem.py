@@ -20,6 +20,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import numpy as np  # noqa: E402
 
 import kisa_video as kv  # noqa: E402
+import ses_kontrol as sk  # noqa: E402
+import vurgu  # noqa: E402
 import yerel_ses as ys  # noqa: E402
 from dogrula import alan_adi  # noqa: E402
 
@@ -68,7 +70,6 @@ def bol(cumle):
 
 def soz_zamanlari(sozler, x, hz):
     """Her sözcüğün seste gerçekten başladığı an: tanıyıcının harf zamanları beklenen harflerle eşlenir"""
-    import ses_kontrol as sk
     s = sk._tanici().create_stream()
     s.accept_waveform(hz, x)
     sk._tanici().decode_stream(s)
@@ -98,10 +99,20 @@ def seslendir(d, ara):
     t, parca = .06, []
     for i, c in enumerate(d["cumleler"]):
         sozler = bol(c)
-        x, hz = kv.kontrollu_sentezle(" ".join(q for _, q, _ in sozler), SES)
+        okunan = " ".join(q for _, q, _ in sozler)
+        if any(m in vurgu.ISARETLER for q in sozler for m in q[2]):
+            adlar = [ys.okunur(k) for k in [*ys.ADLAR, *kv.KATI_KISALTMALAR] if re.search(rf"\b{re.escape(k)}\b", okunan)]
+            x, hz, no = vurgu.en_canli(okunan, SES, adlar, d["okuma"][i] if "okuma" in d else None)
+            x = vurgu.uygula(x, hz, vurgu.sozcuk_araliklari(sozler, soz_zamanlari(sozler, x, hz), x, hz))
+            kusur = sk.kusurlar(ys.okunur(okunan), *(lambda q: (q[0], [], adlar, q[1]))(sk.dinle(x, hz)))
+            if kusur:
+                raise SystemExit(f"Vurgudan sonra ses bozuldu: {'; '.join(kusur)} | {okunan}")
+            print(f"  vurgulu ses tamam (okuma {no}, canlılık {vurgu.oynaklik(x, hz):.1f}): {okunan}")
+        else:
+            x, hz = kv.kontrollu_sentezle(okunan, SES)
         k = [[g, round(t + b, 3)] for g, b in soz_zamanlari(sozler, x, hz)]
         son = t + len(x) / hz
-        parca.append({"bas": round(t, 3), "ses_son": round(son, 3), "kelimeler": k, "isaret": {m: k[j][1] for j, q in enumerate(sozler) for m in q[2]}, "dalga": x})
+        parca.append({"bas": round(t, 3), "ses_son": round(son, 3), "kelimeler": k, "isaret": {m: k[j][1] for j, q in enumerate(sozler) for m in q[2] if m not in vurgu.ISARETLER}, "dalga": x})
         t = son + ara[i]
     d.update(toplam=round(t, 2), fps=FPS, parcalar=parca)
     return d, hz
@@ -168,7 +179,7 @@ def uret(d, hz, ad, sayfa, fotolar, vurgulu, yazi, klasor, kareler=None):
         wav, mp4 = Path(g) / "s.wav", klasor / f"{ad}.mp4"
         kv.ses_dosyasi({"toplam": d["toplam"], "parcalar": [{"ses_bas": p["bas"], "dalga": p["dalga"]} for p in d["parcalar"]]}, hz, wav)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{kare}/%05d.jpg", "-i", str(wav), "-vf", "scale=out_color_matrix=bt709:out_range=tv",
-                        "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=7", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                        "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=2:attack=8:release=120,loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                         "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
     (klasor / f"{ad}.txt").write_text(yazi, encoding="utf-8")
     print(mp4)

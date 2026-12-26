@@ -492,12 +492,15 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
   Modeller rhasspy/piper-voices'tan ya da k2-fsa/sherpa-onnx GitHub sürümlerindeki `vits-piper-tr_TR-<ad>-medium.tar.bz2`'den gelir.
 - Sorunların ekranda ve seste kısa hali `data/video/kisa_metinler.json`'dan gelir; kayıt yoksa sorun adı ve belirtilerin ilk cümlesi
   kullanılır. Marka ve kısaltmaların okunuşu (TCe, X-Tronic, Renault...) `scripts/yerel_ses.py` içindeki `OKUNUS` listesindedir.
+- **Tonlama (kullanıcı kararı: düz okuma olmaz):** tek araç videolarında her cümlenin kilit sözcüğü `[vurgu]` ile işaretlenir ("önce bu [vurgu]beş konuya bakın"). `scripts/vurgu.py` cümleyi birkaç kez
+  okutur, dinleme kontrolünden geçenlerin perdesi en hareketli olanını seçer, işaretli sözcüğü yükseltir. Beğenilen okumanın numarası tanımda `okuma` listesine yazılır. Gerekli paket: `pip install praat-parselmouth`.
 - **Okunuş kuralları** (Charon sesinde kulakla dinlenip seçildi; `tests/test_kisa_video.py` korur):
   - Yıl sayıları ("2020", "Mart 2026") Charon'da sık sık yutuluyor: anlatıma yazılmaz, ekranda ya da paylaşım metninde durur.
   - "520i" seste "beş yirmi" okunur ve kasa kodu öne gelir: "F10 kasa BMW 520i" (kullanıcı seçti; "F10 520i" art arda gelince birbirine yapışıyor). "ë-C3" seste "ece üç" okunur ("e ceüç" beş denemede de bozuk çıktı).
   - Motor ve şanzıman kısaltması kancada okunmaz: ekranda "1.3 TCe EDC" yazar, ses "1.3 turbo benzinli otomatik" der (`kisa_video.motor_sozlu`).
     Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
+  - KGM = "ka ge me", tane tane (kullanıcı düzeltti; "kegeme" yanlış, bitişik "kageme" 0,3 saniyede geçiyor). Sese "Ka-ge-me" gider ve sözcük `[yavas]` ile biraz uzatılır.
   - Harfli rakamlı model kodu da bitişik tek sözcük yazılır: T10X = "teoniks". Boşluklu "te on iks" yazımını ses "te on i-ke-se" diye okudu (kullanıcı yakaladı).
   - "Şarj" ünlüden önce sese "şarjj" diye gönderilir, yoksa "şarzın" okunuyor. "Şarj başlamıyor" her denemede "şarz" çıktı: anlatıma "araç şarja başlamıyor" yazılır.
   - Rakamlar sese yazıyla gönderilir; 1.5 "bir buçuk" okunur.

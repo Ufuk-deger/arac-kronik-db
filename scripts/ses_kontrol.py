@@ -116,6 +116,9 @@ def kusurlar(okunus, duyulan, duraklar, adlar=(), aralar=()):
     """okunus: sese gönderilen metin. adlar: hatasız okunması gereken sözcükler (marka, model, kısaltma). aralar: dinle'nin ölçtüğü harf araları."""
     bek = sozcukler(okunus)
     kati = {s for a in adlar for s in sozcukler(a)} | {s for s in bek if s.startswith(KATI_KOKLER)}
+    if "ka ge me" in " ".join(bek):   # tanıyıcı harf harf okunan KGM'yi kısaltma olarak yazıyor
+        duyulan = re.sub(r"\bkgm\b", "ka ge me", duyulan)
+        aralar = [q for q in aralar if q[0].lower() != "kgm"]   # harflerin arası burada bilerek açık
     for k, desen in IKILI_ESDEGER.items():
         if k in bek:
             duyulan = re.sub(desen, k, duyulan)

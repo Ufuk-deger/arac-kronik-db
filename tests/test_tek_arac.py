@@ -8,6 +8,7 @@ KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOK / "scripts"))
 import ikilem  # noqa: E402
 import tek_arac  # noqa: E402
+import vurgu  # noqa: E402
 
 
 class TekArac(unittest.TestCase):
@@ -33,7 +34,7 @@ class TekArac(unittest.TestCase):
                 self.assertIn(risk, ("Düşük", "Orta", "Yüksek"))
                 if km:
                     ikilem.kisa_km(km)
-                im = [m for z in c for m in z[2]]
+                im = [m for z in c for m in z[2] if m not in vurgu.ISARETLER]
                 self.assertEqual(q["durumlar"][0]["an"], "bas")
                 self.assertEqual([e["an"] for e in q["durumlar"][1:]], im, q["baslik"])
 
@@ -52,6 +53,23 @@ class KaynakSayisi(unittest.TestCase):
     def test_com_tr(self):
         s = {"sorun_adi": "x", "risk_seviyesi": "Orta", "kaynaklar": ["https://a.com.tr/1", "https://www.b.com.tr/2", "https://b.com.tr/3"]}
         self.assertEqual(ikilem.ozet(s)[2], 2, "com.tr altındaki farklı siteler ayrı sayılır")
+
+
+class Vurgu(unittest.TestCase):
+    def test_kgm(self):
+        import ses_kontrol as sk
+        import yerel_ses as ys
+        self.assertEqual(ys.okunur("KGM Torres"), "Ka-ge-me Tores")
+        self.assertEqual(sk.kusurlar("Ka-ge-me Tores", "kgm tores", [], ["Ka-ge-me"], [("kgm", .22)]), [])
+        self.assertTrue(sk.kusurlar("Ka-ge-me Tores", "kegeme tores", [], ["Ka-ge-me"]))
+
+    def test_isaretler_zamanlara_karismaz(self):
+        s = ikilem.bol("önce [nokta][vurgu]beş konuya")
+        self.assertEqual(s[1], ("beş", "beş", ["nokta", "vurgu"]))
+        d = json.loads((KOK / "data" / "video" / "tek.json").read_text(encoding="utf-8"))["torres-evx"]
+        self.assertEqual(len(d["okuma"]), len(d["cumleler"]))
+        for c in d["cumleler"]:
+            self.assertTrue(any("vurgu" in q[2] for q in ikilem.bol(c)), c)
 
 
 if __name__ == "__main__":
