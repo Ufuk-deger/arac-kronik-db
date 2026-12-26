@@ -24,7 +24,10 @@ function arac(t) {
   d.imageSmoothingQuality = 'high'; d.drawImage(foto[0], x, Y, w, h);
   // açılışta ve her yeni planda aracın üstünden geçen ışık
   const a0 = S.map(p => p.bas - .1).filter(z => z <= t).at(-1) ?? 0, z = (t - a0) / 1.1;
-  if (z > 0 && z < 1) { const l = tuval(Math.ceil(w), Math.ceil(h), e => { e.drawImage(foto[0], 0, 0, w, h); e.globalCompositeOperation = 'source-in'; const o = kar(-.3, 1.3, yum(z)) * w, r = e.createLinearGradient(o - w * .14, 0, o + w * .14, h * .4); r.addColorStop(0, 'rgba(120,170,255,0)'); r.addColorStop(.5, 'rgba(200,225,255,.5)'); r.addColorStop(1, 'rgba(120,170,255,0)'); e.fillStyle = r; e.fillRect(0, 0, w, h); }); d.drawImage(l, x, Y); }
+  if (z > 0 && z < 1) {   // ışık yüzeyin kendi rengiyle çarpılır: boya parlar, siyah lastik ve cam sislenmez
+    const l = tuval(Math.ceil(w), Math.ceil(h), e => { e.drawImage(foto[0], 0, 0, w, h); e.globalCompositeOperation = 'multiply'; const o = kar(-.3, 1.3, yum(z)) * w, r = e.createLinearGradient(o - w * .14, 0, o + w * .14, h * .4); r.addColorStop(0, '#000'); r.addColorStop(.5, 'rgb(135,150,170)'); r.addColorStop(1, '#000'); e.fillStyle = r; e.fillRect(0, 0, w, h); e.globalCompositeOperation = 'destination-in'; e.drawImage(foto[0], 0, 0, w, h); });
+    d.globalCompositeOperation = 'lighter'; d.drawImage(l, x, Y); d.globalCompositeOperation = 'source-over';
+  }
   // yakın planda pencere üstten ve alttan yumuşak kapanır, yazıların altına araç girmez
   if (m > 0) { d.globalCompositeOperation = 'destination-in'; const [u, a] = PENCERE, r = d.createLinearGradient(0, u - 20, 0, a), k0 = 1 - m; r.addColorStop(0, `rgba(0,0,0,${k0})`); r.addColorStop(.16, '#000'); r.addColorStop(.8, '#000'); r.addColorStop(1, `rgba(0,0,0,${k0})`); d.fillStyle = r; d.fillRect(0, 0, W, H); d.globalCompositeOperation = 'source-over'; }
   c.drawImage(sahne, 0, 0); return [x, Y, w, h];
