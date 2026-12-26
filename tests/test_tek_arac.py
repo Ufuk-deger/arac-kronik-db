@@ -19,8 +19,10 @@ class TekArac(unittest.TestCase):
             self.assertEqual(len(d["cumleler"]), len(d["sorunlar"]) + 2, ad)
             self.assertLessEqual(len(d["hashtag"]) + 1, 5, ad)
             self.assertTrue(0 < len(", ".join(d["youtube_etiket"])) <= 500, "YouTube etiket alanı en çok 500 karakter")
-            self.assertTrue(d["atif"], "fotoğraf atfı lisans gereği zorunlu")
-            self.assertTrue((KOK / "data" / "video_foto" / d["foto"]).exists())
+            self.assertTrue(d["atif"], "görselin sahibi yazılır")
+            if not d.get("foto_git_disi"):   # açık lisansı olmayan görsel depoya konmaz
+                self.assertIn("CC", " ".join(d["atif"]), "fotoğraf atfı lisans gereği zorunlu")
+                self.assertTrue((KOK / "data" / "video_foto" / d["foto"]).exists())
             self.assertIn(f"`{Path(d['foto']).name}`", belge)
             sozler = [ikilem.bol(c) for c in d["cumleler"]]
             self.assertIn("nokta", [m for q in sozler[0] for m in q[2]])
@@ -44,6 +46,12 @@ class TekArac(unittest.TestCase):
         self.assertIn("48V hibrit sistemi: 20–80 bin km, yüksek risk, 4 bağımsız kaynak", m)
         self.assertIn("SOS acil çağrı hatası: orta risk, 5 bağımsız kaynak", m)
         self.assertEqual(m.count("CC BY-SA 4.0"), 2)
+
+
+class KaynakSayisi(unittest.TestCase):
+    def test_com_tr(self):
+        s = {"sorun_adi": "x", "risk_seviyesi": "Orta", "kaynaklar": ["https://a.com.tr/1", "https://www.b.com.tr/2", "https://b.com.tr/3"]}
+        self.assertEqual(ikilem.ozet(s)[2], 2, "com.tr altındaki farklı siteler ayrı sayılır")
 
 
 if __name__ == "__main__":

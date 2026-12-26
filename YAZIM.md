@@ -31,4 +31,5 @@ Sitede ve uygulamada yalnızca **sorun adı** ve **belirtiler** okunur. Okuyan k
 
 - Önce motora özel sorunlar anlatılır (termostat, su pompası, zincir, yağ kaçağı); şanzıman en çok bir sorun, iç trim ancak yer kalırsa. Ayrıntı: README, "Video kuralları".
 - Kesin ve abartılı söz yok: "hiç", "kesin", "her araçta" yazılmaz. Kaynakta kilometre varsa yazılır, yoksa uydurulmaz.
+- Listede arıza olmayan bir madde varsa (ör. donanım bilgisi) başlık ve açıklamada "sorun" yerine "konu" yazılır (`tek.json`: `"sozcuk": "konu"`).
 - Kancada ve kapanışta "dur" denmez; açıklamada en çok 5 etiket olur.

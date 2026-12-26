@@ -8,3 +8,6 @@ videolar/
 .ses_modelleri/
 node_modules/
 .tema_modelleri/
+
+# açık lisansı olmayan araç görselleri (yalnız çizimde kullanılır)
+data/video_foto/tek/torres-evx.webp

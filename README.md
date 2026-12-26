@@ -472,6 +472,9 @@ Tarayıcı gerektirmez (kareler Pillow ile çizilir, ffmpeg'e akıtılır), sesl
   `--sorunlar` ile elle seçerken de geçerlidir. Elektriklide motorun yerini tahrik, batarya ve şarj tutar.
   Kayıtta motor sorunu azsa önce o motorun sorunları araştırılıp en az 2 bağımsız kaynakla veriye eklenir, sonra video çekilir.
 - **Ses:** yalnız anlatım ve sakin fon müziği. Geçiş, damla, metal, tıkırtı, çıngırak gibi animasyon sesi yoktur; müzikte zil, alkış ve tiz arpej de yoktur.
+- **Araç görseli (kullanıcı kararı):** tek araç videolarında gerçek fotoğrafın arka planı kesilir, araç parlatılır, mavi zemine oturtulur. Örnek Golf 8 videosudur.
+  `scripts/foto_hazirla.py foto.jpg KLASOR --yalniz-kesim` ikisini de yapar; ışığı iyi fotoğrafı neredeyse değiştirmez (`--parlatma-yok` kapatır). Bu depo herkese açık:
+  açık lisansı olmayan görsel depoya konmaz, `.gitignore`'a yazılır ve tanıma `"foto_git_disi": true` eklenir.
 - **Süre:** normalde 30-50 saniye. Aynı ad altında birden çok motor nesli satıldıysa (ör. 520i F10: 2.0 ve 1.6) video uzayabilir; nesiller başta ayrı ayrı tanıtılır.
 
 ```bash

@@ -12,6 +12,7 @@ from pathlib import Path
 import ikilem as ik
 
 KOK = ik.KOK
+SOZCUK = {"sorun": ("sorun", "sorunu", "soruna", "sorunlardan"), "konu": ("konu", "konuyu", "konuya", "konulardan")}   # listede arıza olmayan madde varsa tanıma "sozcuk": "konu" yazılır
 ARA, KAPANIS = .38, 2.6   # sorunlar arasındaki ve konuşma bittikten sonraki süre (sn)
 
 
@@ -37,16 +38,18 @@ def hazirla(ad):
 def metin(d):
     adres, hesap = ik.AYAR["adres"].replace("https://", "").rstrip("/"), "@" + ik.AYAR["instagram"].lstrip("@")
     et, n = " ".join("#" + h for h in d["hashtag"]), len(d["sorunlar"])
+    yalin, i_hali, e_hali, den = SOZCUK[d.get("sozcuk", "sorun")]
+    ek = "".join(f"\n\n{x}" for x in d.get("ek", []))
     liste = "\n".join(f"{i}️⃣ {q['kisa']}: " + ", ".join(x for x in (q["km"], f"{q['risk'].lower()} risk", f"{q['kaynak']} bağımsız kaynak") if x) for i, q in enumerate(d["sorunlar"], 1))
     alt = "Bilgiler sürücü deneyimleri ve usta yazılarından derlenmiştir; her araçta görülmez, ekspertiz yerine geçmez.\n" + " ".join(d["atif"])
     return f"""=== YouTube Shorts ===
 Başlık:
-{d['arac']} almadan önce bilinmesi gereken {n} sorun #shorts
+{d['arac']} almadan önce bilinmesi gereken {n} {yalin} #shorts
 
 Açıklama:
-{d['arac']} için sürücülerin bildirdiği {n} sorunu derledik.
+{d['arac']} için {'sürücülerin bildirdiği' if yalin == 'sorun' else 'bilinmesi gereken'} {n} {i_hali} derledik.
 
-{liste}
+{liste}{ek}
 
 {d['oneri']}
 
@@ -61,9 +64,9 @@ Etiketler (YouTube "Etiketler" alanı):
 
 === Instagram Reels ===
 Açıklama:
-{d['arac']} almadan önce bu {n} soruna bakın 👇
+{d['arac']} almadan önce bu {n} {e_hali} bakın 👇
 
-{liste}
+{liste}{ek}
 
 {d['oneri']}
 
@@ -75,7 +78,7 @@ Tüm kronik sorunlar: {adres} (bağlantı profilimizde)
 {et}
 
 === Sabitlenecek yorum ===
-{d['arac']} kullanıyorsanız kilometrenizi ve bu sorunlardan hangisini yaşadığınızı yazabilirsiniz. Sorunsuz kullananların deneyimi de bizim için değerli.
+{d['arac']} kullanıyorsanız kilometrenizi ve bu {den} hangisini yaşadığınızı yazabilirsiniz. Sorunsuz kullananların deneyimi de bizim için değerli.
 """
 
 

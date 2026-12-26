@@ -105,7 +105,7 @@ def hazirla(foto, cikti, plaka=None):
     return a
 
 
-def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=(), parla=(), karart=()):
+def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=(), parla=(), karart=(), parlat=True):
     """Aracı fotoğrafın kendi çözünürlüğünde, keskin kenarla keser: saydam arac.webp. Noktalar fotoğrafın pikselidir.
 
     Maske maske.png olarak saklanır; plaka, sil ve cam denemeleri ağı yeniden çalıştırmaz.
@@ -140,12 +140,28 @@ def kes(foto, cikti, plaka=None, yazi="", sil=(), cam=(), parla=(), karart=()):
         k = np.asarray(cokgen_maske(rgb, c).filter(ImageFilter.GaussianBlur(1.2)), np.float64)[..., None] / 255
         rgb = rgb * (1 - k) + k * (rgb * .3 + np.array([.03, .05, .1]))
     ic = np.asarray(mk.filter(ImageFilter.MinFilter(7)), np.float64) / 255
+    if parlat:
+        rgb = isik_ac(rgb, ic > .5)
     a = Image.fromarray((np.dstack([np.clip(kenar_rengi(rgb, ic), 0, 1), m]) * 255).astype(np.uint8), "RGBA")
     if plaka:
         plaka_tak(a, plaka, yazi)
     a = a.crop(a.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox())
     a.save(cikti / "arac.webp", quality=95, method=6)
     return a
+
+
+def isik_ac(rgb, m, beyaz=.95, orta=.56):
+    """Aracı koyu zeminde canlı gösterir: en açık yerleri beyaza çeker, orta tonları açar, siyahları korur. İyi ışıklı fotoğraf neredeyse değişmez"""
+    y = lambda q: q @ np.array([.2126, .7152, .0722])  # noqa: E731
+    rgb = np.clip(rgb, 0, 1)
+    k = np.clip(beyaz / np.percentile(y(rgb)[m], 98.5), 1, 1.7)
+    a = rgb * k
+    a = np.where(a > .85, .85 + .15 * np.tanh((a - .85) / .15), a)   # açık yerler patlamasın
+    boya = np.median(y(a)[m & (y(a) > .18)])   # lastik ve cam sayılmaz
+    a = a ** np.clip(np.log(orta) / np.log(boya), .72, 1)
+    g = y(a)[..., None]
+    s = g + .10 * (g - .5) * 4 * g * (1 - g)   # hafif karşıtlık
+    return np.clip(s + (a - g) * (1.12 if k > 1.1 else 1.0), 0, 1)
 
 
 def cokgen_maske(rgb, cokgen):
@@ -237,10 +253,11 @@ if __name__ == "__main__":
     ap.add_argument("--cam", action="append", default=[], help="--yalniz-kesim: çevresindeki renkle doldurulacak çokgen (camdaki kâğıt)")
     ap.add_argument("--parlama", action="append", default=[], help="--yalniz-kesim: ince parlak yansımaları silinecek çokgen")
     ap.add_argument("--karart", action="append", default=[], help="--yalniz-kesim: koyu cama çevrilecek çokgen (arkasında kişi, vitrin görünen cam)")
+    ap.add_argument("--parlatma-yok", action="store_true", help="--yalniz-kesim: ışığı olduğu gibi bırak (normalde araç otomatik parlatılır)")
     a = ap.parse_args()
     n = lambda q: [(int(x), int(y)) for x, y in zip(q.split(",")[::2], q.split(",")[1::2])]  # noqa: E731
     if a.yalniz_kesim:
-        s = kes(a.foto, a.cikti, n(a.plaka) if a.plaka else None, a.plaka_yazi, [n(q) for q in a.sil], [n(q) for q in a.cam], [n(q) for q in a.parlama], [n(q) for q in a.karart])
+        s = kes(a.foto, a.cikti, n(a.plaka) if a.plaka else None, a.plaka_yazi, [n(q) for q in a.sil], [n(q) for q in a.cam], [n(q) for q in a.parlama], [n(q) for q in a.karart], not a.parlatma_yok)
     else:
         s = hazirla(a.foto, a.cikti, [float(x) for x in a.plaka.split(",")] if a.plaka else None)
     print("hazır:", a.cikti, s.size)

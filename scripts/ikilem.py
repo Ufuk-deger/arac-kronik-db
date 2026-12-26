@@ -15,13 +15,13 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import numpy as np  # noqa: E402
 
 import kisa_video as kv  # noqa: E402
 import yerel_ses as ys  # noqa: E402
+from dogrula import alan_adi  # noqa: E402
 
 KOK = kv.KOK
 SES = "tr-TR-Chirp3-HD-Charon"
@@ -31,7 +31,7 @@ FPS = 60
 
 
 def ozet(s):
-    n = len({".".join(urlparse(u if isinstance(u, str) else u["url"]).netloc.split(".")[-2:]) for u in s["kaynaklar"]})
+    n = len({alan_adi(u if isinstance(u, str) else u["url"]) for u in s["kaynaklar"]})
     if n < 2:
         raise SystemExit(f"En az 2 bağımsız kaynak gerekir: {s['sorun_adi']}")
     return s.get("tahmini_km_araligi", ""), s["risk_seviyesi"], n

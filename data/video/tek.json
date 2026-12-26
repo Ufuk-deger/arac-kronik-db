@@ -34,5 +34,233 @@
     "oneri": "Almadan önce göstergede uyarı olup olmadığına, yağ seviyesine, ekranın açılışına ve servis kayıtlarına bakmanızı öneririz.",
     "hashtag": ["golf8", "etsi", "volkswagen", "kroniksorun"],
     "youtube_etiket": ["Golf 8 1.5 eTSI", "Golf 8 kronik sorunlar", "Golf 8 1.5 eTSI sorunları", "Golf 8 alınır mı", "Volkswagen Golf 8", "Golf 8 ikinci el", "Golf 8 tahrik sistemi arızası", "Golf 8 48V arızası", "Golf 8 vites kolu hatası", "Golf 8 yağ eksiltme", "Golf 8 SOS arızası", "Golf 8 multimedya ekranı", "eTSI hibrit sorunları", "kronik sorunlar", "ikinci el araba", "araba alırken dikkat"]
+  },
+  "torres-evx": {
+   "marka": "KGM SsangYong",
+   "arac": "KGM Torres EVX",
+   "foto": "tek/torres-evx.webp",
+   "sozcuk": "konu",
+   "ust": "Almadan önce",
+   "baslik": [
+    "KGM Torres",
+    "EVX"
+   ],
+   "damga": "5 konuya bakın",
+   "batarya": [
+    [
+     "73,4 kWh",
+     "462 km WLTP"
+    ],
+    [
+     "80,6 kWh",
+     "503 km WLTP"
+    ]
+   ],
+   "sorunlar": [
+    {
+     "baslik": "Isı pompası",
+     "kisa": "Isı pompası",
+     "simge": "isi",
+     "nokta": [
+      0.27,
+      0.345
+     ],
+     "yakin": 1.45,
+     "kayit": {
+      "motor": "Tüm motorlar (model geneli)",
+      "model": "Torres EVX (2023-)",
+      "sorun": "Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var"
+     },
+     "durumlar": [
+      {
+       "an": "bas",
+       "renk": "notr",
+       "baslik": "Isı pompası",
+       "alt": "Tanıtımda yer aldı"
+      },
+      {
+       "an": "p",
+       "renk": "orta",
+       "baslik": "Araçta bulunmuyor",
+       "alt": "Reklam Kurulu kararına göre"
+      }
+     ]
+    },
+    {
+     "baslik": "Elektronik arıza",
+     "kisa": "Elektronik arıza",
+     "simge": "lambalar",
+     "nokta": [
+      0.4,
+      0.225
+     ],
+     "yakin": 1.5,
+     "kayit": {
+      "motor": "Tüm motorlar (model geneli)",
+      "model": "Torres EVX (2023-)",
+      "sorun": "Elektronik arıza uyarıları, araç hareket etmiyor"
+     },
+     "durumlar": [
+      {
+       "an": "bas",
+       "renk": "orta",
+       "baslik": "Uyarı lambaları",
+       "alt": "Birlikte yanıyor"
+      },
+      {
+       "an": "p",
+       "renk": "kotu",
+       "baslik": "Sistemi kontrol edin",
+       "alt": "Araç hareket etmeyebiliyor"
+      }
+     ]
+    },
+    {
+     "baslik": "12V akü",
+     "kisa": "12V akü boşalması",
+     "simge": "aku",
+     "volt": "12V",
+     "nokta": [
+      0.475,
+      0.32
+     ],
+     "yakin": 1.5,
+     "kayit": {
+      "motor": "Tüm motorlar (model geneli)",
+      "model": "Torres EVX (2023-)",
+      "sorun": "12V akü boşalıyor, araç açılmıyor"
+     },
+     "durumlar": [
+      {
+       "an": "bas",
+       "renk": "notr",
+       "baslik": "12V akü",
+       "alt": "Büyük batarya dolu"
+      },
+      {
+       "an": "p",
+       "renk": "orta",
+       "baslik": "12V akü zayıf",
+       "alt": "Boşalabiliyor"
+      },
+      {
+       "an": "q",
+       "renk": "kotu",
+       "baslik": "Araç açılmıyor",
+       "alt": "12V akü boş"
+      }
+     ]
+    },
+    {
+     "baslik": "Çekiş",
+     "kisa": "Ön tekerlek patinajı",
+     "simge": "patinaj",
+     "nokta": [
+      0.55,
+      0.765
+     ],
+     "yakin": 1.28,
+     "kayit": {
+      "motor": "Tüm motorlar (model geneli)",
+      "model": "Torres EVX (2023-)",
+      "sorun": "Ön tekerlekler fazlaca patinaja düşüyor"
+     },
+     "durumlar": [
+      {
+       "an": "bas",
+       "renk": "notr",
+       "baslik": "Ön tekerlekler",
+       "alt": "Kalkış"
+      },
+      {
+       "an": "p",
+       "renk": "orta",
+       "baslik": "Patinaj",
+       "alt": "Çekiş kontrolü devrede"
+      },
+      {
+       "an": "q",
+       "renk": "orta",
+       "baslik": "Islak zemin",
+       "alt": "Patinaj daha belirgin"
+      }
+     ]
+    },
+    {
+     "baslik": "CarPlay bağlantısı",
+     "kisa": "CarPlay bağlantısı",
+     "simge": "telefon",
+     "nokta": [
+      0.535,
+      0.175
+     ],
+     "yakin": 1.5,
+     "kayit": {
+      "motor": "Tüm motorlar (model geneli)",
+      "model": "Torres EVX (2023-)",
+      "sorun": "CarPlay ve Android Auto bağlantısı kopuyor"
+     },
+     "durumlar": [
+      {
+       "an": "bas",
+       "renk": "iyi",
+       "baslik": "CarPlay bağlı",
+       "alt": "Telefon ekranda"
+      },
+      {
+       "an": "p",
+       "renk": "kotu",
+       "baslik": "Bağlantı koptu",
+       "alt": "Sürüş sırasında"
+      }
+     ]
+    }
+   ],
+   "cumleler": [
+    "KGM Torres EVX almayı {düşünüyorsanız|düşünüyorsanız,} önce bu [nokta]beş konuya bakın. [batarya]{73,4|yetmişüç virgüldört} ve {80,6|seksen virgülaltı} kilovatsaatlik iki batarya seçeneği var.",
+    "Bir: ısı pompası. Araç ısı pompalı olarak tanıtıldı, ancak Reklam Kurulu kararına göre [p]bu donanım bulunmuyor.",
+    "İki: elektronik arıza. Uyarı lambaları birlikte yanıyor, [p]araç hareket etmeyebiliyor.",
+    "{Üç:|Üç.} {12|Oniki} volt akü. Büyük batarya doluyken bile [p]boşalabiliyor, [q]araç açılmıyor.",
+    "Dört: çekiş. Ön tekerlekler [p]fazlaca patinaja düşüyor, [q]ıslak zeminde daha da belirgin.",
+    "Beş: CarPlay bağlantısı. [p]Sürüş sırasında kopabiliyor.",
+    "Bu araca sahip olan varsa yorumlara yaz, almayı düşünen arkadaşına gönder."
+   ],
+   "sonUst": "KGM Torres EVX",
+   "son": [
+    "Kontrol listesi"
+   ],
+   "atif": [
+    "Araç görseli: KGM. Arka plan silindi, ışık düzenlendi."
+   ],
+   "ek": [
+    "Batarya seçenekleri: 73,4 kWh (462 km WLTP) ve 80,6 kWh (503 km WLTP).",
+    "Isı pompası bilgisi Reklam Kurulu kararına dayanır. Distribütör, araçta ısı pompası olduğunu savunuyor."
+   ],
+   "oneri": "Almadan önce ısıtma donanımını şasi numarasıyla sorgulatmanızı, 12V akünün geçmişini sormanızı ve ıslak zeminde deneme sürüşü yapmanızı öneririz.",
+   "hashtag": [
+    "kgm",
+    "torresevx",
+    "elektrikliaraç",
+    "kroniksorun"
+   ],
+   "youtube_etiket": [
+    "KGM Torres EVX",
+    "Torres EVX kronik sorunlar",
+    "Torres EVX sorunları",
+    "Torres EVX alınır mı",
+    "SsangYong Torres EVX",
+    "Torres EVX ısı pompası",
+    "Torres EVX ikinci el",
+    "Torres EVX batarya",
+    "Torres EVX 80,6 kWh",
+    "Torres EVX 12V akü",
+    "Torres EVX patinaj",
+    "Torres EVX menzil",
+    "elektrikli araç kronik sorunlar",
+    "ikinci el elektrikli araç",
+    "kronik sorunlar",
+    "araba alırken dikkat"
+   ],
+   "foto_git_disi": true
   }
 }
