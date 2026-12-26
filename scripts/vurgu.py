@@ -3,6 +3,8 @@
 Cümlede [vurgu]sözcük: perde yükselir, ses güçlenir, sözcük hafif uzar, ardından ses alçalır. [yavas]sözcük: yalnız uzar (harf harf okunan ad, ör. KGM).
 Google'ın Chirp seslerinde vurgu ayarı yok; vurgu sonradan Praat ile (PSOLA) verilir. Kurulum: pip install praat-parselmouth
 """
+import hashlib
+
 import numpy as np
 
 import ses_kontrol as sk
@@ -89,3 +91,27 @@ def sozcuk_araliklari(sozler, zaman, x, hz):
                 k = np.nonzero(np.convolve(np.abs(x[int(t0 * hz):int(min(t1, t0 + .8) * hz)]), np.ones(480) / 480, "same") > .012)[0]
                 out.append((t0, t0 + (k[-1] + 1) / hz if len(k) else t1, tur))
     return out
+
+
+def vurgulu_sentezle(sozler, ses, adlar, zamanla, okuma=None):
+    """Cümleyi okutur, vurguyu verir, yeniden dinletir. PSOLA her çalışmada çok az farklı sonuç verdiği için kontrolden geçen ses saklanır."""
+    import kisa_video as kv
+    okunan = " ".join(q for _, q, _ in sozler)
+    isaret = [(i, m) for i, q in enumerate(sozler) for m in q[2] if m in ISARETLER]
+    onayli = kv.KOK / ".seslendirme" / "onayli" / (hashlib.sha1(f"vurgu1|{ses}|{ys.okunur(okunan)}|{isaret}|{okuma}|{YAVAS}".encode()).hexdigest()[:20] + ".npz")
+    if onayli.exists():
+        v = np.load(onayli)
+        print(f"  vurgulu ses hazır (önceden onaylı): {okunan}")
+        return v["x"], int(v["hz"])
+    x, hz, no = en_canli(okunan, ses, adlar, okuma)
+    for _ in range(5):
+        y = uygula(x, hz, sozcuk_araliklari(sozler, zamanla(sozler, x, hz), x, hz))
+        duyulan, aralar = sk.dinle(y, hz)
+        kusur = sk.kusurlar(ys.okunur(okunan), duyulan, [], adlar, aralar)
+        if not kusur:
+            print(f"  vurgulu ses tamam (okuma {no}, canlılık {oynaklik(y, hz):.1f}): {okunan}")
+            onayli.parent.mkdir(parents=True, exist_ok=True)
+            np.savez(onayli, x=y, hz=hz)
+            return y, hz
+        print(f"  vurgudan sonra kusur: {'; '.join(kusur)}")
+    raise SystemExit(f"Vurgudan sonra ses düzelmedi, vurguyu başka sözcüğe alın: {okunan}")

@@ -20,7 +20,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import numpy as np  # noqa: E402
 
 import kisa_video as kv  # noqa: E402
-import ses_kontrol as sk  # noqa: E402
 import vurgu  # noqa: E402
 import yerel_ses as ys  # noqa: E402
 from dogrula import alan_adi  # noqa: E402
@@ -70,6 +69,7 @@ def bol(cumle):
 
 def soz_zamanlari(sozler, x, hz):
     """Her sözcüğün seste gerçekten başladığı an: tanıyıcının harf zamanları beklenen harflerle eşlenir"""
+    import ses_kontrol as sk
     s = sk._tanici().create_stream()
     s.accept_waveform(hz, x)
     sk._tanici().decode_stream(s)
@@ -102,12 +102,7 @@ def seslendir(d, ara):
         okunan = " ".join(q for _, q, _ in sozler)
         if any(m in vurgu.ISARETLER for q in sozler for m in q[2]):
             adlar = [ys.okunur(k) for k in [*ys.ADLAR, *kv.KATI_KISALTMALAR] if re.search(rf"\b{re.escape(k)}\b", okunan)]
-            x, hz, no = vurgu.en_canli(okunan, SES, adlar, d["okuma"][i] if "okuma" in d else None)
-            x = vurgu.uygula(x, hz, vurgu.sozcuk_araliklari(sozler, soz_zamanlari(sozler, x, hz), x, hz))
-            kusur = sk.kusurlar(ys.okunur(okunan), *(lambda q: (q[0], [], adlar, q[1]))(sk.dinle(x, hz)))
-            if kusur:
-                raise SystemExit(f"Vurgudan sonra ses bozuldu: {'; '.join(kusur)} | {okunan}")
-            print(f"  vurgulu ses tamam (okuma {no}, canlılık {vurgu.oynaklik(x, hz):.1f}): {okunan}")
+            x, hz = vurgu.vurgulu_sentezle(sozler, SES, adlar, soz_zamanlari, d["okuma"][i] if "okuma" in d else None)
         else:
             x, hz = kv.kontrollu_sentezle(okunan, SES)
         k = [[g, round(t + b, 3)] for g, b in soz_zamanlari(sozler, x, hz)]
