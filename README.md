@@ -501,7 +501,7 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
     Metinde geçmesi gereken kısaltma Türkçe harf adlarıyla ama bitişik okunur: DSG = "desege", EGR = "egere". Boşluklu yazım sesi hece hece okutur.
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
   - KGM = "ka ge me", tane tane (kullanıcı düzeltti; "kegeme" yanlış, bitişik "kageme" 0,3 saniyede geçiyor). Sese "Ka-ge-me" gider ve sözcük `[yavas]` ile biraz uzatılır.
-  - Tesla "Model Y" = "Model ye" (Türkçe harf adı kuralı). Ünlüyle başlayan sözcüğün önüne gelmez: "Model Y almayı" dört okumanın üçünde bozuk çıktı, "Model Y'nin eski kasasını" yazılır.
+  - Tesla "Model Y" = "Model ye" (Türkçe harf adı kuralı). Ünlüyle başlayan sözcüğün önüne gelmez: "Model Y almayı" dört okumanın üçünde bozuk çıktı, "Model Y Legacy almayı" yazılır. Makyaj öncesi kasaya "eski kasa" değil "Legacy" denir (kullanıcı kararı), "Legasi" okunur.
   - Harfli rakamlı model kodu da bitişik tek sözcük yazılır: T10X = "teoniks". Boşluklu "te on iks" yazımını ses "te on i-ke-se" diye okudu (kullanıcı yakaladı).
   - "Şarj" ünlüden önce sese "şarjj" diye gönderilir, yoksa "şarzın" okunuyor. "Şarj başlamıyor" her denemede "şarz" çıktı: anlatıma "araç şarja başlamıyor" yazılır.
   - Rakamlar sese yazıyla gönderilir; 1.5 "bir buçuk" okunur.

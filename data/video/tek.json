@@ -264,35 +264,35 @@
    "foto_git_disi": true,
    "okuma": [51, 20, 20, 21, 21, 20, 21]
   },
-  "model-y-eski-kasa": {
+  "model-y-legacy": {
     "marka": "Tesla",
-    "arac": "Tesla Model Y (eski kasa, 2023-2025)",
+    "arac": "Tesla Model Y Legacy (2023-2025)",
     "foto": "tek/model-y.webp",
-    "ust": "Tesla · eski kasa",
-    "baslik": ["Model Y", "2023–2025"],
+    "ust": "Tesla · 2023–2025",
+    "baslik": ["Model Y", "Legacy"],
     "damga": "4 soruna bakın",
     "sorunlar": [
       {"baslik": "Askıda boşluk", "kisa": "Askıda erken boşluk", "simge": "aski", "nokta": [0.414, 0.7], "yakin": 1.42, "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Model Y (2023-2025)", "sorun": "Ön ve arka askıda erken boşluk"}, "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Ön ve arka askı", "alt": "Salıncak, rotil, burç"}, {"an": "p", "renk": "orta", "baslik": "Askıda boşluk", "alt": "Gevşeklik ve vuruntu"}, {"an": "q", "renk": "kotu", "baslik": "Muayenede kusur", "alt": "Almanya'da öne çıkıyor"}]},
       {"baslik": "Hayalet fren", "kisa": "Hayalet fren", "simge": "hayalet", "nokta": [0.468, 0.12], "yakin": 1.5, "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Model Y (2023-2025)", "sorun": "Hayalet fren: engel yokken ani fren"}, "durumlar": [{"an": "bas", "renk": "iyi", "baslik": "Yol boş", "alt": "Sürüş desteği açık"}, {"an": "p", "renk": "kotu", "baslik": "Ani fren", "alt": "Önde engel yok"}, {"an": "q", "renk": "orta", "baslik": "Yanıltabilenler", "alt": "Gölge ya da üst geçit"}]},
-      {"baslik": "Cam tavan çatlağı", "kisa": "Cam tavan çatlağı", "simge": "cam", "nokta": [0.575, 0.04], "yakin": 1.45, "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Model Y (2023-2025)", "sorun": "Cam tavan darbe olmadan çatlıyor"}, "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Cam tavan", "alt": "Darbe izi yok"}, {"an": "p", "renk": "kotu", "baslik": "Çatlak oluştu", "alt": "Darbe olmadan"}, {"an": "q", "renk": "orta", "baslik": "Ön cam da", "alt": "Küçük taş izi büyüyebiliyor"}]},
+      {"baslik": "Cam tavan çatlağı", "kisa": "Cam tavan çatlağı", "simge": "cam", "nokta": [0.575, 0.04], "yakin": 1.45, "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Model Y (2023-2025)", "sorun": "Cam tavan darbe olmadan çatlıyor"}, "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Cam tavan", "alt": "Darbe izi yok"}, {"an": "p", "renk": "kotu", "baslik": "Çatlak oluştu", "alt": "Darbe olmadan"}]},
       {"baslik": "Fren diskleri", "kisa": "Fren disklerinde pas", "simge": "disk", "nokta": [0.924, 0.665], "yakin": 1.38, "kayit": {"motor": "Tüm motorlar (model geneli)", "model": "Model Y (2023-2025)", "sorun": "Fren diskleri erken paslanıyor"}, "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Fren diskleri", "alt": "Az çalışıyor"}, {"an": "p", "renk": "orta", "baslik": "Diskte pas", "alt": "Erken oluşabiliyor"}, {"an": "q", "renk": "kotu", "baslik": "Ses ve titreşim", "alt": "Fren sırasında"}]}
     ],
     "cumleler": [
-      "Tesla Model Y'nin eski kasasını almayı {düşünüyorsanız|düşünüyorsanız,} önce bu [nokta][vurgu]dört soruna bakın.",
+      "Tesla Model Y Legacy almayı {düşünüyorsanız|düşünüyorsanız,} önce bu [nokta][vurgu]dört soruna bakın.",
       "{Bir:|Bir,} askıda [vurgu]erken boşluk. [p]Direksiyonda gevşeklik ve [vurgu]vuruntu {yapabiliyor.|yapabiliyor.} [q]Almanya'daki {muayenelerde|muayenelerde,} öne çıkan kusurlardan.",
       "{İki:|İki,} [vurgu]hayalet fren. Yol {boşken|boşken,} araç [p]aniden [vurgu]fren {yapabiliyor.|yapabiliyor!} [q]Gölge ya da üst geçit yanıltabiliyor.",
-      "{Üç:|Üç,} cam [vurgu]tavan. Darbe {olmadan|olmadan,} [p][vurgu]çatlayabiliyor. [q]Ön camda da küçük bir taş izi büyüyebiliyor.",
+      "{Üç:|Üç,} cam [vurgu]tavan. Darbe {olmadan|olmadan,} [p][vurgu]çatlayabiliyor.",
       "{Dört:|Dört,} [vurgu]fren diskleri. Az çalıştığı {için|için,} [p][vurgu]erken {paslanabiliyor;|paslanabiliyor;} [q]ses ve titreşim yapabiliyor.",
       "Bu araca sahip olan {varsa|varsa,} [vurgu]yorumlara {yaz,|yaz!} {almayı|Almayı} düşünen {arkadaşına|arkadaşına,} [vurgu]{gönder.|gönder!}"
     ],
-    "sonUst": "Tesla Model Y · eski kasa",
+    "sonUst": "Tesla Model Y Legacy",
     "son": ["Kontrol listesi"],
     "atif": ["Araç görseli: Tesla. Arka plan silindi, ön cam koyulaştırıldı."],
-    "ek": ["Ön camda da küçük bir taş izi boydan boya çatlağa dönüşebiliyor, kaskodaki cam teminatına bakmakta fayda var.", "Almanya'daki TÜV raporunda 2-3 yaşındaki Model Y'lerin %18,5'inde önemli kusur bulundu. Oran tüm kusurları kapsar, Türkiye verisi değildir."],
+    "ek": ["Almanya'daki TÜV raporunda 2-3 yaşındaki Model Y'lerin %18,5'inde önemli kusur bulundu. Oran tüm kusurları kapsar, Türkiye verisi değildir."],
     "oneri": "Almadan önce askı boşluğunu ve fren disklerini liftte kontrol ettirmenizi, cam tavanı gün ışığında incelemenizi, hız sabitleyiciyle otoyolda deneme sürüşü yapmanızı öneririz.",
     "hashtag": ["tesla", "teslamodely", "elektrikliaraç", "kroniksorun"],
-    "youtube_etiket": ["Tesla Model Y", "Tesla Model Y kronik sorunlar", "Tesla Model Y sorunları", "Tesla Model Y alınır mı", "Tesla Model Y ikinci el", "Tesla Model Y eski kasa", "Tesla Model Y Standart Menzil", "Tesla Model Y hayalet fren", "Tesla Model Y cam tavan çatlağı", "Tesla Model Y ön cam", "Tesla Model Y süspansiyon sesi", "Tesla Model Y fren diski", "elektrikli araç kronik sorunlar", "ikinci el elektrikli araç", "kronik sorunlar", "araba alırken dikkat"],
+    "youtube_etiket": ["Tesla Model Y", "Tesla Model Y kronik sorunlar", "Tesla Model Y sorunları", "Tesla Model Y alınır mı", "Tesla Model Y ikinci el", "Tesla Model Y Legacy", "Tesla Model Y Standart Menzil", "Tesla Model Y hayalet fren", "Tesla Model Y cam tavan çatlağı", "Tesla Model Y süspansiyon sesi", "Tesla Model Y fren diski", "elektrikli araç kronik sorunlar", "ikinci el elektrikli araç", "kronik sorunlar", "araba alırken dikkat"],
     "foto_git_disi": true,
-    "okuma": [22, 20, 21, 21, 20, 21]
+    "okuma": [22, 20, 21, 20, 20, 21]
   }
 }
