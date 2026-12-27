@@ -95,6 +95,43 @@ const SIMGE = {
     cizgi('rgba(223,232,255,.75)', 6); c.beginPath(); c.roundRect(-92, -46, 48, 92, 10); c.stroke(); c.beginPath(); c.roundRect(24, -40, 70, 62, 9); c.stroke(); c.beginPath(); c.moveTo(42, 40); c.lineTo(76, 40); c.stroke();
     if (!i) for (let j = 0; j < 3; j++) { c.save(); c.globalAlpha *= .35 + .65 * Math.max(0, Math.sin(D * 7 - j * 1.1)); c.fillStyle = r; c.beginPath(); c.arc(-28 + j * 18, 0, 5.5, 0, 2 * PI); c.fill(); c.restore(); }
     else { const u = cikis(d / .35); cizgi(r, 9); c.save(); c.translate(-10, 0); c.scale(u, u); c.beginPath(); c.moveTo(-15, -15); c.lineTo(15, 15); c.moveTo(15, -15); c.lineTo(-15, 15); c.stroke(); c.restore(); }
+  },
+  // ön takım: tekerlek, alt salıncak, yay ve amortisör; boşluk oluşunca tekerlek oynar, rotil ve burç yanar
+  aski(r, d, i, D) {
+    const sal = i ? .1 * Math.sin(d * 13) * (.35 + .65 * Math.abs(Math.sin(d * 1.7))) : 0, g = 'rgba(223,232,255,.85)', yay = 2.5 * Math.sin(D * 4);
+    c.save(); c.translate(-62, -4); c.rotate(sal); cizgi(g, 7); c.beginPath(); c.roundRect(-28, -70, 52, 140, 17); c.stroke(); c.lineWidth = 4.5; for (const k of [-42, -14, 14, 42]) { c.beginPath(); c.moveTo(-28, k); c.lineTo(-9, k); c.stroke(); } c.restore();
+    cizgi(g, 12); c.beginPath(); c.moveTo(-26, 50); c.lineTo(82, 50); c.stroke();
+    c.lineWidth = 7; c.beginPath(); c.moveTo(28, 46); c.lineTo(28, -70); c.moveTo(-2, -72); c.lineTo(58, -72); c.stroke(); c.lineWidth = 9; for (let k = 0; k < 5; k++) { const Y = -50 + k * (18 + yay * .4); c.beginPath(); c.moveTo(4, Y + 5); c.lineTo(52, Y - 5); c.stroke(); }
+    for (const [x, k] of [[-28, 1], [82, .4]]) { c.save(); c.shadowColor = r; c.shadowBlur = i ? 26 : 0; c.fillStyle = r; c.beginPath(); c.arc(x + 50 * sal * k, 50, 15, 0, 2 * PI); c.fill(); c.shadowBlur = 0; c.fillStyle = '#0b1430'; c.beginPath(); c.arc(x + 50 * sal * k, 50, 5.5, 0, 2 * PI); c.fill(); c.restore(); if (i) for (const n of [0, .5]) { const z = (d * 1.1 + n) % 1; c.save(); c.globalAlpha *= 1 - z; cizgi(r, 4.5); c.beginPath(); c.arc(x, 50, 18 + 22 * z, 0, 2 * PI); c.stroke(); c.restore(); } }
+  },
+  // boş yol; hayalet frende kesik çizgili araç belirir, yol çizgileri durur
+  hayalet(r, d, i, D) {
+    const ak = i ? (D - d) * 1.5 + .28 * cikis(d / .5) : D * 1.5;
+    c.save(); if (i === 2) { c.beginPath(); c.rect(-110, -36, 220, 120); c.clip(); }   // yol üst geçidin arkasında kaybolur
+    cizgi('rgba(223,232,255,.75)', 7); c.beginPath(); c.moveTo(-92, 66); c.lineTo(-22, -64); c.moveTo(92, 66); c.lineTo(22, -64); c.stroke();
+    c.save(); c.globalAlpha *= i ? .4 : 1; c.fillStyle = r; for (let j = 0; j < 4; j++) { const z = ((ak + j / 4) % 1) ** 2, Y = -62 + 128 * z, b = 5 + 26 * z; c.beginPath(); c.moveTo(-(1.5 + 4 * z), Y); c.lineTo(1.5 + 4 * z, Y); c.lineTo(2 + 5.5 * z, Math.min(66, Y + b)); c.lineTo(-(2 + 5.5 * z), Math.min(66, Y + b)); c.fill(); } c.restore(); c.restore();
+    if (i === 1) { const y = .45 + .55 * Math.abs(Math.sin(d * 6)); c.save(); c.globalAlpha *= y * sik(d / .12); cizgi(r, 7); c.setLineDash([13, 11]); c.beginPath(); c.roundRect(-40, -22, 80, 46, 10); c.stroke(); c.beginPath(); c.moveTo(-28, -22); c.lineTo(-19, -50); c.lineTo(19, -50); c.lineTo(28, -22); c.stroke(); c.setLineDash([]); c.shadowColor = r; c.shadowBlur = 24; c.fillRect(-32, -8, 17, 10); c.fillRect(15, -8, 17, 10); c.restore(); }
+    if (i === 2) { const u = cikis(d / .45), X = y => 22 + 70 * (y + 64) / 130; c.save(); c.globalAlpha *= u; c.fillStyle = r + 'b0'; c.beginPath(); c.moveTo(-X(4), 4); c.lineTo(X(4), 4); c.lineTo(X(34), 34); c.lineTo(-X(34), 34); c.fill(); c.fillStyle = '#dfe8ff'; c.beginPath(); c.roundRect(-98, -52, 196, 22, 6); c.fill(); for (const x of [-92, 78]) c.fillRect(x, -34, 14, 74); c.restore(); }
+  },
+  // cam tavan (üstten) ve ön cam: çatlak büyür
+  cam(r, d, i, D) {
+    const on = i === 2, P = new Path2D(on ? 'M-54 -52 Q0 -64 54 -52 L88 50 Q0 66 -88 50 Z' : 'M-46 -70 Q0 -78 46 -70 L58 62 Q0 74 -58 62 Z'); cizgi('rgba(223,232,255,.8)', 7); c.save(); c.fillStyle = 'rgba(150,190,255,.13)'; c.fill(P); c.clip(P);
+    const p = ((D * .55) % 1.6) * 220 - 130; c.fillStyle = 'rgba(255,255,255,.10)'; c.beginPath(); c.moveTo(p, -80); c.lineTo(p + 26, -80); c.lineTo(p - 34, 80); c.lineTo(p - 60, 80); c.fill();
+    if (i) {
+      const yol = on ? [[[-34, 22], [-8, 12], [16, 20], [40, 6], [92, 12]], [[-34, 22], [-52, 30], [-94, 26]]] : [[[8, -8], [-12, -28], [-20, -52], [-34, -80]], [[8, -8], [26, -30], [34, -48], [62, -62]], [[8, -8], [-16, 6], [-34, 2], [-66, 16]], [[8, -8], [16, 20], [6, 40], [16, 80]], [[8, -8], [34, 4], [66, -2]], [[-12, -28], [26, -30]], [[-16, 6], [16, 20]], [[16, 20], [34, 4]]], u = cikis(d / (on ? 1.6 : .9)); c.shadowColor = r; c.shadowBlur = 14; cizgi(r, 5);
+      for (const y of yol) { let k = u * (y.length - 1); c.beginPath(); c.moveTo(...y[0]); for (let j = 1; j < y.length && k > 0; j++, k--) { const z = Math.min(1, k); c.lineTo(kar(y[j - 1][0], y[j][0], z), kar(y[j - 1][1], y[j][1], z)); } c.stroke(); }
+      if (on) { c.beginPath(); c.arc(-34, 22, 8, 0, 2 * PI); c.fill(); }
+    }
+    c.restore(); cizgi('rgba(223,232,255,.8)', 7); c.stroke(P); if (on) { c.lineWidth = 5; c.beginPath(); c.moveTo(-30, 52); c.lineTo(20, 34); c.moveTo(24, 54); c.lineTo(66, 34); c.stroke(); }
+  },
+  // fren diski ve kaliper: döner, pas lekeleri belirir, sonunda titrer
+  disk(r, d, i, D) {
+    const pas = i > 1 ? 1 : i ? cikis(d / 1.1) : 0, ti = i > 1 ? 2.6 * Math.sin(d * 46) : 0; c.save(); c.translate(-8 + ti, 0); c.save(); c.rotate(D * 1.5 % (2 * PI));
+    cizgi('rgba(223,232,255,.85)', 7); c.beginPath(); c.arc(0, 0, 70, 0, 2 * PI); c.stroke(); c.lineWidth = 5; c.beginPath(); c.arc(0, 0, 32, 0, 2 * PI); c.stroke(); for (let j = 0; j < 5; j++) { c.beginPath(); c.arc(20 * Math.cos(j * PI * .4), 20 * Math.sin(j * PI * .4), 3.6, 0, 2 * PI); c.fill(); } c.beginPath(); c.arc(0, 0, 7, 0, 2 * PI); c.stroke();
+    c.lineWidth = 3; c.save(); c.globalAlpha *= .4 * (1 - pas); for (const k of [43, 51, 59]) { c.beginPath(); c.arc(0, 0, k, .3, 1.6); c.arc(0, 0, k, 3.4, 4.7); c.stroke(); } c.restore();
+    if (pas) { c.save(); c.globalAlpha *= pas; c.strokeStyle = '#d9772b'; c.lineCap = 'round'; for (const [k, a0, b, g] of [[57, .1, 1.0, 15], [46, 1.5, .7, 11], [58, 2.3, .8, 12], [48, 3.4, .9, 14], [58, 4.4, .5, 16], [47, 5.2, .6, 12]]) { c.lineWidth = g; c.beginPath(); c.arc(0, 0, k, a0, a0 + b * pas); c.stroke(); } c.fillStyle = '#6b2f10'; for (let j = 0; j < 14; j++) { const z = j * 2.4, k = 42 + (j * 7) % 21; c.beginPath(); c.arc(k * Math.cos(z), k * Math.sin(z), 2.4 + j % 3, 0, 2 * PI); c.fill(); } c.restore(); } c.restore();
+    c.fillStyle = r; c.beginPath(); c.arc(0, 0, 84, -.55, .55); c.arc(0, 0, 44, .55, -.55, true); c.closePath(); c.fill(); c.restore();
+    if (i > 1) for (const k of [0, 1]) { c.save(); c.globalAlpha *= .4 + .6 * Math.abs(Math.sin(d * 9 - k)); cizgi(r, 6); c.beginPath(); c.arc(-8, 0, 92 + 14 * k, PI - .5, PI + .5); c.stroke(); c.restore(); }
   }
 };
 
@@ -118,7 +155,7 @@ function ekran(q, s, t, bit) {
   c.beginPath(); c.roundRect(x + 14, y + 14, w - 28, h - 28, 28); c.clip(); r = c.createLinearGradient(0, y, 0, y + h); r.addColorStop(0, '#0d1838'); r.addColorStop(1, '#060b1c'); c.fillStyle = r; c.fillRect(x, y, w, h);
   c.globalAlpha = u * z * isik; const cx = x + 148, cy = y + h / 2 + 4;
   r = c.createRadialGradient(cx, cy, 0, cx, cy, 330); r.addColorStop(0, renk + '40'); r.addColorStop(1, renk + '00'); c.fillStyle = r; c.fillRect(x, y, w, h);
-  c.save(); c.translate(cx, cy); SIMGE[q.simge](renk, d, i, D, q); c.restore();
+  c.save(); c.shadowOffsetY = 0; c.translate(cx, cy); SIMGE[q.simge](renk, d, i, D, q); c.restore();
   const v = cikis(d / .3), en = w - 330, X = x + 290 + 22 * (1 - v); c.globalAlpha = u * z * isik * v; c.textAlign = 'left'; let b = 58; yazi(b, 800, 'normal', -.5); while (c.measureText(e.baslik).width > en) yazi(b -= 1, 800, 'normal', -.5);
   c.fillStyle = renk; c.fillText(e.baslik, X, cy + (e.alt ? -4 : 20)); if (e.alt) { b = 38; yazi(b, 600); while (c.measureText(e.alt).width > en) yazi(b -= 1, 600); c.fillStyle = '#c3d0f5'; c.globalAlpha *= .95; c.fillText(e.alt, X, cy + 54); }
   c.globalAlpha = u * z * isik * .55; yazi(20, 600, 'normal', 1); c.textAlign = 'right'; c.fillStyle = R.soluk; c.fillText('Temsili ekran', x + w - 38, y + h - 32);
