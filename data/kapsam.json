@@ -4074,17 +4074,18 @@
     {
       "marka": "Tesla",
       "model": "Model Y",
-      "yillar": "2023-",
+      "yillar": "2023-2025",
       "motor": "Elektrik (Standart / Uzun Menzil / Performans)",
       "kademe": 1,
       "eslesme": {
         "model": [
-          "Model Y"
+          "Model Y (2023-2025)"
         ],
         "motor": [
-          "Elektrik"
+          "Tüm motorlar"
         ]
-      }
+      },
+      "not": "31. aşamada motor kaydı model geneli kayıtla birleştirildi (iki kayıtta aynı iki sorun vardı). Standart Menzil'e özgü menzil konusu model geneli kayıtta, adında sürümü yazıyor."
     },
     {
       "marka": "Togg",
@@ -10856,18 +10857,18 @@
     {
       "marka": "Tesla",
       "model": "Model Y",
-      "yillar": "2023-",
+      "yillar": "2023-2025",
       "motor": "Tüm motorlar (model geneli)",
       "kademe": 1,
       "eslesme": {
         "model": [
-          "Model Y (2023-)"
+          "Model Y (2023-2025)"
         ],
         "motor": [
           "Tüm motorlar"
         ]
       },
-      "not": "Model 3 için kronik sorun bilgisi çıkmadı (Şikâyetvar ve DonanımHaber sonuçları ağırlıklı Model Y). Model Y'de yolcu kapı camının kapı kapanmadan yukarı kapanması ve ön cam çatlakları Şikâyetvar'da tekil kaldı."
+      "not": "31. aşamada makyaj öncesi kasa (2023-2025) için genişletildi (16 sorun). Eklenmeyenler: ısı pompası arızası (Tesla bülteni 2020-2021 araçları kapsıyor), düşük voltaj aküsü (yalnızca genel rehberler), arka lastik iç kenar aşınması (çoğu Performans ve ABD anlatısı), ön bagaj kenarından su girmesi (yalnızca DonanımHaber). Yolcu kapı camının kapı kapanmadan yukarı kapanması Şikâyetvar'da tekil kaldı."
     },
     {
       "marka": "Peugeot",

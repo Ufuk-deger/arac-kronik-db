@@ -739,9 +739,15 @@ def uret(hedef=VARSAYILAN_HEDEF):
                                        + "</urlset>\n", encoding="utf-8")
     # Cloudflare Pages ve Netlify aynı biçimi okur: güvenlik başlıkları ve önbellek süreleri.
     (hedef / "_headers").write_text(BASLIKLAR, encoding="utf-8")
+    (hedef / "_redirects").write_text("".join(f"/{e}/ /{y}/ 301\n" for e, y in TASINANLAR.items()), encoding="utf-8")
     (hedef / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {adres}sitemap.xml\n", encoding="utf-8")
     return {"model": len(gruplar), "marka": len(markalar), "sayfa": len(sayfalar)}
 
+
+# Kaydın adı değişince sayfa adresi de değişir: eski adres -> yeni adres (Cloudflare Pages ve Netlify okur).
+TASINANLAR = {
+    "tesla/model-y-2023-gunumuz": "tesla/model-y-2023-2025",
+}
 
 BASLIKLAR = """/*
   X-Content-Type-Options: nosniff

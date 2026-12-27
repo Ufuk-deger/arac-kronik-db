@@ -2123,6 +2123,38 @@
       "guven": "yüksek",
       "ana_sayfa": "https://www.webasto.com",
       "not": "Araç ısıtıcısı üreticisinin ürün sayfası."
+    },
+    "elektrikliturkiye.com": {
+      "ad": "Elektrikli Türkiye",
+      "ulke": "TR",
+      "tur": "editoryal",
+      "guven": "düşük",
+      "ana_sayfa": "https://elektrikliturkiye.com/",
+      "not": "Elektrikli araç rehberi, inceleme ve okur yorumları. Tek başına yeterli sayılmaz."
+    },
+    "autofacil.es": {
+      "ad": "Autofácil",
+      "ulke": "ES",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://www.autofacil.es/",
+      "not": "İspanyol otomobil dergisi."
+    },
+    "mobilsiden.dk": {
+      "ad": "Mobilsiden",
+      "ulke": "DK",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://mobilsiden.dk/",
+      "not": "Danimarka teknoloji ve elektrikli araç haberleri, muayene verilerini derliyor."
+    },
+    "notateslaapp.com": {
+      "ad": "Not a Tesla App",
+      "ulke": "US",
+      "tur": "haber",
+      "guven": "orta",
+      "ana_sayfa": "https://www.notateslaapp.com/",
+      "not": "Tesla haberleri ve yazılım güncellemelerini izleyen bağımsız site."
     }
   }
 }

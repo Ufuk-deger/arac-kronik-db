@@ -2175,6 +2175,31 @@ Site sahibinin isteğiyle açıldı: `Torres EVX (2023-) | Tüm motorlar (model 
 - **Batarya:** 73,4 kWh (ilk sürüm, WLTP 462 km) ve 80,6 kWh (Kasım 2025'ten itibaren, WLTP 503 km). SsangYong Türkiye sayfası güncel araç için 80,6 kWh yazıyor. Sorunların hangi bataryada görüldüğü kaynaklarda ayrılmadığı için kayıt model geneli tutuldu.
 - Seyir halinde güç kesilmesi yalnızca Şikâyetvar'daki birkaç sahipte var, ilk sorunun belirtisi olarak yazıldı.
 
+## 31. aşama: Tesla Model Y eski kasa (2023-2025)
+
+Site sahibinin isteğiyle, makyaj öncesi Model Y (Standart Menzil dahil) tarandı. Aynı iki sorunu taşıyan `Model Y (2023-)` motor ve model geneli kayıtları tek kayıtta birleşti: `Model Y (2023-2025) | Tüm motorlar (model geneli)`, 16 sorun. Juniper kaydına dokunulmadı.
+
+| Sorun | Risk | Dayanak |
+| --- | --- | --- |
+| Ön alt bağlantı kolu yerinden çıkabiliyor | Yüksek | NHTSA PE26006, CarComplaints, araclo, DonanımHaber |
+| Direksiyon desteği kesiliyor (2023 üretimi) | Yüksek | KBA 14811R (auto motor und sport, car-recalls.eu), araclo |
+| Hayalet fren | Yüksek | DonanımHaber, Elektrikli Türkiye, Autohaus, araclo |
+| Ön ve arka askıda erken boşluk | Orta | TÜV-Report (auto motor und sport, ADAC), FDM, araclo |
+| Fren diskleri erken paslanıyor | Orta | auto motor und sport, FDM, araclo |
+| Fren borularında pas (2024-2025 üretimi) | Orta | Tesla bülten listesi, Not a Tesla App, paultan.org, Autofácil, araclo |
+| Cam tavan darbe olmadan çatlıyor | Orta | önceki kayıtlardan |
+| Ön cam küçük taşta ya da darbesiz çatlıyor | Orta | DonanımHaber, Şikâyetvar, Tesla Motors Club, Torque News |
+| Bagaj kapağından bagaja su sızıyor | Orta | Tesla SB-23-10-003, InsideEVs, DonanımHaber, araclo |
+| Geri görüş kamerası görüntü vermiyor | Orta | Tesla SB-25-00-001, KBA 14809R (Autohaus), araclo |
+| Ön takım sesi, trim ve rüzgâr sesi, silecek, direksiyon kaplaması, far ayarı, kış menzili | Düşük | en az 3 bağımsız site |
+
+- **Sayfa adresi** `tesla/model-y-2023-gunumuz` yerine `tesla/model-y-2023-2025` oldu. Eski adres `_redirects` ile yenisine gider.
+- **Kilometre:** yalnızca cam tavanda var. Ön takım sesindeki eski 1.000 - 30.000 km aralığı kaynaklarda geçmediği için kaldırıldı.
+- **Çıkarılan kaynaklar:** ön takım sesindeki Şikâyetvar metalik vuruntu şikâyetleri 25.07.2025 teslimli bir araca ait ve sahibi DonanımHaber'de aracın Juniper olduğunu yazıyor. Bu yüzden eski kasa kaydından çıkarıldı.
+- **Sayfası açılamayanlar (yalnızca arama özetinden):** paultan.org, insideevs.com, Autofácil, Mobilsiden, Şikâyetvar ve Tesla'nın SB-26-33-004 bülteni. Bu bültenin hangi üretim yıllarını kapsadığı bilinmiyor.
+- **Türkiye kapsamı:** NHTSA soruşturması ABD şikâyetlerine, TÜV ve FDM oranları Almanya ile Danimarka muayenelerine dayanıyor. FDM'nin 2021 model oranı 2023 ve sonrası araçlara doğrudan taşınamaz.
+- **Eklenmeyenler:** ısı pompası arızası (bültenler 2020-2021 araçları kapsıyor), düşük voltaj aküsü (yalnızca genel rehberler), batarya kapasite kaybı (tekrar eden bir örnek yok), arka lastik iç kenar aşınması (çoğu Performans ve ABD anlatısı), ön bagaja su girmesi (yalnızca DonanımHaber).
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.

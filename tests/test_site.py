@@ -198,6 +198,11 @@ class BaglantiTest(unittest.TestCase):
             ana = (self.hedef / "index.html").read_text(encoding="utf-8")
             self.assertNotIn("favicon", ana)
             self.assertNotIn("logo-isaret", ana)
+        for satir in (self.hedef / "_redirects").read_text(encoding="utf-8").splitlines():
+            eski, yeni, kod = satir.split()
+            self.assertEqual(kod, "301")
+            self.assertFalse((self.hedef / eski.strip("/")).exists(), eski)
+            self.assertTrue((self.hedef / yeni.strip("/") / "index.html").exists(), yeni)
         basliklar = (self.hedef / "_headers").read_text(encoding="utf-8")
         self.assertIn("Content-Security-Policy", basliklar)
 

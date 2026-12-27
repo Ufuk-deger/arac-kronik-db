@@ -4810,6 +4810,121 @@
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
    "url": "https://www.webasto.com/en-int/heating/high-voltage-heater/400v-hvh.html",
    "not": "Arama özetinden: HVH 70, doğru akımı doğrudan ısıya çeviren 7 kW'a kadar ısıtıcı."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön alt bağlantı kolu yerinden çıkabiliyor",
+   "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-PE26006-16559.pdf",
+   "not": "Belge okundu: PE26006, 29.07.2026; 2018-2020 Model 3 ve 2021-2023 Model Y, tahminî 1.198.300 araç, 156 şikâyet, kaza ve yaralanma yok."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön alt bağlantı kolu yerinden çıkabiliyor",
+   "url": "https://www.carcomplaints.com/news/2026/tesla-vehicles-investigated-suspension-failures.shtml",
+   "not": "Sayfa okundu: şikâyetlerden biri 2023 Model Y'ye ait."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Direksiyon desteği kesiliyor (2023 üretimi)",
+   "url": "https://www.auto-motor-und-sport.de/verkehr/rueckruf-tesla-model-3-model-y-servolenkung-software/",
+   "not": "Sayfa okundu: KBA 14811R, dünya genelinde 552.780 araç, üretim 28.02-11.10.2023, düzeltme 2023.38.4; 2023 yazındaki soğukta sert direksiyon kampanyası KBA 12321."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Direksiyon desteği kesiliyor (2023 üretimi)",
+   "url": "https://car-recalls.eu/two-tesla-models-steering-issues-kba/amp/",
+   "not": "Sayfa okundu: aynı KBA kaydı."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Hayalet fren: engel yokken ani fren",
+   "url": "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-51",
+   "not": "Sayfa okundu: üç ayrı kullanıcı anlatısı (biri Almanya)."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Hayalet fren: engel yokken ani fren",
+   "url": "https://www.autohaus.de/nachrichten/autohersteller/phaenomen-phantombremsungen-sicherheit-von-tesla-auf-kba-pruefstand-3623731",
+   "not": "Sayfa okundu: KBA incelemesi; model belirtilmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Hayalet fren: engel yokken ani fren",
+   "url": "https://elektrikliturkiye.com/elektrikli-arac-kullanim-ipuclari/tesla-model-y-kronik-sorunlar-hayalet-fren-silecek-cozumleri/",
+   "not": "Sayfa okundu: okur yorumunda 47 km/s, otopilot kapalı."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön ve arka askıda erken boşluk",
+   "url": "https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/tesla-schneidet-beim-tuev-katastrophal-ab-hier-stecken-die-maengel/",
+   "not": "Sayfa okundu: TÜV-Report 2026, %17,3, ortalama 55.000 km; üst salıncak mafsalına su girişi."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön ve arka askıda erken boşluk",
+   "url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/tesla-skandalen-fortsaetter-naesten-hver-anden-tesla-model-y-dumper-til-syn",
+   "not": "Sayfa okundu: 2021 model 2.394 Model Y'nin 1.069'u kaldı (%45), askı boşluğu %22."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön ve arka askıda erken boşluk",
+   "url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/tesla-taber-sag-om-sloer-i-hjulophaeng",
+   "not": "Sayfa okundu: 2024 model, 1,4 mm boşluk, 3.346,25 kron."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön ve arka askıda erken boşluk",
+   "url": "https://www.adac.de/news/tuev-report/",
+   "not": "Sayfa okundu: TÜV-Report 2027, Model Y %18,5 ile son sırada; servis aralığı bulunmamasının etkisi vurgulanıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Fren borularında pas (2024-2025 üretimi)",
+   "url": "https://service.tesla.com/en-US/documents?modelCode=Y",
+   "not": "Arama özetinden: bülten listesinde SB-26-33-004 (13.10.2026), 'Replace Brake Lines', bazı Model Y araçlar. Bültenin tam metni açılamadı, hangi üretim yıllarını kapsadığı bilinmiyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Fren borularında pas (2024-2025 üretimi)",
+   "url": "https://www.notateslaapp.com/news/2980/tesla-issues-voluntary-recall-due-to-brake-fluid-in-select-model-3-and-model-y-vehicles",
+   "not": "Sayfa okundu: Berlin üretimi, 2024 ve 2025 model yılı, ilk kasa Model Y; hidrolik değişimi, boru kontrolü, yazılım; araç sayısı açıklanmamış."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Fren borularında pas (2024-2025 üretimi)",
+   "url": "https://paultan.org/2025/08/07/tesla-issues-recall-for-brake-line-corrosion-on-model-3-highland-pre-facelift-model-y-in-europe/",
+   "not": "Arama özetinden: sayfa doğrudan açılamadı (403). Berlin üretimi 2024-2025 makyaj öncesi Model Y; hidrolik değişimi ve boru kontrolü."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Fren borularında pas (2024-2025 üretimi)",
+   "url": "https://www.autofacil.es/tesla-llama-a-revision-model-3-model-y-riesgo-de-corrosion-frenos/",
+   "not": "Arama özetinden: Model 3'ün Berlin üretimi olmadığını, Model Y'nin kapsamda olduğunu yazıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Bagaj kapağından bagaja su sızıyor",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247838-9999.pdf",
+   "not": "Belge okundu: SB-23-10-003 R4 (22.11.2023), Fremont, Austin ve Berlin, tüm ülkeler, EMEA dolgu macunu."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Bagaj kapağından bagaja su sızıyor",
+   "url": "https://insideevs.com/news/670524/tesla-model-y-water-ingress-service-bulletin/",
+   "not": "Arama özetinden: sayfa doğrudan açılamadı (403)."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Geri görüş kamerası görüntü vermiyor",
+   "url": "https://static.nhtsa.gov/odi/rcl/2025/RCRIT-25V002-2275.pdf",
+   "not": "Belge okundu: SB-25-00-001, HW4, 2023-2025 Model Y; Avrupa ve Orta Doğu dahil."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Geri görüş kamerası görüntü vermiyor",
+   "url": "https://www.autohaus.de/nachrichten/autohandel/tesla-rueckruf-kurzschluss-kann-rueckfahrkamera-lahmlegen-3940693",
+   "not": "Sayfa okundu: KBA 14809R, üretim 25.01.2023-16.12.2024, yaklaşık 370.000 araç."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Kışın menzil belirgin düşüyor (Standart Menzil)",
+   "url": "https://www.electrive.com/2024/02/01/what-can-the-tesla-model-y-with-byd-battery-do",
+   "not": "Sayfa okundu: Berlin üretimi, BYD LFP, WLTP 455 km; kışın ortalama 300 km, açık otoyolda 243 km."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Kışın menzil belirgin düşüyor (Standart Menzil)",
+   "url": "https://elektrikliturkiye.com/elektrikli-otomobil-incelemeleri/tesla-model-y-rwd-arkadan-itis-incelemesi-minimalist-devrimin-artilari-ve-eksileri/",
+   "not": "Sayfa okundu: sonraki 534 km WLTP sürüm için kışın 340-370 km tahmini."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Direksiyon kaplaması kabarıyor ve soyuluyor",
+   "url": "https://www.sikayetvar.com/tesla/tesla-model-yde-direksiyon-ve-garanti-hayal-kirikligi",
+   "not": "Arama özetinden: 2023 model, kırışma ve katlanma."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Far ayarı muayenede kusurlu çıkıyor",
+   "url": "https://mobilsiden.dk/nyheder/opkoblede-biler/tesla/derfor-dumper-hver-anden-tesla-model-y-til-syn",
+   "not": "Arama özetinden: aydınlatma kusurlarının %88,5'i far huzmesi ayarı."
   }
  ],
  "celiskiler": [
@@ -5904,6 +6019,26 @@
   {
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
    "celiski": "Seyir halinde güç kesilmesi yalnızca Şikâyetvar'daki birkaç sahipte; Kore basını Aralık 2023'te yolda duran araç bildirilmediğini yazdı. Üretici Mart 2024'te yazılım hatalarının giderildiğini açıkladı."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön ve arka askıda erken boşluk",
+   "celiski": "Tesla 1 mm'ye kadar boşluğun tasarım gereği olduğunu savunuyor; Danimarka Trafik Kurumu ve hakem heyeti bu boşluğu muayene kusuru saydı."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön alt bağlantı kolu yerinden çıkabiliyor",
+   "celiski": "Soruşturma ABD şikâyetlerine dayanıyor ve ön inceleme aşamasında. Avrupa'da ya da Türkiye'de Model Y için kopma kaydı bulunamadı."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Fren borularında pas (2024-2025 üretimi)",
+   "celiski": "paultan.org Model 3 Highland'ı da Berlin üretimi sayıyor, Autofácil bunun yanlış olduğunu yazıyor. Model Y için iki kaynak uyumlu."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön takımdan gıcırtı ve tıkırtı",
+   "celiski": "Eski kayıttaki metalik vuruntu şikâyetleri (Şikâyetvar, 25.07.2025 teslim; aynı olayın DonanımHaber mesajında araç Juniper diye geçiyor) yeni kasaya ait olduğu için çıkarıldı. DonanımHaber'de bir sahip gıcırtıyı kronik sayıyor, bir başkası beş araçta görüldüğünü ve kronik olmadığını yazıyor."
+  },
+  {
+   "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Kışın menzil belirgin düşüyor (Standart Menzil)",
+   "celiski": "Eski Standart Menzil 455 km WLTP; sonraki arkadan itişli sürümler için 500-534 km veriliyor. Kış rakamları 455 km sürüme ait."
   }
  ]
 }

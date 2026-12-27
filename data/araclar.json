@@ -26348,17 +26348,149 @@
     },
     {
       "marka": "Tesla",
-      "model": "Model Y (2023-)",
-      "motor": "Elektrik (Standart Menzil / Uzun Menzil / Performans)",
+      "model": "Model Y (2023-2025)",
+      "motor": "Tüm motorlar (model geneli)",
       "uretim_yillari": {
         "baslangic": 2023,
-        "bitis": null
+        "bitis": 2025
       },
       "kronik_sorunlar": [
         {
-          "sorun_adi": "Cam tavan kendiliğinden çatlıyor",
+          "sorun_adi": "Ön alt bağlantı kolu yerinden çıkabiliyor",
+          "etkilenen_parca": "Ön süspansiyon alt yan bağlantı kolu (lateral link)",
+          "belirtiler": "Ön tekerleği taşıyan alt kol bağlantısından ayrılır, direksiyon hâkimiyeti azalır ve araç çekiciyle taşınır. Çoğu zaman uyarı vermeden olur, bazen öncesinde önden ses gelir. Şimdiye kadar 2021-2023 üretimi araçlarda görüldü.",
+          "risk_seviyesi": "Yüksek",
+          "donem_kirilimi": [
+            {
+              "baslangic": 2023,
+              "bitis": 2023,
+              "durum": "Seyrek",
+              "not": "ABD'deki soruşturma 2021-2023 Model Y ile 2018-2020 Model 3'ü birlikte kapsıyor: yaklaşık 1,2 milyon araçta 156 şikâyet. 2024 ve sonrası kapsamda değil."
+            }
+          ],
+          "detay": {
+            "neden": "NHTSA 29 Temmuz 2026'da ön inceleme (PE26006) açtı. Kök neden henüz belli değil. Önceki iki geri çağırma yalnızca Model 3'ü kapsıyordu ve bu ayrılmalar o üretim hatasıyla ilgili görünmüyor. Kayıtlarda kaza ya da yaralanma yok.",
+            "teshis": "CarComplaints'in aktardığı şikâyetlerden biri 2023 Model Y'ye ait: sol ön tekerlek seyir halinde kısmen ayrılmış, iki süspansiyon cıvatası çok gevşek bulunmuş. DonanımHaber'de bir sahip ilk 10.000 km içinde lateral link parçasının değiştiğini yazıyor.",
+            "onlem": "Almadan önce aracı liftte kaldırıp ön alt kolların bağlantı cıvatalarını ve burçlarını kontrol ettirin. Şasi numarasıyla geri çağırma sorgulayın."
+          },
+          "kaynaklar": [
+            "https://static.nhtsa.gov/odi/inv/2026/INOA-PE26006-16559.pdf",
+            "https://www.carcomplaints.com/news/2026/tesla-vehicles-investigated-suspension-failures.shtml",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-1103"
+          ]
+        },
+        {
+          "sorun_adi": "Direksiyon desteği kesiliyor (2023 üretimi)",
+          "etkilenen_parca": "Elektrikli direksiyon destek sistemi",
+          "belirtiler": "Araç durup yeniden hareket ederken direksiyon desteği kesilir ve direksiyon ağırlaşır. Öncesinde ekranda uyarı çıkar. Soğuk havada direksiyonun sertleştiği ve takılarak döndüğü de olur. Yazılım güncellemesiyle giderilir.",
+          "risk_seviyesi": "Yüksek",
+          "donem_kirilimi": [
+            {
+              "baslangic": 2023,
+              "bitis": 2023,
+              "durum": "Görülebilir",
+              "not": "Geri çağırma 28 Şubat - 11 Ekim 2023 arasında üretilen Model 3 ve Model Y araçları kapsıyor."
+            }
+          ],
+          "detay": {
+            "neden": "Aşırı gerilim, direksiyon motorunun kartındaki parçaları zorluyor. Alman otoritesi KBA kaydına göre (14811R) dünya genelinde 552.780 Model 3 ve Model Y kapsamda. Soğukta sertleşme için 2023 yazında ayrı bir yazılım kampanyası yapılmıştı.",
+            "cozum": "2023.38.4 ve sonrası yazılım sorunu gideriyor, güncelleme uzaktan geliyor.",
+            "onlem": "Yazılım sürümünün 2023.38.4 üzerinde olduğunu ekrandan görün. Deneme sürüşünde dur-kalk yapıp düşük hızda direksiyonu tam çevirin."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/verkehr/rueckruf-tesla-model-3-model-y-servolenkung-software/",
+            "https://car-recalls.eu/two-tesla-models-steering-issues-kba/amp/",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Hayalet fren: engel yokken ani fren",
+          "etkilenen_parca": "Kamera tabanlı sürücü destek sistemi (otopilot, hız sabitleyici, acil frenleme)",
+          "belirtiler": "Önde engel yokken araç aniden sert fren yapar. Gölge, üst geçit, tabela ve karşıdan gelen far ışığı yanıltabilir. Daha çok otopilot ya da hız sabitleyici açıkken olur, arkadan çarpma riski doğar.",
+          "risk_seviyesi": "Yüksek",
+          "detay": {
+            "neden": "Radar bulunmuyor, sistem mesafeyi yalnızca kameradan hesaplıyor. Almanya'da KBA, Tesla'nın sürücü desteklerini bu yüzden incelemeye aldı.",
+            "teshis": "DonanımHaber'de bir sahip 90-100 km/s hızda aracın birden 60-70'e düştüğünü, bir başkası düz hız sabitleyicide de olduğunu yazıyor. Elektrikli Türkiye'de bir okur 47 km/s hızda, otopilot kapalıyken yaşadığını anlatıyor.",
+            "cozum": "Yazılım güncellemeleriyle azaldı ama tamamen bitmedi.",
+            "onlem": "Otoyolda 20-30 dakika hız sabitleyiciyle deneyin. Arkanızdaki araç yakınken elle sürün, kamera bölgesindeki camı temiz tutun."
+          },
+          "kaynaklar": [
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-51",
+            "https://elektrikliturkiye.com/elektrikli-arac-kullanim-ipuclari/tesla-model-y-kronik-sorunlar-hayalet-fren-silecek-cozumleri/",
+            "https://www.autohaus.de/nachrichten/autohersteller/phaenomen-phantombremsungen-sicherheit-von-tesla-auf-kba-pruefstand-3623731",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Ön ve arka askıda erken boşluk",
+          "etkilenen_parca": "Ön üst salıncak rotilleri, arka askı burçları ve bilyalı mafsalları",
+          "belirtiler": "Salıncak, rotil ve burçlarda erken yaşta boşluk oluşur. Direksiyonda gevşeklik, vuruntu ve düzensiz lastik aşınması yapar. Araç ilk muayenesinden bu yüzden geçemeyebilir.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Ön üst salıncağın bilyalı mafsalı ön camın su gideri altında kalıyor, içine giren su pas yapıyor. Danimarka otomobil kulübü FDM arka askı boşluğunu malzeme seçimine bağlıyor, Tesla değerlerin toleransta olduğunu söylüyor.",
+            "teshis": "Almanya'da TÜV'ün 2-3 yaş grubunda Model Y iki yıl üst üste son sırada: kusur oranı 2026 raporunda %17,3, 2027 raporunda %18,5. İlk muayenedeki ortalama kilometre 55.000. Danimarka'da 2021 modellerin %22'sinde askı boşluğu bulundu. 2024 model bir araçta bir yaşında arka askıda 1,4 mm boşluk ölçüldü.",
+            "cozum": "Boşluk yapan salıncak, rotil ya da burç değişir. Danimarka'da hakem heyeti 2024 model için onarımı garanti kapsamında saydı.",
+            "maliyet": "Danimarka'daki kararda onarım bedeli 3.346 kron. Türkiye için doğrulanmış fiyat yok.",
+            "onlem": "Garanti bitmeden bağımsız bir serviste ön ve arka askı boşluğunu ölçtürün, lastiklerin iç kenarına bakın."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/tesla-schneidet-beim-tuev-katastrophal-ab-hier-stecken-die-maengel/",
+            "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/tesla-skandalen-fortsaetter-naesten-hver-anden-tesla-model-y-dumper-til-syn",
+            "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/tesla-taber-sag-om-sloer-i-hjulophaeng",
+            "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/2025-07-faerdselsstyrelsen-giver-fdm-ret-tesla-modeller-har-meget-sloer",
+            "https://www.adac.de/news/tuev-report/",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Fren diskleri erken paslanıyor",
+          "etkilenen_parca": "Fren diskleri ve balatalar",
+          "belirtiler": "Yavaşlamayı çoğunlukla elektrik motoru yaptığı için frenler az çalışır, disklerde pas ve oyuk oluşur. Frende sürtünme sesi ve titreşim gelir, fren gücü düşebilir. Muayenede kusur sayılabilir.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Rejeneratif frenleme yüzünden diskteki pas temizlenmiyor. Elektrikli araçların genelinde görülüyor, Model Y ortalamanın üstünde.",
+            "teshis": "TÜV 2-3 yaşındaki Model Y'lerde fren disklerini en çok kusur çıkan üç konu arasında sayıyor. Danimarka'da fren donanımı muayenede kalma nedenleri arasında.",
+            "cozum": "İlerleyen pas ve oyukta disk ile balata değişir.",
+            "onlem": "Güvenli bir yolda düzenli olarak birkaç kez sertçe fren yapın. Alırken jant arasından disk yüzeyine bakın."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/tesla-schneidet-beim-tuev-katastrophal-ab-hier-stecken-die-maengel/",
+            "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/tesla-skandalen-fortsaetter-naesten-hver-anden-tesla-model-y-dumper-til-syn",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Fren borularında pas (2024-2025 üretimi)",
+          "etkilenen_parca": "Fren boruları ve fren hidroliği",
+          "belirtiler": "Berlin üretimi bazı araçlarda fren hidroliği kirlenir ve fren borularında pas oluşur. Uzun vadede fren gücü düşebilir. Hidrolik değişimi ve boru kontrolüyle giderilir, paslı boru yenilenir.",
+          "risk_seviyesi": "Orta",
+          "donem_kirilimi": [
+            {
+              "baslangic": 2024,
+              "bitis": 2025,
+              "durum": "Seyrek",
+              "not": "Ağustos 2025'te Avrupa'da duyurulan gönüllü geri çağırma, Berlin üretimi 2024-2025 model eski kasa Model Y'yi kapsıyor."
+            }
+          ],
+          "detay": {
+            "neden": "Kök neden açıklanmadı.",
+            "teshis": "Tesla'nın Ekim 2026 tarihli SB-26-33-004 bülteni de bazı Model Y'lerde boruların kabul sınırının ötesinde paslanabildiğini ve hidrolik kaybına yol açabileceğini belirtiyor. Bülten, hidrolik uyarısı, sızıntı izi ya da muayeneden kalma durumunda boruların kontrolünü istiyor.",
+            "cozum": "Hidrolik değişir, borular kontrol edilir, fren yazılımı güncellenir. Model Y için işlem yaklaşık 60 dakika sürüyor. Pas bulunursa borular yenilenir.",
+            "onlem": "Türkiye'de satılan araçlar Berlin üretimi. Şasi numarasıyla geri çağırmayı sorgulayın, hidrolik değişimini servis kaydında görün."
+          },
+          "kaynaklar": [
+            "https://service.tesla.com/en-US/documents?modelCode=Y",
+            "https://www.notateslaapp.com/news/2980/tesla-issues-voluntary-recall-due-to-brake-fluid-in-select-model-3-and-model-y-vehicles",
+            "https://paultan.org/2025/08/07/tesla-issues-recall-for-brake-line-corrosion-on-model-3-highland-pre-facelift-model-y-in-europe/",
+            "https://www.autofacil.es/tesla-llama-a-revision-model-3-model-y-riesgo-de-corrosion-frenos/",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Cam tavan darbe olmadan çatlıyor",
           "etkilenen_parca": "Panoramik cam tavan",
-          "belirtiler": "Darbe ya da taş izi olmadan cam tavanda çatlak oluşur. Çatlak çoğu zaman düşük kilometrede fark edilir.",
+          "belirtiler": "Darbe ya da taş izi olmadan cam tavanda çatlak oluşur, ağ gibi ince çatlaklar yayılabilir. Çoğu zaman düşük kilometrede fark edilir. Cam bedeli yüksektir.",
           "tahmini_km_araligi": "5.000 - 40.000 km",
           "risk_seviyesi": "Orta",
           "detay": {
@@ -26374,53 +26506,8 @@
             "https://www.sikayetvar.com/tesla/tesla-model-y/cam-tavan",
             "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-416",
             "https://eksisozluk.com/tesla-model-y--5029928?p=445",
-            "https://eksisozluk.com/entry/160918526?debe=true"
-          ]
-        },
-        {
-          "sorun_adi": "Alt takımdan gıcırtı ve metalik vuruntu",
-          "etkilenen_parca": "Alt takım ve ön süspansiyon bağlantıları (ör. 'Compliance Link' parçası, amortisör), kapı ve bagaj fitilleri; nedeni araca göre değişiyor",
-          "belirtiler": "Bozuk yolda ve düşük hızda alt takımdan metalik vuruntu gelir. Kalkışta ve park ederken önden çıt çıt sesi, virajda alttan ses gelir. Kapı ve bagaj fitilleri gıcırdar.",
-          "tahmini_km_araligi": "1.000 - 30.000 km",
-          "risk_seviyesi": "Düşük",
-          "detay": {
-            "neden": "Kaynaklarda Model Y'ye özgü kesin neden yok. Forumlarda gıcırtının kapı ve bagaj fitillerinden, bagaj pandizotundan ve süspansiyon burç ve kauçuk bağlantılarından geldiği, soğukta sertleşen kauçuk parçaların ses çıkarabildiği yazılıyor (bu son açıklama Tesla'ya özgü değil, genel). Bir DonanımHaber Model Y başlığında süspansiyondan gelen gıcırtının kronik olduğu ama her araçta görülmediği belirtiliyor.",
-            "teshis": "Şikâyetvar'da Temmuz 2025'te teslim aldığı araçta teslimden beri düşük hızda ve bozuk yolda kronik metalik vuruntu bildiren bir sahip, servisin sorunu onaylayıp bir parça değiştirdiğini, sorun sürünce ön amortisör değişiminin denenmesi gerektiğinin kayda geçtiğini ve test sürüşünün otoyolda yapıldığı için sesin duyulmadığını yazıyor. Başka bir sahip 7-8 aydır her kullanımda gıcırtı duyduğunu ve sesin zamanla arttığını anlatıyor. Şikâyetlerin çoğunda kilometre yok; aralık aracın yaşına göre kaba tahmindir.",
-            "cozum": "Bir DonanımHaber kullanıcısı serviste gres yağı sürülünce sesin kesildiğini ama birkaç hafta sonra geri geldiğini yazıyor. Bagaj kapağı oturma çıkıntılarını ayarlamak ve pandizota bant ya da sünger yapıştırmak forumlarda sesi azaltan yöntem olarak anılıyor. Şikâyetvar'da parça beklemesinin uzadığı (bir kayıtta yaklaşık 79 gün, gümrükte) ve servis randevusu için haftalarca beklendiği anlatılıyor."
-          },
-          "kaynaklar": [
-            "https://www.sikayetvar.com/tesla/tesla-model-y-alt-takim-ve-ses-problemi",
-            "https://www.sikayetvar.com/tesla/teslim-edilen-tesla-model-y-suspansiyon-sorunu-test-araciyla-uyusmuyor",
-            "https://www.sikayetvar.com/en/tesla-us/tesla-model-y-knocking-noise-issue-ignored-by-service-center",
-            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-933",
-            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676",
-            "https://eksisozluk.com/tesla-model-y--5029928?p=332"
-          ]
-        }
-      ]
-    },
-    {
-      "marka": "Tesla",
-      "model": "Model Y (2023-)",
-      "motor": "Tüm motorlar (model geneli)",
-      "uretim_yillari": {
-        "baslangic": 2023,
-        "bitis": null
-      },
-      "kronik_sorunlar": [
-        {
-          "sorun_adi": "Cam tavan darbe olmadan çatlıyor",
-          "etkilenen_parca": "Panoramik cam tavan ve gövdeye yapıştırıldığı hat",
-          "belirtiler": "Cam tavan darbe izi olmadan, çoğu zaman ilk aylarda ya da düşük kilometrede çatlar, ağ gibi ince çatlaklar oluşabilir. Cam bedeli yüksektir.",
-          "risk_seviyesi": "Orta",
-          "detay": {
-            "neden": "Şikâyetvar'da 2023-2025 model Model Y sahipleri cam tavanın darbe olmadan çatladığını (biri 9.149 km'de), servisin darbe kaynaklı sayıp garantiyi reddettiğini ya da kaskoya yönlendirdiğini yazıyor; ısı / genleşme gibi nedenler sahiplerin kendi teorisi, doğrulanmış değil. Tesla Motors Club'ta çatlak ve kırılma başlıkları var (2020-2021 üretimi araçlar dahil). InsideEVs'e göre 2020'de bir Model Y'nin cam tavanı sürüş sırasında yerinden çıkmış, Tesla bazı sahipleri tavan kontrolüne çağırmış; Munro'nun söküm incelemesinde tavan camını yapıştıran üretanın ön bağlantıya taştığı görülmüş (kök neden doğrulanmış değil).",
-            "maliyet": "Şikâyetvar'da servisin yaklaşık 85.000 TL ve 100.000 TL teklif ettiği, ya da kasko yoluna yönlendirdiği anlatılıyor (tek tek sahiplerin aktarımı)."
-          },
-          "kaynaklar": [
-            "https://www.sikayetvar.com/tesla/tesla-model-y-tavan-cami-catlamasi",
+            "https://eksisozluk.com/entry/160918526?debe=true",
             "https://www.sikayetvar.com/tesla/tesla-model-y-sr-cam-tavan-catlamasi",
-            "https://www.sikayetvar.com/tesla/tesla-model-y-cam-tavan-catlagi-garanti-kapsamina-alinmadi-musteri-magdur-ediliyor",
             "https://www.sikayetvar.com/tesla/tesla-model-y-cam-tavaninda-nedensiz-catlak-ve-garanti-sorunu",
             "https://teslamotorsclub.com/tmc/threads/model-y-crack-in-the-glass-roof.193549/",
             "https://teslamotorsclub.com/tmc/threads/extremely-fragile-top-glass-roof-model-y.243090/",
@@ -26430,18 +26517,178 @@
           ]
         },
         {
-          "sorun_adi": "Ön süspansiyondan gıcırtı ve metalik vuruntu",
-          "etkilenen_parca": "Ön süspansiyon, kapı içi kaplamalar, cam birleşimleri",
-          "belirtiler": "Birkaç bin kilometre sonra ön süspansiyondan gıcırtı gelir, çukurlarda ses ve sarsıntı olur, bozuk yolda metalik vuruntu tekrar eder. Yüksek hızda kapı ve ayna çevresinden rüzgâr uğultusu ve kaplama sesleri gelir.",
-          "risk_seviyesi": "Düşük",
+          "sorun_adi": "Ön cam küçük taşta ya da darbesiz çatlıyor",
+          "etkilenen_parca": "Ön cam",
+          "belirtiler": "Küçük bir taş izinden sonra çatlak boydan boya uzar. Bazı araçlarda darbe izi olmadan, camın kenarından başlayan çatlak görülür.",
+          "risk_seviyesi": "Orta",
           "detay": {
-            "neden": "Ekşi Sözlük'te bir kullanıcı ön süspansiyonların yaklaşık 2000 km sonra gıcırdamaya başladığını yazıyor ve ön cam altındaki su giderlerinin bu sesle ilişkili olabileceğini öne sürüyor; Şikâyetvar'da sahipler çukurlarda ses / sarsıntı ve metalik vuruntu, kapı içi ve cam birleşimlerinden trim sesleri bildiriyor; DonanımHaber kulüp başlığında benzer gıcırtı şikâyetleri ve yazılımla giderilebilen küçük sorunlar tartışılıyor. Nedenler sahiplerin tahmini, servis teşhisi yok."
+            "neden": "Üretici bir neden açıklamadı. Camın kenarındaki gerilim ve ani ısı farkı (soğuk camda güçlü kabin ısıtması) sahiplerin ve yazarların yorumu.",
+            "teshis": "DonanımHaber'de bir sahip en ufak taşta camın boydan boya çatlayabildiğini yazıyor. ABD'de 2023 model bir Performans'ta alttan başlayan çatlak birkaç günde 76 cm'ye uzamış. Kalem ucu çatlakta takılmıyorsa darbe noktası yoktur.",
+            "cozum": "Cam değişir. Servis çoğu zaman darbe sayıp garantiye almıyor, bazı araçlarda garantiden değişmiş.",
+            "maliyet": "ABD'deki örnekte yaklaşık 1.500 dolar istendi. Türkiye için doğrulanmış fiyat yok.",
+            "onlem": "Kaskoda cam teminatının kapsamını ve muafiyetini kontrol edin."
           },
           "kaynaklar": [
-            "https://www.sikayetvar.com/tesla/tesla-model-y/model?page=2",
-            "https://www.sikayetvar.com/tesla/teslim-edilen-tesla-model-y-suspansiyon-sorunu-test-araciyla-uyusmuyor",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-933",
+            "https://www.sikayetvar.com/tesla/tesla-model-y/on-cam",
+            "https://teslamotorsclub.com/tmc/threads/windshield-crack.320525",
+            "https://www.torquenews.com/1084/tesla-model-y-owner-denied-warranty-1500-stress-crack-windshield-failure-why-growing-2023-2026"
+          ]
+        },
+        {
+          "sorun_adi": "Bagaj kapağından bagaja su sızıyor",
+          "etkilenen_parca": "Bagaj kapağı dikişleri ve stop lambası contaları",
+          "belirtiler": "Yağmurdan ya da yıkamadan sonra bagajda ve alt bölmede ıslaklık olur, halı nemli kalır. Su bagaj kapağının içinden ve stop lambası bağlantılarından gelir.",
+          "risk_seviyesi": "Orta",
+          "donem_kirilimi": [
+            {
+              "baslangic": 2023,
+              "bitis": 2023,
+              "durum": "Görülebilir",
+              "not": "Tesla servis bülteni 2020-2023 model yıllarını kapsıyor. Kasım 2023 sürümünde Berlin üretimi ve Avrupa parçası da eklendi."
+            }
+          ],
+          "detay": {
+            "neden": "Bagaj kapağındaki dikişler ve stop lambası contaları tam sızdırmaz değil.",
+            "teshis": "Alt bagaj bölmesinin kapağını kaldırıp su lekesi ve koku arayın.",
+            "cozum": "SB-23-10-003 bülteniyle bagaj kapağı yeniden yalıtılıyor ve lamba contaları değişiyor, yaklaşık 1,8 saatlik işlem."
+          },
+          "kaynaklar": [
+            "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247838-9999.pdf",
+            "https://insideevs.com/news/670524/tesla-model-y-water-ingress-service-bulletin/",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-796",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Geri görüş kamerası görüntü vermiyor",
+          "etkilenen_parca": "Araç bilgisayarı (HW4)",
+          "belirtiler": "Araç açılırken ana bilgisayarda kısa devre oluşur, geri görüş kamerası görüntü vermez. Bazı araçlarda ekran, navigasyon ve sürücü destekleri de çalışmaz. Kart zarar gördüyse bilgisayar değişir.",
+          "risk_seviyesi": "Orta",
+          "donem_kirilimi": [
+            {
+              "baslangic": 2023,
+              "bitis": 2024,
+              "durum": "Görülebilir",
+              "not": "KBA kaydı 25 Ocak 2023 - 16 Aralık 2024 arasında üretilen araçları kapsıyor. Yalnızca HW4 bilgisayarlı araçlarda görülür."
+            }
+          ],
+          "detay": {
+            "neden": "Açılış sırasındaki ters akım bilgisayar kartını kısa devre yapıyor. Dünya genelinde yaklaşık 370.000 Tesla kapsamda (KBA 14809R, Tesla SB-25-00-001).",
+            "cozum": "2024.44.25.3 ve sonrası yazılım kısa devreyi önlüyor. Zarar gören bilgisayar değişiyor.",
+            "onlem": "Geri vitese takıp görüntünün hemen geldiğini görün, yazılım sürümünü ve bilgisayar değişimini sorun."
+          },
+          "kaynaklar": [
+            "https://static.nhtsa.gov/odi/rcl/2025/RCRIT-25V002-2275.pdf",
+            "https://www.autohaus.de/nachrichten/autohandel/tesla-rueckruf-kurzschluss-kann-rueckfahrkamera-lahmlegen-3940693",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Ön takımdan gıcırtı ve tıkırtı",
+          "etkilenen_parca": "Ön üst salıncak, yan bağlantı kolu (lateral link), burçlar",
+          "belirtiler": "Düşük hızda dönerken, park ederken ve kasisten geçerken önden gıcırtı ya da tıkırtı gelir. Bozuk yolda alt takımdan ses sürebilir. Bazı araçlarda ilk birkaç bin kilometrede başlar.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "Ön üst salıncağın bilyalı mafsalı ön cam su giderinin altında kalıyor, su girince paslanıp gıcırdıyor. Burçlar ve bağlantı kolları da ses yapabiliyor.",
+            "teshis": "Ekşi Sözlük'te bir sahip sesin yaklaşık 2.000 km'de başladığını, Şikâyetvar'da 2024 model arkadan itişli bir aracın sahibi 55.000 km'de sol alt takımdan sürekli ses geldiğini yazıyor.",
+            "cozum": "DonanımHaber'de bir araçta ön takım müdahalesi ve lateral link değişiminden sonra ses kesilmiş. Gres uygulanan başka bir araçta ses birkaç hafta sonra geri gelmiş.",
+            "onlem": "Radyo kapalıyken park manevrası yapıp direksiyonu tam çevirin, ardından bozuk yolda yavaş sürün."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/tesla-schneidet-beim-tuev-katastrophal-ab-hier-stecken-die-maengel/",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-1103",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-999",
+            "https://www.sikayetvar.com/tesla/tesla-model-y",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-933",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676",
+            "https://eksisozluk.com/tesla-model-y--5029928?p=332",
             "https://eksisozluk.com/entry/155265177",
-            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-933"
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Kapı fitili, trim ve rüzgâr sesi",
+          "etkilenen_parca": "Kapı ve bagaj fitilleri, iç kaplamalar, ayna ve kapı çevresi",
+          "belirtiler": "Bozuk yolda kapı ve bagaj fitillerinden, iç kaplamalardan gıcırtı ve tıkırtı gelir. Yüksek hızda kapı ve ayna çevresinden rüzgâr uğultusu duyulur. Kuru havada artabilir, yağmurda azalabilir.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "Kuruyan fitiller, tam oturmayan kaplamalar ve kapı ayarı.",
+            "cozum": "Serviste kapı ayarı ve kaplama düzeltmesi yapılıyor. Fitile uygulanan silikon sprey kısa süreli rahatlatıyor. Pandizot altına yumuşak bant yapıştıranlar var.",
+            "onlem": "Bagajı boşaltıp radyo kapalıyken bozuk yolda ve otoyol hızında dinleyin."
+          },
+          "kaynaklar": [
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-1103",
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-933",
+            "https://forum.donanimhaber.com/tesla-model-y-sr-hakkinda--158611625-242",
+            "https://elektrikliturkiye.com/elektrikli-otomobil-incelemeleri/tesla-model-y-rwd-arkadan-itis-incelemesi-minimalist-devrimin-artilari-ve-eksileri/",
+            "https://www.araclo.com/vehicles/tesla-model-y/kronik-sorunlar"
+          ]
+        },
+        {
+          "sorun_adi": "Otomatik silecekler yanlış zamanda çalışıyor",
+          "etkilenen_parca": "Kamera tabanlı yağmur algılama ve silecekler",
+          "belirtiler": "Kuru havada silecekler kendiliğinden çalışır, yağmurda ise geç başlar ya da yanlış hızda siler. Otopilot açılınca silecekler otomatiğe geçer.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "Araçta yağmur sensörü yok, sistem yağmuru kameradan tahmin ediyor.",
+            "teshis": "Tesla Motors Club'da 2023 Model Y sahipleri 2024 başındaki bir güncellemeden sonra kuru camda silmenin arttığını, sonraki sürümlerde azaldığını yazıyor.",
+            "cozum": "Yazılım güncellemeleri iyileştirdi ama tam çözmedi. Elle kullanmak en güvenilir yol.",
+            "onlem": "Kamera bölgesindeki camı temiz tutun."
+          },
+          "kaynaklar": [
+            "https://forum.donanimhaber.com/tesla-model-y-kullananlar-kulubu-2023--155488676-933",
+            "https://teslamotorsclub.com/tmc/threads/wiper-system-v4.322314",
+            "https://elektrikliturkiye.com/elektrikli-arac-kullanim-ipuclari/tesla-model-y-kronik-sorunlar-hayalet-fren-silecek-cozumleri/"
+          ]
+        },
+        {
+          "sorun_adi": "Direksiyon kaplaması kabarıyor ve soyuluyor",
+          "etkilenen_parca": "Direksiyon simidinin suni deri kaplaması",
+          "belirtiler": "Direksiyon simidinin suni deri kaplaması elin durduğu yerlerde ve üst kısımda kırışır, kabarır, sonra soyulur. Sıcakta kalan araçlarda daha çok görülür.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "Isı ile el kremi ve dezenfektan kaplamayı yıpratıyor.",
+            "teshis": "Şikâyetvar'da 2023 model bir aracın sahibi direksiyondaki katlanma ve kırışmayı anlatıyor. Consumer Reports'un 2022 Model Y anketinde de kaplama soyulması geçiyor.",
+            "cozum": "Bazı sahiplerin direksiyonu garantiden değişti, bazılarından ücret istendi. Döşemeci gerçek deriyle kaplayabiliyor.",
+            "maliyet": "ABD'de garanti dışı değişim için 1.000-1.500 dolar istendiği yazılıyor. Türkiye için doğrulanmış fiyat yok."
+          },
+          "kaynaklar": [
+            "https://www.sikayetvar.com/tesla/tesla-model-yde-direksiyon-ve-garanti-hayal-kirikligi",
+            "https://teslamotorsclub.com/tmc/threads/steering-wheel-bubbling-from-heat-warranty.270344/",
+            "https://www.torquenews.com/1083/wheel-and-dark-teslas-model-y-warranty-roulette"
+          ]
+        },
+        {
+          "sorun_adi": "Far ayarı muayenede kusurlu çıkıyor",
+          "etkilenen_parca": "Ön farlar ve far ayarı",
+          "belirtiler": "Farların ışık huzmesi olması gereken yere düşmez ve muayenede kusur sayılır. Çoğu araçta far ayarı yeterli olur.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "teshis": "TÜV aydınlatmayı 2-3 yaşındaki Model Y'lerde sık kusur çıkan üç konu arasında sayıyor. Danimarka verisinde far kusurlarının büyük bölümü ışık huzmesinin ayarından kaynaklanıyor.",
+            "onlem": "Muayeneden önce far ayarını kontrol ettirin."
+          },
+          "kaynaklar": [
+            "https://www.auto-motor-und-sport.de/mittelklasse/gebrauchtwagen/tesla-schneidet-beim-tuev-katastrophal-ab-hier-stecken-die-maengel/",
+            "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/tesla-skandalen-fortsaetter-naesten-hver-anden-tesla-model-y-dumper-til-syn",
+            "https://mobilsiden.dk/nyheder/opkoblede-biler/tesla/derfor-dumper-hver-anden-tesla-model-y-til-syn"
+          ]
+        },
+        {
+          "sorun_adi": "Kışın menzil belirgin düşüyor (Standart Menzil)",
+          "etkilenen_parca": "LFP batarya ve ısıtma sistemi",
+          "belirtiler": "Kâğıt üzerinde 455 km olan menzil kışın ortalama 300 km civarına, soğukta otoyolda 243 km civarına iner. Batarya ısıtılmadan hızlı şarja girilirse şarj uzar.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "LFP hücreler soğuğa duyarlı, dondurucu havada ısınmadan güç alamıyor. Kabin ve batarya ısıtması da tüketimi artırıyor.",
+            "teshis": "electrive, Berlin üretimi 60 kWh'lik arkadan itişli aracı kışın denedi: ortalama 20 kWh/100 km, açık otoyolda 24,7 kWh/100 km. Batarya ısıtılmışken %10-80 hızlı şarj 20 dakikanın altında kaldı. Şikâyetvar'da bir Standart Menzil sahibi ilk ayda 210 km'yi geçemediğini yazıyor.",
+            "cozum": "Arıza değil, batarya tipinin özelliği.",
+            "onlem": "Hızlı şarja giderken istasyonu navigasyona girin, araç bataryayı yolda ısıtır. Menzili kış koşulunda deneyin."
+          },
+          "kaynaklar": [
+            "https://www.electrive.com/2024/02/01/what-can-the-tesla-model-y-with-byd-battery-do",
+            "https://www.sikayetvar.com/tesla/tesla-y-sr-modelinin-menzil-sorunu-sarj-ve-performans-beklentileri-karsilamiyor",
+            "https://elektrikliturkiye.com/elektrikli-otomobil-incelemeleri/tesla-model-y-rwd-arkadan-itis-incelemesi-minimalist-devrimin-artilari-ve-eksileri/"
           ]
         }
       ]

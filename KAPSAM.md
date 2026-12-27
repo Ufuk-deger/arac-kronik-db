@@ -28,14 +28,14 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 
 ## İlerleme
 
-- Plan: **844** model/motor grubu (motor ve şanzıman düzeyi)
-- Tamamlanan (✓, modele özgü kaynaklı sorun var): **211**
+- Plan: **843** model/motor grubu (motor ve şanzıman düzeyi)
+- Tamamlanan (✓, modele özgü kaynaklı sorun var): **210**
 - Yalnızca ortak aile kaynağıyla kayıtlı (◐): **389**
 - Araştırılıp eklenmeyen (–): **242**
 - Sırada (○): **2**
-- Kademe 1: **144/146** işlendi (✓, ◐ ya da –)
-- Model geneli taraması: **353** model nesli arandı (sorun bulunan ✓ **163**, kanıt yetersiz – **190**); 645 motor kaydından **572**'i taranmış bir modele ait, **73**'i henüz taranmadı
-- Veritabanı: **812** kayıt (**645** motor, **167** model geneli), **716** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**248** ortak sorun)
+- Kademe 1: **143/145** işlendi (✓, ◐ ya da –)
+- Model geneli taraması: **354** model nesli arandı (sorun bulunan ✓ **164**, kanıt yetersiz – **190**); 644 motor kaydından **571**'i taranmış bir modele ait, **73**'i henüz taranmadı
+- Veritabanı: **811** kayıt (**644** motor, **167** model geneli), **728** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**248** ortak sorun)
 
 | Marka | Plan | ✓ | ◐ | – | ○ | Kademe 1 işlenen | Model geneli (✓ / –) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -52,7 +52,7 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 | Mercedes-Benz | 56 | 12 | 31 | 13 | 0 | 8/8 | 14 / 17 |
 | Togg | 2 | 1 | 0 | 1 | 0 | 1/1 | 2 / 0 |
 | BMW | 63 | 7 | 46 | 10 | 0 | 17/17 | 9 / 15 |
-| Tesla | 2 | 1 | 0 | 1 | 0 | 1/1 | 2 / 0 |
+| Tesla | 1 | 0 | 0 | 1 | 0 | 0/0 | 3 / 0 |
 | Nissan | 25 | 9 | 9 | 7 | 0 | 4/4 | 8 / 3 |
 | Chery | 2 | 0 | 0 | 2 | 0 | 0/0 | 1 / 0 |
 | Ford | 41 | 8 | 18 | 15 | 0 | 9/9 | 9 / 9 |
@@ -964,8 +964,8 @@ Durum: **✓** veritabanında kayıtlı ve modele özgü kaynaklı sorunu var, *
 
 | Kademe | Model | Yıllar | Motor grubu | Durum |
 | :---: | --- | --- | --- | --- |
-| 1 | Model Y | 2023- | Elektrik (Standart / Uzun Menzil / Performans) | ✓ 2 sorun |
-| 1 | Model Y | 2023- | Tüm motorlar (model geneli) | ✓ 2 sorun — Model 3 için kronik sorun bilgisi çıkmadı (Şikâyetvar ve DonanımHaber sonuçları ağırlıklı Model Y). Model Y'de yolcu kapı camının kapı kapanmadan yukarı kapanması ve ön cam çatlakları Şikâyetvar'da tekil kaldı. |
+| 1 | Model Y | 2023-2025 | Elektrik (Standart / Uzun Menzil / Performans) | ✓ 16 sorun, 5 yıl kırılımı — 31. aşamada motor kaydı model geneli kayıtla birleştirildi (iki kayıtta aynı iki sorun vardı). Standart Menzil'e özgü menzil konusu model geneli kayıtta, adında sürümü yazıyor. |
+| 1 | Model Y | 2023-2025 | Tüm motorlar (model geneli) | ✓ 16 sorun, 5 yıl kırılımı — 31. aşamada makyaj öncesi kasa (2023-2025) için genişletildi (16 sorun). Eklenmeyenler: ısı pompası arızası (Tesla bülteni 2020-2021 araçları kapsıyor), düşük voltaj aküsü (yalnızca genel rehberler), arka lastik iç kenar aşınması (çoğu Performans ve ABD anlatısı), ön bagaj kenarından su girmesi (yalnızca DonanımHaber). Yolcu kapı camının kapı kapanmadan yukarı kapanması Şikâyetvar'da tekil kaldı. |
 | 2 | Model 3 | 2019- | Elektrik | – eklenmedi: Model 3'e özgü kaynak çıkmadı: Şikâyetvar'daki sonuçlar Model Y ve Wall Connector şarj cihazına ait; forum yorumları lastik basınç sensörü, stop lambasında su buharı ve bagaj kapağı gibi tekil konularda. |
 | 2 | Model Y (Juniper, 2025-) | 2025- | Tüm motorlar (model geneli) | ✓ 9 sorun — Faz 19: And Çetin yazıları (tek başına yeterli kaynak): Tesla Model Y Juniper sorunları; Yeni Tesla Model Y frenaj kazaları. |
 
