@@ -15350,11 +15350,12 @@
           "belirtiler": "Araç Türkiye'de ısı pompalı olarak tanıtıldı, ancak Reklam Kurulu kararına göre bu donanım bulunmuyor. Isıtmayı elektrikli yüksek voltaj ısıtıcısı yapar, kışın tüketim artar ve menzil düşer. Distribütör, araçta ısı pompası olduğunu savunuyor.",
           "risk_seviyesi": "Orta",
           "detay": {
-            "neden": "Araçtaki parça Webasto HVH 70. Üreticisi bu parçayı elektriği doğrudan ısıya çeviren yüksek voltaj ısıtıcısı olarak tanımlıyor. Modelin Kore ve Avrupa'da ısı pompalı sürümleri de var. Ticaret Bakanlığı Reklam Kurulu tanıtım için 863.580 TL ceza verdi.",
+            "neden": "Araçtaki parça Webasto HVH 70. Üreticisi bu parçayı elektriği doğrudan ısıya çeviren yüksek voltaj ısıtıcısı olarak tanımlıyor. Modelin Kore ve Avrupa'da ısı pompalı sürümleri de var. Ticaret Bakanlığı Reklam Kurulu 10 Temmuz 2025 tarihli kararında (dosya 2025/2214) tanıtımı yanıltıcı buldu, 863.580 TL ceza ve durdurma verdi.",
             "teshis": "Donanım listesi şasi numarasıyla sorgulanabilir. Kaput altındaki ısıtıcının etiketinde JA/HVH 70 yazar.",
             "onlem": "Isı pompası sizin için önemliyse sözleşmeye yazılmasını isteyin. Menzili kış koşulunda deneyin."
           },
           "kaynaklar": [
+            "https://ticaret.gov.tr/data/5d1c9edd13b87615344cd4c8/_359_Reklam_Kurulu_Basin_Bulteni.pdf",
             "https://www.yenialanya.com/haber/26764046/ticaret-bakanligindan-yaniltici-isi-pompasi-reklamina-ceza-kgm-torres-evx-gundemde",
             "https://andcetin.com/kgm-torres-ile-skoda-superbin-ortak-noktas-62/",
             "https://www.webtekno.com/torres-evx-isi-pompasi-tartismasi-h156644.html",

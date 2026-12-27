@@ -4747,44 +4747,9 @@
    "not": "Arama özetinden: soğukta çalışmayan, çok sayıda uyarı yakan ve vitese geçmeyen araç, VCU değişimi sonrası sürmüş. Sahip anlatısı."
   },
   {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
-   "url": "https://mobile.newsis.com/view.html?ar_id=NISX20231208_0002551803",
-   "not": "Arama özetinden (Aralık 2023): ısıtma sistemi uyarısı, ekran kapanması; üretici ilk yazılım sorunlarını kabul edip güncelleme yapıldığını söylüyor."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
-   "url": "https://www.clien.net/service/board/cm_car/18439177",
-   "not": "Arama özetinden: forumda teslimi doğrulanan 85 aracın 30 kadarında kusur bildirimi."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
-   "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601458732451",
-   "not": "Arama özetinden: 14 belirti listesi, sık yanan 'güç aktarma sistemini kontrol edin' uyarısı."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: 12V akü boşalıyor, araç açılmıyor",
-   "url": "https://bobaedream.co.kr/view?No=2275625&code=national",
-   "not": "Arama özetinden (Aralık 2023): 12V akü tekrar tekrar boşalıyor, üç servis girişi, değişimden bir hafta sonra yeniden."
-  },
-  {
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: 12V akü boşalıyor, araç açılmıyor",
    "url": "https://newautopost.co.kr/issue-plus/article/154995/",
    "not": "Arama özetinden: akü bittiği için 4 kez acil yardım, 60 Ah aküye geçiş."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
-   "url": "https://www.carmagazine.co.uk/car-reviews/kgm/torres-evx/",
-   "not": "Arama özetinden: Nexen Roadian GTX lastiklerle kuru yolda bile patinaj, ıslakta tutuş düşük."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
-   "url": "https://www.autocar.co.uk/car-review/kgm/torres-evx",
-   "not": "Arama özetinden: Nexen lastiklerle ıslak otoyola çıkmak istemediklerini yazıyor."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
-   "url": "https://www.yenialanya.com/haber/26764046/ticaret-bakanligindan-yaniltici-isi-pompasi-reklamina-ceza-kgm-torres-evx-gundemde",
-   "not": "Sayfa okundu: Reklam Kurulu, 863.580 TL ceza ve reklamı durdurma; ısı pompası yok, Webasto ısıtıcı var. Resmî bülten metni bulunamadı."
   },
   {
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
@@ -4805,11 +4770,6 @@
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
    "url": "https://www.donanimhaber.com/guncelleme-kgm-temsilcisi-sahsuvaroglu-ndan-aciklama--205789",
    "not": "Sayfa okundu (Mayıs 2026): açılan davalar ve bilirkişi raporları; distribütör açıklaması."
-  },
-  {
-   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
-   "url": "https://www.webasto.com/en-int/heating/high-voltage-heater/400v-hvh.html",
-   "not": "Arama özetinden: HVH 70, doğru akımı doğrudan ısıya çeviren 7 kW'a kadar ısıtıcı."
   },
   {
    "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Ön alt bağlantı kolu yerinden çıkabiliyor",
@@ -4925,6 +4885,81 @@
    "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Far ayarı muayenede kusurlu çıkıyor",
    "url": "https://mobilsiden.dk/nyheder/opkoblede-biler/tesla/derfor-dumper-hver-anden-tesla-model-y-til-syn",
    "not": "Arama özetinden: aydınlatma kusurlarının %88,5'i far huzmesi ayarı."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
+   "url": "https://ticaret.gov.tr/data/5d1c9edd13b87615344cd4c8/_359_Reklam_Kurulu_Basin_Bulteni.pdf",
+   "not": "Belge okundu: Reklam Kurulu 359. toplantı, 10.07.2025, dosya 2025/2214. 'Isı pompası değil, Webasto markalı Yüksek Voltajlı Isıtıcı'; 863.580 TL ve durdurma. Bakanlığın 9 Nisan 2026 toplantısıyla ilgili aynı tutardaki açıklaması başka bir firmaya (Japon marka) aittir, Torres'e bağlanmamalı."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
+   "url": "https://www.yenialanya.com/haber/26764046/ticaret-bakanligindan-yaniltici-isi-pompasi-reklamina-ceza-kgm-torres-evx-gundemde",
+   "not": "Sayfa okundu (07.11.2025): Reklam Kurulu cezası haberi, resmî bültenle uyumlu."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Isı pompalı olarak tanıtıldı, elektrikli ısıtıcı var",
+   "url": "https://www.webasto.com/en-int/heating/high-voltage-heater/400v-hvh.html",
+   "not": "Sayfa okundu: HVH 50/70, doğru akımı ısıya çeviren 5-7 kW elektrikli ısıtıcı."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
+   "url": "https://www.carmagazine.co.uk/car-reviews/kgm/torres-evx/",
+   "not": "Sayfa okundu: Nexen Rodian GTX lastiklerle kuruda bile patinaj, nemli ve ıslak zeminde tutuş kaygı verici derecede düşük."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
+   "url": "https://www.greencarguide.co.uk/car-reviews-and-road-tests/kgm-torres-evx-review/",
+   "not": "Sayfa okundu: kalkışta patinaj ve direksiyona tork çekişi kolay oluşuyor, ıslakta artıyor, çekiş kontrolü gücü kesiyor."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
+   "url": "https://www.autoexpress.co.uk/kgm/torres/evx",
+   "not": "Sayfa okundu: kuru yolda bile patinaj, Sport modunda daha da artıyor."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
+   "url": "https://www.drivencarguide.co.nz/reviews/kgm-torres-evx-review-space-face/",
+   "not": "Sayfa okundu: Eco dışında orta gazda bile patinaj, Nexen lastikler."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Ön tekerlekler fazlaca patinaja düşüyor",
+   "url": "https://www.autocar.co.uk/car-review/kgm/torres-evx",
+   "not": "Arama özetinden: sayfa doğrudan açılamadı (403). Islak otoyola Nexen lastiklerle çıkmak istemediklerini yazıyor."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
+   "url": "https://mobile.newsis.com/view.html?ar_id=NISX20231208_0002551803",
+   "not": "Sayfa okundu (10.12.2023): ilk teslim edilen araçlarda Android Auto ve CarPlay bağlantısı, ısıtma sistemi uyarısı, ekran kapanması; üretici ilk dönem yazılım sorunlarını kabul ediyor, güncellemelerle çözdüğünü söylüyor."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
+   "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601458732451",
+   "not": "Sayfa okundu (2023 sonu, ilk teslimatlar): Torres EVX Club yönetiminin 14 maddelik listesi; güç aktarma uyarısı ve CarPlay kopması dahil. 85 araçtan yaklaşık 30."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
+   "url": "https://www.clien.net/service/board/cm_car/18439177",
+   "not": "Sayfa okundu: forumda paylaşılan haber metni. The Drive Korea ile aynı kulüp listesine (85 araçtan yaklaşık 30) dayanıyor, ayrı bir kanıt sayılmamalı."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: CarPlay ve Android Auto bağlantısı kopuyor",
+   "url": "https://mobile.newsis.com/view.html?ar_id=NISX20231208_0002551803",
+   "not": "Sayfa okundu (10.12.2023): ilk teslim edilen araçlarda Android Auto ve CarPlay bağlantısı, ısıtma sistemi uyarısı, ekran kapanması; üretici ilk dönem yazılım sorunlarını kabul ediyor, güncellemelerle çözdüğünü söylüyor."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: CarPlay ve Android Auto bağlantısı kopuyor",
+   "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601458732451",
+   "not": "Sayfa okundu (2023 sonu, ilk teslimatlar): Torres EVX Club yönetiminin 14 maddelik listesi; güç aktarma uyarısı ve CarPlay kopması dahil. 85 araçtan yaklaşık 30."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: CarPlay ve Android Auto bağlantısı kopuyor",
+   "url": "https://www.clien.net/service/board/cm_car/18439177",
+   "not": "Sayfa okundu: forumda paylaşılan haber metni. The Drive Korea ile aynı kulüp listesine (85 araçtan yaklaşık 30) dayanıyor, ayrı bir kanıt sayılmamalı."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: 12V akü boşalıyor, araç açılmıyor",
+   "url": "https://bobaedream.co.kr/view?No=2275625&code=national",
+   "not": "Sayfa okundu (23.12.2023): Kasım sonunda teslim alınan Torres EVX'in sahibi; akü ve bazı parçalar değiştikten bir hafta sonra yeniden boşalmış."
   }
  ],
  "celiskiler": [
@@ -6039,6 +6074,14 @@
   {
    "sorun": "Tesla | Model Y (2023-2025) | Tüm motorlar (model geneli) :: Kışın menzil belirgin düşüyor (Standart Menzil)",
    "celiski": "Eski Standart Menzil 455 km WLTP; sonraki arkadan itişli sürümler için 500-534 km veriliyor. Kış rakamları 455 km sürüme ait."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: CarPlay ve Android Auto bağlantısı kopuyor",
+   "celiski": "Kore kaynakları 2023 sonundaki ilk teslimatları anlatıyor; güncel araçlarda ne kadar sürdüğü bu kaynaklardan çıkarılamaz."
+  },
+  {
+   "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
+   "celiski": "Kore kaynakları 2023 sonundaki ilk teslimatlara ait. The Drive Korea ve Clien aynı kulüp listesini kullanıyor, bağımsız site sayısı bir eksik düşünülmeli."
   }
  ]
 }

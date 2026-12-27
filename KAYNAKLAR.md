@@ -42,7 +42,7 @@ Bu yüzden kaynaklar web araması sonuçlarından toplandı. Her bağlantı, ara
 
 İlk istekte "Mehmet Çetin'in sitesi" diye anılan kaynak için `andcetin.com` ("And Mehmet Çetin") kullanıldı. Kastedilen site farklıysa `data/kaynaklar.json` güncellenmelidir.
 
-Toplam 266 farklı site, 728 sorun için kullanıldı.
+Toplam 267 farklı site, 728 sorun için kullanıldı.
 
 ## Türkçe kaynaklar
 
@@ -71,6 +71,7 @@ Toplam 266 farklı site, 728 sorun için kullanıldı.
 | [Posta](https://www.posta.com.tr/) | TR | orta | 1 | Ulusal gazete; otomobil haberleri ve üretici açıklamaları. |
 | [ShiftDelete.Net](https://shiftdelete.net) | TR | orta | 1 | Türkiye'nin büyük teknoloji ve otomobil haber sitesi. |
 | [Sözcü](https://www.sozcu.com.tr/) | TR | orta | 1 | Ulusal gazete. Burada yalnızca yabancı toplu dava ve geri çağırma haberlerinin Türkçe aktarımı için kullanıldı. |
+| [T.C. Ticaret Bakanlığı](https://ticaret.gov.tr/) | TR | yüksek | 1 | Reklam Kurulu basın bültenleri ve Bakanlık duyuruları. |
 | [Yeni Alanya](https://www.yenialanya.com) | TR | orta | 1 | Yerel haber sitesi, Reklam Kurulu kararını aktardı. |
 
 ## Yurtdışı kaynaklar

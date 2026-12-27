@@ -2155,6 +2155,14 @@
       "guven": "orta",
       "ana_sayfa": "https://www.notateslaapp.com/",
       "not": "Tesla haberleri ve yazılım güncellemelerini izleyen bağımsız site."
+    },
+    "ticaret.gov.tr": {
+      "ad": "T.C. Ticaret Bakanlığı",
+      "ulke": "TR",
+      "tur": "resmi",
+      "guven": "yüksek",
+      "ana_sayfa": "https://ticaret.gov.tr/",
+      "not": "Reklam Kurulu basın bültenleri ve Bakanlık duyuruları."
     }
   }
 }
