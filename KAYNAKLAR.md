@@ -42,7 +42,7 @@ Bu yüzden kaynaklar web araması sonuçlarından toplandı. Her bağlantı, ara
 
 İlk istekte "Mehmet Çetin'in sitesi" diye anılan kaynak için `andcetin.com` ("And Mehmet Çetin") kullanıldı. Kastedilen site farklıysa `data/kaynaklar.json` güncellenmelidir.
 
-Toplam 267 farklı site, 728 sorun için kullanıldı.
+Toplam 268 farklı site, 728 sorun için kullanıldı.
 
 ## Türkçe kaynaklar
 
@@ -65,6 +65,7 @@ Toplam 267 farklı site, 728 sorun için kullanıldı.
 | [Technopat Sosyal](https://www.technopat.net/sosyal/) | TR | orta | 4 | Teknoloji ve otomobil başlıkları olan Türk forumu; marka ve model bazlı 'kronik sorun var mı' / 'alınır mı' konuları. Kullanıcı deneyimi; doğruluk başlığa göre değişiyor. |
 | [Webtekno](https://www.webtekno.com/) | TR | orta | 3 | Türkiye'nin büyük teknoloji haber sitelerinden biri. |
 | [YatırımX](https://www.yatirimx.com.tr/) | TR | düşük | 3 | Türkiye'de otomotiv ve ekonomi haberleri; PSA Grubu 1.5 BlueHDi eksantrik zinciri kampanyası haberi için. |
+| [Önder Otomotiv](https://onderoto.com.tr/) | TR | orta | 2 | Özel servisin model bazlı kronik sorun yazıları. Ticari site, tek başına yeterli sayılmaz. |
 | [A Haber](https://www.ahaber.com.tr/) | TR | orta | 1 | Ulusal haber kanalı sitesi; otomobil şikâyet haberleri. |
 | [Milat Gazetesi](https://www.milatgazetesi.com) | TR | orta | 1 | Ulusal gazete, köşe yazısı. |
 | [Milli Gazete](https://www.milligazete.com.tr) | TR | orta | 1 | Ulusal Türk günlük gazetesinin haber sitesi. |
@@ -106,7 +107,7 @@ Toplam 267 farklı site, 728 sorun için kullanıldı.
 | Site | Ülke | Güvenilirlik | Kullanıldığı sorun sayısı | Not |
 | --- | --- | --- | ---: | --- |
 | [Honest John](https://www.honestjohn.co.uk/) | UK | orta | 80 | Forum ve editör yanıtları ('Ask HJ'). Forum yazıları çoğunlukla 10 yıldan eski olabiliyor. |
-| [BRISKODA](https://www.briskoda.net/forums/) | UK | orta | 34 | Škoda sahipleri forumu. |
+| [BRISKODA](https://www.briskoda.net/forums/) | UK | orta | 35 | Škoda sahipleri forumu. |
 | [Fiat Forum](https://www.fiatforum.com/) | UK | orta | 33 | Fiat sahipleri forumu (Dualogic, Multijet, Tipo). |
 | [MBWorld](https://mbworld.org/) | US | orta | 29 | Mercedes-Benz forumu. |
 | [Planète Renault](https://www.planeterenault.com/forum/) | FR | orta | 28 | Fransızca Renault forumu. K9K yatak sorunu için moderatör yazısı bu sitede. |
@@ -123,13 +124,13 @@ Toplam 267 farklı site, 728 sorun için kullanıldı.
 | [Astra Owners Network](https://www.astraownersnetwork.co.uk/) | UK | orta | 8 | Opel/Vauxhall Astra forumu. |
 | [Volvo Owners Club Forum](https://www.volvoforums.org.uk/) | UK | orta | 8 | Volvo Owners Club forumu; XC60 / S60 / V60 teknik başlıkları. |
 | [BenzWorld](https://www.benzworld.org/) | US | orta | 7 | Mercedes-Benz forumu. |
+| [SeatCupra.net](https://www.seatcupra.net) | GB | orta | 7 | İngiltere merkezli büyük Seat/Cupra sahipleri forumu. |
 | [SwedeSpeed](https://www.swedespeed.com/) | US | orta | 7 | Volvo ve Saab sahipleri forumu (XC60, S60, V60 başlıkları). |
 | [Forum Auto Matmut](https://forum-auto.matmut.fr) | FR | orta | 6 | Fransız sigorta şirketi Matmut'un, marka ve model başlıklarına ayrılmış otomobil sahipleri forumu. |
 | [Nissan QashQai Forums](https://www.qashqaiforums.co.uk/) | UK | orta | 6 | Nissan Qashqai sahipleri forumu. |
 | [PistonHeads](https://www.pistonheads.com/gassing/) | UK | orta | 6 | İngiltere'de genel otomobil forumu; Audi / Seat / Skoda / VW bölümünde eski dizel sorunları. Başlıkların çoğu 5-15 yıllık. |
 | [CivicX](https://www.civicx.com/) | US | orta | 5 | Honda Civic (10. nesil) forumu. |
 | [Quattroruote Forum](https://forum.quattroruote.it) | IT | orta | 5 | İtalya'nın köklü otomobil dergisi Quattroruote'nin kullanıcı forumu. |
-| [SeatCupra.net](https://www.seatcupra.net) | GB | orta | 5 | İngiltere merkezli büyük Seat/Cupra sahipleri forumu. |
 | [Team-BHP](https://www.team-bhp.com) | IN | orta | 5 | Hindistan'ın en büyük ve moderasyonu sıkı otomobil sahipleri forumu. |
 | [Tesla Motors Club](https://teslamotorsclub.com/) | US | orta | 5 | Tesla sahipleri ve meraklıları forumu (Model 3 / Model Y bölümleri). |
 | [Audi Owners Club](https://www.audiownersclub.com) | UK | orta | 4 | İngiltere merkezli Audi sahipleri forumu. |
@@ -200,7 +201,7 @@ Toplam 267 farklı site, 728 sorun için kullanıldı.
 | --- | --- | --- | ---: | --- |
 | [CarComplaints.com](https://www.carcomplaints.com/) | US | yüksek | 97 | NHTSA şikâyetlerini ve dava haberlerini model yılı bazında derler. Yalnızca ABD pazarındaki araçları kapsar. |
 | [Fiches-Auto.fr](https://www.fiches-auto.fr/) | FR | orta | 64 | Sürücü yorumlarından derlenen arıza ve güvenilirlik sayfaları. |
-| [CarChecker.pro](https://www.carchecker.pro/) | Global | düşük | 24 | Genel amaçlı model raporları; iddialar zayıf kaynaklıdır. |
+| [CarChecker.pro](https://www.carchecker.pro/) | Global | düşük | 25 | Genel amaçlı model raporları; iddialar zayıf kaynaklıdır. |
 | [Autoscore](https://autoscore.pro/) | Global | düşük | 10 | Motor kodu bazında arıza listesi ve kaba kilometre tahmini veren derleme site; kaynağı belirtilmiyor, yalnızca destekleyici olarak kullanıldı. |
 | [Car-Recalls.eu](https://car-recalls.eu/) | Global | düşük | 9 | Avrupa geri çağırma ve Safety Gate (Rapex) uyarılarını araç bazında derleyen site; resmî veritabanıyla karşılaştırılmadı. |
 | [Consumer Reports](https://www.consumerreports.org/) | US | yüksek | 8 | Sahip anketlerine dayalı güvenilirlik verisi ve kampanya haberleri. |

@@ -294,5 +294,50 @@
     "youtube_etiket": ["Tesla Model Y", "Tesla Model Y kronik sorunlar", "Tesla Model Y sorunları", "Tesla Model Y alınır mı", "Tesla Model Y ikinci el", "Tesla Model Y Legacy", "Tesla Model Y Standart Menzil", "Tesla Model Y hayalet fren", "Tesla Model Y cam tavan çatlağı", "Tesla Model Y süspansiyon sesi", "Tesla Model Y fren diski", "elektrikli araç kronik sorunlar", "ikinci el elektrikli araç", "kronik sorunlar", "araba alırken dikkat"],
     "foto_git_disi": true,
     "okuma": [22, 20, 21, 20, 20, 21]
+  },
+  "leon-mk3": {
+    "marka": "Seat", "arac": "Seat Leon Mk3 (2013-2020)", "foto": "tek/leon-mk3.webp",
+    "ust": "Seat · 2013–2020", "baslik": ["Leon Mk3", "Hangi motor?"], "damga": "5 motor, 6 sorun",
+    "sorunlar": [
+      {"baslik": "1.0 EcoTSI", "ust": "Benzinli · 115 HP", "kisa": "1.0 EcoTSI · turbo kolu", "simge": "turbo", "nokta": [0.24, 0.44], "yakin": 1.5,
+       "kayit": {"aile": "vag-ea211-1-0-tsi", "sorun": "Turbo basınç kolu (wastegate) sıkışıyor"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Turbo basınç kolu", "alt": "Wastegate"}, {"an": "p", "renk": "orta", "baslik": "Kol sıkıştı", "alt": "EPC ışığı yanabiliyor"}, {"an": "q", "renk": "kotu", "baslik": "Turbo basıncı düşük", "alt": "Motor güçsüz kalıyor"}]},
+      {"baslik": "1.2 TSI", "ust": "Benzinli · 105/110 HP", "kisa": "1.2 TSI · yağ eksiltme", "simge": "yag", "nokta": [0.37, 0.36], "yakin": 1.55,
+       "kayit": {"aile": "vag-ea211-1-2-tsi", "sorun": "Aşırı yağ tüketimi"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Yağ seviyesi", "alt": "Çubukla kontrol edin"}, {"an": "p", "renk": "orta", "baslik": "Yağ seviyesi düşük", "alt": "Sık sık düşebiliyor"}]},
+      {"baslik": "1.4 TSI", "ust": "Benzinli · 125–150 HP", "kisa": "1.4 TSI · su pompası", "simge": "pompa", "nokta": [0.53, 0.41], "yakin": 1.5,
+       "kayit": {"aile": "vag-ea211-1-4-tsi", "sorun": "Devirdaim pompası ve termostat modülü kaçağı"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Su pompası", "alt": "Plastik gövde, termostatla tek parça"}, {"an": "p", "renk": "orta", "baslik": "Antifriz kaçağı", "alt": "Pompa gövdesinden"}, {"an": "q", "renk": "kotu", "baslik": "Hararet uyarısı", "alt": "Soğutma suyu eksildi"}]},
+      {"baslik": "1.5 EcoTSI", "ust": "Benzinli · 150 HP", "kisa": "1.5 EcoTSI · yağ uyarısı", "simge": "bakim", "nokta": [0.66, 0.35], "yakin": 1.5,
+       "kayit": {"aile": "vag-1-5-tsi-evo", "sorun": "Yağ eksiltme ve düşük yağ uyarısı"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Sonraki bakım", "alt": "Henüz gelmedi"}, {"an": "p", "renk": "orta", "baslik": "Yağ seviyesi düşük", "alt": "İlk bakımdan önce"}]},
+      {"baslik": "1.6 TDI", "ust": "Dizel · 105–115 HP", "kisa": "1.6 TDI · EGR ve DPF", "simge": "dpf", "nokta": [0.42, 0.79], "yakin": 1.45,
+       "kayit": {"aile": "vag-1-6-tdi-egr-dpf", "sorun": "EGR valfi ve DPF tıkanması"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Partikül filtresi", "alt": "EGR ve DPF"}, {"an": "p", "renk": "orta", "baslik": "Filtre tıkandı", "alt": "Kısa mesafede daha sık"}, {"an": "q", "renk": "kotu", "baslik": "Güç kaybı", "alt": "Motor arıza lambası"}]},
+      {"baslik": "DSG", "ust": "7 ileri · kuru kavrama", "kisa": "DSG · kavrama, mekatronik", "simge": "kavrama", "nokta": [0.47, 0.2], "yakin": 1.5,
+       "kayit": {"model": "Leon (5F, 2012-2020)", "motor": "1.2 TSI / 1.6 TDI (DSG DQ200)", "sorun": "DSG mekatronik ve kavrama arızası"},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "7 ileri DSG", "alt": "Kuru kavrama"}, {"an": "p", "renk": "orta", "baslik": "Kavrama titremesi", "alt": "Kalkışta silkeleme"}, {"an": "q", "renk": "kotu", "baslik": "Mekatronik arızası", "alt": "Vites geçmeyebiliyor"}]}
+    ],
+    "cumleler": [
+      "Leon {Mk3|emkaüç} {alacaksanız|alacaksanız,} önce [vurgu]motoruna {bakın:|bakın;} [nokta]her motorun sorunu [vurgu]farklı.",
+      "{1.0|Bir sıfır} {TSI'da|TSI'da,} turbo kolu [p][vurgu]sıkışabiliyor; [q]motor güçsüz kalıyor.",
+      "{1.2|Bir iki} {TSI'da|TSI'da,} motor yağı [p][vurgu]{eksilebiliyor.|eksilebiliyor!} Seviyeyi [vurgu]sık kontrol edin.",
+      "{1.4|Bir dört} {TSI'da|TSI'da,} su pompası [p][vurgu]antifriz kaçırabiliyor; [q]hararet uyarısı yanabiliyor.",
+      "{1.5|Bir buçuk} {TSI'da|TSI'da,} ilk bakım [vurgu]gelmeden [p]yağ uyarısı yanabiliyor.",
+      "{1.6|Bir altı} {TDI'da|TDI'da,} EGR ve partikül filtresi [p][vurgu]tıkanabiliyor; [q]araç güç kaybediyor.",
+      "Otomatik {alacaksanız|alacaksanız,} DSG'ye [vurgu]{dikkat:|dikkat!} [p]{kalkışta|Kalkışta} silkeleme, [q][vurgu]mekatronik arızası görülebiliyor.",
+      "Bu araca sahip olan {varsa|varsa,} [vurgu]yorumlara {yaz,|yaz!} {almayı|Almayı} düşünen {arkadaşına|arkadaşına,} [vurgu]{gönder.|gönder!}"
+    ],
+    "sonUst": "Seat Leon Mk3",
+    "son": ["Kontrol listesi"],
+    "atif": ["Araç görseli: SEAT basın fotoğrafı. Arka plan silindi, plaka değiştirildi, ön cam koyulaştırıldı."],
+    "ek": ["DSG maddesi, 7 ileri kuru kavramalı otomatik kullanan tüm bu motorlar için geçerlidir."],
+    "oneri": "Almadan önce motor soğukken ilk çalıştırmayı dinlemenizi, yağ ve antifriz seviyesine bakmanızı, dizelde arıza kodu okutmanızı, otomatikte dur-kalk trafikte deneme sürüşü yapmanızı öneririz.",
+    "hashtag": ["seatleon", "leonmk3", "tsi", "kroniksorun"],
+    "youtube_etiket": ["Seat Leon Mk3", "Seat Leon kronik sorunlar", "Seat Leon 5F", "Seat Leon alınır mı", "Seat Leon ikinci el", "Seat Leon 1.0 EcoTSI", "Seat Leon 1.2 TSI sorunları", "Seat Leon 1.4 TSI sorunları", "Seat Leon 1.5 EcoTSI", "Seat Leon 1.6 TDI sorunları", "Seat Leon DSG arızası", "1.4 TSI su pompası", "1.2 TSI yağ eksiltme", "kronik sorunlar", "ikinci el araba", "araba alırken dikkat"],
+    "yt": "Seat Leon Mk3: hangi motorda hangi sorun var?",
+    "ig": "Seat Leon Mk3 alacaksanız önce motoruna bakın 👇",
+    "foto_git_disi": true,
+    "okuma": [20, 21, 23, 20, 20, 21, 20, 21]
   }
 }

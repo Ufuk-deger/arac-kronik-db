@@ -44,7 +44,7 @@ def metin(d):
     alt = "Bilgiler sürücü deneyimleri ve usta yazılarından derlenmiştir; her araçta görülmez, ekspertiz yerine geçmez.\n" + " ".join(d["atif"])
     return f"""=== YouTube Shorts ===
 Başlık:
-{d['arac']} almadan önce bilinmesi gereken {n} {yalin} #shorts
+{d.get('yt') or f"{d['arac']} almadan önce bilinmesi gereken {n} {yalin}"} #shorts
 
 Açıklama:
 {d['arac']} için {'sürücülerin bildirdiği' if yalin == 'sorun' else 'bilinmesi gereken'} {n} {i_hali} derledik.
@@ -64,7 +64,7 @@ Etiketler (YouTube "Etiketler" alanı):
 
 === Instagram Reels ===
 Açıklama:
-{d['arac']} almadan önce bu {n} {e_hali} bakın 👇
+{d.get('ig') or f"{d['arac']} almadan önce bu {n} {e_hali} bakın 👇"}
 
 {liste}{ek}
 

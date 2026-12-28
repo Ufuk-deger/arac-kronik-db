@@ -2201,6 +2201,18 @@ Site sahibinin isteğiyle, makyaj öncesi Model Y (Standart Menzil dahil) tarand
 - **Türkiye kapsamı:** NHTSA soruşturması ABD şikâyetlerine, TÜV ve FDM oranları Almanya ile Danimarka muayenelerine dayanıyor. FDM'nin 2021 model oranı 2023 ve sonrası araçlara doğrudan taşınamaz.
 - **Eklenmeyenler:** ısı pompası arızası (bültenler 2020-2021 araçları kapsıyor), düşük voltaj aküsü (yalnızca genel rehberler), batarya kapasite kaybı (tekrar eden bir örnek yok), arka lastik iç kenar aşınması (çoğu Performans ve ABD anlatısı), ön bagaja su girmesi (yalnızca DonanımHaber).
 
+## 32. aşama: Seat Leon Mk3 (5F), motor motor
+
+Video için Türkiye'de satılan Mk3 motorları arabam.com ve OtoSOR ilanlarından doğrulandı: 1.0 EcoTSI 115, 1.2 TSI 105/110, 1.4 TSI, 1.5 EcoTSI 150 ve 1.6 TDI.
+
+- **Eklenen kayıt:** Leon (5F FL, 2017-2020) 1.0 EcoTSI 115. Kendi iki siteli sorunu yok, aile sorunlarını gösterir.
+- **Eklenen aile sorunu:** 1.0 TSI'da turbo basınç kolunun (wastegate) sıkışması. BRISKODA'da iki Fabia, SeatCupra.net'te bir Ibiza sahibi anlatıyor; sayfaları okundu. Leon 1.0'a özgü örnek bulunamadı.
+- **Kilometre:** 50.000 - 90.000 km. BRISKODA'daki 33.000 millik (53.000 km) örnek ile bir derleme sitesinin aralığına dayanıyor.
+- **Güçlenen kayıtlar:** 1.4 TSI su pompasına Leon Mk3 sahibinin SeatCupra.net başlığı ve Önder Otomotiv yazısı, 1.6 TDI EGR kaydına Önder Otomotiv yazısı eklendi. Bu yazı DPF'den söz etmiyor.
+- **Düzeltme:** Leon 5F'nin EA189 enjektör ailesi bağı kaldırıldı, bu kasadaki 1.6 TDI EA288'dir. Aynı bağ Golf 7, Audi A3 8V ve Octavia A7 kayıtlarında da var, onlara bakılmadı.
+- **Açılamayan sayfalar:** golftutkusu.com ve team-bhp.com (403), seatclubturkey.com (bağlantı yok).
+- **1.5 EcoTSI:** ilan sayfasındaki örneklerin hepsi DSG'li. Manuel araçlardaki düşük devir sarsıntısı bu yüzden videoya alınmadı.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.

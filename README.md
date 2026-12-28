@@ -502,6 +502,8 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
   - Marka ve model adları `data/video/okunus.json` sözlüğündedir (Duster = "Dastır"). Sözlükte olmayan ad seslendirilmez, üretim durur.
   - KGM = "ka ge me", tane tane (kullanıcı düzeltti; "kegeme" yanlış, bitişik "kageme" 0,3 saniyede geçiyor). Sese "Ka-ge-me" gider ve sözcük `[yavas]` ile biraz uzatılır.
   - Tesla "Model Y" = "Model ye" (Türkçe harf adı kuralı). Ünlüyle başlayan sözcüğün önüne gelmez: "Model Y almayı" dört okumanın üçünde bozuk çıktı, "Model Y Legacy almayı" yazılır. Makyaj öncesi kasaya "eski kasa" değil "Legacy" denir (kullanıcı kararı), "Legasi" okunur.
+  - "Mk3" = "emkaüç". "Seat" dört okumada da kontrolden geçmedi: anlatım yalnız "Leon Mk3" der, marka ekranda durur.
+  - Motor motor anlatılan videoda (ör. Leon Mk3) 1.0 "bir sıfır", 1.2 "bir iki", 1.4 "bir dört", 1.6 "bir altı" okunur; 1.5 "bir buçuk" kalır.
   - Harfli rakamlı model kodu da bitişik tek sözcük yazılır: T10X = "teoniks". Boşluklu "te on iks" yazımını ses "te on i-ke-se" diye okudu (kullanıcı yakaladı).
   - "Şarj" ünlüden önce sese "şarjj" diye gönderilir, yoksa "şarzın" okunuyor. "Şarj başlamıyor" her denemede "şarz" çıktı: anlatıma "araç şarja başlamıyor" yazılır.
   - Rakamlar sese yazıyla gönderilir; 1.5 "bir buçuk" okunur.

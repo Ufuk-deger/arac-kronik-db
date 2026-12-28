@@ -5134,7 +5134,8 @@
             "https://forum.donanimhaber.com/golf-6-motor-kumandasi-arizasi--95216908",
             "https://eksisozluk.com/dpf-rejenerasyonu--5836582",
             "https://www.vwvortex.com/threads/1-5-and-1-6-diesel-common-problems.5608561/",
-            "https://www.vwvortex.com/threads/mk6-golf-tdi-a-good-car.5998827/"
+            "https://www.vwvortex.com/threads/mk6-golf-tdi-a-good-car.5998827/",
+            "https://onderoto.com.tr/skoda-octavia-ve-seat-leon-kronik-sorunlari/"
           ]
         }
       ]
@@ -5617,6 +5618,23 @@
             "https://www.carchecker.pro/reports/audi_a1_gb_30_tfsi.html",
             "https://forum.donanimhaber.com/1-0-tsi-kronik-bir-sorun-varmi--148231538"
           ]
+        },
+        {
+          "id": "turbo-wastegate",
+          "sorun_adi": "Turbo basınç kolu (wastegate) sıkışıyor",
+          "etkilenen_parca": "Turbo wastegate aktüatörü ve bağlantı kolu",
+          "belirtiler": "EPC ışığı ve start-stop hatası çıkar, turbo basınç üretmez ve motor belirgin biçimde güçsüz kalır. Rölantide metalik zırıltı duyulabilir.",
+          "tahmini_km_araligi": "50.000 - 90.000 km",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "Turbo basıncını ayarlayan kol, pas ya da kurum yüzünden sıkışıyor. BRISKODA'da iki Fabia 1.0 TSI 110 sahibi anlatıyor: birinde kol temizlenip yeniden takılmış, 33.000 mildeki (yaklaşık 53.000 km) diğerinde kol takımı değişmiş. SeatCupra.net'te 2016 model Ibiza 1.0 sahibinin turbosu aynı nedenle garantiden değişmiş. Bazı bayiler yalnız kolu değil turboyu komple değiştirmek istiyor."
+          },
+          "kaynaklar": [
+            "https://www.briskoda.net/forums/topic/508045-10-tsi-turbo-actuator-fault/",
+            "https://www.briskoda.net/forums/topic/537110-turbo-wastegate-stuck/",
+            "https://www.seatcupra.net/forums/threads/ea-211-water-pump-a-nightmare.462918/",
+            "https://www.carchecker.pro/reports/audi_a1_gb_30_tfsi.html"
+          ]
         }
       ]
     },
@@ -5678,7 +5696,9 @@
             "https://www.araclo.com/vehicles/volkswagen-golf-1.4-tsi/degerlendirmeler/kullanici-sorunlari",
             "https://forum.donanimhaber.com/golf-7-nin-kronik-sorunlari-27-kronik-sorun--139238714-7",
             "https://www.vwvortex.com/threads/so-frustrated-with-vw-coolant-leak-from-faulty-water-pump-thermostat-housing-for-the-3rd-time.9490590/",
-            "https://www.autopartspro.co.uk/tips-advice/vw-golf-7-water-pump-and-thermostat-housing-leaks-what-owners-need-to-know-3908"
+            "https://www.autopartspro.co.uk/tips-advice/vw-golf-7-water-pump-and-thermostat-housing-leaks-what-owners-need-to-know-3908",
+            "https://www.seatcupra.net/forums/threads/seat-leon-mk-3-1-4-tsi-125-60k-coolant-leak.467930/",
+            "https://onderoto.com.tr/skoda-octavia-ve-seat-leon-kronik-sorunlari/"
           ]
         }
       ]
@@ -24361,6 +24381,20 @@
     },
     {
       "marka": "Seat",
+      "model": "Leon (5F FL, 2017-2020)",
+      "motor": "1.0 EcoTSI 115 (EA211, manuel ve DSG DQ200)",
+      "uretim_yillari": {
+        "baslangic": 2017,
+        "bitis": 2020
+      },
+      "kronik_sorunlar": [],
+      "aileler": [
+        "vag-dq200",
+        "vag-ea211-1-0-tsi"
+      ]
+    },
+    {
+      "marka": "Seat",
       "model": "Leon (5F, 2012-2020)",
       "motor": "1.2 TSI / 1.6 TDI (DSG DQ200)",
       "uretim_yillari": {
@@ -24400,7 +24434,6 @@
       "aileler": [
         "vag-1-6-tdi-egr-dpf",
         "vag-dq200",
-        "vag-ea189-1-6-tdi",
         "vag-ea211-1-2-tsi"
       ]
     },

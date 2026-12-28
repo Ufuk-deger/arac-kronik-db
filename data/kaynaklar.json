@@ -2163,6 +2163,14 @@
       "guven": "yüksek",
       "ana_sayfa": "https://ticaret.gov.tr/",
       "not": "Reklam Kurulu basın bültenleri ve Bakanlık duyuruları."
+    },
+    "onderoto.com.tr": {
+      "ad": "Önder Otomotiv",
+      "ulke": "TR",
+      "tur": "parca-atolye",
+      "guven": "orta",
+      "ana_sayfa": "https://onderoto.com.tr/",
+      "not": "Özel servisin model bazlı kronik sorun yazıları. Ticari site, tek başına yeterli sayılmaz."
     }
   }
 }

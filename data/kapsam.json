@@ -2765,7 +2765,24 @@
           "1.2 TSI",
           "1.6 TDI"
         ]
-      }
+      },
+      "not": "5F'deki 1.6 TDI EA288'dir (CLHA, CRKB, DDYA); EA189 enjektör ailesi bağı bu yüzden kaldırıldı."
+    },
+    {
+      "marka": "Seat",
+      "model": "Leon 5F FL",
+      "yillar": "2017-2020",
+      "motor": "1.0 EcoTSI 115 (EA211)",
+      "kademe": 1,
+      "eslesme": {
+        "model": [
+          "Leon (5F"
+        ],
+        "motor": [
+          "1.0 EcoTSI"
+        ]
+      },
+      "not": "Türkiye'de satıldığı arabam.com ilanlarından doğrulandı (2017-2020, manuel ve DSG). Leon 1.0'a özgü iki siteli kayıt çıkmadı; Şikâyetvar'da EPC ışığı yakan tekil örnekler var. Gösterilen sorunlar aynı motoru kullanan Ibiza, Fabia ve Golf kayıtlarına dayanır."
     },
     {
       "marka": "Seat",

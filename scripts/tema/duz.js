@@ -5,7 +5,7 @@ const sik = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), kar = (a, b, u) =>
 const yum = x => { x = sik(x); return x * x * x * (x * (x * 6 - 15) + 10); }, cikis = x => 1 - Math.pow(1 - sik(x), 4), usCikis = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * sik(x));
 const yayli = x => x <= 0 ? 0 : 1 - Math.exp(-7 * x) * Math.cos(13 * x);
 const yazi = (b, w = 800, g = 'normal', ara = 0) => { c.font = `${w} ${b}px Archivo`; c.fontStretch = g; c.letterSpacing = ara + 'px'; };
-const TR = m => m.split(' ').map(q => /^(eTSI|TCe|dCi)$/.test(q) ? q : q.toLocaleUpperCase('tr-TR')).join(' ');   // motor kısaltmaları olduğu gibi kalır
+const TR = m => m.split(' ').map(q => /^(eTSI|EcoTSI|TCe|dCi)$/.test(q) ? q : q.toLocaleUpperCase('tr-TR')).join(' ');   // motor kısaltmaları olduğu gibi kalır
 let V, S, foto = [], golge = [], zemin, logo, topak = [];
 
 const resim = y => new Promise((o, h) => { const i = new Image(); i.onload = () => o(i); i.onerror = h; i.src = y; });

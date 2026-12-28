@@ -4960,6 +4960,41 @@
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: 12V akü boşalıyor, araç açılmıyor",
    "url": "https://bobaedream.co.kr/view?No=2275625&code=national",
    "not": "Sayfa okundu (23.12.2023): Kasım sonunda teslim alınan Torres EVX'in sahibi; akü ve bazı parçalar değiştikten bir hafta sonra yeniden boşalmış."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / turbo-wastegate :: Turbo basınç kolu (wastegate) sıkışıyor",
+   "url": "https://www.briskoda.net/forums/topic/508045-10-tsi-turbo-actuator-fault/",
+   "not": "Sayfa okundu: Fabia Mk3 1.0 TSI, EPC ve start-stop hatası, \"turbo actuator fault\", turbo basıncı yok; aktüatör kolu paslanıp sıkışmış, temizlenip takılınca düzelmiş (3 saat işçilik)."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / turbo-wastegate :: Turbo basınç kolu (wastegate) sıkışıyor",
+   "url": "https://www.seatcupra.net/forums/threads/ea-211-water-pump-a-nightmare.462918/",
+   "not": "Sayfa okundu: 2016 Ibiza 1.0 EA211 sahibinin turbosu, wastegate kolu sıkıştığı için garantiden değişmiş (başlık asıl olarak su pompası üzerine)."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / turbo-wastegate :: Turbo basınç kolu (wastegate) sıkışıyor",
+   "url": "https://www.briskoda.net/forums/topic/537110-turbo-wastegate-stuck/",
+   "not": "Sayfa okundu: 5 yaşındaki Fabia Mk3 1.0 110, 33.000 mil; EPC ve motor lambası, bayi turbo değişimi önermiş, sorun wastegate kol takımı değişince geçmiş (P003A)."
+  },
+  {
+   "sorun": "aile vag-ea211-1-0-tsi / turbo-wastegate :: Turbo basınç kolu (wastegate) sıkışıyor",
+   "url": "https://www.carchecker.pro/reports/audi_a1_gb_30_tfsi.html",
+   "not": "A1 GB 30 TFSI raporu aktüatörün 50.000-90.000 km arasında takılıp limp moda soktuğunu yazıyor (derleme sitesi, düşük güven)."
+  },
+  {
+   "sorun": "aile vag-ea211-1-4-tsi / devirdaim-termostat :: Devirdaim pompası ve termostat modülü kaçağı",
+   "url": "https://www.seatcupra.net/forums/threads/seat-leon-mk-3-1-4-tsi-125-60k-coolant-leak.467930/",
+   "not": "Sayfa okundu: Leon Mk3 1.4 TSI 125, yaklaşık 60.000 milde soğutma suyu uyarısı; yetkili servis su pompası contasında kaçak bulmuş, tamirden sonra eksilme sürmüş."
+  },
+  {
+   "sorun": "aile vag-ea211-1-4-tsi / devirdaim-termostat :: Devirdaim pompası ve termostat modülü kaçağı",
+   "url": "https://onderoto.com.tr/skoda-octavia-ve-seat-leon-kronik-sorunlari/",
+   "not": "Sayfa okundu: özel servis yazısı, Octavia ve Leon'da plastik devirdaim ve termostat bloğunun 70.000-100.000 km'de antifriz kaçırdığını yazıyor."
+  },
+  {
+   "sorun": "aile vag-1-6-tdi-egr-dpf / egr-dpf :: EGR valfi ve DPF tıkanması",
+   "url": "https://onderoto.com.tr/skoda-octavia-ve-seat-leon-kronik-sorunlari/",
+   "not": "Sayfa okundu: Octavia ve Leon 1.6 TDI'da EGR valfi tıkanması anılıyor; DPF'den söz etmiyor."
   }
  ],
  "celiskiler": [
