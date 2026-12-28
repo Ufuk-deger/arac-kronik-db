@@ -302,7 +302,7 @@
     "sorunlar": [
       {"baslik": "1.0 EcoTSI", "ust": "Benzinli · 115 HP", "kisa": "1.0 EcoTSI · turbo kolu", "simge": "turbo", "nokta": [0.24, 0.44], "yakin": 1.5,
        "kayit": {"aile": "vag-ea211-1-0-tsi", "sorun": "Turbo basınç kolu (wastegate) sıkışıyor"},
-       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Turbo basınç kolu", "alt": "Wastegate"}, {"an": "p", "renk": "orta", "baslik": "Kol sıkıştı", "alt": "EPC ışığı yanabiliyor"}, {"an": "q", "renk": "kotu", "baslik": "Turbo basıncı düşük", "alt": "Motor güçsüz kalıyor"}]},
+       "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Turbo basınç kolu", "alt": "Wastegate"}, {"an": "p", "renk": "orta", "baslik": "Kol sıkıştı", "alt": "EPC ışığı yanabiliyor"}, {"an": "q", "renk": "kotu", "baslik": "Turbo basıncı düşük", "alt": "Araç güçsüz kalıyor"}]},
       {"baslik": "1.2 TSI", "ust": "Benzinli · 105/110 HP", "kisa": "1.2 TSI · yağ eksiltme", "simge": "yag", "nokta": [0.37, 0.36], "yakin": 1.55,
        "kayit": {"aile": "vag-ea211-1-2-tsi", "sorun": "Aşırı yağ tüketimi"},
        "durumlar": [{"an": "bas", "renk": "notr", "baslik": "Yağ seviyesi", "alt": "Çubukla kontrol edin"}, {"an": "p", "renk": "orta", "baslik": "Yağ seviyesi düşük", "alt": "Sık sık düşebiliyor"}]},
@@ -321,9 +321,9 @@
     ],
     "cumleler": [
       "Üçüncü nesil Leon {alacaksanız|alacaksanız,} önce [vurgu]motoruna {bakın:|bakın;} [nokta]her motorun sorunu [vurgu]farklı.",
-      "{1.0|Bir sıfır} {benzinlide|benzinlide,} turbo kolu [p][vurgu]sıkışabiliyor; [q]motor güçsüz kalıyor.",
+      "{1.0|Bir sıfır} {motorda|motorda,} turbo kolu [p][vurgu]sıkışabiliyor; [q]araç güçsüz kalıyor.",
       "{1.2|Bir iki} {motorda|motorda,} yağ [p][vurgu]{eksilebiliyor.|eksilebiliyor!} Seviyeyi [vurgu]sık kontrol edin.",
-      "{1.4|Bir dört} {motorda|motorda,} su pompası [p][vurgu]antifriz kaçırabiliyor; [q]hararet uyarısı yanabiliyor.",
+      "{1.4|Bir dört} {motorda|motorda,} su pompası [p][vurgu]kaçırabiliyor; [q][vurgu]hararet uyarısı yanabiliyor.",
       "{1.5|Bir buçuk} {motorda|motorda,} ilk bakım [vurgu]gelmeden [p]yağ uyarısı yanabiliyor.",
       "{1.6|Bir altı} {dizelde|dizelde,} partikül filtresi [p][vurgu]tıkanabiliyor; [q]araç güç kaybediyor.",
       "Otomatik {alacaksanız|alacaksanız,} şanzımana [vurgu]{dikkat:|dikkat!} [p]{kalkışta|Kalkışta} silkeleme, [q][vurgu]mekatronik sorunu görülebiliyor.",
@@ -339,6 +339,6 @@
     "yt": "Seat Leon Mk3: hangi motorda hangi sorun var?",
     "ig": "Seat Leon Mk3 alacaksanız önce motoruna bakın 👇",
     "foto_git_disi": true,
-    "okuma": [20, 23, 22, 22, 23, 22, 23, 21]
+    "okuma": [20, 22, 22, 23, 23, 22, 23, 21]
   }
 }

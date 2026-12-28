@@ -503,9 +503,9 @@ python3 scripts/kisa_video.py --kadro bmw-520i-f10 --tema akis             # bir
   - KGM = "ka ge me", tane tane (kullanıcı düzeltti; "kegeme" yanlış, bitişik "kageme" 0,3 saniyede geçiyor). Sese "Ka-ge-me" gider ve sözcük `[yavas]` ile biraz uzatılır.
   - Tesla "Model Y" = "Model ye" (Türkçe harf adı kuralı). Ünlüyle başlayan sözcüğün önüne gelmez: "Model Y almayı" dört okumanın üçünde bozuk çıktı, "Model Y Legacy almayı" yazılır. Makyaj öncesi kasaya "eski kasa" değil "Legacy" denir (kullanıcı kararı), "Legasi" okunur.
   - **Tek araç videosunda motor, şanzıman ve kasa kısaltması hiç seslendirilmez** (kullanıcı "TSI, TDI, Mk3 çok kötü" dedi). "tesei", "tese-i" ve fonetik (IPA) yazımla da denendi, hepsi "teseyi" gibi
-    anlamsız tek sözcük çıktı; "TSI" ham yazılınca harf harf uzuyor. Kısaltma ekranda yazar, ses düz Türkçe söyler: 1.0 TSI = "bir sıfır benzinli", 1.6 TDI = "bir altı dizel", DSG = "otomatik, şanzıman", Mk3 = "üçüncü nesil".
+    anlamsız tek sözcük çıktı; "TSI" ham yazılınca harf harf uzuyor. Kısaltma ekranda yazar, ses düz Türkçe söyler: 1.0 TSI = "bir sıfır motor", 1.6 TDI = "bir altı dizel", DSG = "otomatik, şanzıman", Mk3 = "üçüncü nesil".
     `tek_arac.py` kısaltma görürse durur. "Seat" de dört okumada bozuk çıktı, anlatımda geçmez.
-  - Dinleme kontrolünün "temiz" demesi yetmez: duyulan metin harf harf okunur ("benzini de", "arzası" gibi yutulmalar kontrolden geçiyor).
+  - Dinleme kontrolünün "temiz" demesi yetmez: duyulan metin harf harf okunur ("benzini de", "arzası", "antifilis" kontrolden geçti). Vurgu eklenince de bozulabilir: son karar bitmiş videonun sesinden verilir.
   - Motor motor anlatılan videoda (ör. Leon Mk3) 1.0 "bir sıfır", 1.2 "bir iki", 1.4 "bir dört", 1.6 "bir altı" okunur; 1.5 "bir buçuk" kalır.
   - Harfli rakamlı model kodu da bitişik tek sözcük yazılır: T10X = "teoniks". Boşluklu "te on iks" yazımını ses "te on i-ke-se" diye okudu (kullanıcı yakaladı).
   - "Şarj" ünlüden önce sese "şarjj" diye gönderilir, yoksa "şarzın" okunuyor. "Şarj başlamıyor" her denemede "şarz" çıktı: anlatıma "araç şarja başlamıyor" yazılır.

@@ -109,7 +109,7 @@ def vurgulu_sentezle(sozler, ses, adlar, zamanla, okuma=None):
         duyulan, aralar = sk.dinle(y, hz)
         kusur = sk.kusurlar(ys.okunur(okunan), duyulan, [], adlar, aralar)
         if not kusur:
-            print(f"  vurgulu ses tamam (okuma {no}, canlılık {oynaklik(y, hz):.1f}): {okunan}")
+            print(f"  vurgulu ses tamam (okuma {no}, canlılık {oynaklik(y, hz):.1f}): {okunan}\n    duyulan: {duyulan}")
             onayli.parent.mkdir(parents=True, exist_ok=True)
             np.savez(onayli, x=y, hz=hz)
             return y, hz
