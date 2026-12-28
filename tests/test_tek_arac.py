@@ -38,6 +38,12 @@ class TekArac(unittest.TestCase):
                 self.assertEqual(q["durumlar"][0]["an"], "bas")
                 self.assertEqual([e["an"] for e in q["durumlar"][1:]], im, q["baslik"])
 
+    def test_kisaltma_seslendirilmez(self):
+        for ad, d in json.loads((KOK / "data" / "video" / "tek.json").read_text(encoding="utf-8")).items():
+            if not ad.startswith("_") and not d.get("kisaltma_onayli"):
+                self.assertEqual(tek_arac.kisaltmalar(d), [], ad)
+        self.assertEqual(tek_arac.kisaltmalar({"cumleler": ["{1.6|Bir altı} {TDI'da|TDI'da,} {Mk3|emkaüç} alacaksanız"]}), ["TDI'da,", "emkaüç"])
+
     def test_metin(self):
         d = json.loads((KOK / "data" / "video" / "tek.json").read_text(encoding="utf-8"))["golf-8-1-5-etsi"]
         for q in d["sorunlar"]:

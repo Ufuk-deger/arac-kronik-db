@@ -1,6 +1,7 @@
 {
   "_aciklama": "Tek aracın kronik sorunlarını anlatan videolar (scripts/tek_arac.py). Cümle işaretleri ikilem.json'daki gibidir: [nokta] araçtaki numaraları açar, [p] ve [q] uyarı ekranının durumunu değiştirir. 'kayit' data/araclar.json'a bağlıdır (araç ya da motor ailesi); km, risk ve kaynak sayısı oradan okunur, elle yazılmaz. 'nokta' fotoğraftaki yer (0..1), 'yakin' kameranın yaklaşması.",
   "golf-8-1-5-etsi": {
+    "kisaltma_onayli": true,
     "marka": "Volkswagen", "arac": "Golf 8 1.5 eTSI", "foto": "tek/golf-8.webp",
     "ust": "Almadan önce", "baslik": ["Golf 8", "1.5 eTSI"], "damga": "5 soruna bakın",
     "sorunlar": [
@@ -319,13 +320,13 @@
        "durumlar": [{"an": "bas", "renk": "notr", "baslik": "7 ileri DSG", "alt": "Kuru kavrama"}, {"an": "p", "renk": "orta", "baslik": "Kavrama titremesi", "alt": "Kalkışta silkeleme"}, {"an": "q", "renk": "kotu", "baslik": "Mekatronik arızası", "alt": "Vites geçmeyebiliyor"}]}
     ],
     "cumleler": [
-      "Leon {Mk3|emkaüç} {alacaksanız|alacaksanız,} önce [vurgu]motoruna {bakın:|bakın;} [nokta]her motorun sorunu [vurgu]farklı.",
-      "{1.0|Bir sıfır} {TSI'da|TSI'da,} turbo kolu [p][vurgu]sıkışabiliyor; [q]motor güçsüz kalıyor.",
-      "{1.2|Bir iki} {TSI'da|TSI'da,} motor yağı [p][vurgu]{eksilebiliyor.|eksilebiliyor!} Seviyeyi [vurgu]sık kontrol edin.",
-      "{1.4|Bir dört} {TSI'da|TSI'da,} su pompası [p][vurgu]antifriz kaçırabiliyor; [q]hararet uyarısı yanabiliyor.",
-      "{1.5|Bir buçuk} {TSI'da|TSI'da,} ilk bakım [vurgu]gelmeden [p]yağ uyarısı yanabiliyor.",
-      "{1.6|Bir altı} {TDI'da|TDI'da,} EGR ve partikül filtresi [p][vurgu]tıkanabiliyor; [q]araç güç kaybediyor.",
-      "Otomatik {alacaksanız|alacaksanız,} DSG'ye [vurgu]{dikkat:|dikkat!} [p]{kalkışta|Kalkışta} silkeleme, [q][vurgu]mekatronik arızası görülebiliyor.",
+      "Üçüncü nesil Leon {alacaksanız|alacaksanız,} önce [vurgu]motoruna {bakın:|bakın;} [nokta]her motorun sorunu [vurgu]farklı.",
+      "{1.0|Bir sıfır} {benzinlide|benzinlide,} turbo kolu [p][vurgu]sıkışabiliyor; [q]motor güçsüz kalıyor.",
+      "{1.2|Bir iki} {motorda|motorda,} yağ [p][vurgu]{eksilebiliyor.|eksilebiliyor!} Seviyeyi [vurgu]sık kontrol edin.",
+      "{1.4|Bir dört} {motorda|motorda,} su pompası [p][vurgu]antifriz kaçırabiliyor; [q]hararet uyarısı yanabiliyor.",
+      "{1.5|Bir buçuk} {motorda|motorda,} ilk bakım [vurgu]gelmeden [p]yağ uyarısı yanabiliyor.",
+      "{1.6|Bir altı} {dizelde|dizelde,} partikül filtresi [p][vurgu]tıkanabiliyor; [q]araç güç kaybediyor.",
+      "Otomatik {alacaksanız|alacaksanız,} şanzımana [vurgu]{dikkat:|dikkat!} [p]{kalkışta|Kalkışta} silkeleme, [q][vurgu]mekatronik sorunu görülebiliyor.",
       "Bu araca sahip olan {varsa|varsa,} [vurgu]yorumlara {yaz,|yaz!} {almayı|Almayı} düşünen {arkadaşına|arkadaşına,} [vurgu]{gönder.|gönder!}"
     ],
     "sonUst": "Seat Leon Mk3",
@@ -338,6 +339,6 @@
     "yt": "Seat Leon Mk3: hangi motorda hangi sorun var?",
     "ig": "Seat Leon Mk3 alacaksanız önce motoruna bakın 👇",
     "foto_git_disi": true,
-    "okuma": [20, 21, 23, 20, 20, 21, 20, 21]
+    "okuma": [20, 23, 22, 22, 23, 22, 23, 21]
   }
 }

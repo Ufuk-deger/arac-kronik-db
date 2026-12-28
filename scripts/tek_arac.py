@@ -7,6 +7,7 @@ Fotoğraf kuralları ikilem videolarıyla aynıdır (scripts/ikilem.py).
 """
 import argparse
 import json
+import re
 from pathlib import Path
 
 import ikilem as ik
@@ -27,11 +28,18 @@ def kayit(marka, k):
     raise SystemExit(f"Kayıt bulunamadı: {k}")
 
 
+def kisaltmalar(d):
+    """Seslendirilecek motor, şanzıman ve kasa kısaltmaları. Charon bunları hangi yazımla verilirse verilsin anlamsız tek sözcük gibi okuyor (TSI = "teseyi")."""
+    return [q for c in d["cumleler"] for _, q, _ in ik.bol(c) if re.search(r"\b((e|Eco)?TSI|TFSI|TDI|TCe|dCi|CRDi|DSG|EDC|EGR|DPF|Mk\d)\b|tesei|tedei|desege|emka", q)]
+
+
 def hazirla(ad):
     d = json.loads((KOK / "data" / "video" / "tek.json").read_text(encoding="utf-8"))[ad]
     for q in d["sorunlar"]:
         km, q["risk"], q["kaynak"] = kayit(d["marka"], q["kayit"])
         q["km"] = ik.kisa_km(km) if km else ""
+    if (k := kisaltmalar(d)) and not d.get("kisaltma_onayli"):
+        raise SystemExit(f"Seslendirmede kısaltma var: {', '.join(k)}. Ekranda kalsın, ses düz Türkçe söylesin (1.6 TDI -> bir altı dizel).")
     return ik.seslendir(d, [ARA] * (len(d["cumleler"]) - 1) + [KAPANIS])
 
 
