@@ -2171,6 +2171,22 @@
       "guven": "orta",
       "ana_sayfa": "https://onderoto.com.tr/",
       "not": "Özel servisin model bazlı kronik sorun yazıları. Ticari site, tek başına yeterli sayılmaz."
+    },
+    "zecar.com": {
+      "ad": "Zecar",
+      "ulke": "AU",
+      "tur": "editoryal",
+      "guven": "orta",
+      "ana_sayfa": "https://zecar.com/",
+      "not": "Avustralya merkezli elektrikli araç rehberi; Atto 3 sahiplerinin bildirdiği sorunları ve çözümlerini derliyor."
+    },
+    "autogids.be": {
+      "ad": "AutoGids",
+      "ulke": "BE",
+      "tur": "editoryal",
+      "guven": "yüksek",
+      "ana_sayfa": "https://www.autogids.be/",
+      "not": "Belçika otomobil dergisi; elektrikli araçların gerçek menzilini kendi testinde ölçüyor."
     }
   }
 }

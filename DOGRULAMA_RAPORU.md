@@ -2213,6 +2213,16 @@ Video için Türkiye'de satılan Mk3 motorları arabam.com ve OtoSOR ilanlarınd
 - **Açılamayan sayfalar:** golftutkusu.com ve team-bhp.com (403), seatclubturkey.com (bağlantı yok).
 - **1.5 EcoTSI:** ilan sayfasındaki örneklerin hepsi DSG'li. Manuel araçlardaki düşük devir sarsıntısı bu yüzden videoya alınmadı.
 
+## 33. aşama: BYD Atto 3
+
+Video için Atto 3 yeniden araştırıldı. Tek motorlu olduğu için motor kaydı model geneli kayda taşındı, sorun sayısı 2'den 5'e çıktı.
+
+- **Eklenenler:** kışın ve otoyolda menzil düşüşü, camların buğulanması, multimedya ekranının yeniden başlaması.
+- **12V akü düzeltildi:** Malay Mail'deki otoyolda ani durma olayı kaynaklardan çıkarıldı; arama özetine göre araç sahibi sonradan nedenin 12V akü olmadığını açıklamış (SoyaCincau sayfası 403 verdi). Yerine Auto Express ve Zecar kondu. Eski 10.000 - 50.000 km aralığının dayanağı kalmadığı için silindi, süre bilgisi (1,5-2,5 yıl) yazıldı.
+- **Sürüş desteği güncellendi:** Euro NCAP 24 Eylül 2025'te güncellenen araçları "Moderate", 2025 modeli "Good" olarak değerlendirdi. Kayıt adı, metni ve riski buna göre değişti (Yüksek yerine Orta).
+- **Eklenmeyenler:** pas (örnek az, çoğu sahip pas olmadığını yazıyor), amortisör sesi ve park sensörü (tekil).
+- **Sınırlar:** ekran kaydının Şikâyetvar kaynağı arama özetinden okundu. Menzil bir arıza değil, kullanım özelliği.
+
 ## Sonraki adımlar
 
 1. Ağ erişimi verilirse `KAYNAKLAR.md` içindeki sayfalar doğrudan okunarak her bağlantının iddiayı gerçekten içerdiği, ayrıntılardaki rakam ve alıntıların doğru olduğu kontrol edilebilir.

@@ -28,14 +28,14 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 
 ## İlerleme
 
-- Plan: **844** model/motor grubu (motor ve şanzıman düzeyi)
-- Tamamlanan (✓, modele özgü kaynaklı sorun var): **210**
+- Plan: **843** model/motor grubu (motor ve şanzıman düzeyi)
+- Tamamlanan (✓, modele özgü kaynaklı sorun var): **209**
 - Yalnızca ortak aile kaynağıyla kayıtlı (◐): **390**
 - Araştırılıp eklenmeyen (–): **242**
 - Sırada (○): **2**
-- Kademe 1: **144/146** işlendi (✓, ◐ ya da –)
-- Model geneli taraması: **354** model nesli arandı (sorun bulunan ✓ **164**, kanıt yetersiz – **190**); 645 motor kaydından **572**'i taranmış bir modele ait, **73**'i henüz taranmadı
-- Veritabanı: **812** kayıt (**645** motor, **167** model geneli), **728** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**249** ortak sorun)
+- Kademe 1: **143/145** işlendi (✓, ◐ ya da –)
+- Model geneli taraması: **355** model nesli arandı (sorun bulunan ✓ **166**, kanıt yetersiz – **189**); 644 motor kaydından **571**'i taranmış bir modele ait, **73**'i henüz taranmadı
+- Veritabanı: **812** kayıt (**644** motor, **168** model geneli), **731** kayda özgü kronik sorun, **104** motor/şanzıman ailesi (**249** ortak sorun)
 
 | Marka | Plan | ✓ | ◐ | – | ○ | Kademe 1 işlenen | Model geneli (✓ / –) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -47,7 +47,7 @@ Model ve motor seçimi 2025 satış sıralaması ve ikinci el pazarındaki yayg�
 | Peugeot | 39 | 12 | 20 | 7 | 0 | 7/7 | 8 / 9 |
 | Opel | 54 | 19 | 26 | 9 | 0 | 5/5 | 10 / 10 |
 | Citroen | 26 | 8 | 11 | 7 | 0 | 3/3 | 6 / 7 |
-| BYD | 3 | 1 | 0 | 2 | 0 | 1/1 | 0 / 1 |
+| BYD | 2 | 0 | 0 | 2 | 0 | 0/0 | 2 / 0 |
 | Skoda | 35 | 10 | 18 | 7 | 0 | 6/6 | 9 / 5 |
 | Mercedes-Benz | 56 | 12 | 31 | 13 | 0 | 8/8 | 14 / 17 |
 | Togg | 2 | 1 | 0 | 1 | 0 | 1/1 | 2 / 0 |
@@ -708,8 +708,8 @@ Durum: **✓** veritabanında kayıtlı ve modele özgü kaynaklı sorunu var, *
 
 | Kademe | Model | Yıllar | Motor grubu | Durum |
 | :---: | --- | --- | --- | --- |
-| 1 | Atto 3 | 2023- | Elektrik (60,4 kWh) | ✓ 2 sorun |
-| 2 | Atto 3 | 2023- | Tüm motorlar (model geneli) | – eklenmedi: Şikâyetvar'da infotainment ekranının kendiliğinden yeniden başlaması ve klimanın kendiliğinden açılması, amortisör sesi ile park sensörü hatasının defalarca servise rağmen çözülmemesi (19 şikâyet), tavan kenarlarında paslanma ve boya kabarması (PPF kaplı araçta garanti reddi) ve gerçek menzilin 220-270 km olması; Ekşi Sözlük'te ses yalıtımının zayıflığı, rüzgâr sesi ve şarj sırasında pil ısısının kabine verilmesi nedeniyle cam buğulanması (bunun için çıkarılan güncelleme sorunu tam çözmemiş); bir kullanıcı yorumunda tavan cam kenarı gıcırtısı silikon spreyle azalmış. SpeakEV'de Atto 3 için gıcırtı / cam tavan kaydı çıkmadı. Tek site ve tekil kayıt; 12V akü kaydı motor satırında. |
+| 1 | Atto 3 | 2023- | Elektrik (60,4 kWh) | ✓ 5 sorun — 33. aşamada tek motorlu olduğu için motor kaydı model geneli kayıtla birleştirildi. |
+| 1 | Atto 3 | 2023- | Tüm motorlar (model geneli) | ✓ 5 sorun — 33. aşamada araştırıldı (5 sorun). Eklenmeyenler: tavanda ve panellerde pas (CleanTechnica birkaç Avustralya ve Yeni Zelanda örneği aktarıyor, çoğu sahip pas olmadığını yazıyor; Auto Express kapsamı belirsiz diyor), çukurda amortisörün vurması ve ses (DonanımHaber ve Şikâyetvar'da tekil), park sensörü hatası, ses yalıtımı. |
 | 2 | Dolphin / Seal / Seal U / Sealion 7 | 2024- | Elektrik | – eklenmedi: Şikâyetvar'da şarj kapağının açılmaması, ani şarj düşüşü, uygulama ve dijital anahtar sorunları tekil; ikinci site yok. Faz 6'da Seal U (elektrikli), Sealion 7 ve Atto 2 de arandı: şarj yüzde 25'teyken uyarısız durma, güç kaybı uyarısı, gerçek menzil ve batarya soğutma radyatörü garanti reddi tekil; Atto 2 için kayıt çıkmadı. 12V akü sorunu Atto 3 kaydında. |
 | 2 | Seal U DM-i | 2023- | 1.5 DM-i plug-in hibrit | – eklenmedi: Faz 14'te arandı: Şikâyetvar'da şarj ünitesi %25 görünürken aracın uyarısız durması, 25.000 km'de benzinli motorun devreye girmemesi ve motor arıza lambası, pil arızasıyla yolda kalma (onarım haftalarca sürmüş), şarj kablosu takılıyken vitese geçilememesi, bagaj tablasının kırılması, mobil uygulama bağlantısı ve parça bekleme tekil ya da servis süreçlerine ilişkin; ikinci bağımsız site yok. |
 

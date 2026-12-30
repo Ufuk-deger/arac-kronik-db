@@ -4130,9 +4130,10 @@
           "Atto 3"
         ],
         "motor": [
-          "Elektrik"
+          "Tüm motorlar"
         ]
-      }
+      },
+      "not": "33. aşamada tek motorlu olduğu için motor kaydı model geneli kayıtla birleştirildi."
     },
     {
       "marka": "MG",
@@ -12342,7 +12343,7 @@
       "model": "Atto 3",
       "yillar": "2023-",
       "motor": "Tüm motorlar (model geneli)",
-      "kademe": 2,
+      "kademe": 1,
       "eslesme": {
         "model": [
           "Atto 3"
@@ -12351,8 +12352,7 @@
           "Tüm motorlar"
         ]
       },
-      "not": "Şikâyetvar'da infotainment ekranının kendiliğinden yeniden başlaması ve klimanın kendiliğinden açılması, amortisör sesi ile park sensörü hatasının defalarca servise rağmen çözülmemesi (19 şikâyet), tavan kenarlarında paslanma ve boya kabarması (PPF kaplı araçta garanti reddi) ve gerçek menzilin 220-270 km olması; Ekşi Sözlük'te ses yalıtımının zayıflığı, rüzgâr sesi ve şarj sırasında pil ısısının kabine verilmesi nedeniyle cam buğulanması (bunun için çıkarılan güncelleme sorunu tam çözmemiş); bir kullanıcı yorumunda tavan cam kenarı gıcırtısı silikon spreyle azalmış. SpeakEV'de Atto 3 için gıcırtı / cam tavan kaydı çıkmadı. Tek site ve tekil kayıt; 12V akü kaydı motor satırında.",
-      "sonuc": "yetersiz-kanit"
+      "not": "33. aşamada araştırıldı (5 sorun). Eklenmeyenler: tavanda ve panellerde pas (CleanTechnica birkaç Avustralya ve Yeni Zelanda örneği aktarıyor, çoğu sahip pas olmadığını yazıyor; Auto Express kapsamı belirsiz diyor), çukurda amortisörün vurması ve ses (DonanımHaber ve Şikâyetvar'da tekil), park sensörü hatası, ses yalıtımı."
     },
     {
       "marka": "MG",

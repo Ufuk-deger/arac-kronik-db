@@ -8833,42 +8833,100 @@
     {
       "marka": "BYD",
       "model": "Atto 3 (2023-)",
-      "motor": "Elektrik (60,4 kWh, 150 kW)",
+      "motor": "Tüm motorlar (model geneli)",
       "uretim_yillari": {
         "baslangic": 2023,
         "bitis": null
       },
       "kronik_sorunlar": [
         {
-          "sorun_adi": "12V akü arızası, 'güç sistemi arızası' uyarısı",
+          "sorun_adi": "12V akü erken bitiyor, araç çalışmıyor",
           "etkilenen_parca": "12V yardımcı akü",
-          "belirtiler": "Araç aniden çalışmaz ya da 'güç sistemi arızası' uyarısı verir. Park halinde batarya günde %10'a varan şarj kaybeder. Araç çekiciyle servise gider.",
-          "tahmini_km_araligi": "10.000 - 50.000 km",
+          "belirtiler": "Büyük batarya doluyken bile araç açılmaz, bazen 'güç sistemi arızası' uyarısı verir. Park halindeyken şarj hızla düşebilir. Akü genelde 1,5-2,5 yılda değişim ister.",
           "risk_seviyesi": "Orta",
           "detay": {
-            "neden": "Kaynaklarda kök neden açıklanmıyor. Bir SpeakEV konusunda 2 yaşındaki bir Atto 3'te park halinde yüksek şarj kaybı yaşandığı, bayinin 12V aküyü suçlayıp yeni akü sipariş ettiği, diğer üyelerin ise klima gibi bir yükün açık kalmış olabileceğini sorguladığı yazılıyor. Aynı forumda bir üye çekiş bataryasının şarjı yaklaşık %34'ün altındaysa 12V akü bakım sisteminin çalışmadığını yazıyor (doğrulanmadı).",
-            "teshis": "Malay Mail'de bir Atto 3 sahibi otoyolda aracın aniden frenleyip 'Power System Failure' uyarısı verdiğini ve tekrar çalışmadığını, serviste 12V akünün düşük gerilim nedeniyle değişmesi gerektiğinin söylendiğini anlatıyor (Malezya, 2025; araç 20.000 km'yi aşmış). Şikâyetvar'da bir kullanıcı aracın çalışmayınca kaskodan çekiciyle servise götürüldüğünü, serviste akünün bozulduğunun söylendiğini yazıyor. Şikâyetlerin çoğunda kilometre yok; aralık kaba tahmindir.",
+            "neden": "Auto Express ikinci el rehberinde 12 volt akünün erken bitebildiğini yazıyor. Zecar ortalama ömrü 18-24 ay olarak veriyor. Kök neden açıklanmıyor.",
+            "teshis": "SpeakEV'de yaklaşık 30 aylık bir Atto 3 park halinde saatte 0,5 kWh kaybetmiş, bayi 12V aküyü suçlayıp yenisini sipariş etmiş. Şikâyetvar'da bir sahip iki yıllık akü garantisi bittikten birkaç ay sonra aracın yolda çalışmadığını yazıyor. Şikâyetlerde kilometre yok, bu yüzden aralık yazılmadı.",
             "cozum": "12V akü değişimi. Şikâyetvar'da bayinin genel ve akü garantisini 2 yıl olarak söylediği, bir serviste ölçüm yapılmadan akünün 'aşırı şarjdan yandığı' gerekçesiyle garanti dışı ücretli değişim önerildiği anlatılıyor. SpeakEV'de 12V aküyü izlemek ve gerekirse periyodik şarj etmek öneriliyor.",
-            "maliyet": "Şikâyetvar'da bir kullanıcı 12 voltluk akü arızası için 7.863 TL ödediğini yazıyor (tarih belirsiz; güncel fiyat olarak okumayın). Malezya'daki sahibe değişim için RM418 (2025) söylenmiş."
+            "maliyet": "Şikâyetvar'da bir kullanıcı 12 voltluk akü arızası için 7.863 TL ödediğini yazıyor (tarih belirsiz; güncel fiyat olarak okumayın).",
+            "onlem": "Almadan önce 12V akünün yaşını sorun ve ölçtürün."
           },
           "kaynaklar": [
             "https://www.sikayetvar.com/byd/byd-atto-3-aracta-garanti-disi-klima-ve-aku-problemleri-nedeniyle-magduriyet",
             "https://www.sikayetvar.com/byd-atto-3",
             "https://www.sikayetvar.com/byd/garanti",
             "https://www.sikayetvar.com/byd/byd-atto-3-aracimin-arizasi-giderilemiyor-satis-sonrasi-hizmet-yetersiz",
-            "https://www.malaymail.com/news/tech-gadgets/2025/05/06/power-system-failure-byd-atto-3-owner-claims-wheels-locked-on-cheras-kajang-highway-without-warning/175778",
-            "https://www.speakev.com/threads/atto3-losing-charge-when-left-parked-up.193592/"
+            "https://www.speakev.com/threads/atto3-losing-charge-when-left-parked-up.193592/",
+            "https://www.autoexpress.co.uk/byd/atto-3/371075/used-byd-atto-3-mk1-2023-date-buyers-guide-lots-including-price",
+            "https://zecar.com/resources/common-byd-atto-3-problems"
           ]
         },
         {
-          "sorun_adi": "Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
-          "etkilenen_parca": "Adaptif hız sabitleyici ve sürüş destek sistemleri",
-          "belirtiler": "Euro NCAP'in 2024'te yaptığı sürüş destek testinde adaptif hız sabitleyici çarpışmayı önleyemedi.",
-          "risk_seviyesi": "Yüksek",
+          "sorun_adi": "Kışın ve otoyolda menzil belirgin düşüyor",
+          "etkilenen_parca": "Çekiş bataryası ve kabin ısıtması",
+          "belirtiler": "Katalogdaki 420 km soğukta 290 km'ye, soğuk havada otoyolda 235-250 km'ye iner. Şehir içinde sakin kullanımda menzil belirgin biçimde uzar.",
+          "risk_seviyesi": "Orta",
           "detay": {
-            "neden": "And Çetin'in 'Çarpışma testleri rehberi ve en riskli otomobiller' yazısında bu aracın / sistemin sorunları arasında sayılıyor. Yazıya göre model 2022'deki ilk testten (o dönem destek sistemleri yalnızca mevcudiyet açısından değerlendiriliyordu) 5 yıldızla ayrılmıştı; 2024'te yeniden test edildiğinde kurum, adaptif hız sabitleyicisi kazaya sebebiyet verdiği için Atto 3'ü 'tavsiye etmediklerini' belirtti."
+            "neden": "Soğukta batarya verimi düşer, kabin ısıtması da tüketimi artırır. Bu bir arıza değil, aracın kullanım özelliği.",
+            "teshis": "AutoGids kış testinde 22,6 kWh/100 km ve 290 km ölçtü (vaat edilenin %69'u). EV Database -10°C için otoyolda 235, karma kullanımda 280 km hesaplıyor. DonanımHaber'de bir sahip 120 km/s ortalamayla kışın 250, yazın 280-300 km gittiğini, bir başkası şehir içinde 450 km'yi geçtiğini yazıyor.",
+            "onlem": "Uzun yol yapacaksanız deneme sürüşünde otoyol tüketimine bakın ve şarj duraklarını 200-220 km'ye göre planlayın."
           },
           "kaynaklar": [
+            "https://www.autogids.be/autonieuws/dossier/byd-atto3-rijbereik.html",
+            "https://ev-database.org/car/1782/BYD-ATTO-3",
+            "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-110",
+            "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-51",
+            "https://www.sikayetvar.com/en/byd-auto-us/byd-atto-3-gets-far-less-range-than-advertised"
+          ]
+        },
+        {
+          "sorun_adi": "Camlar sık buğulanıyor",
+          "etkilenen_parca": "Klima ve havalandırma kontrolü",
+          "belirtiler": "Ön cam sürüşte ve şarj sırasında buğulanır. Klima kendiliğinden iç havayı döndürmeye geçtiğinde artar. Dış hava seçilince ve yazılım güncellenince azalır.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "DonanımHaber'de sahipler sistemin seçilen dış hava ayarını koruyamayıp iç havaya döndüğünü yazıyor. Zecar, araç kilitliyken görülen yoğun buğulanmayı klima sistemine bağlıyor.",
+            "teshis": "DonanımHaber başlığında en az üç ayrı sayfada konu ediliyor. Auto Express de ikinci el rehberinde buğulanan camları ve gürültülü klimayı sayıyor.",
+            "cozum": "Zecar'a göre v1.6 A yazılımı kilitliyken buğulanmayı gideriyor. Ekşi Sözlük'te bir kullanıcı güncellemenin tam çözmediğini yazıyor.",
+            "onlem": "Deneme sürüşünde klimayı dış havada çalıştırın, ayarın değişip değişmediğine bakın."
+          },
+          "kaynaklar": [
+            "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-19",
+            "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-20",
+            "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-30",
+            "https://zecar.com/resources/common-byd-atto-3-problems",
+            "https://www.autoexpress.co.uk/byd/atto-3/371075/used-byd-atto-3-mk1-2023-date-buyers-guide-lots-including-price",
+            "https://eksisozluk.com/entry/160361608"
+          ]
+        },
+        {
+          "sorun_adi": "Multimedya ekranı kendiliğinden yeniden başlıyor",
+          "etkilenen_parca": "Döner multimedya ekranı ve yazılımı",
+          "belirtiler": "Ekran art arda kapanıp yeniden açılır, CarPlay bağlanırken de tekrarlayabilir. Çoğu zaman yazılım güncellemesi gerekir.",
+          "risk_seviyesi": "Düşük",
+          "detay": {
+            "neden": "Auto Express, çöken ekranın yazılım güncellemesinin geciktiğini gösterdiğini yazıyor.",
+            "teshis": "Şikâyetvar'da 2024 model bir Atto 3 sahibi ekranın art arda yeniden başladığını, CarPlay bağlanırken de tekrarladığını anlatıyor; servis 15-20 gün içinde güncelleme çıkacağını söylemiş. DonanımHaber'de hiç donma yaşamadığını yazan sahip de var.",
+            "onlem": "Yazılım sürümünün güncel olduğunu ekrandan görün, denerken CarPlay'i bağlayın."
+          },
+          "kaynaklar": [
+            "https://www.sikayetvar.com/en/byd-auto-us/byd-atto-3-has-serious-software-and-electronic-problems",
+            "https://www.autoexpress.co.uk/byd/atto-3/371075/used-byd-atto-3-mk1-2023-date-buyers-guide-lots-including-price"
+          ]
+        },
+        {
+          "sorun_adi": "Sürüş desteği güncellemesiz araçlarda zayıf",
+          "etkilenen_parca": "Adaptif hız sabitleyici ve sürüş destek sistemleri",
+          "belirtiler": "Adaptif hız sabitleyici, öndeki araca ya da motosiklete geç tepki verebilir. Euro NCAP 2024'te bu sistemi 'tavsiye edilmez' buldu. Güncelleme yüklenince not 'orta' oldu, 2025 modelde sistem değişti ve 'iyi' not aldı.",
+          "risk_seviyesi": "Orta",
+          "detay": {
+            "neden": "And Çetin'in 'Çarpışma testleri rehberi ve en riskli otomobiller' yazısında bu aracın / sistemin sorunları arasında sayılıyor. Yazıya göre model 2022'deki ilk testten (o dönem destek sistemleri yalnızca mevcudiyet açısından değerlendiriliyordu) 5 yıldızla ayrılmıştı; 2024'te yeniden test edildiğinde kurum, adaptif hız sabitleyicisi kazaya sebebiyet verdiği için Atto 3'ü 'tavsiye etmediklerini' belirtti.",
+            "teshis": "Euro NCAP 24 Eylül 2025'te yeniden değerlendirdi: güncellenen 2022 model yılı araçlarda sürüş desteği %60, güvenlik yedeği %72 (önceki %55 ve %35). 2025 modelde %67 ve %80.",
+            "cozum": "Uzaktan yazılım güncellemesi. Euro NCAP, 2025 öncesi araçlarda güncellemenin mutlaka yüklenmesini istiyor.",
+            "onlem": "Bayiden sürüş desteği güncellemesinin yüklendiğini teyit edin."
+          },
+          "kaynaklar": [
+            "https://www.euroncap.com/press-media/byd-improves-assisted-driving-system-in-response-to-euro-ncap-s-atto-3-grading/",
             "https://andcetin.com/carpsma-testleri-rehberi-ve-en-riskli-otomobiller-57/",
             "https://wardsauto.com/byd/byd-s-atto-3-sees-its-adaptive-cruise-control-systems-panned-by-euro-ncap",
             "https://news.euroncap.com/safercars/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",

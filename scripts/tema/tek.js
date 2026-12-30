@@ -176,6 +176,33 @@ const SIMGE = {
       for (const y of [-1, 1]) { c.save(); c.translate(y * (ara + 12), -y * ti); cizgi(g, 7); c.fillStyle = '#16244f'; c.beginPath(); c.ellipse(0, 0, 17, 70, 0, 0, 2 * PI); c.fill(); c.stroke(); cizgi(i ? r : '#9fd0ff', 7); c.beginPath(); c.ellipse(0, 0, 9, 50, 0, 0, 2 * PI); c.stroke(); c.restore(); }
       if (i) for (const y of [-1, 1]) for (const k of [0, 1]) { c.save(); c.globalAlpha *= .3 + .7 * Math.abs(Math.sin(d * 10 - k)); cizgi(r, 6); c.beginPath(); const m = y > 0 ? 0 : PI; c.arc(y * 26, 0, 56 + k * 16, m - .42, m + .42); c.stroke(); c.restore(); }
     } else { const a = .35 * Math.exp(-d * 2.2) * Math.sin(d * 16); c.save(); c.shadowColor = r; c.shadowBlur = 14; cizgi(r, 7); c.save(); c.translate(-26, 10); disli(56, 10, a); c.restore(); c.save(); c.translate(50, -34); disli(38, 7, -a * 1.4 + .3); c.restore(); c.restore(); const u = yayli((d - .15) * 1.5); c.save(); c.translate(58, 46); c.scale(u, u); cizgi('#0a1230', 12); c.fillStyle = r; const P = new Path2D('M0 -32 L34 28 H-34 Z'); c.stroke(P); cizgi(r, 7); c.fill(P); c.stroke(P); c.fillStyle = '#0a1230'; c.fillRect(-4, -12, 8, 22); c.fillRect(-4, 15, 8, 8); c.restore(); }
+  },
+  // menzil: dolu batarya çubuğu kar tanesiyle kısalır, sayı katalog değerinden ölçülene iner (q.menzil = [katalog, ölçülen])
+  menzil(r, d, i, D, q) {
+    const [A, B] = q.menzil, u = i ? yum(d / 1.3) : 0, oran = kar(1, B / A, u); cizgi('rgba(223,232,255,.85)', 7); c.beginPath(); c.roundRect(-92, 12, 172, 58, 14); c.stroke(); c.fillRect(84, 30, 10, 22);
+    c.save(); c.beginPath(); c.roundRect(-82, 22, 152, 38, 7); c.clip(); c.fillStyle = 'rgba(223,232,255,.12)'; c.fillRect(-82, 22, 152, 38); c.fillStyle = r; c.fillRect(-82, 22, 152 * oran, 38); const p = ((D * .7) % 1.5) * 210 - 130; c.fillStyle = 'rgba(255,255,255,.22)'; c.beginPath(); c.moveTo(p, 18); c.lineTo(p + 22, 18); c.lineTo(p + 4, 64); c.lineTo(p - 18, 64); c.fill(); c.restore();
+    yazi(50, 900, 'expanded', -1); c.textAlign = 'left'; c.fillStyle = '#fff'; c.fillText(String(Math.round(kar(A, B, u))), i ? -94 : -62, -14);
+    if (i) { const z = yayli(d * 1.4); c.save(); c.translate(68, -32); c.scale(z, z); c.rotate(D * .5); cizgi('#a9d4ff', 5); for (let j = 0; j < 6; j++) { c.rotate(PI / 3); c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -30); c.moveTo(-8, -25); c.lineTo(0, -16); c.lineTo(8, -25); c.stroke(); } c.restore(); }
+  },
+  // takip: öndeki araca yaklaşırken radar dalgası; güncellemesizde mesafe erir, sonunda güncelleme oku
+  takip(r, d, i, D) {
+    const g = 'rgba(223,232,255,.85)', oto = (x, y, s, k0) => { c.save(); c.translate(x, y); c.scale(s, s); cizgi(k0, 7 / s); c.beginPath(); c.roundRect(-34, -14, 68, 34, 9); c.stroke(); c.beginPath(); c.moveTo(-24, -14); c.lineTo(-16, -36); c.lineTo(16, -36); c.lineTo(24, -14); c.stroke(); c.fillRect(-27, -4, 13, 8); c.fillRect(14, -4, 13, 8); c.restore(); };
+    if (i < 2) {
+      const u = i ? cikis(d / 1.5) : .06 * Math.sin(D * 2), ak = D * 1.4; c.save(); c.globalAlpha *= .7; cizgi(g, 6); c.beginPath(); c.moveTo(-96, 74); c.lineTo(-34, -66); c.moveTo(96, 74); c.lineTo(34, -66); c.stroke(); c.restore();
+      oto(0, kar(-38, -6, u), kar(.62, 1.25, u), i ? r : g);
+      for (let k = 0; k < 3; k++) { const z = i ? .35 + .65 * Math.abs(Math.sin(d * 7 - k)) : (ak + k / 3) % 1; c.save(); c.globalAlpha *= i ? z : Math.sin(z * PI); cizgi(i ? r : '#7fd0ff', 6); c.beginPath(); const y = i ? 78 - k * 15 : 78 - 70 * z, b = i ? 40 - k * 9 : 44 - 26 * z; if (!i || y > 40) { c.moveTo(-b, y); c.quadraticCurveTo(0, y - 13, b, y); c.stroke(); } c.restore(); }
+    } else { const a = D * 1.6; cizgi(r, 9); c.save(); c.rotate(a); for (const k of [0, PI]) { c.beginPath(); c.arc(0, 0, 64, k + .25, k + PI - .45); c.stroke(); c.save(); c.rotate(k + PI - .45); c.beginPath(); c.moveTo(48, -8); c.lineTo(64, 12); c.lineTo(80, -8); c.stroke(); c.restore(); } c.restore(); const y = 5 * Math.sin(d * 4); cizgi('#fff', 10); c.beginPath(); c.moveTo(0, -28 + y); c.lineTo(0, 20 + y); c.moveTo(-19, 3 + y); c.lineTo(0, 22 + y); c.lineTo(19, 3 + y); c.stroke(); }
+  },
+  // buğu: ön cam alttan buğulanır, damlalar süzülür; dış hava gelince ortadan açılır
+  bugu(r, d, i, D) {
+    const P = new Path2D('M-62 -54 Q0 -68 62 -54 L96 48 Q0 66 -96 48 Z'), g = 'rgba(223,232,255,.85)'; c.save(); c.clip(P); c.fillStyle = 'rgba(120,170,255,.14)'; c.fillRect(-100, -70, 200, 140); cizgi('rgba(255,255,255,.28)', 5); c.beginPath(); c.moveTo(-30, 60); c.lineTo(-6, -12); c.lineTo(6, -12); c.lineTo(30, 60); c.stroke();
+    const dol = i ? (i > 1 ? 1 : cikis(d / 1.3)) : 0, ac = i > 1 ? yum(d / 1.6) : 0;
+    if (dol) {
+      const h = kar(70, -76, dol), G = c.createLinearGradient(0, h - 34, 0, h + 34); G.addColorStop(0, 'rgba(232,240,255,0)'); G.addColorStop(1, 'rgba(232,240,255,.8)'); c.save(); if (ac) { c.beginPath(); c.rect(-120, -90, 240, 180); c.ellipse(0, 62, 118 * ac, 118 * ac, 0, 0, 2 * PI); c.clip('evenodd'); } c.fillStyle = G; c.fillRect(-110, -80, 220, 160);
+      c.strokeStyle = 'rgba(40,70,140,.6)'; c.lineWidth = 4; for (const [x, f] of [[-58, 0], [-24, .4], [18, .7], [52, .2]]) { const z = (d * .32 + f) % 1; c.globalAlpha = Math.sin(z * PI) * dol; c.beginPath(); c.moveTo(x, -44 + 60 * z); c.lineTo(x + 2, -24 + 78 * z); c.stroke(); } c.restore();
+    }
+    c.restore(); cizgi(i === 1 ? r : g, 7); c.stroke(P);
+    if (i > 1) for (const x of [-44, 0, 44]) { const z = (d * 1.1 + (x + 44) / 150) % 1; c.save(); c.globalAlpha *= Math.sin(z * PI); cizgi('#7fe3a8', 7); const y = 84 - 34 * z; c.beginPath(); c.moveTo(x, y + 16); c.lineTo(x, y - 8); c.moveTo(x - 10, y + 2); c.lineTo(x, y - 9); c.lineTo(x + 10, y + 2); c.stroke(); c.restore(); }
   }
 };
 

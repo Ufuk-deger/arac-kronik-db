@@ -1417,17 +1417,17 @@
    "not": "Şikâyetvar'da 'BMW G20 rear pads issue' başlıklı G20 arka balata şikâyeti; sayfa okunamadı, balataların kaç km'de bittiği doğrulanmadı."
   },
   {
-   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Sürüş desteği güncellemesiz araçlarda zayıf",
    "url": "https://wardsauto.com/byd/byd-s-atto-3-sees-its-adaptive-cruise-control-systems-panned-by-euro-ncap",
    "not": "Euro NCAP'in 2024 otoyol sürüş desteği değerlendirmesinde BYD Atto 3'ün adaptif hız sabitleyicisine ilk kez 'Not Recommended' notu verdiğini, aracın çarpışmadan yalnızca bazı senaryolarda kaçındığını ve 2022'deki 5 yıldızın bu sistemleri kapsamadığını yazıyor."
   },
   {
-   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Sürüş desteği güncellemesiz araçlarda zayıf",
    "url": "https://news.euroncap.com/safercars/byd-atto-3---euro-ncap-2024-assisted-driving-results---not-recommended-grading/s/97723ea6-7b1b-4798-b231-9e667d0d67f4",
    "not": "Euro NCAP'in kendi haber odası sayfası: 'BYD ATTO 3 - Euro NCAP 2024 Assisted Driving Results - Not Recommended grading' (sayfa açılamadı, başlıktan doğrulandı)."
   },
   {
-   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Sürüş desteği güncellemesiz araçlarda zayıf",
    "url": "https://electrek.co/2024/11/04/byd-atto-3-driver-assist-absolutely-bombs-safety-tests/",
    "not": "Electrek'in Kasım 2024 haberi: 'BYD Atto 3 driver assist absolutely bombs safety tests' (sayfa açılamadı, başlıktan doğrulandı)."
   },
@@ -4995,6 +4995,61 @@
    "sorun": "aile vag-1-6-tdi-egr-dpf / egr-dpf :: EGR valfi ve DPF tıkanması",
    "url": "https://onderoto.com.tr/skoda-octavia-ve-seat-leon-kronik-sorunlari/",
    "not": "Sayfa okundu: Octavia ve Leon 1.6 TDI'da EGR valfi tıkanması anılıyor; DPF'den söz etmiyor."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: 12V akü erken bitiyor, araç çalışmıyor",
+   "url": "https://www.autoexpress.co.uk/byd/atto-3/371075/used-byd-atto-3-mk1-2023-date-buyers-guide-lots-including-price",
+   "not": "Sayfa okundu: 12 volt akü erken bitebiliyor, İngiltere dışında daha sık; araç çalışmazsa yeni akü çözebilir."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: 12V akü erken bitiyor, araç çalışmıyor",
+   "url": "https://zecar.com/resources/common-byd-atto-3-problems",
+   "not": "Sayfa okundu: 12V akü ortalama 18-24 ay dayanıyor; tamamen boşalan akü ve kendiliğinden açılan radyo da bildirilmiş."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Kışın ve otoyolda menzil belirgin düşüyor",
+   "url": "https://www.autogids.be/autonieuws/dossier/byd-atto3-rijbereik.html",
+   "not": "Sayfa okundu: soğuk havada 22,6 kWh/100 km, 290 km; WLTP 420 km'nin %69'u."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Kışın ve otoyolda menzil belirgin düşüyor",
+   "url": "https://ev-database.org/car/1782/BYD-ATTO-3",
+   "not": "Sayfa okundu: -10°C'de otoyol 235 km, karma 280 km; ılıman havada otoyol 300, karma 380 km."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Kışın ve otoyolda menzil belirgin düşüyor",
+   "url": "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-110",
+   "not": "Sayfa okundu: 120 km/s ortalamayla kışın 250, yazın 280-300 km; başka bir sahip şehir içinde 450 km üstü."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Camlar sık buğulanıyor",
+   "url": "https://forum.donanimhaber.com/byd-atto-3-alicilari-ve-kullanicilari--156976665-19",
+   "not": "Sayfa okundu: 'camların sürekli buğu yapması' ve dış hava ayarının kendiliğinden iç havaya dönmesi."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Camlar sık buğulanıyor",
+   "url": "https://zecar.com/resources/common-byd-atto-3-problems",
+   "not": "Sayfa okundu: kilitliyken yoğun buğulanma, v1.6 A güncellemesiyle giderilmiş görünüyor."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Camlar sık buğulanıyor",
+   "url": "https://www.autoexpress.co.uk/byd/atto-3/371075/used-byd-atto-3-mk1-2023-date-buyers-guide-lots-including-price",
+   "not": "Sayfa okundu: gürültülü klima ve buğulanan camlar 'diğer aksaklıklar' arasında."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Multimedya ekranı kendiliğinden yeniden başlıyor",
+   "url": "https://www.autoexpress.co.uk/byd/atto-3/371075/used-byd-atto-3-mk1-2023-date-buyers-guide-lots-including-price",
+   "not": "Sayfa okundu: çöken multimedya, yazılım güncellemesinin geciktiğini gösteriyor."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Multimedya ekranı kendiliğinden yeniden başlıyor",
+   "url": "https://www.sikayetvar.com/en/byd-auto-us/byd-atto-3-has-serious-software-and-electronic-problems",
+   "not": "Arama özetinden: 2024 model, ekran art arda yeniden başlıyor; servis güncelleme bekletmiş."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: Sürüş desteği güncellemesiz araçlarda zayıf",
+   "url": "https://www.euroncap.com/press-media/byd-improves-assisted-driving-system-in-response-to-euro-ncap-s-atto-3-grading/",
+   "not": "Sayfa okundu: güncelleme sonrası 'Moderate' (%60 / %72), 2025 model 'Good' (%67 / %80)."
   }
  ],
  "celiskiler": [
@@ -5317,10 +5372,6 @@
   {
    "sorun": "BMW | 3 Serisi (G20, 2019-) | Tüm motorlar (model geneli) :: Diferansiyel uğultusu, arka balatalar erken bitiyor",
    "celiski": "Bimmerpost G20 diferansiyel başlıkları (M340i) uğultudan çok düşük hızda 'klonk' sesi ve diferansiyel kapağı havalandırma kaçağı anlatıyor; NHTSA SIB 26 04 22'deki soğukta uğultu G20 PHEV (330e) kardan orta yatağına bağlanıyor, diferansiyele değil."
-  },
-  {
-   "sorun": "BYD | Atto 3 (2023-) | Elektrik (60,4 kWh, 150 kW) :: Adaptif hız sabitleyici güvenilir değil (Euro NCAP)",
-   "celiski": "Euro NCAP sonradan 'BYD improves Assisted Driving system in response to Euro NCAP's ATTO 3 grading' başlıklı bir yazı yayınlamış (https://www.euroncap.com/press-media/byd-improves-assisted-driving-system-in-response-to-euro-ncap-s-atto-3-grading/); BYD'nin yazılımı güncellediği ve notun değişmiş olabileceği doğrulanmalı (sayfa açılamadı)."
   },
   {
    "sorun": "BMW | 5 Serisi (G30, 2017-2023) | Tüm motorlar (model geneli) :: 120-140 km/s arasında titreşim",
@@ -6117,6 +6168,10 @@
   {
    "sorun": "KGM SsangYong | Torres EVX (2023-) | Tüm motorlar (model geneli) :: Elektronik arıza uyarıları, araç hareket etmiyor",
    "celiski": "Kore kaynakları 2023 sonundaki ilk teslimatlara ait. The Drive Korea ve Clien aynı kulüp listesini kullanıyor, bağımsız site sayısı bir eksik düşünülmeli."
+  },
+  {
+   "sorun": "BYD | Atto 3 (2023-) | Tüm motorlar (model geneli) :: 12V akü erken bitiyor, araç çalışmıyor",
+   "celiski": "Malay Mail'in 2025'te aktardığı otoyolda ani durma olayı bu kayıttan çıkarıldı: arama özetine göre araç sahibi sonradan nedenin 12V akü olmadığını açıkladı (SoyaCincau, sayfa 403 verdi)."
   }
  ]
 }
