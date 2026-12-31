@@ -61,7 +61,7 @@ function satir(b, s, i, t, bit, k0) {
 
   if (b.tur === 'boyut') {
     const a2 = an(s, '1') + .3, v2 = yum((t - a2) / .55), h = [0, 1].map(j => b.deger[j][i]), w1 = en * h[0] / b.olcek, w2 = en * h[1] / b.olcek, w = kar(w1 * u, w2, v2);
-    if (v2 < 1) rakam(say(b.yaz[0][i], u), 'm', cikis((t - a) / .3) * (1 - sik(v2 * 2)), b.alt[0]); if (v2 > 0) rakam(b.yaz[1][i], 'm', sik(v2 * 2 - 1), b.alt[1]);
+    if (v2 < 1) rakam(say(b.yaz[0][i], u), 'cm', cikis((t - a) / .3) * (1 - sik(v2 * 2)), b.alt[0]); if (v2 > 0) rakam(b.yaz[1][i], 'cm', sik(v2 * 2 - 1), b.alt[1]);
     serit(Y); if (w > 4) { c.save(); c.fillStyle = r; c.beginPath(); c.roundRect(x0, Y, w, 28, [0, 6, 6, 0]); c.fill(); c.clip(); c.fillStyle = 'rgba(4,11,38,.55)'; for (let j = 1; j < b.olcek * 10; j++) c.fillRect(x0 + en * j / (b.olcek * 10) - 1, Y, 2, j % 10 === 0 ? 28 : j % 5 === 0 ? 18 : 10); c.restore(); }   // şerit metre
     if (u > 0 && u < .99) isik(x0 + w, Y + 14, 60);
     [[1, 0, 'u'], [0, 1, 'a']].forEach(([ar, faz, im]) => { if (ar !== i) return; const m = an(s, im), g2 = yayli((t - m) * 1.5) * (faz ? 1 : 1 - sik(v2 * 3)); if (g2 <= 0) return; const kis = en * b.deger[faz][1 - i] / b.olcek, uz = en * b.deger[faz][i] / b.olcek; c.save(); c.globalAlpha = z * sik(g2 * 2); c.fillStyle = R.vurgu; c.fillRect(x0 + kis, Y - 6, uz - kis, 40); isik((x0 * 2 + kis + uz) / 2, Y + 14, 70, .5); etiket(b.fark[faz], q.yx - 2, y - 80, g2, {boy: 40}); c.restore(); });
@@ -93,7 +93,7 @@ function satir(b, s, i, t, bit, k0) {
 /** İki rakam da söylenince öndeki aracın yanında ya da iki aracın arasında beliren rozet */
 function rozet(b, s, t, bit) {
   const a = b.basabas && b.tur === 'malzeme' ? an(s, 'p') + .8 : rozetAni(s), g = yayli((t - a) * 1.5), z = 1 - yum((t - bit + .5) / .26); if (g <= 0 || z <= 0 || (b.onde == null && !b.basabas)) return; c.save(); c.globalAlpha = z;
-  if (b.basabas) etiket('Başa baş', W / 2, 852, g, {boy: 44, hiza: 'center'}); else { const q = SATIR[b.onde]; etiket('Önde', q.yx - 4, q.y + 72 - 78, g, {boy: 33, tik: true}); } c.restore();
+  if (b.basabas) etiket(b.rozet || 'Başa baş', W / 2, 852, g, {boy: 44, hiza: 'center'}); else { const q = SATIR[b.onde]; etiket('Önde', q.yx - 4, q.y + 72 - 78, g, {boy: 33, tik: true}); } c.restore();
 }
 function notlar(b, s, t, bit) {
   const z = 1 - yum((t - bit + .5) / .26), l = b.not ?? []; if (z <= 0 || t < S[s].bas) return; c.save(); c.textAlign = 'center'; const y0 = b.tur === 'yol' || b.tur === 'gercek' ? 1340 : 1322;

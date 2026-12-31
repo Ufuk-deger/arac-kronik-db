@@ -29,6 +29,8 @@ def denetle(b):
             raise SystemExit(f"Öndeki araç ya da ölçek yanlış: {b['baslik']}")
     if b.get("basabas") and abs(b["deger"][0] - b["deger"][1]) > .03 * max(b["deger"]):
         raise SystemExit(f"Fark başa baş denecek kadar küçük değil: {b['baslik']}")
+    if "rozet" in b and b["rozet"] != f"{abs(b['deger'][0] - b['deger'][1])} {b['birim']} fark":
+        raise SystemExit(f"Rozetteki fark yanlış: {b['rozet']}")
     for i, f in enumerate(b["fark"] if b["tur"] == "gercek" else []):   # fabrika menzilinden kayıp
         if f != f"%{round(100 * (1 - b['deger'][i] / b['fabrika'][i]))} az":
             raise SystemExit(f"Yüzde yanlış: {f}")

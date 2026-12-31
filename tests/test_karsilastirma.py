@@ -40,6 +40,11 @@ class Karsilastirma(unittest.TestCase):
                 if b["tur"] == "boyut":
                     for (x, y), f in zip(b["deger"], b["fark"]):
                         self.assertEqual(f, f"+{round(100 * abs(x - y))} cm")
+                    for cift, yazi in zip(b["deger"], b["yaz"]):   # metre -> santim çevrimi
+                        self.assertEqual([str(int(1000 * x + 5.001) // 10) for x in cift], yazi)
+                        for x in yazi:
+                            self.assertIn(f"{x} cm", b["liste"])
+                            self.assertIn(f"{x} cm", json.dumps(b["tablo"]))
             self.assertLessEqual(len(d["hashtag"]) + 1, 5, "YouTube metnindeki #shorts ile birlikte en çok 5")
             self.assertNotIn("dur", [q[0].lower().strip(".,!?") for c in d["cumleler"] for q in ik.bol(c)])
             belge = (KOK / "data" / "video_foto" / "tek" / "BENIOKU.md").read_text(encoding="utf-8")

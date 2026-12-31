@@ -471,7 +471,8 @@ python3 scripts/karsilastirma.py togg-t10x-torres-evx                        # v
 - **Kullanıcının gönderdiği araç resmi olduğu gibi kullanılır**, yeniden çizilmez ya da boyanmaz.
 - **Testi yapan kanalın adı videoda ve metinde geçmez (kullanıcı kararı).** Testi biz yapmışız gibi de gösterilmez: ekranda ve açıklamada "bağımsız test" yazar.
 - Sonucu etkileyen koşul ekranda durur (batarya boyutu, ayrı testler, sıcaklık). Ölçüler aynı yöntemle alınmış olmalı: Torres'in 839 litresi tavana kadardır, Togg'un 441 litresiyle 703 litre karşılaştırılır.
-- Farkı %3'ün altında kalan ölçümde kazanan ilan edilmez, "Başa baş" yazar.
+- Farkı %3'ün altında kalan ölçümde kazanan ilan edilmez. "Neredeyse eşit" gibi yorum da yapılmaz (kullanıcı kararı); fark olduğu gibi söylenir: "Aradaki fark 1 desibel".
+- Uzunluklar ekranda ve metinde santim yazılır ki fark doğrudan çıkarılabilsin (289 cm ile 268 cm: 21 cm).
 - Tek başına söylenen "Togg" seste "took" gibi çıkabiliyor; ekli hâli ("Togg'da") temizdir. "Togg'un" ise "tugun" okunuyor, kullanılmaz.
 
 ### Kısa videolar: araç + motor başına (Reels / Shorts)
