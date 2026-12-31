@@ -455,20 +455,24 @@ python3 scripts/tek_arac.py golf-8-1-5-etsi                       # video ve pay
 
 Sorun listesi ve metin çizimden önce kullanıcıya gösterilir, onaydan sonra çizilir. Fotoğraflar `data/video_foto/tek/` altında, yazarı ve lisansıyla durur.
 
-### Karşılaştırma videoları: iki araç, beş başlık
+### Karşılaştırma videoları: iki araç, hareketli grafikler
 
-`data/video/karsilastirma.json` iki aracı, başlıkları (kış menzili, tüketim, bagaj, garanti, kullanıcı yorumları) ve konuşma metnini tanımlar.
-Her rakamın en az 2 ayrı siteden kaynağı yazılır; öndeki araç rakamdan denetlenir, elle ters yazılırsa üretim durur. Sonda ekran görüntüsü alınacak tablo kalır.
+`data/video/karsilastirma.json` iki aracı, başlıkları ve konuşma metnini tanımlar; her başlığın kendi hareketli grafiği vardır (`scripts/tema/kars.js`):
+şerit metre, bagaj, ses dalgası, artı/eksi kartı, menzil çubuğu ve fabrika menzilinden gerçek teste geri çekilen çubuk.
+Her rakamın araç başına en az 2 ayrı siteden kaynağı yazılır; öndeki araç, farklar ve yüzdeler rakamdan denetlenir, yanlışsa üretim durur.
 
 ```bash
 python3 scripts/karsilastirma.py togg-t10x-torres-evx --kareler 1.8,12,49    # deneme kareleri
 python3 scripts/karsilastirma.py togg-t10x-torres-evx                        # video ve paylaşım metni
 ```
 
+- **Sıra (kullanıcı kararı):** "Togg mu, Torres EVX mi?" diye açılır; boyut, yalıtım, malzeme, sonra kâğıt üstündeki menzil, en sonda gerçek test. Tek bir testin koşulu (ör. -13 °C) ana fikir yapılmaz.
+- **Sorunlara girilmez (kullanıcı kararı):** iki aracın sorun videolarının kanalda olduğu söylenir.
+- **Kullanıcının gönderdiği araç resmi olduğu gibi kullanılır**, yeniden çizilmez ya da boyanmaz.
 - **Testi yapan kanalın adı videoda ve metinde geçmez (kullanıcı kararı).** Testi biz yapmışız gibi de gösterilmez: ekranda ve açıklamada "bağımsız test" yazar.
-- Sonucu etkileyen koşul ekranda durur (batarya boyutu, yolcu sayısı, bagajın tavana kadar ölçülmesi). Araçlar dengeli anlatılır, ikisinin de önde olduğu başlık seçilir.
+- Sonucu etkileyen koşul ekranda durur (batarya boyutu, ayrı testler, sıcaklık). Ölçüler aynı yöntemle alınmış olmalı: Torres'in 839 litresi tavana kadardır, Togg'un 441 litresiyle 703 litre karşılaştırılır.
+- Farkı %3'ün altında kalan ölçümde kazanan ilan edilmez, "Başa baş" yazar.
 - Tek başına söylenen "Togg" seste "took" gibi çıkabiliyor; ekli hâli ("Togg'da") temizdir. "Togg'un" ise "tugun" okunuyor, kullanılmaz.
-- Şarj, uyarı lambası gibi hareketli simgeler `scripts/tema/simge.js` dosyasında, tek araç videolarıyla ortaktır.
 
 ### Kısa videolar: araç + motor başına (Reels / Shorts)
 

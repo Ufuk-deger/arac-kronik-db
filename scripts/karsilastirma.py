@@ -13,21 +13,25 @@ import ikilem as ik
 import tek_arac
 
 KOK = ik.KOK
-ACILIS, ARA, KAPANIS = .4, 1.05, 2.8   # açılıştan sonraki, başlıklar arasındaki ('Önde' rozeti okunsun) ve konuşma bittikten sonraki süre (sn)
+ACILIS, ARA, KAPANIS = .4, .85, 3.2   # açılıştan sonraki, başlıklar arasındaki (rozet okunsun) ve konuşma bittikten sonraki süre (sn)
 
 
 def denetle(b):
     """Kaynağı eksik ya da rakamı tutarsız başlığı durdurur"""
-    if "kayit" in b:
-        b["risk"] = [ik.kayit(k)[1] for k in b["kayit"]]
+    for u in b["kaynaklar"]:
+        if len({ik.alan_adi(x) for x in u}) < 2:
+            raise SystemExit(f"Araç başına en az 2 bağımsız kaynak gerekir: {b['baslik']}")
+    if "deger" not in b:
         return
-    n = len({ik.alan_adi(u) for u in b["kaynaklar"]})
-    if n < 2:
-        raise SystemExit(f"En az 2 bağımsız kaynak gerekir: {b['baslik']}")
-    x, y = b["deger"]
-    ondeki = (0 if x < y else 1) if b.get("az_iyi") else (0 if x > y else 1)
-    if b["onde"] != ondeki or max(x, y) > b["olcek"]:
-        raise SystemExit(f"Öndeki araç ya da ölçek yanlış: {b['baslik']}")
+    for x, y in b["deger"] if b["tur"] == "boyut" else [b["deger"]]:
+        ondeki = b["onde"] if b["tur"] == "boyut" or b.get("basabas") else 0 if x > y else 1
+        if b["onde"] != ondeki or max(x, y) > b["olcek"]:
+            raise SystemExit(f"Öndeki araç ya da ölçek yanlış: {b['baslik']}")
+    if b.get("basabas") and abs(b["deger"][0] - b["deger"][1]) > .03 * max(b["deger"]):
+        raise SystemExit(f"Fark başa baş denecek kadar küçük değil: {b['baslik']}")
+    for i, f in enumerate(b["fark"] if b["tur"] == "gercek" else []):   # fabrika menzilinden kayıp
+        if f != f"%{round(100 * (1 - b['deger'][i] / b['fabrika'][i]))} az":
+            raise SystemExit(f"Yüzde yanlış: {f}")
 
 
 def hazirla(ad):
@@ -36,7 +40,7 @@ def hazirla(ad):
         denetle(b)
     if k := tek_arac.kisaltmalar(d):
         raise SystemExit(f"Seslendirmede kısaltma var: {', '.join(k)}")
-    return ik.seslendir(d, [ACILIS] + [ARA] * (len(d["cumleler"]) - 3) + [.6, KAPANIS])
+    return ik.seslendir(d, [ACILIS] + [ARA] * (len(d["cumleler"]) - 3) + [.35, KAPANIS])
 
 
 def metin(d):
@@ -53,6 +57,7 @@ Açıklama:
 
 {liste}
 
+{d['videoNot']}
 Tüm kronik sorunlar: {adres}
 Instagram: {hesap}
 
@@ -71,6 +76,7 @@ Açıklama:
 
 {d['soru']}
 
+{d['videoNot']}
 Tüm kronik sorunlar: {adres} (bağlantı profilimizde)
 
 {alt}

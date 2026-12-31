@@ -1,87 +1,217 @@
 {
- "_aciklama": "İki aracı test ve üretici rakamlarıyla karşılaştıran videolar (scripts/karsilastirma.py). deger, yaz ve ozet listelerinde ilk değer 1. aracındır. liste: paylaşım metnindeki satır. onde: rakamı daha iyi olan (az_iyi varsa küçük olan). Cümlelerde {ekranda|seste}; [1]/[2] aracı öne çıkarır, [1b]/[2b] rakamını açar.",
+ "_aciklama": "İki aracı üretici ve test rakamlarıyla karşılaştıran videolar (scripts/karsilastirma.py). Listelerde ilk değer 1. aracındır; kaynaklar da araç başına ayrı listedir. tur: boyut, valiz, ses, malzeme, yol, gercek (scripts/tema/kars.js). liste: paylaşım metnindeki satır, tablo: kapanış tablosunun satırları (son sütun öndeki araç). onde: rakamı daha iyi olan, basabas: önde olan yok. Cümlelerde {ekranda|seste}; [1]/[2] aracı öne çıkarır, [1b]/[2b] rakamını açar, [u]/[a] boyut farkları, [e] başa baş rozeti, [i]/[p] malzeme satırları.",
  "togg-t10x-torres-evx": {
   "arac": ["Togg T10X", "Torres EVX"],
-  "renk": ["#ff5a4f", "#f3d9ae"],
+  "renk": ["#3fc4ff", "#f3d9ae"],
   "foto": ["tek/t10x.webp", "tek/torres-evx.webp"],
-  "ust": "Batarya bitene kadar",
-  "baslik": ["Togg mu?", "Torres mi?"],
-  "damga": "-13 °C",
+  "ust": "Elektrikli SUV karşılaştırması",
+  "baslik": ["Togg mu?", "Torres EVX mi?"],
+  "konular": ["Boyut", "Yalıtım", "Malzeme", "Menzil"],
   "bolumler": [
    {
-    "ust": "Erzurum, -13 °C", "baslik": "Kış menzili", "kisa": "Kış menzili", "liste": "Kış menzili (-13 °C): Togg 375 km · Torres 295 km", "tur": "yol", "kar": true,
-    "deger": [375, 295], "yaz": ["375", "295"], "birim": "km", "olcek": 400, "onde": 0, "ozet": ["375 km", "295 km"],
-    "not": ["Bağımsız test · Klima 23 °C · Batarya: 88,5 ve 73,4 kWh"],
+    "baslik": "Boyut",
+    "tur": "boyut",
+    "deger": [
+     [4.599, 4.715],
+     [2.89, 2.68]
+    ],
+    "yaz": [
+     ["4,60", "4,72"],
+     ["2,89", "2,68"]
+    ],
+    "alt": ["uzunluk", "aks mesafesi"],
+    "fark": ["+12 cm", "+21 cm"],
+    "olcek": 5,
+    "onde": null,
+    "liste": "Uzunluk: Togg 4,60 m · Torres 4,72 m / Aks mesafesi: Togg 2,89 m · Torres 2,68 m",
+    "tablo": [
+     ["Uzunluk", "4,60 m", "4,72 m", null],
+     ["Aks mesafesi", "2,89 m", "2,68 m", null]
+    ],
+    "not": ["Üretici verisi"],
     "kaynaklar": [
-     "https://www.log.com.tr/togg-t10f-togg-t10x-tesla-model-y-kgm-torres-evx-kia-ev3-ve-volvo-ex30-ile-erzurumda-menzil-testi-yapildi-video/",
-     "https://www.yuzde100yerli.com/en/togg-models-and-their-competitors-face-a-challenging-winter-test-in-erzurums-harsh-winter-conditions-winter-range-test-results/",
-     "https://www.erzincannet.com/erzincanli-elektrikli-arac-sahiplerine-kis-rehberi-togg-mu-tesla-mi-erzurum-testi-yanitladi",
-     "https://www.araclo.com/blog/erzurum-sogugunda-elektrikli-araclarin-sinavi-6-model-tek-test-8"
+     ["https://www.autobild.de/artikel/togg-t10x-v2-rwd-test-28517857.html", "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327808/"],
+     [
+      "https://dominiccars.sk/test-ssangyong-torres-evx/",
+      "https://www.firmenauto.de/fahrzeuge/pkw/kgm-torres-evx-2025-im-test-elektro-suv-mit-ecken-und-kanten-fuer-den-alltag/",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ssangyong/torres/1generation/333878/",
+      "https://www.autoexpress.co.uk/kgm/torres-evx"
+     ]
     ]
    },
    {
-    "ust": "Kayseri – Sivas", "baslik": "Uzun yol", "kisa": "Uzun yol tüketimi (100 km)", "liste": "Uzun yol tüketimi (100 km): Togg 20 kWh · Torres 22 kWh", "tur": "cubuk", "az_iyi": true,
-    "deger": [20, 22], "yaz": ["20", "22"], "birim": "kWh", "alt": ["100 km'de", "100 km'de"], "olcek": 25, "onde": 0, "ozet": ["20 kWh", "22 kWh"],
-    "not": ["Bağımsız test · Yaklaşık 200 km · Az olan iyi", "Togg'da 2, Torres'te 3 kişi vardı"],
+    "baslik": "Bagaj",
+    "tur": "valiz",
+    "valiz": 40,
+    "deger": [441, 703],
+    "yaz": ["441", "703"],
+    "birim": "litre",
+    "olcek": 720,
+    "onde": 1,
+    "liste": "Bagaj: Togg 441 litre · Torres 703 litre",
+    "tablo": [
+     ["Bagaj", "441 litre", "703 litre", 1]
+    ],
+    "not": ["Üretici verisi · Torres tavana kadar 839 litre"],
     "kaynaklar": [
-     "https://www.donanimhaber.com/14-elektrikli-arac-uzun-yolda-test-edildi-iste-en-az-yakan-model--211795",
-     "https://www.yuzde100yerli.com/lfp-bataryali-togg-t10f-204-kilometre-sonunda-yuzde-61-sarjini-korudu-iste-14-araclik-testin-sonuclari/"
+     [
+      "https://www.autobild.de/artikel/togg-t10x-v2-rwd-test-28517857.html",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/togg/t10x/1generation/327808/",
+      "https://www.auto-motor-und-sport.de/elektroauto/togg-t10x-fahrbericht/"
+     ],
+     [
+      "https://www.firmenauto.de/fahrzeuge/pkw/kgm-torres-evx-2025-im-test-elektro-suv-mit-ecken-und-kanten-fuer-den-alltag/",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ssangyong/torres/1generation/333878/",
+      "https://www.greencarguide.co.uk/car-reviews-and-road-tests/kgm-torres-evx-review/"
+     ]
     ]
    },
    {
-    "baslik": "Bagaj", "kisa": "Bagaj", "liste": "Bagaj: Togg 441 litre · Torres 839 litre", "tur": "valiz", "valiz": 40,
-    "deger": [441, 839], "yaz": ["441", "839"], "birim": "litre", "olcek": 840, "onde": 1, "ozet": ["441 litre", "839 litre"],
-    "not": ["Üretici verisi · Torres'in ölçümü tavana kadar"],
+    "ust": "130 km/s hızda",
+    "baslik": "Yalıtım",
+    "tur": "ses",
+    "deger": [69, 68],
+    "yaz": ["69", "68"],
+    "birim": "dB",
+    "olcek": 80,
+    "onde": null,
+    "basabas": true,
+    "tek_olcum": true,
+    "liste": "Yalıtım (130 km/s'de kabin sesi): Togg 69 dB · Torres 68 dB",
+    "tablo": [
+     ["Kabin sesi", "69 dB", "68 dB", null]
+    ],
+    "not": ["Kabin içi ses · İki ayrı bağımsız testin ölçümü", "Koşullar farklı, birebir kıyas değildir"],
     "kaynaklar": [
-     "https://elektrikliturkiye.com/elektrikli-otomobil-incelemeleri/kgm-torres-evx-incelemesi-byd-batarya-garanti-teknik/",
-     "https://www.araclo.com/blog/togg-t10x-tesla-model-y-kgm-torres-evx-ve-hyundai-ioniq-5-hangisi-neden-alinir"
+     ["https://www.autobild.de/artikel/togg-t10x-v2-rwd-test-28517857.html", "https://www.firmenauto.de/fahrzeuge/pkw/togg-t10x-test-elektro-suv-aus-der-tuerkei-reichweite-preis-fahrbericht/amp/"],
+     ["https://dominiccars.sk/test-ssangyong-torres-evx/", "https://www.electrive.net/2025/07/27/kgm-torres-evx-im-test-exot-mit-licht-und-schatten/"]
     ]
    },
    {
-    "baslik": "Batarya garantisi", "kisa": "Batarya garantisi", "liste": "Batarya garantisi: Togg 8 yıl / 160 bin km · Torres 10 yıl / 1 milyon km", "tur": "cubuk", "boy": 84,
-    "deger": [160000, 1000000], "yaz": ["160 bin km", "1 milyon km"], "alt": ["ya da 8 yıl", "ya da 10 yıl"], "olcek": 1000000, "onde": 1, "ozet": ["160 bin km", "1 milyon km"],
-    "not": ["Üretici beyanı · Hangisi önce dolarsa"],
+    "baslik": "Malzeme",
+    "tur": "malzeme",
+    "yaz": [
+     ["İyi işçilik", "Yer yer sert plastik"],
+     ["İyi işçilik", "Yer yer sert plastik"]
+    ],
+    "onde": null,
+    "basabas": true,
+    "liste": "Malzeme: iki araçta da işçilik beğeniliyor, sert plastikler eleştiriliyor",
+    "tablo": [],
+    "not": ["Test ve kullanıcı yorumlarından derlendi"],
     "kaynaklar": [
-     "https://elektrikliturkiye.com/elektrikli-otomobil-incelemeleri/kgm-torres-evx-incelemesi-byd-batarya-garanti-teknik/",
-     "https://www.araclo.com/blog/togg-t10x-tesla-model-y-kgm-torres-evx-ve-hyundai-ioniq-5-hangisi-neden-alinir"
+     ["https://www.auto-motor-und-sport.de/elektroauto/togg-t10x-fahrbericht/", "https://forum.donanimhaber.com/togg-t10x-kullanici-incelemesi--158490587", "https://www.carwow.de/togg/t10x"],
+     [
+      "https://www.carwow.de/kgm-motors/torres-evx",
+      "https://dominiccars.sk/test-ssangyong-torres-evx/",
+      "https://www.firmenauto.de/fahrzeuge/kgm-torres-evx-test-elektro-suv-mit-design-reichweite-und-alltagstauglichkeit/",
+      "https://www.autoexpress.co.uk/kgm/torres-evx"
+     ]
     ]
    },
    {
-    "baslik": "Kullanıcı yorumları", "kisa": "Bildirilen konu", "liste": "Kullanıcıların bildirdiği konu: Togg'da şarj kesilmesi · Torres'te uyarı lambaları", "tur": "konu", "simge": ["sarj", "lambalar"],
-    "yaz": [["Şarj kesilmesi", "AC şarjda"], ["Uyarı lambaları", "Elektronik uyarılar"]], "ozet": ["Şarj kesilmesi", "Uyarı lambaları"],
-    "not": ["Her araçta görülmez"],
-    "kayit": [
-     ["Togg", "T10X (2023-)", "Elektrik (V1 / V2 donanım; 52,4 kWh ve 88,5 kWh)", "AC şarj kesiliyor ya da başlamıyor (OBC arızası)"],
-     ["KGM SsangYong", "Torres EVX (2023-)", "Tüm motorlar (model geneli)", "Elektronik arıza uyarıları, araç hareket etmiyor"]
+    "ust": "Kâğıt üstünde",
+    "baslik": "Menzil",
+    "tur": "yol",
+    "deger": [523, 462],
+    "yaz": ["523", "462"],
+    "birim": "km",
+    "olcek": 560,
+    "onde": 0,
+    "liste": "Kâğıt üstünde menzil (WLTP): Togg 523 km · Torres 462 km",
+    "tablo": [
+     ["Kâğıt üstünde menzil", "523 km", "462 km", 0]
+    ],
+    "not": ["WLTP, üretici verisi · Batarya: 88,5 ve 73,4 kWh"],
+    "kaynaklar": [
+     [
+      "https://www.autobild.de/artikel/togg-t10x-v2-rwd-test-28517857.html",
+      "https://www.firmenauto.de/fahrzeuge/pkw/togg-t10x-test-elektro-suv-aus-der-tuerkei-reichweite-preis-fahrbericht/amp/",
+      "https://www.carwow.de/togg/t10x"
+     ],
+     ["https://www.firmenauto.de/fahrzeuge/pkw/kgm-torres-evx-2025-im-test-elektro-suv-mit-ecken-und-kanten-fuer-den-alltag/", "https://www.carwow.de/kgm-motors/torres-evx"]
+    ]
+   },
+   {
+    "ust": "Gerçek test",
+    "baslik": "Kış menzili",
+    "tur": "gercek",
+    "kar": true,
+    "fabrika": [523, 462],
+    "deger": [375, 295],
+    "yaz": ["375", "295"],
+    "birim": "km",
+    "fark": ["%28 az", "%36 az"],
+    "olcek": 560,
+    "onde": 0,
+    "liste": "Gerçek kış testi (-13 °C): Togg 375 km · Torres 295 km / Uzun yolda 100 km tüketim: Togg 20 kWh · Torres 22 kWh",
+    "tablo": [
+     ["Gerçek kış testi", "375 km", "295 km", 0],
+     ["Uzun yol, 100 km", "20 kWh", "22 kWh", 0]
+    ],
+    "not": ["Bağımsız test · Erzurum, -13 °C · Klima 23 °C", "Uzun yol testinde 100 km'de: Togg 20, Torres 22 kWh"],
+    "kaynaklar": [
+     [
+      "https://www.log.com.tr/togg-t10f-togg-t10x-tesla-model-y-kgm-torres-evx-kia-ev3-ve-volvo-ex30-ile-erzurumda-menzil-testi-yapildi-video/",
+      "https://www.araclo.com/blog/erzurum-sogugunda-elektrikli-araclarin-sinavi-6-model-tek-test-8",
+      "https://www.donanimhaber.com/14-elektrikli-arac-uzun-yolda-test-edildi-iste-en-az-yakan-model--211795"
+     ],
+     [
+      "https://www.log.com.tr/togg-t10f-togg-t10x-tesla-model-y-kgm-torres-evx-kia-ev3-ve-volvo-ex30-ile-erzurumda-menzil-testi-yapildi-video/",
+      "https://www.yuzde100yerli.com/en/togg-models-and-their-competitors-face-a-challenging-winter-test-in-erzurums-harsh-winter-conditions-winter-range-test-results/",
+      "https://www.donanimhaber.com/14-elektrikli-arac-uzun-yolda-test-edildi-iste-en-az-yakan-model--211795"
+     ]
     ]
    }
   ],
   "cumleler": [
-   "{Eksi 13|Eksi on üç} derecede, bataryaları bitene kadar [vurgu]sürüldüler. [1]Togg mu, [2]Torres mi [vurgu]daha çok yol gitti?",
-   "{Bir:|Bir,} kış [vurgu]{menzili.|menzili!} [1]Togg'da [1b][vurgu]{375,|üçyüz yetmiş beş;} [2]Torres'te [2b][vurgu]{295|ikiyüz doksan beş} kilometre.",
-   "{İki:|İki,} uzun [vurgu]{yol.|yol!} {100|Yüz} kilometrede {tüketim,|tüketim;} [1]Togg'da [1b]{20,|yirmi,} [2]Torres'te [2b][vurgu]{22|yirmi iki} kilovatsaat.",
-   "{Üç:|Üç,} [vurgu]{bagaj.|bagaj!} [1]Togg'da [1b]{441|dörtyüz kırk bir} {litre,|litre;} [2]Torres'te [2b][vurgu]{839|sekizyüz otuz dokuz} litre.",
-   "{Dört:|Dört,} batarya [vurgu]garantisi. [1]Togg'da [1b]{8|sekiz} yıl, {160|yüz altmış} bin {kilometre.|kilometre;} [2]Torres'te [2b]{10|on} yıl, [vurgu]{1|bir} milyon kilometre.",
-   "{Beş:|Beş,} kullanıcı [vurgu]{yorumları.|yorumları!} [1]Togg'da [1b][vurgu]şarjın {kesilmesi,|kesilmesi;} [2]Torres'te [2b][vurgu]uyarı lambaları bildiriliyor.",
-   "{2–2|İkiye iki} [vurgu]{berabere.|berabere!} Sen hangisini [vurgu]alırdın? Yorumlara {yaz,|yaz!} {almayı|Almayı} düşünen {arkadaşına|arkadaşına,} [vurgu]{gönder.|gönder!}"
+   "[1]Togg [vurgu]{mu,|mu?} [2]Torres EVX [vurgu]mi? {Önce|Önce,} kâğıt üstündeki {rakamlar,|rakamlar;} [t]{sonra|sonra,} [vurgu]gerçek {test.|test!}",
+   "[2]{Torres,|Torres;} [u]{12|on iki} santim daha [vurgu]{uzun.|uzun!} [1]Togg'da ise aks {mesafesi|mesafesi,} [a]{21|yirmi bir} santim [vurgu]{fazla.|fazla!}",
+   "[vurgu]{Bagaj:|Bagaj;} [2]Torres'te [2b][vurgu]{703,|yediyüz üç,} [1]Togg'da [1b]{441|dörtyüz kırk bir} litre.",
+   "[vurgu]{Yalıtım:|Yalıtım!} {130|Yüz otuz} kilometre hızda kabin {sesi,|sesi;} [1]Togg'da [1b]{69,|altmış dokuz,} [2]Torres'te [2b]{68|altmış sekiz} desibel. Neredeyse [e][vurgu]{eşit.|eşit!}",
+   "Malzeme [vurgu]{kalitesi:|kalitesi!} İki araçta da [i]işçilik [vurgu]{beğeniliyor,|beğeniliyor;} [p]sert {plastikler|plastikler,} [vurgu]eleştiriliyor.",
+   "Gelelim [vurgu]{menzile.|menzile!} Kâğıt {üstünde,|üstünde;} [1]Togg'da [1b][vurgu]{523,|beşyüz yirmi üç;} [2]Torres'te [2b][vurgu]{462|dörtyüz altmış iki} kilometre.",
+   "[g]Gerçek kış testinde {ise,|ise;} [1]Togg'da [1b][vurgu]{375,|üçyüz yetmiş beş;} [2]Torres'te [2b][vurgu]{295|ikiyüz doksan beş} {kilometre.|kilometre!}",
+   "İki aracın sorun {videoları|videoları,} [vurgu]{kanalımızda.|kanalımızda!}",
+   "Sen hangisini [vurgu]alırdın? Yorumlara {yaz,|yaz!} {almayı|Almayı} düşünen {arkadaşına|arkadaşına,} [vurgu]{gönder.|gönder!}"
   ],
-  "okuma": [23, 20, 21, 21, 21, 23, 22],
+  "okuma": [22, 21, 22, 20, 22, 23, 22, 23, 21],
   "foto_git_disi": true,
-  "sonUst": "2 – 2 berabere",
+  "videoUst": "Kronik sorunlar",
+  "videoBaslik": ["Kanalımızda"],
+  "video": "Kronik sorunlar",
+  "sonUst": "Togg mu, Torres EVX mi?",
   "son": ["Karar senin"],
-  "uyari": ["Rakamlar bağımsız test ve üretici verileridir; hız, hava ve donanıma göre değişir.", "Kış testi önceki bataryalarla yapıldı, güncel sürümlerde sonuç farklı olabilir."],
-  "atif": ["Togg görseli renklendirilmiş 3B çizimdir. Torres görseli: KGM."],
-  "yt": "Togg T10X mi, Torres EVX mi? -13 derecede hangisi daha çok gitti?",
-  "giris": "Togg T10X ve KGM Torres EVX'i kış menzili, uzun yol tüketimi, bagaj, batarya garantisi ve kullanıcı yorumlarıyla karşılaştırdık.",
-  "ig": "Togg T10X mi, KGM Torres EVX mi? İki elektrikliyi beş başlıkta karşılaştırdık 👇",
+  "uyari": ["Boyut ve WLTP üretici verisi, diğerleri bağımsız test sonucudur; koşula göre değişir.", "Testlerde Togg 88,5, Torres 73,4 kWh bataryalıydı; güncel sürümlerde sonuç farklı olabilir."],
+  "atif": ["Görseller: Togg, KGM."],
+  "yt": "Togg T10X mi, Torres EVX mi? Boyut, yalıtım, malzeme ve gerçek menzil",
+  "giris": "Togg T10X ve KGM Torres EVX'i boyut, bagaj, yalıtım, malzeme ve menzil başlıklarında karşılaştırdık. Önce kâğıt üstündeki rakamlar, sonra gerçek test sonuçları.",
+  "ig": "Togg T10X mi, KGM Torres EVX mi? Önce kâğıt üstündeki rakamlara, sonra gerçek test sonuçlarına baktık 👇",
+  "videoNot": "İki aracın kronik sorun videolarını da kanalımızda bulabilirsiniz.",
   "soru": "Siz hangisini tercih ederdiniz? Bu araçlardan birini kullanıyorsanız deneyiminizi yorumlarda paylaşabilir, almayı düşünen bir arkadaşınıza gönderebilirsiniz.",
   "aciklama": [
-   "Kış menzili ve tüketim rakamları bağımsız testlerden, bagaj ve garanti bilgileri üretici verilerinden, kullanıcı yorumları bağımsız kaynaklardan derlenmiştir.",
-   "Kış testi Erzurum'da, klima 23 derecedeyken yapılmıştır. Testteki Togg 88,5 kWh, Torres 73,4 kWh bataryalıdır; güncel batarya seçeneklerinde sonuç farklı olabilir.",
-   "Tüketim testinde Togg'da 2, Torres'te 3 kişi bulunuyordu. Torres'in 839 litrelik bagaj değeri tavana kadar ölçümdür."
+   "Boyut, bagaj ve WLTP menzili üretici verileridir. Kabin sesi, kış menzili ve tüketim bağımsız testlerden, malzeme notu test ve kullanıcı yorumlarından derlenmiştir.",
+   "Kabin sesi iki ayrı testte ölçülmüştür, koşullar birebir aynı değildir. Torres'in bagajı tavana kadar ölçüldüğünde 839 litredir.",
+   "Kış testi Erzurum'da, klima 23 derecedeyken yapılmıştır. Testteki Togg 88,5 kWh, Torres 73,4 kWh bataryalıdır; güncel batarya seçeneklerinde sonuç farklı olabilir. Uzun yol testinde Togg'da 2, Torres'te 3 kişi bulunuyordu."
   ],
-  "yorum": "Togg T10X mi, Torres EVX mi? Tercihinizi nedeniyle birlikte yazabilirsiniz. Bu araçlardan birini kullanıyorsanız kışın kaç kilometre yaptığınızı da paylaşmanızdan memnuniyet duyarız.",
+  "yorum": "Togg T10X mi, Torres EVX mi? Tercihinizi nedeniyle birlikte yazabilirsiniz. Bu araçlardan birini kullanıyorsanız kabin sessizliği ve gerçek menzil konusundaki deneyiminizi de paylaşmanızdan memnuniyet duyarız.",
   "hashtag": ["togg", "torresevx", "t10x", "elektrikliaraç"],
-  "youtube_etiket": ["togg t10x", "kgm torres evx", "togg mu torres mi", "togg torres karşılaştırma", "togg t10x menzil", "torres evx menzil", "elektrikli araç kış menzili", "togg t10x kış testi", "torres evx inceleme", "togg t10x inceleme", "elektrikli suv karşılaştırma", "erzurum menzil testi", "torres evx bagaj", "togg batarya garantisi", "caronic"]
+  "youtube_etiket": [
+   "togg t10x",
+   "kgm torres evx",
+   "togg mu torres mi",
+   "togg torres karşılaştırma",
+   "togg t10x menzil",
+   "torres evx menzil",
+   "togg t10x boyutları",
+   "torres evx bagaj",
+   "togg t10x ses yalıtımı",
+   "togg t10x malzeme kalitesi",
+   "torres evx inceleme",
+   "togg t10x inceleme",
+   "elektrikli suv karşılaştırma",
+   "elektrikli araç kış menzili",
+   "caronic"
+  ]
  }
 }
