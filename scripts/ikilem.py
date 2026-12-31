@@ -161,7 +161,7 @@ def uret(d, hz, ad, sayfa, fotolar, vurgulu, yazi, klasor, kareler=None):
     klasor.mkdir(parents=True, exist_ok=True)
     v = {**d, "parcalar": [{k: x for k, x in p.items() if k != "dalga"} for p in d["parcalar"]], "sayfa": sayfa, "vurgulu": vurgulu, "fotolar": [str(KOK / "data" / "video_foto" / f) for f in fotolar],
          "site": AYAR["ad"], "adres": AYAR["adres"].replace("https://", "").rstrip("/"), "logo": str(KOK / "data" / "logo" / "icon-512.png"),
-         "uyari": ["Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."] + d["atif"]}
+         "uyari": d.get("uyari", ["Sürücü deneyimleri ve usta yazılarından derlendi. Ekspertiz yerine geçmez."]) + d["atif"]}
     ortam = dict(os.environ)
     ortam.setdefault("NODE_PATH", subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip())
     with tempfile.TemporaryDirectory() as g:
