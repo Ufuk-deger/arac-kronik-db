@@ -175,7 +175,7 @@
    "İki aracın sorun {videoları|videoları,} [vurgu]{kanalımızda.|kanalımızda!}",
    "Sen hangisini [vurgu]alırdın? Yorumlara {yaz,|yaz!} {almayı|Almayı} düşünen {arkadaşına|arkadaşına,} [vurgu]{gönder.|gönder!}"
   ],
-  "okuma": [22, 21, 22, 22, 22, 23, 22, 23, 21],
+  "okuma": [22, 21, 22, 20, 22, 23, 22, 23, 21],
   "foto_git_disi": true,
   "videoUst": "Kronik sorunlar",
   "videoBaslik": ["Kanalımızda"],
